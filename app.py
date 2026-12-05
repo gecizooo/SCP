@@ -4,8 +4,9 @@ Indítás:
     python3 -m uvicorn app:app --host 0.0.0.0 --port 9000
 
 A FastAPI a generált statikus oldalakat szolgálja ki, valamint JSON API-t ad
-az SCP-, MTF-, SCP-DEVIL-, SCP-PC-, tanácsi és interdimenziós adatokhoz. Az
-oldalak újragenerálása továbbra is a build.py feladata.
+az SCP-, MTF-, SCP-DEVIL-, SCP-PC-, SCP-ITEM-, SCP-GATES-, SCP-ANOMALY-,
+tanácsi és interdimenziós adatokhoz. Az oldalak újragenerálása továbbra is a
+build.py feladata.
 """
 
 from __future__ import annotations
@@ -27,6 +28,9 @@ SCP_FILE = ROOT / "data" / "scps.json"
 MTF_FILE = ROOT / "data" / "mtf.json"
 DEVIL_FILE = ROOT / "data" / "devils.json"
 PC_FILE = ROOT / "data" / "pcs.json"
+ITEM_FILE = ROOT / "data" / "items.json"
+GATES_FILE = ROOT / "data" / "gates.json"
+ANOMALY_FILE = ROOT / "data" / "anomalies.json"
 COUNCIL_FILE = ROOT / "data" / "councils.json"
 DIMENSION_FILE = ROOT / "data" / "interdimensional.json"
 INDEX_FILE = ROOT / "index.html"
@@ -36,8 +40,9 @@ app = FastAPI(
     title="SCP Entitásarchívum – FastAPI",
     version="1.1.0",
     description=(
-        "Az SCP Entitásarchívum, az MTF-, az SCP-DEVIL-, az SCP-PC-, a Tanácsok "
-        "és az Interdimensionális szekció FastAPI-s kiszolgálója. A HTML-oldalak "
+        "Az SCP Entitásarchívum, az MTF-, az SCP-DEVIL-, az SCP-PC-, az "
+        "SCP-ITEM-, az SCP-GATES-, az SCP-ANOMALY-, a Tanácsok és az "
+        "Interdimensionális szekció FastAPI-s kiszolgálója. A HTML-oldalak "
         "mellett JSON API is elérhető."
     ),
 )
@@ -71,6 +76,18 @@ def pc_data() -> dict[str, Any]:
     return _read_json(str(PC_FILE), PC_FILE.stat().st_mtime_ns)
 
 
+def item_data() -> dict[str, Any]:
+    return _read_json(str(ITEM_FILE), ITEM_FILE.stat().st_mtime_ns)
+
+
+def gates_data() -> dict[str, Any]:
+    return _read_json(str(GATES_FILE), GATES_FILE.stat().st_mtime_ns)
+
+
+def anomaly_data() -> dict[str, Any]:
+    return _read_json(str(ANOMALY_FILE), ANOMALY_FILE.stat().st_mtime_ns)
+
+
 def council_data() -> dict[str, Any]:
     return _read_json(str(COUNCIL_FILE), COUNCIL_FILE.stat().st_mtime_ns)
 
@@ -93,6 +110,18 @@ def devils() -> list[dict[str, Any]]:
 
 def pcs() -> list[dict[str, Any]]:
     return pc_data()["pcs"]
+
+
+def items() -> list[dict[str, Any]]:
+    return item_data()["items"]
+
+
+def gates() -> list[dict[str, Any]]:
+    return gates_data()["gates"]
+
+
+def anomalies() -> list[dict[str, Any]]:
+    return anomaly_data()["anomalies"]
 
 
 def councils() -> list[dict[str, Any]]:
@@ -134,6 +163,42 @@ def pc_by_name(value: str) -> dict[str, Any] | None:
     elif value.startswith("pc-"):
         value = f"scp-{value}"
     for item in pcs():
+        if item["code"].casefold() == value or item["slug"].casefold() == value:
+            return item
+    return None
+
+
+def item_by_name(value: str) -> dict[str, Any] | None:
+    value = value.strip().casefold()
+    if value.isdigit():
+        value = f"scp-item-{int(value):03d}"
+    elif value.startswith("item-"):
+        value = f"scp-{value}"
+    for item in items():
+        if item["code"].casefold() == value or item["slug"].casefold() == value:
+            return item
+    return None
+
+
+def gates_by_name(value: str) -> dict[str, Any] | None:
+    value = value.strip().casefold()
+    if value.isdigit():
+        value = f"scp-gates-{int(value):03d}"
+    elif value.startswith("gates-"):
+        value = f"scp-{value}"
+    for item in gates():
+        if item["code"].casefold() == value or item["slug"].casefold() == value:
+            return item
+    return None
+
+
+def anomaly_by_name(value: str) -> dict[str, Any] | None:
+    value = value.strip().casefold()
+    if value.isdigit():
+        value = f"scp-anomaly-{int(value):03d}"
+    elif value.startswith("anomaly-"):
+        value = f"scp-{value}"
+    for item in anomalies():
         if item["code"].casefold() == value or item["slug"].casefold() == value:
             return item
     return None
@@ -253,6 +318,29 @@ def pc_blob(entry: dict[str, Any]) -> str:
     )
 
 
+def item_blob(entry: dict[str, Any]) -> str:
+    return fold(
+        " ".join(
+            [
+                entry.get("code", ""),
+                entry.get("name", ""),
+                entry.get("alias", ""),
+                entry.get("category", ""),
+                entry.get("effect", ""),
+                entry.get("usage", ""),
+                entry.get("origin", ""),
+                entry.get("quote", ""),
+                entry.get("danger_class", ""),
+                entry.get("status", ""),
+                *[str(paragraph) for paragraph in entry.get("description", [])],
+                *[str(entry) for entry in entry.get("benefits", [])],
+                *[str(entry) for entry in entry.get("instructions", [])],
+                *[str(entry) for entry in entry.get("notes", [])],
+            ]
+        )
+    )
+
+
 def scp_summary(entry: dict[str, Any]) -> dict[str, Any]:
     return {
         "id": entry["id"],
@@ -300,6 +388,27 @@ def pc_summary(entry: dict[str, Any]) -> dict[str, Any]:
         "role": entry.get("role", ""),
         "url": f"/pc/{entry['slug']}.html",
     }
+
+
+def item_summary(entry: dict[str, Any]) -> dict[str, Any]:
+    return {
+        "code": entry["code"],
+        "name": entry.get("name", ""),
+        "alias": entry.get("alias", ""),
+        "category": entry.get("category", ""),
+        "effect": entry.get("effect", ""),
+        "danger_class": entry.get("danger_class", ""),
+        "status": entry.get("status", ""),
+        "url": f"/item/{entry['slug']}.html",
+    }
+
+
+def gates_summary(entry: dict[str, Any]) -> dict[str, Any]:
+    return {**item_summary(entry), "url": f"/gates/{entry['slug']}.html"}
+
+
+def anomaly_summary(entry: dict[str, Any]) -> dict[str, Any]:
+    return {**item_summary(entry), "url": f"/anomaly/{entry['slug']}.html"}
 
 
 def council_blob(entry: dict[str, Any]) -> str:
@@ -478,6 +587,81 @@ def pc_page(name: str):
     return RedirectResponse(f"/pc/{entry['slug']}.html", status_code=307)
 
 
+@app.get("/item")
+def item_index() -> RedirectResponse:
+    return RedirectResponse("/item/index.html", status_code=307)
+
+
+@app.get("/item/")
+def item_index_slash() -> RedirectResponse:
+    return RedirectResponse("/item/index.html", status_code=307)
+
+
+@app.get("/item/{name}")
+def item_page(name: str):
+    if name == "index.html":
+        return html_file(ROOT / "item" / "index.html")
+    if name.endswith(".html"):
+        entry = item_by_name(name[:-5])
+        if entry is None:
+            raise HTTPException(status_code=404)
+        return html_file(ROOT / "item" / f"{entry['slug']}.html")
+    entry = item_by_name(name)
+    if entry is None:
+        raise HTTPException(status_code=404)
+    return RedirectResponse(f"/item/{entry['slug']}.html", status_code=307)
+
+
+@app.get("/gates")
+def gates_index() -> RedirectResponse:
+    return RedirectResponse("/gates/index.html", status_code=307)
+
+
+@app.get("/gates/")
+def gates_index_slash() -> RedirectResponse:
+    return RedirectResponse("/gates/index.html", status_code=307)
+
+
+@app.get("/gates/{name}")
+def gates_page(name: str):
+    if name == "index.html":
+        return html_file(ROOT / "gates" / "index.html")
+    if name.endswith(".html"):
+        entry = gates_by_name(name[:-5])
+        if entry is None:
+            raise HTTPException(status_code=404)
+        return html_file(ROOT / "gates" / f"{entry['slug']}.html")
+    entry = gates_by_name(name)
+    if entry is None:
+        raise HTTPException(status_code=404)
+    return RedirectResponse(f"/gates/{entry['slug']}.html", status_code=307)
+
+
+@app.get("/anomaly")
+def anomaly_index() -> RedirectResponse:
+    return RedirectResponse("/anomaly/index.html", status_code=307)
+
+
+@app.get("/anomaly/")
+def anomaly_index_slash() -> RedirectResponse:
+    return RedirectResponse("/anomaly/index.html", status_code=307)
+
+
+@app.get("/anomaly/{name}")
+def anomaly_page(name: str):
+    if name == "index.html":
+        return html_file(ROOT / "anomaly" / "index.html")
+    if name.endswith(".html"):
+        entry = anomaly_by_name(name[:-5])
+        if entry is None:
+            raise HTTPException(status_code=404)
+        return html_file(ROOT / "anomaly" / f"{entry['slug']}.html")
+    entry = anomaly_by_name(name)
+    if entry is None:
+        raise HTTPException(status_code=404)
+    return RedirectResponse(f"/anomaly/{entry['slug']}.html", status_code=307)
+
+
 @app.get("/council")
 def council_index() -> RedirectResponse:
     return RedirectResponse("/council/index.html", status_code=307)
@@ -546,12 +730,18 @@ def api_health() -> dict[str, Any]:
         "mtf": len(mtfs()),
         "devil": len(devils()),
         "pc": len(pcs()),
+        "item": len(items()),
+        "gates": len(gates()),
+        "anomaly": len(anomalies()),
         "council": len(councils()),
         "dimension": len(dimensions()),
         "scp_updated": scp_data().get("meta", {}).get("updated", ""),
         "mtf_updated": mtf_data().get("meta", {}).get("updated", ""),
         "devil_updated": devil_data().get("meta", {}).get("updated", ""),
         "pc_updated": pc_data().get("meta", {}).get("updated", ""),
+        "item_updated": item_data().get("meta", {}).get("updated", ""),
+        "gates_updated": gates_data().get("meta", {}).get("updated", ""),
+        "anomaly_updated": anomaly_data().get("meta", {}).get("updated", ""),
         "council_updated": council_data().get("meta", {}).get("updated", ""),
         "dimension_updated": dimension_data().get("meta", {}).get("updated", ""),
     }
@@ -711,6 +901,120 @@ def api_pc_detail(code: str) -> dict[str, Any]:
     if entry is None:
         raise HTTPException(status_code=404)
     return {**entry, "url": f"/pc/{entry['slug']}.html"}
+
+
+@app.get("/api/item")
+def api_item(
+    q: str | None = None,
+    class_filter: str | None = Query(default=None, alias="class"),
+    limit: int = Query(default=50, ge=1, le=100),
+    offset: int = Query(default=0, ge=0),
+) -> dict[str, Any]:
+    query = fold(q or "")
+    danger_class = (class_filter or "").strip().casefold()
+    items_list = [
+        entry
+        for entry in items()
+        if (
+            not danger_class
+            or entry.get("danger_class", "").casefold() == danger_class
+        )
+        and (not query or query in item_blob(entry))
+    ]
+    items_list.sort(key=lambda entry: entry.get("order", 0))
+    total = len(items_list)
+    page = items_list[offset : offset + limit]
+    return {
+        "total": total,
+        "count": len(page),
+        "offset": offset,
+        "limit": limit,
+        "items": [item_summary(entry) for entry in page],
+    }
+
+
+@app.get("/api/item/{code}")
+def api_item_detail(code: str) -> dict[str, Any]:
+    entry = item_by_name(code)
+    if entry is None:
+        raise HTTPException(status_code=404)
+    return {**entry, "url": f"/item/{entry['slug']}.html"}
+
+
+@app.get("/api/gates")
+def api_gates(
+    q: str | None = None,
+    class_filter: str | None = Query(default=None, alias="class"),
+    limit: int = Query(default=50, ge=1, le=100),
+    offset: int = Query(default=0, ge=0),
+) -> dict[str, Any]:
+    query = fold(q or "")
+    danger_class = (class_filter or "").strip().casefold()
+    entries = [
+        entry
+        for entry in gates()
+        if (
+            not danger_class
+            or entry.get("danger_class", "").casefold() == danger_class
+        )
+        and (not query or query in item_blob(entry))
+    ]
+    entries.sort(key=lambda entry: entry.get("order", 0))
+    total = len(entries)
+    page = entries[offset : offset + limit]
+    return {
+        "total": total,
+        "count": len(page),
+        "offset": offset,
+        "limit": limit,
+        "items": [gates_summary(entry) for entry in page],
+    }
+
+
+@app.get("/api/gates/{code}")
+def api_gates_detail(code: str) -> dict[str, Any]:
+    entry = gates_by_name(code)
+    if entry is None:
+        raise HTTPException(status_code=404)
+    return {**entry, "url": f"/gates/{entry['slug']}.html"}
+
+
+@app.get("/api/anomaly")
+def api_anomaly(
+    q: str | None = None,
+    class_filter: str | None = Query(default=None, alias="class"),
+    limit: int = Query(default=50, ge=1, le=100),
+    offset: int = Query(default=0, ge=0),
+) -> dict[str, Any]:
+    query = fold(q or "")
+    danger_class = (class_filter or "").strip().casefold()
+    entries = [
+        entry
+        for entry in anomalies()
+        if (
+            not danger_class
+            or entry.get("danger_class", "").casefold() == danger_class
+        )
+        and (not query or query in item_blob(entry))
+    ]
+    entries.sort(key=lambda entry: entry.get("order", 0))
+    total = len(entries)
+    page = entries[offset : offset + limit]
+    return {
+        "total": total,
+        "count": len(page),
+        "offset": offset,
+        "limit": limit,
+        "items": [anomaly_summary(entry) for entry in page],
+    }
+
+
+@app.get("/api/anomaly/{code}")
+def api_anomaly_detail(code: str) -> dict[str, Any]:
+    entry = anomaly_by_name(code)
+    if entry is None:
+        raise HTTPException(status_code=404)
+    return {**entry, "url": f"/anomaly/{entry['slug']}.html"}
 
 
 @app.get("/api/council")

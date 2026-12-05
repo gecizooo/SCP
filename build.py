@@ -66,6 +66,112 @@ PC_BY_CODE = {item["code"]: item for item in PCS}
 PC_TOTAL = len(PCS)
 PC_CLASSES = ("Safe", "Euclid", "Keter")
 
+ITEM_FILE = ROOT / "data" / "items.json"
+ITEM_SITE = json.loads(ITEM_FILE.read_text(encoding="utf-8"))
+ITEMS = ITEM_SITE["items"]
+ITEM_BY_CODE = {item["code"]: item for item in ITEMS}
+ITEM_TOTAL = len(ITEMS)
+ITEM_CLASSES = ("Safe", "Euclid", "Keter")
+
+GATES_FILE = ROOT / "data" / "gates.json"
+GATES_SITE = json.loads(GATES_FILE.read_text(encoding="utf-8"))
+GATES = GATES_SITE["gates"]
+GATES_BY_CODE = {item["code"]: item for item in GATES}
+GATES_TOTAL = len(GATES)
+GATES_CLASSES = ("Safe", "Euclid", "Keter")
+
+ANOMALY_FILE = ROOT / "data" / "anomalies.json"
+ANOMALY_SITE = json.loads(ANOMALY_FILE.read_text(encoding="utf-8"))
+ANOMALIES = ANOMALY_SITE["anomalies"]
+ANOMALY_BY_CODE = {item["code"]: item for item in ANOMALIES}
+ANOMALY_TOTAL = len(ANOMALIES)
+ANOMALY_CLASSES = ("Safe", "Euclid", "Keter")
+
+SECTION_CONFIGS = {
+    "gates": {
+        "entries": GATES,
+        "by_code": GATES_BY_CODE,
+        "total": GATES_TOTAL,
+        "classes": GATES_CLASSES,
+        "site": GATES_SITE,
+        "label": "SCP-GATES",
+        "nav": "gates",
+        "dir": "gates",
+        "script": "gates.js",
+        "title": "SCP-GATES – 100 kapu és átjáró",
+        "hero_title": "A kapuk<br> <span>archívuma.</span>",
+        "hero_lead": "Kapuk, átjárók, ajtók, hidak és peronok SCP-stílusú, kiszámítható dossziékban.",
+        "feature1": ("Kapuk és átjárók", "Minden dosszié egy-egy kaput, átjárót vagy határpontot ír le."),
+        "feature2": ("Kapu + célpont + aktiválás", "Kaputípus, hova vezet, aktiválás, eredet és idézet."),
+        "feature3": ("Külön azonosítók", "Az SCP-GATES sorozat nem keveredik a numerikus SCP-, SCP-DEVIL-, SCP-PC- vagy SCP-ITEM-kódokkal."),
+        "stats4_label": "Kaputípus",
+        "stats4_value": "10",
+        "eyebrow": "01 / SCP-GATES JEGYZÉK",
+        "section_title": "Az összes kapu",
+        "section_note": "Válassz veszélyességi osztályt, vagy keress névre, kaputípusra és célpontra. A kártyák teljes felülete kattintható.",
+        "search_label": "Keresés az SCP-GATES archívumban",
+        "search_placeholder": "Keresés névre, kaputípusra, célpontra…",
+        "result_word": "kapu",
+        "empty_word": "kaput",
+        "empty_hint": "Próbálj másik nevet, kaputípust, célpontot vagy veszélyességi osztályt.",
+        "doc_kicker": "SCP-GATES / KAPUK ÉS ÁTJÁRÓK",
+        "doc_meta_category": "Kaputípus",
+        "effect_title": "Hova vezet / hatás",
+        "usage_title": "Aktiválás / használat",
+        "notes_title": "Származás és megjegyzések",
+        "side_aria": "Az SCP-GATES adatai",
+        "related_title": "Kapcsolódó kapuk",
+        "map_title": "Minden SCP-GATES",
+        "map_note": "Az éppen olvasott kapu kiemelve látható.",
+        "pager_prev": "Előző kapu",
+        "pager_next": "Következő kapu",
+        "pager_archive": "Vissza az összes kapuhoz",
+        "page_index": "page-gates-index",
+        "page_detail": "page-gates-detail",
+    },
+    "anomaly": {
+        "entries": ANOMALIES,
+        "by_code": ANOMALY_BY_CODE,
+        "total": ANOMALY_TOTAL,
+        "classes": ANOMALY_CLASSES,
+        "site": ANOMALY_SITE,
+        "label": "SCP-ANOMALY",
+        "nav": "anomaly",
+        "dir": "anomaly",
+        "script": "anomaly.js",
+        "title": "SCP-ANOMALY – 100 vegyes anomália",
+        "hero_title": "A jelenségek<br> <span>archívuma.</span>",
+        "hero_lead": "Fény, hang, idő, tér, emlék és további vegyes, klasszikus SCP-stílusú, dokumentált jelenségek.",
+        "feature1": ("Vegyes anomáliák", "100 különféle, károkozás nélkül megfigyelt jelenség."),
+        "feature2": ("Jelenség + hatás + megfigyelés", "Kategória, hatás, mérési útmutató, eredet és idézet."),
+        "feature3": ("Külön azonosítók", "Az SCP-ANOMALY sorozat nem keveredik a numerikus SCP-, SCP-DEVIL-, SCP-PC-, SCP-ITEM- vagy SCP-GATES-kódokkal."),
+        "stats4_label": "Jelenségtípus",
+        "stats4_value": "10",
+        "eyebrow": "01 / SCP-ANOMALY JEGYZÉK",
+        "section_title": "Az összes anomália",
+        "section_note": "Válassz veszélyességi osztályt, vagy keress névre, kategóriára és hatásra. A kártyák teljes felülete kattintható.",
+        "search_label": "Keresés az SCP-ANOMALY archívumban",
+        "search_placeholder": "Keresés névre, kategóriára, hatásra…",
+        "result_word": "anomália",
+        "empty_word": "anomáliát",
+        "empty_hint": "Próbálj másik nevet, kategóriát, hatást vagy veszélyességi osztályt.",
+        "doc_kicker": "SCP-ANOMALY / VEGYES JELENSÉGEK",
+        "doc_meta_category": "Kategória",
+        "effect_title": "Anomália hatása",
+        "usage_title": "Megfigyelés / kezelés",
+        "notes_title": "Származás és megjegyzések",
+        "side_aria": "Az SCP-ANOMALY adatai",
+        "related_title": "Kapcsolódó anomáliák",
+        "map_title": "Minden SCP-ANOMALY",
+        "map_note": "Az éppen olvasott anomália kiemelve látható.",
+        "pager_prev": "Előző anomália",
+        "pager_next": "Következő anomália",
+        "pager_archive": "Vissza az összes anomáliához",
+        "page_index": "page-anomaly-index",
+        "page_detail": "page-anomaly-detail",
+    },
+}
+
 SCP_PATTERN = re.compile(r"SCP-(\d{3,4})\b")
 
 SERIES = {
@@ -233,6 +339,9 @@ def header(
     mtf_current = ' aria-current="page"' if active_nav == "mtf" else ""
     devil_current = ' aria-current="page"' if active_nav == "devil" else ""
     pc_current = ' aria-current="page"' if active_nav == "pc" else ""
+    item_current = ' aria-current="page"' if active_nav == "item" else ""
+    gates_current = ' aria-current="page"' if active_nav == "gates" else ""
+    anomaly_current = ' aria-current="page"' if active_nav == "anomaly" else ""
     council_current = ' aria-current="page"' if active_nav == "council" else ""
     dimension_current = ' aria-current="page"' if active_nav == "dimension" else ""
 
@@ -249,6 +358,9 @@ def header(
       <a class="site-nav__link" href="{prefix}mtf/index.html"{mtf_current}>MTF</a>
       <a class="site-nav__link" href="{prefix}devil/index.html"{devil_current}>SCP-DEVIL</a>
       <a class="site-nav__link" href="{prefix}pc/index.html"{pc_current}>SCP-PC</a>
+      <a class="site-nav__link" href="{prefix}item/index.html"{item_current}>SCP-ITEM</a>
+      <a class="site-nav__link" href="{prefix}gates/index.html"{gates_current}>SCP-GATES</a>
+      <a class="site-nav__link" href="{prefix}anomaly/index.html"{anomaly_current}>SCP-ANOMALY</a>
       <a class="site-nav__link" href="{prefix}council/index.html"{council_current}>Tanácsok</a>
       <a class="site-nav__link" href="{prefix}dimension/index.html"{dimension_current}>Dimenzió</a>
       {current}
@@ -266,7 +378,7 @@ def footer(prefix: str) -> str:
       <span class="site-footer__sigil" aria-hidden="true"><img src="{prefix}assets/scp-logo.svg" alt=""></span>
       <div>
         <strong>Entitásarchívum</strong>
-        <span>{TOTAL} SCP · {MTF_TOTAL} MTF · {DEVIL_TOTAL} SCP-DEVIL · {PC_TOTAL} SCP-PC · {COUNCIL_TOTAL} tanács · {DIMENSION_TOTAL} interdimenziós</span>
+        <span>{TOTAL} SCP · {MTF_TOTAL} MTF · {DEVIL_TOTAL} SCP-DEVIL · {PC_TOTAL} SCP-PC · {ITEM_TOTAL} SCP-ITEM · {GATES_TOTAL} SCP-GATES · {ANOMALY_TOTAL} SCP-ANOMALY · {COUNCIL_TOTAL} tanács · {DIMENSION_TOTAL} interdimenziós</span>
       </div>
     </div>
     <p class="site-footer__note">Rajongói archívum. Nem hivatalos SCP Foundation- és Chainsaw Man-kiadvány.</p>
@@ -275,6 +387,9 @@ def footer(prefix: str) -> str:
       <a href="{prefix}mtf/index.html">MTF</a>
       <a href="{prefix}devil/index.html">SCP-DEVIL</a>
       <a href="{prefix}pc/index.html">SCP-PC</a>
+      <a href="{prefix}item/index.html">SCP-ITEM</a>
+      <a href="{prefix}gates/index.html">SCP-GATES</a>
+      <a href="{prefix}anomaly/index.html">SCP-ANOMALY</a>
       <a href="{prefix}council/index.html">Tanácsok</a>
       <a href="{prefix}dimension/index.html">Dimenzió</a>
       <a href="#top">Oldal tetejére ↑</a>
@@ -382,6 +497,9 @@ def build_index() -> str:
         <a class="button button--ghost" href="mtf/index.html">MTF-egységek <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="devil/index.html">SCP-DEVIL <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="pc/index.html">SCP-PC <span aria-hidden="true">→</span></a>
+        <a class="button button--ghost" href="item/index.html">SCP-ITEM <span aria-hidden="true">→</span></a>
+        <a class="button button--ghost" href="gates/index.html">SCP-GATES <span aria-hidden="true">→</span></a>
+        <a class="button button--ghost" href="anomaly/index.html">SCP-ANOMALY <span aria-hidden="true">→</span></a>
       </div>
       <dl class="stats">
         <div class="stats__item"><dt>Dokumentum</dt><dd>{TOTAL:02d}</dd></div>
@@ -415,7 +533,7 @@ def build_index() -> str:
         <p class="eyebrow">KÜLÖN SZEKCIÓK</p>
         <h2 id="szekciok-cim">Az archívum további részei</h2>
       </div>
-      <p class="section-head__note">A fő SCP-jegyzéken kívül öt önálló szekció érhető el. Mindegyik saját dossziékkal és keresővel rendelkezik.</p>
+      <p class="section-head__note">A fő SCP-jegyzéken kívül nyolc önálló szekció érhető el. Mindegyik saját dossziékkal és keresővel rendelkezik.</p>
     </div>
     <div class="hub-grid">
       <a class="hub-card" href="mtf/index.html">
@@ -434,6 +552,24 @@ def build_index() -> str:
         <span class="hub-card__meta">{PC_TOTAL:02d} dosszié</span>
         <strong>SCP-PC</strong>
         <span>Reset-hurkok, szerver-szellemek és újraindítási anomáliák.</span>
+        <span class="hub-card__arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="hub-card" href="item/index.html">
+        <span class="hub-card__meta">{ITEM_TOTAL:02d} tárgy</span>
+        <strong>SCP-ITEM</strong>
+        <span>100 jótékony, pozitív tárgy: hatás, használat, eredet.</span>
+        <span class="hub-card__arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="hub-card" href="gates/index.html">
+        <span class="hub-card__meta">{GATES_TOTAL:02d} kapu</span>
+        <strong>SCP-GATES</strong>
+        <span>100 kapu, átjáró és határpont, kiszámítható dossziékban.</span>
+        <span class="hub-card__arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="hub-card" href="anomaly/index.html">
+        <span class="hub-card__meta">{ANOMALY_TOTAL:02d} jelenség</span>
+        <strong>SCP-ANOMALY</strong>
+        <span>100 vegyes, klasszikus SCP-stílusú, dokumentált anomália.</span>
         <span class="hub-card__arrow" aria-hidden="true">→</span>
       </a>
       <a class="hub-card" href="council/index.html">
@@ -457,7 +593,7 @@ def build_index() -> str:
         <p class="eyebrow">01 / JEGYZÉK</p>
         <h2 id="jegyzek-cim">Az összes entitás</h2>
       </div>
-      <p class="section-head__note">Válassz egy azonosítót, vagy szűrj sorozat és szöveg alapján. A kártyák teljes felülete kattintható. Az MTF, SCP-DEVIL, SCP-PC, a Tanácsok és az Interdimensionális szekció külön érhető el: <a class="meta-link" href="mtf/index.html">MTF →</a> · <a class="meta-link" href="devil/index.html">SCP-DEVIL →</a> · <a class="meta-link" href="pc/index.html">SCP-PC →</a> · <a class="meta-link" href="council/index.html">Tanácsok →</a> · <a class="meta-link" href="dimension/index.html">Dimenzió →</a></p>
+      <p class="section-head__note">Válassz egy azonosítót, vagy szűrj sorozat és szöveg alapján. A kártyák teljes felülete kattintható. Az MTF, SCP-DEVIL, SCP-PC, SCP-ITEM, SCP-GATES, SCP-ANOMALY, a Tanácsok és az Interdimensionális szekció külön érhető el: <a class="meta-link" href="mtf/index.html">MTF →</a> · <a class="meta-link" href="devil/index.html">SCP-DEVIL →</a> · <a class="meta-link" href="pc/index.html">SCP-PC →</a> · <a class="meta-link" href="item/index.html">SCP-ITEM →</a> · <a class="meta-link" href="gates/index.html">SCP-GATES →</a> · <a class="meta-link" href="anomaly/index.html">SCP-ANOMALY →</a> · <a class="meta-link" href="council/index.html">Tanácsok →</a> · <a class="meta-link" href="dimension/index.html">Dimenzió →</a></p>
     </div>
 
     <div class="toolbar">
@@ -1489,6 +1625,729 @@ def build_pc_detail(item: dict) -> str:
     )
 
 
+def item_search_blob(item: dict) -> str:
+    return " ".join(
+        [
+            item["code"],
+            item["name"],
+            item.get("alias", ""),
+            item.get("category", ""),
+            item.get("effect", ""),
+            item.get("usage", ""),
+            item.get("origin", ""),
+            item.get("quote", ""),
+            item.get("danger_class", ""),
+            item.get("status", ""),
+            *[str(paragraph) for paragraph in item.get("description", [])],
+            *[str(entry) for entry in item.get("benefits", [])],
+            *[str(entry) for entry in item.get("instructions", [])],
+            *[str(entry) for entry in item.get("notes", [])],
+        ]
+    )
+
+
+def item_card(item: dict, index: int) -> str:
+    return f"""
+      <a class="card" href="{item['slug']}.html" data-item-card data-class="{esc(item['danger_class'])}" data-search="{esc(item_search_blob(item))}" aria-label="{esc(item['code'])} – {esc(item['name'])} dosszié megnyitása" style="--i:{index % 12}">
+        <span class="card__top">
+          <span class="card__id">{esc(item['code'])}</span>
+          <span class="card__series">{esc(item['danger_class'].upper())}</span>
+        </span>
+        <h3 class="card__title">{esc(item['name'])}</h3>
+        <span class="card__excerpt">{esc(item.get('effect', ''))}</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>"""
+
+
+def build_item_index() -> str:
+    cards = "".join(item_card(item, index) for index, item in enumerate(ITEMS))
+    class_counts = {
+        danger_class: sum(
+            1 for item in ITEMS if item["danger_class"] == danger_class
+        )
+        for danger_class in ITEM_CLASSES
+    }
+    chips = [
+        f'<button class="chip is-active" type="button" data-item-filter="all" aria-pressed="true">Mind <span>{ITEM_TOTAL}</span></button>'
+    ]
+    for danger_class in ITEM_CLASSES:
+        chips.append(
+            f'<button class="chip" type="button" data-item-filter="{danger_class}" aria-pressed="false">{danger_class.upper()} <span>{class_counts[danger_class]}</span></button>'
+        )
+
+    body = f"""
+<main id="tartalom">
+  <section class="hero">
+    <div class="wrap hero__inner">
+      <p class="kicker"><img class="kicker__logo" src="../assets/scp-logo.svg" alt=""><span class="kicker__line" aria-hidden="true"></span>BELSŐ ARCHÍVUM<span class="kicker__sep">/</span>SCP-ITEM</p>
+      <h1 class="hero__title">A jó tárgyak<br> <span>archívuma.</span></h1>
+      <p class="hero__lead">{esc(ITEM_SITE['meta']['subtitle'])} Segítő, gyógyító, szerencsét hozó és emléket őrző eszközök SCP-stílusú, de kifejezetten barátságos dossziékban.</p>
+      <div class="hero__actions">
+        <a class="button button--primary" href="#jegyzek">Dossziék megnyitása <span aria-hidden="true">↓</span></a>
+        <a class="button button--ghost" href="../index.html">Vissza az SCP-archívumhoz <span aria-hidden="true">→</span></a>
+      </div>
+      <dl class="stats">
+        <div class="stats__item"><dt>Tárgy</dt><dd>{ITEM_TOTAL:02d}</dd></div>
+        <div class="stats__item"><dt>Osztály</dt><dd>{len(ITEM_CLASSES):02d}</dd></div>
+        <div class="stats__item"><dt>Dosszié</dt><dd>{ITEM_TOTAL:02d}</dd></div>
+        <div class="stats__item"><dt>Kategória</dt><dd>10</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="feature-strip" aria-label="Az SCP-ITEM szekció jellemzői">
+      <div class="feature">
+        <span class="feature__num">01</span>
+        <div><strong>Csak pozitív</strong><span>Minden dosszié jótékony, segítő, horror nélküli hangvételű.</span></div>
+      </div>
+      <div class="feature">
+        <span class="feature__num">02</span>
+        <div><strong>Tárgy + hatás + használat</strong><span>Kategória, pozitív hatás, használati útmutató, eredet és idézet.</span></div>
+      </div>
+      <div class="feature">
+        <span class="feature__num">03</span>
+        <div><strong>Külön azonosítók</strong><span>Az SCP-ITEM sorozat nem keveredik a numerikus SCP-, SCP-DEVIL- vagy SCP-PC-kódokkal.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="archive wrap" id="jegyzek" aria-labelledby="item-jegyzek-cim">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">01 / SCP-ITEM JEGYZÉK</p>
+        <h2 id="item-jegyzek-cim">Az összes tárgy</h2>
+      </div>
+      <p class="section-head__note">Válassz veszélyességi osztályt, vagy keress névre, kategóriára és hatásra. A kártyák teljes felülete kattintható.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="searchbox">
+        <svg class="searchbox__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.2 4.2"></path></svg>
+        <label class="sr-only" for="item-search">Keresés az SCP-ITEM archívumban</label>
+        <input id="item-search" type="search" placeholder="Keresés névre, kategóriára, hatásra…" autocomplete="off" spellcheck="false" data-item-search>
+        <kbd class="searchbox__key" aria-hidden="true">/</kbd>
+      </div>
+      <div class="chips" role="group" aria-label="Szűrés veszélyességi osztály szerint">
+        {"".join(chips)}
+      </div>
+    </div>
+
+    <div class="results-line">
+      <p aria-live="polite"><strong data-item-count>{ITEM_TOTAL}</strong> tárgy megjelenítve</p>
+      <button class="text-button" type="button" data-item-reset hidden>Szűrők törlése</button>
+    </div>
+
+    <div class="card-grid" data-item-grid>
+      {cards}
+    </div>
+
+    <div class="empty-state" data-item-empty hidden>
+      <span class="empty-state__code" aria-hidden="true">0 / {ITEM_TOTAL:03d}</span>
+      <h3>Nincs találat</h3>
+      <p>Próbálj másik nevet, kategóriát, hatást vagy veszélyességi osztályt.</p>
+      <button class="button button--ghost button--small" type="button" data-item-reset>Összes tárgy megjelenítése</button>
+    </div>
+
+    <p class="franchise-note">{esc(ITEM_SITE['meta']['disclaimer'])}</p>
+  </section>
+</main>"""
+
+    return shell(
+        title=f"SCP-ITEM – {ITEM_TOTAL} jótékony tárgy // {SITE['meta']['title']}",
+        description=ITEM_SITE["meta"]["subtitle"],
+        prefix="../",
+        body=body,
+        page_class="page-item-index",
+        active_nav="item",
+        extra_scripts=("item.js",),
+    )
+
+
+def item_pager(item: dict) -> str:
+    index = ITEMS.index(item)
+    previous = ITEMS[index - 1] if index > 0 else None
+    following = ITEMS[index + 1] if index < ITEM_TOTAL - 1 else None
+
+    if previous:
+        left = f"""
+        <a class="pager__link" href="{previous['slug']}.html">
+          <span class="pager__dir">← Előző tárgy</span>
+          <span class="pager__id">{esc(previous['code'])}</span>
+          <span class="pager__title">{esc(previous['name'])}</span>
+        </a>"""
+    else:
+        left = """
+        <a class="pager__link pager__link--archive" href="index.html">
+          <span class="pager__dir">← SCP-ITEM</span>
+          <span class="pager__id">Jegyzék</span>
+          <span class="pager__title">Vissza az összes tárgyhoz</span>
+        </a>"""
+
+    if following:
+        right = f"""
+        <a class="pager__link pager__link--next" href="{following['slug']}.html">
+          <span class="pager__dir">Következő tárgy →</span>
+          <span class="pager__id">{esc(following['code'])}</span>
+          <span class="pager__title">{esc(following['name'])}</span>
+        </a>"""
+    else:
+        right = """
+        <a class="pager__link pager__link--next pager__link--archive" href="index.html">
+          <span class="pager__dir">SCP-ITEM →</span>
+          <span class="pager__id">Jegyzék</span>
+          <span class="pager__title">Vissza az összes tárgyhoz</span>
+        </a>"""
+
+    return f'<nav class="pager" aria-label="Előző és következő SCP-ITEM">{left}{right}</nav>'
+
+
+def item_map(item: dict) -> str:
+    groups = []
+    for danger_class in ITEM_CLASSES:
+        relatives = [
+            entry for entry in ITEMS if entry["danger_class"] == danger_class
+        ]
+        links = []
+        for entry in relatives:
+            if entry["code"] == item["code"]:
+                links.append(
+                    f'<a class="map__item is-current" href="{entry["slug"]}.html" '
+                    f'aria-current="page">{esc(entry["code"])}</a>'
+                )
+            else:
+                links.append(
+                    f'<a class="map__item" href="{entry["slug"]}.html" '
+                    f'title="{esc(entry["name"])}">{esc(entry["code"])}</a>'
+                )
+        groups.append(
+            f'<div class="map-group">'
+            f'<p class="map-group__label">{danger_class.upper()} <span>/ {len(relatives)} TÁRGY</span></p>'
+            f'<div class="map-grid">{"".join(links)}</div>'
+            f"</div>"
+        )
+
+    return f"""
+<section class="archive-map wrap" aria-labelledby="item-terkep-cim">
+  <div class="section-head section-head--compact">
+    <div>
+      <p class="eyebrow">02 / VESZÉLYESSÉGI OSZTÁLYOK</p>
+      <h2 id="item-terkep-cim">Minden SCP-ITEM</h2>
+    </div>
+    <p class="section-head__note">Az éppen olvasott tárgy kiemelve látható.</p>
+  </div>
+  <div class="map-groups">
+    {"".join(groups)}
+  </div>
+</section>"""
+
+
+def build_item_detail(item: dict) -> str:
+    paragraphs = "".join(
+        f"<p>{esc(paragraph)}</p>" for paragraph in item["description"][1:]
+    )
+    benefits = "".join(
+        f"<li>{esc(entry)}</li>" for entry in item["benefits"]
+    )
+    instructions = "".join(
+        f"<li>{esc(entry)}</li>" for entry in item["instructions"]
+    )
+    notes = "".join(f"<li>{esc(entry)}</li>" for entry in item["notes"])
+    related = "".join(
+        f'<li><a class="ref-link" href="{ITEM_BY_CODE[ref]["slug"]}.html">'
+        f'<span class="ref-link__id">{esc(ref)}</span>'
+        f'<span class="ref-link__title">{esc(ITEM_BY_CODE[ref]["name"])}</span>'
+        f'<span class="ref-link__arrow" aria-hidden="true">→</span></a></li>'
+        for ref in item.get("related", [])
+        if ref in ITEM_BY_CODE
+    )
+    if not related:
+        related = '<p class="side-empty">Nincs kapcsolódó tárgy.</p>'
+
+    body = f"""
+<main id="tartalom">
+  <div class="doc-chrome wrap">
+    <nav class="breadcrumb" aria-label="Morzsamenü">
+      <a href="../index.html">Archívum</a>
+      <span class="breadcrumb__sep" aria-hidden="true">/</span>
+      <a href="index.html">SCP-ITEM</a>
+      <span class="breadcrumb__sep" aria-hidden="true">/</span>
+      <a href="{item['slug']}.html" aria-current="page">{esc(item['code'])}</a>
+    </nav>
+    <div class="doc-actions">
+      <button class="action-button" type="button" data-copy-link>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="1.5"></rect><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"></path></svg>
+        <span data-copy-label aria-live="polite">Link másolása</span>
+      </button>
+      <button class="action-button" type="button" data-print>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5"></path><rect x="4" y="9" width="16" height="7" rx="1.5"></rect><path d="M7 14h10v6H7z"></path></svg>
+        <span>Nyomtatás</span>
+      </button>
+    </div>
+  </div>
+
+  <article class="doc wrap">
+    <header class="doc-hero">
+      <p class="doc-kicker"><img class="doc-kicker__logo" src="../assets/scp-logo.svg" alt="">SCP-ITEM<span class="doc-kicker__sep">/</span>JÓTÉKONY TÁRGYAK</p>
+      <div class="doc-heading">
+        <span class="doc-id">{esc(item['code'])}</span>
+        <h1>{esc(item['name'])}</h1>
+      </div>
+      <dl class="doc-meta">
+        <div><dt>Kód</dt><dd>{esc(item['code'])}</dd></div>
+        <div><dt>Veszélyességi osztály</dt><dd><span class="danger-pill danger-pill--{item['danger_class'].lower()}">{esc(item['danger_class'])}</span></dd></div>
+        <div><dt>Kategória</dt><dd>{esc(item['category'])}</dd></div>
+        <div><dt>Státusz</dt><dd>{esc(item['status'])}</dd></div>
+      </dl>
+    </header>
+
+    <div class="doc-layout">
+      <div class="doc-layout__main">
+        <section class="panel prose" aria-labelledby="item-dosszie-cim">
+          <div class="panel-head">
+            <span class="panel-head__num">01</span>
+            <h2 id="item-dosszie-cim">Dosszié</h2>
+            <span class="panel-head__rule" aria-hidden="true"></span>
+          </div>
+          <p class="doc-lead">{esc(item['description'][0])}</p>
+          {paragraphs}
+          <div class="mtf-subsection">
+            <h3>Pozitív hatás</h3>
+            <p>{esc(item['effect'])}</p>
+            <ul class="doc-list">{benefits}</ul>
+          </div>
+          <div class="mtf-subsection">
+            <h3>Használati útmutató</h3>
+            <p>{esc(item['usage'])}</p>
+            <ul class="doc-list">{instructions}</ul>
+          </div>
+          <div class="mtf-subsection">
+            <h3>Származás és megjegyzések</h3>
+            <p>{esc(item['origin'])}</p>
+            <ul class="doc-list">{notes}</ul>
+          </div>
+          <p class="franchise-note">{esc(ITEM_SITE['meta']['disclaimer'])}</p>
+        </section>
+
+        {item_pager(item)}
+      </div>
+
+      <aside class="doc-side" aria-label="Az SCP-ITEM adatai">
+        <section class="panel side-panel">
+          <div class="panel-head">
+            <span class="panel-head__num">02</span>
+            <h2>Adatok</h2>
+          </div>
+          <dl class="detail-list">
+            <div><dt>Kód</dt><dd>{esc(item['code'])}</dd></div>
+            <div><dt>Osztály</dt><dd>{esc(item['danger_class'])}</dd></div>
+            <div><dt>Kategória</dt><dd>{esc(item['category'])}</dd></div>
+            <div><dt>Státusz</dt><dd>{esc(item['status'])}</dd></div>
+          </dl>
+        </section>
+
+        <section class="panel side-panel">
+          <div class="panel-head">
+            <span class="panel-head__num">03</span>
+            <h2>Idézet</h2>
+          </div>
+          <blockquote class="mtf-motto">„{esc(item['quote'])}”</blockquote>
+        </section>
+
+        <section class="panel side-panel">
+          <div class="panel-head">
+            <span class="panel-head__num">04</span>
+            <h2>Kapcsolódó tárgyak</h2>
+          </div>
+          <ul class="ref-list">{related}</ul>
+        </section>
+      </aside>
+    </div>
+  </article>
+
+  {item_map(item)}
+</main>"""
+
+    return shell(
+        title=f"{item['code']} – {item['name']} // {ITEM_SITE['meta']['title']}",
+        description=f"{item['code']} – {item['name']}. {item['effect']} {item['usage']}",
+        prefix="../",
+        body=body,
+        page_class="page-item-detail",
+        active_nav="item",
+    )
+
+
+def section_search_blob(item: dict) -> str:
+    return " ".join(
+        [
+            item["code"],
+            item["name"],
+            item.get("alias", ""),
+            item.get("category", ""),
+            item.get("effect", ""),
+            item.get("usage", ""),
+            item.get("origin", ""),
+            item.get("quote", ""),
+            item.get("danger_class", ""),
+            item.get("status", ""),
+            *[str(paragraph) for paragraph in item.get("description", [])],
+            *[str(entry) for entry in item.get("benefits", [])],
+            *[str(entry) for entry in item.get("instructions", [])],
+            *[str(entry) for entry in item.get("notes", [])],
+        ]
+    )
+
+
+def section_card(item: dict, index: int, key: str) -> str:
+    return f"""
+      <a class="card" href="{item['slug']}.html" data-{key}-card data-class="{esc(item['danger_class'])}" data-search="{esc(section_search_blob(item))}" aria-label="{esc(item['code'])} – {esc(item['name'])} dosszié megnyitása" style="--i:{index % 12}">
+        <span class="card__top">
+          <span class="card__id">{esc(item['code'])}</span>
+          <span class="card__series">{esc(item['danger_class'].upper())}</span>
+        </span>
+        <h3 class="card__title">{esc(item['name'])}</h3>
+        <span class="card__excerpt">{esc(item.get('effect', ''))}</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>"""
+
+
+def build_section_index(key: str) -> str:
+    cfg = SECTION_CONFIGS[key]
+    entries = cfg["entries"]
+    total = cfg["total"]
+    cards = "".join(section_card(item, index, key) for index, item in enumerate(entries))
+    class_counts = {
+        danger_class: sum(1 for item in entries if item["danger_class"] == danger_class)
+        for danger_class in cfg["classes"]
+    }
+    chips = [
+        f'<button class="chip is-active" type="button" data-{key}-filter="all" aria-pressed="true">Mind <span>{total}</span></button>'
+    ]
+    for danger_class in cfg["classes"]:
+        chips.append(
+            f'<button class="chip" type="button" data-{key}-filter="{danger_class}" aria-pressed="false">{danger_class.upper()} <span>{class_counts[danger_class]}</span></button>'
+        )
+
+    body = f"""
+<main id="tartalom">
+  <section class="hero">
+    <div class="wrap hero__inner">
+      <p class="kicker"><img class="kicker__logo" src="../assets/scp-logo.svg" alt=""><span class="kicker__line" aria-hidden="true"></span>BELSŐ ARCHÍVUM<span class="kicker__sep">/</span>{cfg['label']}</p>
+      <h1 class="hero__title">{cfg['hero_title']}</h1>
+      <p class="hero__lead">{esc(cfg['site']['meta']['subtitle'])} {cfg['hero_lead']}</p>
+      <div class="hero__actions">
+        <a class="button button--primary" href="#jegyzek">Dossziék megnyitása <span aria-hidden="true">↓</span></a>
+        <a class="button button--ghost" href="../index.html">Vissza az SCP-archívumhoz <span aria-hidden="true">→</span></a>
+      </div>
+      <dl class="stats">
+        <div class="stats__item"><dt>Dosszié</dt><dd>{total:02d}</dd></div>
+        <div class="stats__item"><dt>Osztály</dt><dd>{len(cfg['classes']):02d}</dd></div>
+        <div class="stats__item"><dt>Oldal</dt><dd>{total:02d}</dd></div>
+        <div class="stats__item"><dt>{cfg['stats4_label']}</dt><dd>{cfg['stats4_value']}</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="feature-strip" aria-label="A(z) {cfg['label']} szekció jellemzői">
+      <div class="feature">
+        <span class="feature__num">01</span>
+        <div><strong>{cfg['feature1'][0]}</strong><span>{cfg['feature1'][1]}</span></div>
+      </div>
+      <div class="feature">
+        <span class="feature__num">02</span>
+        <div><strong>{cfg['feature2'][0]}</strong><span>{cfg['feature2'][1]}</span></div>
+      </div>
+      <div class="feature">
+        <span class="feature__num">03</span>
+        <div><strong>{cfg['feature3'][0]}</strong><span>{cfg['feature3'][1]}</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="archive wrap" id="jegyzek" aria-labelledby="{key}-jegyzek-cim">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">{cfg['eyebrow']}</p>
+        <h2 id="{key}-jegyzek-cim">{cfg['section_title']}</h2>
+      </div>
+      <p class="section-head__note">{cfg['section_note']}</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="searchbox">
+        <svg class="searchbox__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.2 4.2"></path></svg>
+        <label class="sr-only" for="{key}-search">{cfg['search_label']}</label>
+        <input id="{key}-search" type="search" placeholder="{cfg['search_placeholder']}" autocomplete="off" spellcheck="false" data-{key}-search>
+        <kbd class="searchbox__key" aria-hidden="true">/</kbd>
+      </div>
+      <div class="chips" role="group" aria-label="Szűrés veszélyességi osztály szerint">
+        {"".join(chips)}
+      </div>
+    </div>
+
+    <div class="results-line">
+      <p aria-live="polite"><strong data-{key}-count>{total}</strong> {cfg['result_word']} megjelenítve</p>
+      <button class="text-button" type="button" data-{key}-reset hidden>Szűrők törlése</button>
+    </div>
+
+    <div class="card-grid" data-{key}-grid>
+      {cards}
+    </div>
+
+    <div class="empty-state" data-{key}-empty hidden>
+      <span class="empty-state__code" aria-hidden="true">0 / {total:03d}</span>
+      <h3>Nincs találat</h3>
+      <p>{cfg['empty_hint']}</p>
+      <button class="button button--ghost button--small" type="button" data-{key}-reset>Összes {cfg['empty_word']} megjelenítése</button>
+    </div>
+
+    <p class="franchise-note">{esc(cfg['site']['meta']['disclaimer'])}</p>
+  </section>
+</main>"""
+
+    return shell(
+        title=f"{cfg['title']} // {SITE['meta']['title']}",
+        description=cfg["site"]["meta"]["subtitle"],
+        prefix="../",
+        body=body,
+        page_class=cfg["page_index"],
+        active_nav=cfg["nav"],
+        extra_scripts=(cfg["script"],),
+    )
+
+
+def section_pager(key: str, item: dict) -> str:
+    cfg = SECTION_CONFIGS[key]
+    entries = cfg["entries"]
+    total = cfg["total"]
+    index = entries.index(item)
+    previous = entries[index - 1] if index > 0 else None
+    following = entries[index + 1] if index < total - 1 else None
+
+    if previous:
+        left = f"""
+        <a class="pager__link" href="{previous['slug']}.html">
+          <span class="pager__dir">← {cfg['pager_prev']}</span>
+          <span class="pager__id">{esc(previous['code'])}</span>
+          <span class="pager__title">{esc(previous['name'])}</span>
+        </a>"""
+    else:
+        left = f"""
+        <a class="pager__link pager__link--archive" href="index.html">
+          <span class="pager__dir">← {cfg['label']}</span>
+          <span class="pager__id">Jegyzék</span>
+          <span class="pager__title">{cfg['pager_archive']}</span>
+        </a>"""
+
+    if following:
+        right = f"""
+        <a class="pager__link pager__link--next" href="{following['slug']}.html">
+          <span class="pager__dir">{cfg['pager_next']} →</span>
+          <span class="pager__id">{esc(following['code'])}</span>
+          <span class="pager__title">{esc(following['name'])}</span>
+        </a>"""
+    else:
+        right = f"""
+        <a class="pager__link pager__link--next pager__link--archive" href="index.html">
+          <span class="pager__dir">{cfg['label']} →</span>
+          <span class="pager__id">Jegyzék</span>
+          <span class="pager__title">{cfg['pager_archive']}</span>
+        </a>"""
+
+    return f'<nav class="pager" aria-label="Előző és következő {cfg["label"]}">{left}{right}</nav>'
+
+
+def section_map(key: str, item: dict) -> str:
+    cfg = SECTION_CONFIGS[key]
+    entries = cfg["entries"]
+    groups = []
+    for danger_class in cfg["classes"]:
+        relatives = [entry for entry in entries if entry["danger_class"] == danger_class]
+        links = []
+        for entry in relatives:
+            if entry["code"] == item["code"]:
+                links.append(
+                    f'<a class="map__item is-current" href="{entry["slug"]}.html" '
+                    f'aria-current="page">{esc(entry["code"])}</a>'
+                )
+            else:
+                links.append(
+                    f'<a class="map__item" href="{entry["slug"]}.html" '
+                    f'title="{esc(entry["name"])}">{esc(entry["code"])}</a>'
+                )
+        groups.append(
+            f'<div class="map-group">'
+            f'<p class="map-group__label">{danger_class.upper()} <span>/ {len(relatives)} DOSSZIÉ</span></p>'
+            f'<div class="map-grid">{"".join(links)}</div>'
+            f"</div>"
+        )
+
+    return f"""
+<section class="archive-map wrap" aria-labelledby="{key}-terkep-cim">
+  <div class="section-head section-head--compact">
+    <div>
+      <p class="eyebrow">02 / VESZÉLYESSÉGI OSZTÁLYOK</p>
+      <h2 id="{key}-terkep-cim">{cfg['map_title']}</h2>
+    </div>
+    <p class="section-head__note">{cfg['map_note']}</p>
+  </div>
+  <div class="map-groups">
+    {"".join(groups)}
+  </div>
+</section>"""
+
+
+def build_section_detail(key: str, item: dict) -> str:
+    cfg = SECTION_CONFIGS[key]
+    paragraphs = "".join(
+        f"<p>{esc(paragraph)}</p>" for paragraph in item["description"][1:]
+    )
+    benefits = "".join(f"<li>{esc(entry)}</li>" for entry in item["benefits"])
+    instructions = "".join(f"<li>{esc(entry)}</li>" for entry in item["instructions"])
+    notes = "".join(f"<li>{esc(entry)}</li>" for entry in item["notes"])
+    related = "".join(
+        f'<li><a class="ref-link" href="{cfg["by_code"][ref]["slug"]}.html">'
+        f'<span class="ref-link__id">{esc(ref)}</span>'
+        f'<span class="ref-link__title">{esc(cfg["by_code"][ref]["name"])}</span>'
+        f'<span class="ref-link__arrow" aria-hidden="true">→</span></a></li>'
+        for ref in item.get("related", [])
+        if ref in cfg["by_code"]
+    )
+    if not related:
+        related = '<p class="side-empty">Nincs kapcsolódó dosszié.</p>'
+
+    body = f"""
+<main id="tartalom">
+  <div class="doc-chrome wrap">
+    <nav class="breadcrumb" aria-label="Morzsamenü">
+      <a href="../index.html">Archívum</a>
+      <span class="breadcrumb__sep" aria-hidden="true">/</span>
+      <a href="index.html">{cfg['label']}</a>
+      <span class="breadcrumb__sep" aria-hidden="true">/</span>
+      <a href="{item['slug']}.html" aria-current="page">{esc(item['code'])}</a>
+    </nav>
+    <div class="doc-actions">
+      <button class="action-button" type="button" data-copy-link>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="1.5"></rect><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"></path></svg>
+        <span data-copy-label aria-live="polite">Link másolása</span>
+      </button>
+      <button class="action-button" type="button" data-print>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5"></path><rect x="4" y="9" width="16" height="7" rx="1.5"></rect><path d="M7 14h10v6H7z"></path></svg>
+        <span>Nyomtatás</span>
+      </button>
+    </div>
+  </div>
+
+  <article class="doc wrap">
+    <header class="doc-hero">
+      <p class="doc-kicker"><img class="doc-kicker__logo" src="../assets/scp-logo.svg" alt="">{cfg['doc_kicker']}</p>
+      <div class="doc-heading">
+        <span class="doc-id">{esc(item['code'])}</span>
+        <h1>{esc(item['name'])}</h1>
+      </div>
+      <dl class="doc-meta">
+        <div><dt>Kód</dt><dd>{esc(item['code'])}</dd></div>
+        <div><dt>Veszélyességi osztály</dt><dd><span class="danger-pill danger-pill--{item['danger_class'].lower()}">{esc(item['danger_class'])}</span></dd></div>
+        <div><dt>{cfg['doc_meta_category']}</dt><dd>{esc(item['category'])}</dd></div>
+        <div><dt>Státusz</dt><dd>{esc(item['status'])}</dd></div>
+      </dl>
+    </header>
+
+    <div class="doc-layout">
+      <div class="doc-layout__main">
+        <section class="panel prose" aria-labelledby="{key}-dosszie-cim">
+          <div class="panel-head">
+            <span class="panel-head__num">01</span>
+            <h2 id="{key}-dosszie-cim">Dosszié</h2>
+            <span class="panel-head__rule" aria-hidden="true"></span>
+          </div>
+          <p class="doc-lead">{esc(item['description'][0])}</p>
+          {paragraphs}
+          <div class="mtf-subsection">
+            <h3>{cfg['effect_title']}</h3>
+            <p>{esc(item['effect'])}</p>
+            <ul class="doc-list">{benefits}</ul>
+          </div>
+          <div class="mtf-subsection">
+            <h3>{cfg['usage_title']}</h3>
+            <p>{esc(item['usage'])}</p>
+            <ul class="doc-list">{instructions}</ul>
+          </div>
+          <div class="mtf-subsection">
+            <h3>{cfg['notes_title']}</h3>
+            <p>{esc(item['origin'])}</p>
+            <ul class="doc-list">{notes}</ul>
+          </div>
+          <p class="franchise-note">{esc(cfg['site']['meta']['disclaimer'])}</p>
+        </section>
+
+        {section_pager(key, item)}
+      </div>
+
+      <aside class="doc-side" aria-label="{cfg['side_aria']}">
+        <section class="panel side-panel">
+          <div class="panel-head">
+            <span class="panel-head__num">02</span>
+            <h2>Adatok</h2>
+          </div>
+          <dl class="detail-list">
+            <div><dt>Kód</dt><dd>{esc(item['code'])}</dd></div>
+            <div><dt>Osztály</dt><dd>{esc(item['danger_class'])}</dd></div>
+            <div><dt>{cfg['doc_meta_category']}</dt><dd>{esc(item['category'])}</dd></div>
+            <div><dt>Státusz</dt><dd>{esc(item['status'])}</dd></div>
+          </dl>
+        </section>
+
+        <section class="panel side-panel">
+          <div class="panel-head">
+            <span class="panel-head__num">03</span>
+            <h2>Idézet</h2>
+          </div>
+          <blockquote class="mtf-motto">„{esc(item['quote'])}”</blockquote>
+        </section>
+
+        <section class="panel side-panel">
+          <div class="panel-head">
+            <span class="panel-head__num">04</span>
+            <h2>{cfg['related_title']}</h2>
+          </div>
+          <ul class="ref-list">{related}</ul>
+        </section>
+      </aside>
+    </div>
+  </article>
+
+  {section_map(key, item)}
+</main>"""
+
+    return shell(
+        title=f"{item['code']} – {item['name']} // {cfg['site']['meta']['title']}",
+        description=f"{item['code']} – {item['name']}. {item['effect']} {item['usage']}",
+        prefix="../",
+        body=body,
+        page_class=cfg["page_detail"],
+        active_nav=cfg["nav"],
+    )
+
+
+def build_gates_index() -> str:
+    return build_section_index("gates")
+
+
+def build_gates_detail(item: dict) -> str:
+    return build_section_detail("gates", item)
+
+
+def build_anomaly_index() -> str:
+    return build_section_index("anomaly")
+
+
+def build_anomaly_detail(item: dict) -> str:
+    return build_section_detail("anomaly", item)
+
+
 def council_search_blob(item: dict) -> str:
     operations = " ".join(
         f"{operation['title']} {operation['text']}"
@@ -2384,6 +3243,35 @@ def main() -> None:
                 raise SystemExit(
                     f"Hiba: érvénytelen SCP-PC-hivatkozás: {item['code']} -> {ref}."
                 )
+    if len(ITEMS) != len({item["code"] for item in ITEMS}):
+        raise SystemExit("Hiba: ismétlődő SCP-ITEM-kód a data/items.json fájlban.")
+    if len(ITEMS) != len({item["slug"] for item in ITEMS}):
+        raise SystemExit("Hiba: ismétlődő SCP-ITEM-slug a data/items.json fájlban.")
+    item_codes = {item["code"] for item in ITEMS}
+    if item_codes & (devil_codes | pc_codes):
+        raise SystemExit("Hiba: az SCP-ITEM kódok átfednek más külön szekciókkal.")
+    for item in ITEMS:
+        for ref in item.get("related", []):
+            if ref not in item_codes or ref == item["code"]:
+                raise SystemExit(
+                    f"Hiba: érvénytelen SCP-ITEM-hivatkozás: {item['code']} -> {ref}."
+                )
+    gates_codes = {item["code"] for item in GATES}
+    if len(GATES) != len(gates_codes) or len(GATES) != len({item["slug"] for item in GATES}):
+        raise SystemExit("Hiba: ismétlődő SCP-GATES-kód vagy -slug a data/gates.json fájlban.")
+    anomaly_codes = {item["code"] for item in ANOMALIES}
+    if len(ANOMALIES) != len(anomaly_codes) or len(ANOMALIES) != len({item["slug"] for item in ANOMALIES}):
+        raise SystemExit("Hiba: ismétlődő SCP-ANOMALY-kód vagy -slug a data/anomalies.json fájlban.")
+    all_section_codes = devil_codes | pc_codes | item_codes | gates_codes | anomaly_codes
+    if gates_codes & (all_section_codes - gates_codes) or anomaly_codes & (all_section_codes - anomaly_codes):
+        raise SystemExit("Hiba: az SCP-GATES / SCP-ANOMALY kódok átfednek más külön szekciókkal.")
+    for entries, codes, label in ((GATES, gates_codes, "SCP-GATES"), (ANOMALIES, anomaly_codes, "SCP-ANOMALY")):
+        for item in entries:
+            for ref in item.get("related", []):
+                if ref not in codes or ref == item["code"]:
+                    raise SystemExit(
+                        f"Hiba: érvénytelen {label}-hivatkozás: {item['code']} -> {ref}."
+                    )
     if len(COUNCILS) != len({item["code"] for item in COUNCILS}):
         raise SystemExit("Hiba: ismétlődő tanácskód a data/councils.json fájlban.")
     if len(COUNCILS) != len({item["slug"] for item in COUNCILS}):
@@ -2417,6 +3305,21 @@ def main() -> None:
     for old in pc_dir.glob("*.html"):
         old.unlink()
 
+    item_dir = ROOT / "item"
+    item_dir.mkdir(exist_ok=True)
+    for old in item_dir.glob("*.html"):
+        old.unlink()
+
+    gates_dir = ROOT / "gates"
+    gates_dir.mkdir(exist_ok=True)
+    for old in gates_dir.glob("*.html"):
+        old.unlink()
+
+    anomaly_dir = ROOT / "anomaly"
+    anomaly_dir.mkdir(exist_ok=True)
+    for old in anomaly_dir.glob("*.html"):
+        old.unlink()
+
     council_dir = ROOT / "council"
     council_dir.mkdir(exist_ok=True)
     for old in council_dir.glob("*.html"):
@@ -2432,6 +3335,9 @@ def main() -> None:
     (mtf_dir / "index.html").write_text(build_mtf_index(), encoding="utf-8")
     (devil_dir / "index.html").write_text(build_devil_index(), encoding="utf-8")
     (pc_dir / "index.html").write_text(build_pc_index(), encoding="utf-8")
+    (item_dir / "index.html").write_text(build_item_index(), encoding="utf-8")
+    (gates_dir / "index.html").write_text(build_gates_index(), encoding="utf-8")
+    (anomaly_dir / "index.html").write_text(build_anomaly_index(), encoding="utf-8")
     (council_dir / "index.html").write_text(
         build_council_index(), encoding="utf-8"
     )
@@ -2455,6 +3361,18 @@ def main() -> None:
         (pc_dir / f"{item['slug']}.html").write_text(
             build_pc_detail(item), encoding="utf-8"
         )
+    for item in ITEMS:
+        (item_dir / f"{item['slug']}.html").write_text(
+            build_item_detail(item), encoding="utf-8"
+        )
+    for item in GATES:
+        (gates_dir / f"{item['slug']}.html").write_text(
+            build_gates_detail(item), encoding="utf-8"
+        )
+    for item in ANOMALIES:
+        (anomaly_dir / f"{item['slug']}.html").write_text(
+            build_anomaly_detail(item), encoding="utf-8"
+        )
     for item in COUNCILS:
         (council_dir / f"{item['slug']}.html").write_text(
             build_council_detail(item), encoding="utf-8"
@@ -2469,6 +3387,9 @@ def main() -> None:
         f"1 MTF-index és {MTF_TOTAL} MTF-dosszié, "
         f"1 SCP-DEVIL-index és {DEVIL_TOTAL} SCP-DEVIL-dosszié, "
         f"1 SCP-PC-index és {PC_TOTAL} SCP-PC-dosszié, "
+        f"1 SCP-ITEM-index és {ITEM_TOTAL} SCP-ITEM-dosszié, "
+        f"1 SCP-GATES-index és {GATES_TOTAL} SCP-GATES-dosszié, "
+        f"1 SCP-ANOMALY-index és {ANOMALY_TOTAL} SCP-ANOMALY-dosszié, "
         f"1 tanácsindex és {COUNCIL_TOTAL} tanácsdosszié, "
         f"1 interdimenziós index és {DIMENSION_TOTAL} interdimenziós dosszié."
     )

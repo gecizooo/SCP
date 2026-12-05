@@ -18,6 +18,9 @@ def test_health():
     assert payload["mtf"] == 100
     assert payload["devil"] == 400
     assert payload["pc"] == 50
+    assert payload["item"] == 100
+    assert payload["gates"] == 100
+    assert payload["anomaly"] == 100
     assert payload["council"] == 5
     assert payload["dimension"] == 100
 
@@ -204,6 +207,143 @@ def test_pc_api():
     last = client.get("/api/pc/050")
     assert last.status_code == 200
     assert last.json()["url"] == "/pc/scp-pc-050.html"
+
+
+def test_item_index_and_detail():
+    response = client.get("/item/index.html")
+    assert response.status_code == 200
+    assert "SCP-ITEM-001" in response.text
+    assert "SCP-ITEM-100" in response.text
+    assert "jótékony" in response.text
+
+    detail = client.get("/item/scp-item-001.html")
+    assert detail.status_code == 200
+    assert "A meleg Gyógyító Kéz" in detail.text
+    assert "Használati útmutató" in detail.text
+
+
+def test_item_alias_redirects():
+    response = client.get("/item/001", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/item/scp-item-001.html"
+
+    response = client.get("/item/scp-item-100", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/item/scp-item-100.html"
+
+
+def test_item_api():
+    response = client.get("/api/item")
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["total"] == 100
+    assert payload["limit"] == 50
+    assert payload["count"] == 50
+    assert len(payload["items"]) == 50
+
+    filtered = client.get("/api/item", params={"class": "safe"})
+    assert filtered.status_code == 200
+    filtered_payload = filtered.json()
+    assert filtered_payload["total"] == 50
+    assert all(
+        item["danger_class"] == "Safe" for item in filtered_payload["items"]
+    )
+
+    detail = client.get("/api/item/001")
+    assert detail.status_code == 200
+    assert detail.json()["url"] == "/item/scp-item-001.html"
+
+    last = client.get("/api/item/100")
+    assert last.status_code == 200
+    assert last.json()["url"] == "/item/scp-item-100.html"
+
+
+def test_gates_index_and_detail():
+    response = client.get("/gates/index.html")
+    assert response.status_code == 200
+    assert "SCP-GATES-001" in response.text
+    assert "SCP-GATES-100" in response.text
+    assert "kapu" in response.text
+
+    detail = client.get("/gates/scp-gates-001.html")
+    assert detail.status_code == 200
+    assert "A vörös Ajtó" in detail.text
+    assert "Aktiválás / használat" in detail.text
+
+
+def test_gates_alias_redirects():
+    response = client.get("/gates/001", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/gates/scp-gates-001.html"
+
+    response = client.get("/gates/scp-gates-100", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/gates/scp-gates-100.html"
+
+
+def test_gates_api():
+    response = client.get("/api/gates")
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["total"] == 100
+    assert payload["limit"] == 50
+    assert payload["count"] == 50
+
+    filtered = client.get("/api/gates", params={"class": "safe"})
+    assert filtered.status_code == 200
+    assert filtered.json()["total"] == 40
+
+    detail = client.get("/api/gates/001")
+    assert detail.status_code == 200
+    assert detail.json()["url"] == "/gates/scp-gates-001.html"
+
+    last = client.get("/api/gates/100")
+    assert last.status_code == 200
+    assert last.json()["url"] == "/gates/scp-gates-100.html"
+
+
+def test_anomaly_index_and_detail():
+    response = client.get("/anomaly/index.html")
+    assert response.status_code == 200
+    assert "SCP-ANOMALY-001" in response.text
+    assert "SCP-ANOMALY-100" in response.text
+    assert "anomália" in response.text
+
+    detail = client.get("/anomaly/scp-anomaly-001.html")
+    assert detail.status_code == 200
+    assert "A lassú Fényjelenség" in detail.text
+    assert "Anomália hatása" in detail.text
+
+
+def test_anomaly_alias_redirects():
+    response = client.get("/anomaly/001", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/anomaly/scp-anomaly-001.html"
+
+    response = client.get("/anomaly/scp-anomaly-100", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/anomaly/scp-anomaly-100.html"
+
+
+def test_anomaly_api():
+    response = client.get("/api/anomaly")
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["total"] == 100
+    assert payload["limit"] == 50
+    assert payload["count"] == 50
+
+    filtered = client.get("/api/anomaly", params={"class": "euclid"})
+    assert filtered.status_code == 200
+    assert filtered.json()["total"] == 50
+
+    detail = client.get("/api/anomaly/001")
+    assert detail.status_code == 200
+    assert detail.json()["url"] == "/anomaly/scp-anomaly-001.html"
+
+    last = client.get("/api/anomaly/100")
+    assert last.status_code == 200
+    assert last.json()["url"] == "/anomaly/scp-anomaly-100.html"
 
 
 def test_council_index_and_detail():
