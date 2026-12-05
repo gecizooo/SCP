@@ -1,6 +1,6 @@
 # SCP Entitásarchívum
 
-Statikus, teljesen összelinkelt HTML-archívum 3000 SCP-entitásdokumentumhoz, 100 mobilis feladatcsoporthoz, 400 SCP-DEVIL-dossziéhoz, 50 SCP-PC-dossziéhoz, 100 SCP-ITEM-tárgyhoz, 100 SCP-GATES-kapuhoz, 100 SCP-ANOMALY-jelenséghez, öt külön tanácshoz és 100 interdimenziós entitáshoz.
+Statikus, teljesen összelinkelt HTML-archívum 3000 SCP-entitásdokumentumhoz, 100 mobilis feladatcsoporthoz, 400 SCP-DEVIL-dossziéhoz, 100 SCP-PC-dossziéhoz, 100 SCP-ITEM-tárgyhoz, 100 SCP-GATES-kapuhoz, 100 SCP-ANOMALY-jelenséghez, öt külön tanácshoz és 100 interdimenziós entitáshoz.
 
 ## Mit tartalmaz?
 
@@ -10,8 +10,8 @@ Statikus, teljesen összelinkelt HTML-archívum 3000 SCP-entitásdokumentumhoz, 
 - **`mtf/<kod>.html`** – 100 önálló MTF-dosszié.
 - **`devil/index.html`** – a 400 SCP-DEVIL-dosszié kereshető, objektumosztály szerint szűrhető áttekintője.
 - **`devil/<kod>.html`** – 400 önálló SCP-DEVIL-dosszié.
-- **`pc/index.html`** – az 50 SCP-PC-dosszié kereshető, objektumosztály szerint szűrhető áttekintője.
-- **`pc/<kod>.html`** – 50 önálló SCP-PC-dosszié.
+- **`pc/index.html`** – a 100 SCP-PC-dosszié kereshető, objektumosztály szerint szűrhető áttekintője.
+- **`pc/<kod>.html`** – 100 önálló SCP-PC-dosszié.
 - **`item/index.html`** – a 100 SCP-ITEM-tárgy kereshető, objektumosztály szerint szűrhető áttekintője.
 - **`item/<kod>.html`** – 100 önálló SCP-ITEM-dosszié.
 - **`gates/index.html`** – a 100 SCP-GATES-kapu kereshető, objektumosztály szerint szűrhető áttekintője.
@@ -35,7 +35,7 @@ Statikus, teljesen összelinkelt HTML-archívum 3000 SCP-entitásdokumentumhoz, 
 - **`data/scps.json`** – a 3000 fő SCP-tartalom forrásfájlja.
 - **`data/mtf.json`** – a 100 MTF-dosszié forrásfájlja.
 - **`data/devils.json`** – a 400 SCP-DEVIL-dosszié forrásfájlja.
-- **`data/pcs.json`** – 50 SCP-PC-dosszié forrásfájlja.
+- **`data/pcs.json`** – 100 SCP-PC-dosszié forrásfájlja.
 - **`data/items.json`** – 100 SCP-ITEM-tárgy forrásfájlja.
 - **`data/gates.json`** – 100 SCP-GATES-kapu forrásfájlja.
 - **`data/anomalies.json`** – 100 SCP-ANOMALY-jelenség forrásfájlja.
@@ -91,17 +91,23 @@ külön hangvételű és státuszú variánssal.
 
 ## SCP-PC szekció
 
-A `pc/index.html` 50 önálló, `SCP-PC-001`–`SCP-PC-050` azonosítójú dossziét
-tartalmaz. Fő témái a **resetek**, újraindítási hurkok, hideg boot,
+A `pc/index.html` 100 önálló, `SCP-PC-001`–`SCP-PC-100` azonosítójú dossziét
+tartalmaz. Az első 50 a **resetek**, újraindítási hurkok, hideg boot,
 szerver-szellemek, cache-emlékek, kernel-pánik, firmware, áramkimaradás,
-visszaállítási pontok, port-resetek és időszinkron – vagyis a szerveres,
-IT-anomáliás vonal. A szekció 10 témacsalád öt-öt variánsából épül fel;
-osztályeloszlása 15 Safe, 20 Euclid és 15 Keter.
+visszaállítási pontok, port-resetek és időszinkron témaköréből áll. A második
+50 – `SCP-PC-051`–`SCP-PC-100` – a **vírusok és vegyes IT-anomáliák** vonala:
+vírus, féreg, trójai, zsarolóprogram, rootkit, bootkit, BIOS-árnyék,
+gyorsítótár-mérgezés, illesztő-árnyék és folyamat-szellem.
 
-Az azonosítók nem részei a fő 3000-es archívumnak, az SCP-DEVIL-nek vagy az
-Interdimensionális szekciónak. Az oldalak saját keresővel, Safe / Euclid /
-Keter szűrővel, reset-naplóval, kapcsolódó dossziékkal, előző/következő
-lapozóval és archívumtérképpel rendelkeznek.
+A szekció így 20 témacsalád öt-öt variánsából épül fel; osztályeloszlása
+**25 Safe, 45 Euclid és 30 Keter**. A leírások karanténba helyezett,
+károkozás nélkül dokumentált, nem horror-központú IT-jelenségek.
+
+Az azonosítók nem részei a fő 3000-es archívumnak, az SCP-DEVIL-nek, az
+SCP-ITEM-nek, az SCP-GATES-nek, az SCP-ANOMALY-nek vagy az Interdimensionális
+szekciónak. Az oldalak saját keresővel, Safe / Euclid / Keter szűrővel,
+reset-/karantén-naplóval, kapcsolódó dossziékkal, előző/következő lapozóval
+és archívumtérképpel rendelkeznek.
 
 ## SCP-ITEM szekció
 
@@ -229,8 +235,8 @@ a `/mtf/Lexicon-1` pedig a `lexicon-1.html` dossziéra. A `/mtf`, `/devil`,
 `/pc`, `/item`, `/gates`, `/anomaly`, `/council` és `/dimension` cím a megfelelő
 `index.html` oldalra irányít. A `/council/O3` a `council/o3.html`,
 a `/dimension/1001`, a `/dimension/3011` és a `/dimension/3100` pedig a
-megfelelő `dimension/scp-XXXX.html` oldalra mutat. A `/pc/001` és a `/pc/050`
-az `scp-pc-001.html`, illetve az `scp-pc-050.html` dossziéra mutat. Az
+megfelelő `dimension/scp-XXXX.html` oldalra mutat. A `/pc/001` és a `/pc/100`
+az `scp-pc-001.html`, illetve az `scp-pc-100.html` dossziéra mutat. Az
 `/item/001` és az `/item/100` az `scp-item-001.html`, illetve az
 `scp-item-100.html` tárgyra mutat. A `/gates/001`, `/gates/100`,
 `/anomaly/001` és `/anomaly/100` ugyanígy a saját szekciójuk dossziéjára
@@ -249,7 +255,7 @@ Fontosabb API-végpontok:
 | `GET /api/devil/001` | Egy SCP-DEVIL teljes dossziéja |
 | `GET /api/pc` | SCP-PC-keresés: `q`, `class`, `limit`, `offset` |
 | `GET /api/pc/001` | Egy SCP-PC teljes dossziéja |
-| `GET /api/pc/050` | Az ötvenedik SCP-PC teljes dossziéja |
+| `GET /api/pc/100` | A századik SCP-PC teljes dossziéja |
 | `GET /api/item` | SCP-ITEM-keresés: `q`, `class`, `limit`, `offset` |
 | `GET /api/item/001` | Egy SCP-ITEM teljes dossziéja |
 | `GET /api/item/100` | A századik SCP-ITEM teljes dossziéja |
@@ -334,10 +340,10 @@ A generátor minden szinten külön oldalra mutató hivatkozásokat készít:
 2. **Szövegen belüli hivatkozások** – a `description` és `bullets` mezőkben szereplő összes `SCP-XXX` automatikusan a megfelelő dokumentumra linkel. Az SCP-1001–1010 és SCP-3011–3100 az interdimenziós szekcióba mutat.
 3. **Kimenő és bejövő hivatkozások** – a részoldal oldalsávja kiszámolja, mely dokumentumokra hivatkozik az adott bejegyzés, és melyek hivatkoznak rá vissza.
 4. **Előző / következő dokumentum** – minden oldal alján lapozható; ez a Tanácsok, az SCP-PC, az SCP-ITEM, az SCP-GATES, az SCP-ANOMALY és az Interdimensionális szekció dossziéira is igaz.
-5. **Archívumtérkép** – a fő SCP-részoldalakon mind a 3000 azonosító, a tanácsoldalakon mind az öt tanács, az SCP-PC oldalakon mind az 50 dosszié, az SCP-ITEM / SCP-GATES / SCP-ANOMALY oldalakon mind a 100 saját tétel, az interdimenziós oldalakon pedig mind a 100 entitás közvetlen linkkel szerepel.
+5. **Archívumtérkép** – a fő SCP-részoldalakon mind a 3000 azonosító, a tanácsoldalakon mind az öt tanács, az SCP-PC / SCP-ITEM / SCP-GATES / SCP-ANOMALY oldalakon mind a 100 saját tétel, az interdimenziós oldalakon pedig mind a 100 entitás közvetlen linkkel szerepel.
 6. **Morzsamenü, fejléc, lábléc** – szintén a megfelelő oldalakra mutatnak, beleértve a Tanácsok, az SCP-PC, az SCP-ITEM, az SCP-GATES, az SCP-ANOMALY és a Dimenzió szekciót.
 
-A generálás után a linkek ellenőrizhetők; a jelenlegi buildben 3965 HTML-fájlon 9 410 094 belső hivatkozás ellenőrizhető, törött hivatkozás nélkül. A fő SCP-archívumban 10039 egyedi kimenő hivatkozás szerepel.
+A generálás után a linkek ellenőrizhetők; a jelenlegi buildben 4015 HTML-fájlon 9 419 294 belső hivatkozás ellenőrizhető, törött hivatkozás nélkül. A fő SCP-archívumban 10039 egyedi kimenő hivatkozás szerepel.
 
 ## A bejegyzések szerkezete
 
@@ -358,7 +364,7 @@ A 001–1000 közötti törzsanyag változatlanul megmaradt. A 1011–3010 köz�
 nyolc felsoroláspontot, magyar és angol tárolási, viselkedési, felfedezési és
 naplórészt, valamint automatikusan linkelt kapcsolódó dokumentumokat tartalmaz.
 Az új bejegyzések osztályeloszlása: 500 Safe, 900 Euclid, 500 Keter, 60 Thaumiel
-és 40 Apollyon. Az SCP-1001–1010, SCP-3011–3100, SCP-PC-001–050,
+és 40 Apollyon. Az SCP-1001–1010, SCP-3011–3100, SCP-PC-001–100,
 SCP-ITEM-001–100, SCP-GATES-001–100 és SCP-ANOMALY-001–100 továbbra is külön
 szekciókat alkotnak, ezért a fő archívum azonosítói 001–1000 és 1011–3010
 között folytonosak.
@@ -370,11 +376,11 @@ megőrzik a szerepet, az idézetet, a képességeket, a tárolást, a szerződé
 a kapcsolódó ördögöket. A vázlat az admin felület „Sablon” gombjával új
 bejegyzésekhez is beszúrható.
 
-Az SCP-PC 50 dossziéja 10 témacsalád öt-öt variánsából, az SCP-ITEM,
+Az SCP-PC 100 dossziéja 20 témacsalád öt-öt variánsából, az SCP-ITEM,
 SCP-GATES és SCP-ANOMALY 100-100 tétele pedig 10 kategória tíz-tíz
 variánsából épül fel; ezek a szekciók a fő archívumtól eltérő, saját mezőket
-használnak (reset-napló, tárgy + hatás + használat, kapu + célpont + aktiválás,
-illetve jelenség + hatás + megfigyelés).
+használnak (reset-/karantén-napló, tárgy + hatás + használat, kapu + célpont
++ aktiválás, illetve jelenség + hatás + megfigyelés).
 
 ## Új SCP hozzáadása
 
@@ -397,7 +403,7 @@ fájlt, és vegyél fel egy új elemet a `scps` tömbbe:
 }
 ```
 
-> Az SCP-1001–1010, SCP-3011–3100, SCP-PC-001–050, SCP-ITEM-001–100,
+> Az SCP-1001–1010, SCP-3011–3100, SCP-PC-001–100, SCP-ITEM-001–100,
 > SCP-GATES-001–100 és SCP-ANOMALY-001–100 azonosítók külön szekciókhoz
 > tartoznak, ezért új fő archívumi bejegyzéshez használj 3101-es vagy annál
 > nagyobb azonosítót.
@@ -414,7 +420,7 @@ A generátor:
 - frissíti a főoldalt, a statisztikákat és az archívumtérképeket,
 - újraszámolja a bejövő/kimenő hivatkozásokat,
 - újragenerálja az MTF-indexet és mind a 100 dossziét a `data/mtf.json` alapján,
-- újragenerálja az SCP-PC-indexet és mind az 50 dossziét a `data/pcs.json` alapján,
+- újragenerálja az SCP-PC-indexet és mind a 100 dossziét a `data/pcs.json` alapján,
 - újragenerálja az SCP-ITEM-indexet és mind a 100 tárgyat a `data/items.json` alapján,
 - újragenerálja az SCP-GATES- és SCP-ANOMALY-indexeket, összesen 200 dossziéval a `data/gates.json` és `data/anomalies.json` alapján,
 - eltávolítja a már nem létező, korábban generált részoldalakat.
@@ -426,7 +432,7 @@ Az azonosító három- vagy négyjegyű, csupa szám legyen. A címek és a szö
 - **Színek, tipográfia, térközök:** `assets/styles.css` – a fájl elején található `:root` blokk.
 - **Oldalcím, alcím, dátum:** `data/scps.json` → `meta`.
 - **MTF-tartalom:** `data/mtf.json` – kategóriák és dossziék.
-- **SCP-PC-tartalom:** `data/pcs.json` – 50 reset-/szerver-dosszié.
+- **SCP-PC-tartalom:** `data/pcs.json` – 100 reset-/szerver-/vírus-/IT-dosszié.
 - **SCP-ITEM-tartalom:** `data/items.json` – 100 jótékony tárgy.
 - **SCP-GATES-tartalom:** `data/gates.json` – 100 kapu és átjáró.
 - **SCP-ANOMALY-tartalom:** `data/anomalies.json` – 100 vegyes jelenség.
@@ -453,7 +459,7 @@ run_admin.sh     – admin indítása
 data/scps.json   – a 3000 SCP-dosszié forrásadatai
 data/mtf.json    – a 100 MTF-dosszié forrásadatai
 data/devils.json – a 400 SCP-DEVIL-dosszié forrásadatai
-data/pcs.json    – 50 SCP-PC-dosszié forrásadatai
+data/pcs.json    – 100 SCP-PC-dosszié forrásadatai
 data/items.json  – 100 SCP-ITEM-tárgy forrásadatai
 data/gates.json  – 100 SCP-GATES-kapu forrásadatai
 data/anomalies.json – 100 SCP-ANOMALY-jelenség forrásadatai

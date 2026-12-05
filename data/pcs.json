@@ -1,9 +1,9 @@
 {
   "meta": {
-    "title": "SCP-PC – Számítógép- és szerveranomáliák",
-    "subtitle": "50 dosszié a resetek, szerverek és újraindítások határáról.",
+    "title": "SCP-PC – Számítógép-, szerver- és vírusanomáliák",
+    "subtitle": "100 dosszié a resetek, szerverek, vírusok és IT-anomáliák határáról.",
     "updated": "2026-12-05",
-    "disclaimer": "Az SCP-PC szekció az SCP Entitásarchívum önálló, rajongói kiegészítése. A benne szereplő SCP-PC-001–050 tételek nem részei a fő 3000-es archívumnak, az SCP-DEVIL-nek vagy az Interdimensionális szekciónak."
+    "disclaimer": "Az SCP-PC szekció az SCP Entitásarchívum önálló, rajongói kiegészítése. A benne szereplő SCP-PC-001–100 tételek nem részei a fő 3000-es archívumnak, az SCP-DEVIL-nek, az SCP-ITEM-nek, az SCP-GATES-nek, az SCP-ANOMALY-nek vagy az Interdimensionális szekciónak."
   },
   "pcs": [
     {
@@ -1655,6 +1655,1656 @@
       ],
       "order": 50,
       "slug": "scp-pc-050"
+    },
+    {
+      "code": "SCP-PC-051",
+      "name": "Az éjszakai Vírus",
+      "alias": "Nocturnal Virus",
+      "concept": "az önmagát csendesen másoló kód anomáliája – az éjszakai változat",
+      "danger_class": "Safe",
+      "status": "Megfigyelt",
+      "role": "A karanténban is folyamatosan, de károkozás nélkül másolódó kódot hordozó entitás. Az éjszakai változat különösen minden 11. indításkor egy azonos, de átnevezett másolatot készít.",
+      "quote": "Az éjszakai Vírus: a másolat is emlékszik.",
+      "description": [
+        "Az SCP-PC-051 egy 11 KB-os futtatható fájl, amely a 09-es telephely IT-karanténjában jelent meg. Az éjszakai változat minden 11. indításkor egy azonos, de átnevezett másolatot készít; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a másolatok fájlneve a következő indítás sorszámát mutatja. A telephely IT-naplója 11 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a minta egy 1987-es flopilemezről származik. Az éjszakai példányt ezért leválasztott, írásvédett karanténban kell tárolni; a reset-kísérleteket 11 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. indításkor egy azonos, de átnevezett másolatot készít",
+        "a másolatok fájlneve a következő indítás sorszámát mutatja",
+        "a minta egy 1987-es flopilemezről származik",
+        "11. megfigyelés után a rendszeróra 11 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-051-t a 09-es telephelyen, leválasztott, írásvédett karanténban kell tartani. Az éjszakai változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 11 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: Az éjszakai változat 11. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 11.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. indításnál a kód új nevet adott magának, de a hash változatlan maradt. | EN: On the 11th run the code renamed itself, but its hash stayed the same.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-054, SCP-PC-004"
+      ],
+      "related": [
+        "SCP-PC-054",
+        "SCP-PC-004"
+      ],
+      "order": 51,
+      "slug": "scp-pc-051"
+    },
+    {
+      "code": "SCP-PC-052",
+      "name": "A tükrözött Vírus",
+      "alias": "Mirrored Virus",
+      "concept": "az önmagát csendesen másoló kód anomáliája – a tükrözött változat",
+      "danger_class": "Euclid",
+      "status": "Tárolt",
+      "role": "A karanténban is folyamatosan, de károkozás nélkül másolódó kódot hordozó entitás. A tükrözött változat különösen minden 11. indításkor egy azonos, de átnevezett másolatot készít.",
+      "quote": "A tükrözött Vírus: a másolat is emlékszik.",
+      "description": [
+        "Az SCP-PC-052 egy 11 KB-os futtatható fájl, amely a 09-es telephely IT-karanténjában jelent meg. A tükrözött változat minden 11. indításkor egy azonos, de átnevezett másolatot készít; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a másolatok fájlneve a következő indítás sorszámát mutatja. A telephely IT-naplója 12 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a minta egy 1987-es flopilemezről származik. A tükrözött példányt ezért leválasztott, írásvédett karanténban kell tárolni; a reset-kísérleteket 11 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. indításkor egy azonos, de átnevezett másolatot készít",
+        "a másolatok fájlneve a következő indítás sorszámát mutatja",
+        "a minta egy 1987-es flopilemezről származik",
+        "12. megfigyelés után a rendszeróra 12 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-052-t a 09-es telephelyen, leválasztott, írásvédett karanténban kell tartani. A tükrözött változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 11 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A tükrözött változat 12. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 12.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. indításnál a kód új nevet adott magának, de a hash változatlan maradt. | EN: On the 11th run the code renamed itself, but its hash stayed the same.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-061, SCP-PC-011"
+      ],
+      "related": [
+        "SCP-PC-061",
+        "SCP-PC-011"
+      ],
+      "order": 52,
+      "slug": "scp-pc-052"
+    },
+    {
+      "code": "SCP-PC-053",
+      "name": "Az elfelejtett Vírus",
+      "alias": "Forgotten Virus",
+      "concept": "az önmagát csendesen másoló kód anomáliája – az elfelejtett változat",
+      "danger_class": "Euclid",
+      "status": "Aktív",
+      "role": "A karanténban is folyamatosan, de károkozás nélkül másolódó kódot hordozó entitás. Az elfelejtett változat különösen minden 11. indításkor egy azonos, de átnevezett másolatot készít.",
+      "quote": "Az elfelejtett Vírus: a másolat is emlékszik.",
+      "description": [
+        "Az SCP-PC-053 egy 11 KB-os futtatható fájl, amely a 09-es telephely IT-karanténjában jelent meg. Az elfelejtett változat minden 11. indításkor egy azonos, de átnevezett másolatot készít; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a másolatok fájlneve a következő indítás sorszámát mutatja. A telephely IT-naplója 13 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a minta egy 1987-es flopilemezről származik. Az elfelejtett példányt ezért leválasztott, írásvédett karanténban kell tárolni; a reset-kísérleteket 11 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. indításkor egy azonos, de átnevezett másolatot készít",
+        "a másolatok fájlneve a következő indítás sorszámát mutatja",
+        "a minta egy 1987-es flopilemezről származik",
+        "13. megfigyelés után a rendszeróra 13 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-053-t a 09-es telephelyen, leválasztott, írásvédett karanténban kell tartani. Az elfelejtett változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 11 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: Az elfelejtett változat 13. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 13.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. indításnál a kód új nevet adott magának, de a hash változatlan maradt. | EN: On the 11th run the code renamed itself, but its hash stayed the same.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-068, SCP-PC-018"
+      ],
+      "related": [
+        "SCP-PC-068",
+        "SCP-PC-018"
+      ],
+      "order": 53,
+      "slug": "scp-pc-053"
+    },
+    {
+      "code": "SCP-PC-054",
+      "name": "A jövőbeli Vírus",
+      "alias": "Future Virus",
+      "concept": "az önmagát csendesen másoló kód anomáliája – a jövőbeli változat",
+      "danger_class": "Keter",
+      "status": "Karanténban",
+      "role": "A karanténban is folyamatosan, de károkozás nélkül másolódó kódot hordozó entitás. A jövőbeli változat különösen minden 11. indításkor egy azonos, de átnevezett másolatot készít.",
+      "quote": "A jövőbeli Vírus: a másolat is emlékszik.",
+      "description": [
+        "Az SCP-PC-054 egy 11 KB-os futtatható fájl, amely a 09-es telephely IT-karanténjában jelent meg. A jövőbeli változat minden 11. indításkor egy azonos, de átnevezett másolatot készít; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a másolatok fájlneve a következő indítás sorszámát mutatja. A telephely IT-naplója 14 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a minta egy 1987-es flopilemezről származik. A jövőbeli példányt ezért leválasztott, írásvédett karanténban kell tárolni; a reset-kísérleteket 11 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. indításkor egy azonos, de átnevezett másolatot készít",
+        "a másolatok fájlneve a következő indítás sorszámát mutatja",
+        "a minta egy 1987-es flopilemezről származik",
+        "14. megfigyelés után a rendszeróra 14 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-054-t a 09-es telephelyen, leválasztott, írásvédett karanténban kell tartani. A jövőbeli változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 11 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A jövőbeli változat 14. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 14.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. indításnál a kód új nevet adott magának, de a hash változatlan maradt. | EN: On the 11th run the code renamed itself, but its hash stayed the same.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-075, SCP-PC-025"
+      ],
+      "related": [
+        "SCP-PC-075",
+        "SCP-PC-025"
+      ],
+      "order": 54,
+      "slug": "scp-pc-054"
+    },
+    {
+      "code": "SCP-PC-055",
+      "name": "A néma Vírus",
+      "alias": "Silent Virus",
+      "concept": "az önmagát csendesen másoló kód anomáliája – a néma változat",
+      "danger_class": "Euclid",
+      "status": "Offline",
+      "role": "A karanténban is folyamatosan, de károkozás nélkül másolódó kódot hordozó entitás. A néma változat különösen minden 11. indításkor egy azonos, de átnevezett másolatot készít.",
+      "quote": "A néma Vírus: a másolat is emlékszik.",
+      "description": [
+        "Az SCP-PC-055 egy 11 KB-os futtatható fájl, amely a 09-es telephely IT-karanténjában jelent meg. A néma változat minden 11. indításkor egy azonos, de átnevezett másolatot készít; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a másolatok fájlneve a következő indítás sorszámát mutatja. A telephely IT-naplója 15 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a minta egy 1987-es flopilemezről származik. A néma példányt ezért leválasztott, írásvédett karanténban kell tárolni; a reset-kísérleteket 11 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. indításkor egy azonos, de átnevezett másolatot készít",
+        "a másolatok fájlneve a következő indítás sorszámát mutatja",
+        "a minta egy 1987-es flopilemezről származik",
+        "15. megfigyelés után a rendszeróra 15 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-055-t a 09-es telephelyen, leválasztott, írásvédett karanténban kell tartani. A néma változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 11 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A néma változat 15. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 15.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. indításnál a kód új nevet adott magának, de a hash változatlan maradt. | EN: On the 11th run the code renamed itself, but its hash stayed the same.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-082, SCP-PC-032"
+      ],
+      "related": [
+        "SCP-PC-082",
+        "SCP-PC-032"
+      ],
+      "order": 55,
+      "slug": "scp-pc-055"
+    },
+    {
+      "code": "SCP-PC-056",
+      "name": "Az éjszakai Féreg",
+      "alias": "Nocturnal Worm",
+      "concept": "a hálózaton csendesen terjedő folyamat anomáliája – az éjszakai változat",
+      "danger_class": "Safe",
+      "status": "Megfigyelt",
+      "role": "A portok között ütemezetten, de sávszélesség nélkül továbbadódó folyamat. Az éjszakai változat különösen minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld.",
+      "quote": "Az éjszakai Féreg: a hálózat is visszafelé számol.",
+      "description": [
+        "Az SCP-PC-056 egy kis hálózati csomag, amely a 09-es telephely belső hálózatán jelent meg. Az éjszakai változat minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a csomagok sorrendje a naplóban fordítva jelenik meg. A telephely IT-naplója 7 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a féreg egy 1998-as teszt-VLAN-ból indult. Az éjszakai példányt ezért leválasztott VLAN-ban, loopback nélkül kell tárolni; a reset-kísérleteket 7 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld",
+        "a csomagok sorrendje a naplóban fordítva jelenik meg",
+        "a féreg egy 1998-as teszt-VLAN-ból indult",
+        "7. megfigyelés után a rendszeróra 7 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-056-t a 09-es telephelyen, leválasztott VLAN-ban, loopback nélkül kell tartani. Az éjszakai változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 7 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: Az éjszakai változat 7. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 7.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. ugrás után a célport a forrásporttal egyezett meg. | EN: After the 11th hop the destination port matched the source port.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-089, SCP-PC-039"
+      ],
+      "related": [
+        "SCP-PC-089",
+        "SCP-PC-039"
+      ],
+      "order": 56,
+      "slug": "scp-pc-056"
+    },
+    {
+      "code": "SCP-PC-057",
+      "name": "A tükrözött Féreg",
+      "alias": "Mirrored Worm",
+      "concept": "a hálózaton csendesen terjedő folyamat anomáliája – a tükrözött változat",
+      "danger_class": "Euclid",
+      "status": "Tárolt",
+      "role": "A portok között ütemezetten, de sávszélesség nélkül továbbadódó folyamat. A tükrözött változat különösen minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld.",
+      "quote": "A tükrözött Féreg: a hálózat is visszafelé számol.",
+      "description": [
+        "Az SCP-PC-057 egy kis hálózati csomag, amely a 09-es telephely belső hálózatán jelent meg. A tükrözött változat minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a csomagok sorrendje a naplóban fordítva jelenik meg. A telephely IT-naplója 8 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a féreg egy 1998-as teszt-VLAN-ból indult. A tükrözött példányt ezért leválasztott VLAN-ban, loopback nélkül kell tárolni; a reset-kísérleteket 7 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld",
+        "a csomagok sorrendje a naplóban fordítva jelenik meg",
+        "a féreg egy 1998-as teszt-VLAN-ból indult",
+        "8. megfigyelés után a rendszeróra 8 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-057-t a 09-es telephelyen, leválasztott VLAN-ban, loopback nélkül kell tartani. A tükrözött változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 7 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A tükrözött változat 8. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 8.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. ugrás után a célport a forrásporttal egyezett meg. | EN: After the 11th hop the destination port matched the source port.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-096, SCP-PC-046"
+      ],
+      "related": [
+        "SCP-PC-096",
+        "SCP-PC-046"
+      ],
+      "order": 57,
+      "slug": "scp-pc-057"
+    },
+    {
+      "code": "SCP-PC-058",
+      "name": "Az elfelejtett Féreg",
+      "alias": "Forgotten Worm",
+      "concept": "a hálózaton csendesen terjedő folyamat anomáliája – az elfelejtett változat",
+      "danger_class": "Keter",
+      "status": "Aktív",
+      "role": "A portok között ütemezetten, de sávszélesség nélkül továbbadódó folyamat. Az elfelejtett változat különösen minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld.",
+      "quote": "Az elfelejtett Féreg: a hálózat is visszafelé számol.",
+      "description": [
+        "Az SCP-PC-058 egy kis hálózati csomag, amely a 09-es telephely belső hálózatán jelent meg. Az elfelejtett változat minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a csomagok sorrendje a naplóban fordítva jelenik meg. A telephely IT-naplója 9 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a féreg egy 1998-as teszt-VLAN-ból indult. Az elfelejtett példányt ezért leválasztott VLAN-ban, loopback nélkül kell tárolni; a reset-kísérleteket 7 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld",
+        "a csomagok sorrendje a naplóban fordítva jelenik meg",
+        "a féreg egy 1998-as teszt-VLAN-ból indult",
+        "9. megfigyelés után a rendszeróra 9 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-058-t a 09-es telephelyen, leválasztott VLAN-ban, loopback nélkül kell tartani. Az elfelejtett változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 7 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: Az elfelejtett változat 9. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 9.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. ugrás után a célport a forrásporttal egyezett meg. | EN: After the 11th hop the destination port matched the source port.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-003, SCP-PC-053"
+      ],
+      "related": [
+        "SCP-PC-003",
+        "SCP-PC-053"
+      ],
+      "order": 58,
+      "slug": "scp-pc-058"
+    },
+    {
+      "code": "SCP-PC-059",
+      "name": "A jövőbeli Féreg",
+      "alias": "Future Worm",
+      "concept": "a hálózaton csendesen terjedő folyamat anomáliája – a jövőbeli változat",
+      "danger_class": "Euclid",
+      "status": "Karanténban",
+      "role": "A portok között ütemezetten, de sávszélesség nélkül továbbadódó folyamat. A jövőbeli változat különösen minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld.",
+      "quote": "A jövőbeli Féreg: a hálózat is visszafelé számol.",
+      "description": [
+        "Az SCP-PC-059 egy kis hálózati csomag, amely a 09-es telephely belső hálózatán jelent meg. A jövőbeli változat minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a csomagok sorrendje a naplóban fordítva jelenik meg. A telephely IT-naplója 10 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a féreg egy 1998-as teszt-VLAN-ból indult. A jövőbeli példányt ezért leválasztott VLAN-ban, loopback nélkül kell tárolni; a reset-kísérleteket 7 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld",
+        "a csomagok sorrendje a naplóban fordítva jelenik meg",
+        "a féreg egy 1998-as teszt-VLAN-ból indult",
+        "10. megfigyelés után a rendszeróra 10 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-059-t a 09-es telephelyen, leválasztott VLAN-ban, loopback nélkül kell tartani. A jövőbeli változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 7 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A jövőbeli változat 10. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 10.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. ugrás után a célport a forrásporttal egyezett meg. | EN: After the 11th hop the destination port matched the source port.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-010, SCP-PC-060"
+      ],
+      "related": [
+        "SCP-PC-010",
+        "SCP-PC-060"
+      ],
+      "order": 59,
+      "slug": "scp-pc-059"
+    },
+    {
+      "code": "SCP-PC-060",
+      "name": "A néma Féreg",
+      "alias": "Silent Worm",
+      "concept": "a hálózaton csendesen terjedő folyamat anomáliája – a néma változat",
+      "danger_class": "Keter",
+      "status": "Offline",
+      "role": "A portok között ütemezetten, de sávszélesség nélkül továbbadódó folyamat. A néma változat különösen minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld.",
+      "quote": "A néma Féreg: a hálózat is visszafelé számol.",
+      "description": [
+        "Az SCP-PC-060 egy kis hálózati csomag, amely a 09-es telephely belső hálózatán jelent meg. A néma változat minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a csomagok sorrendje a naplóban fordítva jelenik meg. A telephely IT-naplója 11 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a féreg egy 1998-as teszt-VLAN-ból indult. A néma példányt ezért leválasztott VLAN-ban, loopback nélkül kell tárolni; a reset-kísérleteket 7 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld",
+        "a csomagok sorrendje a naplóban fordítva jelenik meg",
+        "a féreg egy 1998-as teszt-VLAN-ból indult",
+        "11. megfigyelés után a rendszeróra 11 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-060-t a 09-es telephelyen, leválasztott VLAN-ban, loopback nélkül kell tartani. A néma változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 7 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A néma változat 11. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 11.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. ugrás után a célport a forrásporttal egyezett meg. | EN: After the 11th hop the destination port matched the source port.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-017, SCP-PC-067"
+      ],
+      "related": [
+        "SCP-PC-017",
+        "SCP-PC-067"
+      ],
+      "order": 60,
+      "slug": "scp-pc-060"
+    },
+    {
+      "code": "SCP-PC-061",
+      "name": "Az éjszakai Trójai",
+      "alias": "Nocturnal Trojan",
+      "concept": "a látszólag hasznos, de rejtett folyamatot indító kód anomáliája – az éjszakai változat",
+      "danger_class": "Safe",
+      "status": "Megfigyelt",
+      "role": "A telepítés után egy csendes, dokumentált háttérfolyamatot hagyó entitás. Az éjszakai változat különösen a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít.",
+      "quote": "Az éjszakai Trójai: a rejtett is naplózva van.",
+      "description": [
+        "Az SCP-PC-061 egy közepes telepítő csomag, amely a 09-es telephely szoftvertárában jelent meg. Az éjszakai változat a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a szolgáltatás neve mindig a telepítő dátumát mutatja. A telephely IT-naplója 13 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a csomag egy 2003-as belső segédprogramból származik. Az éjszakai példányt ezért aláírt képfájlon, futtatás nélkül kell tárolni; a reset-kísérleteket 13 percenként naplózni kell."
+      ],
+      "abilities": [
+        "a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít",
+        "a szolgáltatás neve mindig a telepítő dátumát mutatja",
+        "a csomag egy 2003-as belső segédprogramból származik",
+        "13. megfigyelés után a rendszeróra 13 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-061-t a 09-es telephelyen, aláírt képfájlon, futtatás nélkül kell tartani. Az éjszakai változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 13 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: Az éjszakai változat 13. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 13.",
+        "IT-jegyzőkönyv / IT note — HU: A rejtett szolgáltatás 11 másodperc után magától leállt, majd újra indult. | EN: The hidden service stopped by itself after 11 seconds, then started again.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-024, SCP-PC-074"
+      ],
+      "related": [
+        "SCP-PC-024",
+        "SCP-PC-074"
+      ],
+      "order": 61,
+      "slug": "scp-pc-061"
+    },
+    {
+      "code": "SCP-PC-062",
+      "name": "A tükrözött Trójai",
+      "alias": "Mirrored Trojan",
+      "concept": "a látszólag hasznos, de rejtett folyamatot indító kód anomáliája – a tükrözött változat",
+      "danger_class": "Euclid",
+      "status": "Tárolt",
+      "role": "A telepítés után egy csendes, dokumentált háttérfolyamatot hagyó entitás. A tükrözött változat különösen a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít.",
+      "quote": "A tükrözött Trójai: a rejtett is naplózva van.",
+      "description": [
+        "Az SCP-PC-062 egy közepes telepítő csomag, amely a 09-es telephely szoftvertárában jelent meg. A tükrözött változat a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a szolgáltatás neve mindig a telepítő dátumát mutatja. A telephely IT-naplója 14 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a csomag egy 2003-as belső segédprogramból származik. A tükrözött példányt ezért aláírt képfájlon, futtatás nélkül kell tárolni; a reset-kísérleteket 13 percenként naplózni kell."
+      ],
+      "abilities": [
+        "a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít",
+        "a szolgáltatás neve mindig a telepítő dátumát mutatja",
+        "a csomag egy 2003-as belső segédprogramból származik",
+        "14. megfigyelés után a rendszeróra 14 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-062-t a 09-es telephelyen, aláírt képfájlon, futtatás nélkül kell tartani. A tükrözött változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 13 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A tükrözött változat 14. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 14.",
+        "IT-jegyzőkönyv / IT note — HU: A rejtett szolgáltatás 11 másodperc után magától leállt, majd újra indult. | EN: The hidden service stopped by itself after 11 seconds, then started again.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-031, SCP-PC-081"
+      ],
+      "related": [
+        "SCP-PC-031",
+        "SCP-PC-081"
+      ],
+      "order": 62,
+      "slug": "scp-pc-062"
+    },
+    {
+      "code": "SCP-PC-063",
+      "name": "Az elfelejtett Trójai",
+      "alias": "Forgotten Trojan",
+      "concept": "a látszólag hasznos, de rejtett folyamatot indító kód anomáliája – az elfelejtett változat",
+      "danger_class": "Euclid",
+      "status": "Aktív",
+      "role": "A telepítés után egy csendes, dokumentált háttérfolyamatot hagyó entitás. Az elfelejtett változat különösen a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít.",
+      "quote": "Az elfelejtett Trójai: a rejtett is naplózva van.",
+      "description": [
+        "Az SCP-PC-063 egy közepes telepítő csomag, amely a 09-es telephely szoftvertárában jelent meg. Az elfelejtett változat a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a szolgáltatás neve mindig a telepítő dátumát mutatja. A telephely IT-naplója 15 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a csomag egy 2003-as belső segédprogramból származik. Az elfelejtett példányt ezért aláírt képfájlon, futtatás nélkül kell tárolni; a reset-kísérleteket 13 percenként naplózni kell."
+      ],
+      "abilities": [
+        "a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít",
+        "a szolgáltatás neve mindig a telepítő dátumát mutatja",
+        "a csomag egy 2003-as belső segédprogramból származik",
+        "15. megfigyelés után a rendszeróra 15 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-063-t a 09-es telephelyen, aláírt képfájlon, futtatás nélkül kell tartani. Az elfelejtett változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 13 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: Az elfelejtett változat 15. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 15.",
+        "IT-jegyzőkönyv / IT note — HU: A rejtett szolgáltatás 11 másodperc után magától leállt, majd újra indult. | EN: The hidden service stopped by itself after 11 seconds, then started again.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-038, SCP-PC-088"
+      ],
+      "related": [
+        "SCP-PC-038",
+        "SCP-PC-088"
+      ],
+      "order": 63,
+      "slug": "scp-pc-063"
+    },
+    {
+      "code": "SCP-PC-064",
+      "name": "A jövőbeli Trójai",
+      "alias": "Future Trojan",
+      "concept": "a látszólag hasznos, de rejtett folyamatot indító kód anomáliája – a jövőbeli változat",
+      "danger_class": "Keter",
+      "status": "Karanténban",
+      "role": "A telepítés után egy csendes, dokumentált háttérfolyamatot hagyó entitás. A jövőbeli változat különösen a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít.",
+      "quote": "A jövőbeli Trójai: a rejtett is naplózva van.",
+      "description": [
+        "Az SCP-PC-064 egy közepes telepítő csomag, amely a 09-es telephely szoftvertárában jelent meg. A jövőbeli változat a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a szolgáltatás neve mindig a telepítő dátumát mutatja. A telephely IT-naplója 16 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a csomag egy 2003-as belső segédprogramból származik. A jövőbeli példányt ezért aláírt képfájlon, futtatás nélkül kell tárolni; a reset-kísérleteket 13 percenként naplózni kell."
+      ],
+      "abilities": [
+        "a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít",
+        "a szolgáltatás neve mindig a telepítő dátumát mutatja",
+        "a csomag egy 2003-as belső segédprogramból származik",
+        "16. megfigyelés után a rendszeróra 16 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-064-t a 09-es telephelyen, aláírt képfájlon, futtatás nélkül kell tartani. A jövőbeli változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 13 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A jövőbeli változat 16. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 16.",
+        "IT-jegyzőkönyv / IT note — HU: A rejtett szolgáltatás 11 másodperc után magától leállt, majd újra indult. | EN: The hidden service stopped by itself after 11 seconds, then started again.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-045, SCP-PC-095"
+      ],
+      "related": [
+        "SCP-PC-045",
+        "SCP-PC-095"
+      ],
+      "order": 64,
+      "slug": "scp-pc-064"
+    },
+    {
+      "code": "SCP-PC-065",
+      "name": "A néma Trójai",
+      "alias": "Silent Trojan",
+      "concept": "a látszólag hasznos, de rejtett folyamatot indító kód anomáliája – a néma változat",
+      "danger_class": "Euclid",
+      "status": "Offline",
+      "role": "A telepítés után egy csendes, dokumentált háttérfolyamatot hagyó entitás. A néma változat különösen a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít.",
+      "quote": "A néma Trójai: a rejtett is naplózva van.",
+      "description": [
+        "Az SCP-PC-065 egy közepes telepítő csomag, amely a 09-es telephely szoftvertárában jelent meg. A néma változat a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a szolgáltatás neve mindig a telepítő dátumát mutatja. A telephely IT-naplója 17 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a csomag egy 2003-as belső segédprogramból származik. A néma példányt ezért aláírt képfájlon, futtatás nélkül kell tárolni; a reset-kísérleteket 13 percenként naplózni kell."
+      ],
+      "abilities": [
+        "a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít",
+        "a szolgáltatás neve mindig a telepítő dátumát mutatja",
+        "a csomag egy 2003-as belső segédprogramból származik",
+        "17. megfigyelés után a rendszeróra 17 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-065-t a 09-es telephelyen, aláírt képfájlon, futtatás nélkül kell tartani. A néma változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 13 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A néma változat 17. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 17.",
+        "IT-jegyzőkönyv / IT note — HU: A rejtett szolgáltatás 11 másodperc után magától leállt, majd újra indult. | EN: The hidden service stopped by itself after 11 seconds, then started again.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-052, SCP-PC-002"
+      ],
+      "related": [
+        "SCP-PC-052",
+        "SCP-PC-002"
+      ],
+      "order": 65,
+      "slug": "scp-pc-065"
+    },
+    {
+      "code": "SCP-PC-066",
+      "name": "Az éjszakai Zsarolóprogram",
+      "alias": "Nocturnal Ransomware",
+      "concept": "a visszafordítható, de üzenetet hagyó titkosítás anomáliája – az éjszakai változat",
+      "danger_class": "Safe",
+      "status": "Megfigyelt",
+      "role": "A fájlneveket csendesen, de mindig visszaállíthatóan megváltoztató modul. Az éjszakai változat különösen minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá.",
+      "quote": "Az éjszakai Zsarolóprogram: a zár is megőrzi a kulcsot.",
+      "description": [
+        "Az SCP-PC-066 egy kis titkosító modul, amely a 09-es telephely tesztgépén jelent meg. Az éjszakai változat minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint az üzenetben a következő fájl neve szerepel. A telephely IT-naplója 9 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a modul egy 2011-es mentési tesztből maradt. Az éjszakai példányt ezért írásvédett snapshoton, hálózat nélkül kell tárolni; a reset-kísérleteket 9 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá",
+        "az üzenetben a következő fájl neve szerepel",
+        "a modul egy 2011-es mentési tesztből maradt",
+        "9. megfigyelés után a rendszeróra 9 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-066-t a 09-es telephelyen, írásvédett snapshoton, hálózat nélkül kell tartani. Az éjszakai változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 9 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: Az éjszakai változat 9. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 9.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. fájl kiterjesztése egy perccel később magától visszaállt. | EN: The 11th file extension reverted by itself a minute later.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-059, SCP-PC-009"
+      ],
+      "related": [
+        "SCP-PC-059",
+        "SCP-PC-009"
+      ],
+      "order": 66,
+      "slug": "scp-pc-066"
+    },
+    {
+      "code": "SCP-PC-067",
+      "name": "A tükrözött Zsarolóprogram",
+      "alias": "Mirrored Ransomware",
+      "concept": "a visszafordítható, de üzenetet hagyó titkosítás anomáliája – a tükrözött változat",
+      "danger_class": "Euclid",
+      "status": "Tárolt",
+      "role": "A fájlneveket csendesen, de mindig visszaállíthatóan megváltoztató modul. A tükrözött változat különösen minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá.",
+      "quote": "A tükrözött Zsarolóprogram: a zár is megőrzi a kulcsot.",
+      "description": [
+        "Az SCP-PC-067 egy kis titkosító modul, amely a 09-es telephely tesztgépén jelent meg. A tükrözött változat minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint az üzenetben a következő fájl neve szerepel. A telephely IT-naplója 10 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a modul egy 2011-es mentési tesztből maradt. A tükrözött példányt ezért írásvédett snapshoton, hálózat nélkül kell tárolni; a reset-kísérleteket 9 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá",
+        "az üzenetben a következő fájl neve szerepel",
+        "a modul egy 2011-es mentési tesztből maradt",
+        "10. megfigyelés után a rendszeróra 10 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-067-t a 09-es telephelyen, írásvédett snapshoton, hálózat nélkül kell tartani. A tükrözött változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 9 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A tükrözött változat 10. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 10.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. fájl kiterjesztése egy perccel később magától visszaállt. | EN: The 11th file extension reverted by itself a minute later.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-066, SCP-PC-016"
+      ],
+      "related": [
+        "SCP-PC-066",
+        "SCP-PC-016"
+      ],
+      "order": 67,
+      "slug": "scp-pc-067"
+    },
+    {
+      "code": "SCP-PC-068",
+      "name": "Az elfelejtett Zsarolóprogram",
+      "alias": "Forgotten Ransomware",
+      "concept": "a visszafordítható, de üzenetet hagyó titkosítás anomáliája – az elfelejtett változat",
+      "danger_class": "Keter",
+      "status": "Aktív",
+      "role": "A fájlneveket csendesen, de mindig visszaállíthatóan megváltoztató modul. Az elfelejtett változat különösen minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá.",
+      "quote": "Az elfelejtett Zsarolóprogram: a zár is megőrzi a kulcsot.",
+      "description": [
+        "Az SCP-PC-068 egy kis titkosító modul, amely a 09-es telephely tesztgépén jelent meg. Az elfelejtett változat minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint az üzenetben a következő fájl neve szerepel. A telephely IT-naplója 11 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a modul egy 2011-es mentési tesztből maradt. Az elfelejtett példányt ezért írásvédett snapshoton, hálózat nélkül kell tárolni; a reset-kísérleteket 9 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá",
+        "az üzenetben a következő fájl neve szerepel",
+        "a modul egy 2011-es mentési tesztből maradt",
+        "11. megfigyelés után a rendszeróra 11 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-068-t a 09-es telephelyen, írásvédett snapshoton, hálózat nélkül kell tartani. Az elfelejtett változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 9 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: Az elfelejtett változat 11. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 11.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. fájl kiterjesztése egy perccel később magától visszaállt. | EN: The 11th file extension reverted by itself a minute later.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-073, SCP-PC-023"
+      ],
+      "related": [
+        "SCP-PC-073",
+        "SCP-PC-023"
+      ],
+      "order": 68,
+      "slug": "scp-pc-068"
+    },
+    {
+      "code": "SCP-PC-069",
+      "name": "A jövőbeli Zsarolóprogram",
+      "alias": "Future Ransomware",
+      "concept": "a visszafordítható, de üzenetet hagyó titkosítás anomáliája – a jövőbeli változat",
+      "danger_class": "Euclid",
+      "status": "Karanténban",
+      "role": "A fájlneveket csendesen, de mindig visszaállíthatóan megváltoztató modul. A jövőbeli változat különösen minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá.",
+      "quote": "A jövőbeli Zsarolóprogram: a zár is megőrzi a kulcsot.",
+      "description": [
+        "Az SCP-PC-069 egy kis titkosító modul, amely a 09-es telephely tesztgépén jelent meg. A jövőbeli változat minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint az üzenetben a következő fájl neve szerepel. A telephely IT-naplója 12 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a modul egy 2011-es mentési tesztből maradt. A jövőbeli példányt ezért írásvédett snapshoton, hálózat nélkül kell tárolni; a reset-kísérleteket 9 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá",
+        "az üzenetben a következő fájl neve szerepel",
+        "a modul egy 2011-es mentési tesztből maradt",
+        "12. megfigyelés után a rendszeróra 12 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-069-t a 09-es telephelyen, írásvédett snapshoton, hálózat nélkül kell tartani. A jövőbeli változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 9 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A jövőbeli változat 12. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 12.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. fájl kiterjesztése egy perccel később magától visszaállt. | EN: The 11th file extension reverted by itself a minute later.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-080, SCP-PC-030"
+      ],
+      "related": [
+        "SCP-PC-080",
+        "SCP-PC-030"
+      ],
+      "order": 69,
+      "slug": "scp-pc-069"
+    },
+    {
+      "code": "SCP-PC-070",
+      "name": "A néma Zsarolóprogram",
+      "alias": "Silent Ransomware",
+      "concept": "a visszafordítható, de üzenetet hagyó titkosítás anomáliája – a néma változat",
+      "danger_class": "Keter",
+      "status": "Offline",
+      "role": "A fájlneveket csendesen, de mindig visszaállíthatóan megváltoztató modul. A néma változat különösen minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá.",
+      "quote": "A néma Zsarolóprogram: a zár is megőrzi a kulcsot.",
+      "description": [
+        "Az SCP-PC-070 egy kis titkosító modul, amely a 09-es telephely tesztgépén jelent meg. A néma változat minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint az üzenetben a következő fájl neve szerepel. A telephely IT-naplója 13 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a modul egy 2011-es mentési tesztből maradt. A néma példányt ezért írásvédett snapshoton, hálózat nélkül kell tárolni; a reset-kísérleteket 9 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá",
+        "az üzenetben a következő fájl neve szerepel",
+        "a modul egy 2011-es mentési tesztből maradt",
+        "13. megfigyelés után a rendszeróra 13 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-070-t a 09-es telephelyen, írásvédett snapshoton, hálózat nélkül kell tartani. A néma változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 9 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A néma változat 13. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 13.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. fájl kiterjesztése egy perccel később magától visszaállt. | EN: The 11th file extension reverted by itself a minute later.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-087, SCP-PC-037"
+      ],
+      "related": [
+        "SCP-PC-087",
+        "SCP-PC-037"
+      ],
+      "order": 70,
+      "slug": "scp-pc-070"
+    },
+    {
+      "code": "SCP-PC-071",
+      "name": "Az éjszakai Rootkit",
+      "alias": "Nocturnal Rootkit",
+      "concept": "a rejtett, de mindig láthatóvá tehető folyamat anomáliája – az éjszakai változat",
+      "danger_class": "Safe",
+      "status": "Megfigyelt",
+      "role": "A folyamatlistát csendesen, de visszafelé is olvashatóan módosító modul. Az éjszakai változat különösen minden 11. listázásnál egy rejtett, de naplózott sort mutat.",
+      "quote": "Az éjszakai Rootkit: a rejtett sor is előre tud.",
+      "description": [
+        "Az SCP-PC-071 egy kis kernel-modul, amely a 09-es telephely kernel-tesztpadján jelent meg. Az éjszakai változat minden 11. listázásnál egy rejtett, de naplózott sort mutat; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a rejtett sor a következő listázás PID-jét tartalmazza. A telephely IT-naplója 5 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a modul egy 2007-es kernel-naplóból származik. Az éjszakai példányt ezért izolált kernel-környezetben, debug-naplóval kell tárolni; a reset-kísérleteket 5 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. listázásnál egy rejtett, de naplózott sort mutat",
+        "a rejtett sor a következő listázás PID-jét tartalmazza",
+        "a modul egy 2007-es kernel-naplóból származik",
+        "5. megfigyelés után a rendszeróra 5 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-071-t a 09-es telephelyen, izolált kernel-környezetben, debug-naplóval kell tartani. Az éjszakai változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 5 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: Az éjszakai változat 5. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 5.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. listázásnál a rejtett sor már a 12. PID-t mutatta. | EN: On the 11th listing the hidden row already showed PID 12.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-094, SCP-PC-044"
+      ],
+      "related": [
+        "SCP-PC-094",
+        "SCP-PC-044"
+      ],
+      "order": 71,
+      "slug": "scp-pc-071"
+    },
+    {
+      "code": "SCP-PC-072",
+      "name": "A tükrözött Rootkit",
+      "alias": "Mirrored Rootkit",
+      "concept": "a rejtett, de mindig láthatóvá tehető folyamat anomáliája – a tükrözött változat",
+      "danger_class": "Euclid",
+      "status": "Tárolt",
+      "role": "A folyamatlistát csendesen, de visszafelé is olvashatóan módosító modul. A tükrözött változat különösen minden 11. listázásnál egy rejtett, de naplózott sort mutat.",
+      "quote": "A tükrözött Rootkit: a rejtett sor is előre tud.",
+      "description": [
+        "Az SCP-PC-072 egy kis kernel-modul, amely a 09-es telephely kernel-tesztpadján jelent meg. A tükrözött változat minden 11. listázásnál egy rejtett, de naplózott sort mutat; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a rejtett sor a következő listázás PID-jét tartalmazza. A telephely IT-naplója 6 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a modul egy 2007-es kernel-naplóból származik. A tükrözött példányt ezért izolált kernel-környezetben, debug-naplóval kell tárolni; a reset-kísérleteket 5 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. listázásnál egy rejtett, de naplózott sort mutat",
+        "a rejtett sor a következő listázás PID-jét tartalmazza",
+        "a modul egy 2007-es kernel-naplóból származik",
+        "6. megfigyelés után a rendszeróra 6 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-072-t a 09-es telephelyen, izolált kernel-környezetben, debug-naplóval kell tartani. A tükrözött változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 5 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A tükrözött változat 6. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 6.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. listázásnál a rejtett sor már a 12. PID-t mutatta. | EN: On the 11th listing the hidden row already showed PID 12.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-001, SCP-PC-051"
+      ],
+      "related": [
+        "SCP-PC-001",
+        "SCP-PC-051"
+      ],
+      "order": 72,
+      "slug": "scp-pc-072"
+    },
+    {
+      "code": "SCP-PC-073",
+      "name": "Az elfelejtett Rootkit",
+      "alias": "Forgotten Rootkit",
+      "concept": "a rejtett, de mindig láthatóvá tehető folyamat anomáliája – az elfelejtett változat",
+      "danger_class": "Euclid",
+      "status": "Aktív",
+      "role": "A folyamatlistát csendesen, de visszafelé is olvashatóan módosító modul. Az elfelejtett változat különösen minden 11. listázásnál egy rejtett, de naplózott sort mutat.",
+      "quote": "Az elfelejtett Rootkit: a rejtett sor is előre tud.",
+      "description": [
+        "Az SCP-PC-073 egy kis kernel-modul, amely a 09-es telephely kernel-tesztpadján jelent meg. Az elfelejtett változat minden 11. listázásnál egy rejtett, de naplózott sort mutat; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a rejtett sor a következő listázás PID-jét tartalmazza. A telephely IT-naplója 7 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a modul egy 2007-es kernel-naplóból származik. Az elfelejtett példányt ezért izolált kernel-környezetben, debug-naplóval kell tárolni; a reset-kísérleteket 5 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. listázásnál egy rejtett, de naplózott sort mutat",
+        "a rejtett sor a következő listázás PID-jét tartalmazza",
+        "a modul egy 2007-es kernel-naplóból származik",
+        "7. megfigyelés után a rendszeróra 7 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-073-t a 09-es telephelyen, izolált kernel-környezetben, debug-naplóval kell tartani. Az elfelejtett változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 5 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: Az elfelejtett változat 7. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 7.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. listázásnál a rejtett sor már a 12. PID-t mutatta. | EN: On the 11th listing the hidden row already showed PID 12.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-008, SCP-PC-058"
+      ],
+      "related": [
+        "SCP-PC-008",
+        "SCP-PC-058"
+      ],
+      "order": 73,
+      "slug": "scp-pc-073"
+    },
+    {
+      "code": "SCP-PC-074",
+      "name": "A jövőbeli Rootkit",
+      "alias": "Future Rootkit",
+      "concept": "a rejtett, de mindig láthatóvá tehető folyamat anomáliája – a jövőbeli változat",
+      "danger_class": "Keter",
+      "status": "Karanténban",
+      "role": "A folyamatlistát csendesen, de visszafelé is olvashatóan módosító modul. A jövőbeli változat különösen minden 11. listázásnál egy rejtett, de naplózott sort mutat.",
+      "quote": "A jövőbeli Rootkit: a rejtett sor is előre tud.",
+      "description": [
+        "Az SCP-PC-074 egy kis kernel-modul, amely a 09-es telephely kernel-tesztpadján jelent meg. A jövőbeli változat minden 11. listázásnál egy rejtett, de naplózott sort mutat; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a rejtett sor a következő listázás PID-jét tartalmazza. A telephely IT-naplója 8 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a modul egy 2007-es kernel-naplóból származik. A jövőbeli példányt ezért izolált kernel-környezetben, debug-naplóval kell tárolni; a reset-kísérleteket 5 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. listázásnál egy rejtett, de naplózott sort mutat",
+        "a rejtett sor a következő listázás PID-jét tartalmazza",
+        "a modul egy 2007-es kernel-naplóból származik",
+        "8. megfigyelés után a rendszeróra 8 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-074-t a 09-es telephelyen, izolált kernel-környezetben, debug-naplóval kell tartani. A jövőbeli változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 5 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A jövőbeli változat 8. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 8.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. listázásnál a rejtett sor már a 12. PID-t mutatta. | EN: On the 11th listing the hidden row already showed PID 12.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-015, SCP-PC-065"
+      ],
+      "related": [
+        "SCP-PC-015",
+        "SCP-PC-065"
+      ],
+      "order": 74,
+      "slug": "scp-pc-074"
+    },
+    {
+      "code": "SCP-PC-075",
+      "name": "A néma Rootkit",
+      "alias": "Silent Rootkit",
+      "concept": "a rejtett, de mindig láthatóvá tehető folyamat anomáliája – a néma változat",
+      "danger_class": "Euclid",
+      "status": "Offline",
+      "role": "A folyamatlistát csendesen, de visszafelé is olvashatóan módosító modul. A néma változat különösen minden 11. listázásnál egy rejtett, de naplózott sort mutat.",
+      "quote": "A néma Rootkit: a rejtett sor is előre tud.",
+      "description": [
+        "Az SCP-PC-075 egy kis kernel-modul, amely a 09-es telephely kernel-tesztpadján jelent meg. A néma változat minden 11. listázásnál egy rejtett, de naplózott sort mutat; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a rejtett sor a következő listázás PID-jét tartalmazza. A telephely IT-naplója 9 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a modul egy 2007-es kernel-naplóból származik. A néma példányt ezért izolált kernel-környezetben, debug-naplóval kell tárolni; a reset-kísérleteket 5 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. listázásnál egy rejtett, de naplózott sort mutat",
+        "a rejtett sor a következő listázás PID-jét tartalmazza",
+        "a modul egy 2007-es kernel-naplóból származik",
+        "9. megfigyelés után a rendszeróra 9 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-075-t a 09-es telephelyen, izolált kernel-környezetben, debug-naplóval kell tartani. A néma változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 5 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A néma változat 9. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 9.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. listázásnál a rejtett sor már a 12. PID-t mutatta. | EN: On the 11th listing the hidden row already showed PID 12.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-022, SCP-PC-072"
+      ],
+      "related": [
+        "SCP-PC-022",
+        "SCP-PC-072"
+      ],
+      "order": 75,
+      "slug": "scp-pc-075"
+    },
+    {
+      "code": "SCP-PC-076",
+      "name": "Az éjszakai Bootkit",
+      "alias": "Nocturnal Bootkit",
+      "concept": "a rendszerindítás előtt megjelenő, de dokumentált kód anomáliája – az éjszakai változat",
+      "danger_class": "Safe",
+      "status": "Megfigyelt",
+      "role": "A boot folyamatot 11 másodperccel megelőző, csendes kódot hordozó entitás. Az éjszakai változat különösen a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba.",
+      "quote": "Az éjszakai Bootkit: a boot is előre naplóz.",
+      "description": [
+        "Az SCP-PC-076 egy 512 bájtos boot-szektor, amely a 09-es telephely rendszerindító padján jelent meg. Az éjszakai változat a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a boot-napló sorról sorra ismétlődik, de a sorrend változatlan. A telephely IT-naplója 6 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a szektor egy 1993-as telepítőlemezről származik. Az éjszakai példányt ezért csak olvasható boot-képen, futtatás nélkül kell tárolni; a reset-kísérleteket 6 percenként naplózni kell."
+      ],
+      "abilities": [
+        "a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba",
+        "a boot-napló sorról sorra ismétlődik, de a sorrend változatlan",
+        "a szektor egy 1993-as telepítőlemezről származik",
+        "6. megfigyelés után a rendszeróra 6 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-076-t a 09-es telephelyen, csak olvasható boot-képen, futtatás nélkül kell tartani. Az éjszakai változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 6 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: Az éjszakai változat 6. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 6.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. indítás előtt a napló már a 12. indítás azonosítóját mutatta. | EN: Before the 11th boot the log already showed the 12th boot ID.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-029, SCP-PC-079"
+      ],
+      "related": [
+        "SCP-PC-029",
+        "SCP-PC-079"
+      ],
+      "order": 76,
+      "slug": "scp-pc-076"
+    },
+    {
+      "code": "SCP-PC-077",
+      "name": "A tükrözött Bootkit",
+      "alias": "Mirrored Bootkit",
+      "concept": "a rendszerindítás előtt megjelenő, de dokumentált kód anomáliája – a tükrözött változat",
+      "danger_class": "Euclid",
+      "status": "Tárolt",
+      "role": "A boot folyamatot 11 másodperccel megelőző, csendes kódot hordozó entitás. A tükrözött változat különösen a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba.",
+      "quote": "A tükrözött Bootkit: a boot is előre naplóz.",
+      "description": [
+        "Az SCP-PC-077 egy 512 bájtos boot-szektor, amely a 09-es telephely rendszerindító padján jelent meg. A tükrözött változat a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a boot-napló sorról sorra ismétlődik, de a sorrend változatlan. A telephely IT-naplója 7 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a szektor egy 1993-as telepítőlemezről származik. A tükrözött példányt ezért csak olvasható boot-képen, futtatás nélkül kell tárolni; a reset-kísérleteket 6 percenként naplózni kell."
+      ],
+      "abilities": [
+        "a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba",
+        "a boot-napló sorról sorra ismétlődik, de a sorrend változatlan",
+        "a szektor egy 1993-as telepítőlemezről származik",
+        "7. megfigyelés után a rendszeróra 7 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-077-t a 09-es telephelyen, csak olvasható boot-képen, futtatás nélkül kell tartani. A tükrözött változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 6 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A tükrözött változat 7. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 7.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. indítás előtt a napló már a 12. indítás azonosítóját mutatta. | EN: Before the 11th boot the log already showed the 12th boot ID.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-036, SCP-PC-086"
+      ],
+      "related": [
+        "SCP-PC-036",
+        "SCP-PC-086"
+      ],
+      "order": 77,
+      "slug": "scp-pc-077"
+    },
+    {
+      "code": "SCP-PC-078",
+      "name": "Az elfelejtett Bootkit",
+      "alias": "Forgotten Bootkit",
+      "concept": "a rendszerindítás előtt megjelenő, de dokumentált kód anomáliája – az elfelejtett változat",
+      "danger_class": "Keter",
+      "status": "Aktív",
+      "role": "A boot folyamatot 11 másodperccel megelőző, csendes kódot hordozó entitás. Az elfelejtett változat különösen a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba.",
+      "quote": "Az elfelejtett Bootkit: a boot is előre naplóz.",
+      "description": [
+        "Az SCP-PC-078 egy 512 bájtos boot-szektor, amely a 09-es telephely rendszerindító padján jelent meg. Az elfelejtett változat a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a boot-napló sorról sorra ismétlődik, de a sorrend változatlan. A telephely IT-naplója 8 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a szektor egy 1993-as telepítőlemezről származik. Az elfelejtett példányt ezért csak olvasható boot-képen, futtatás nélkül kell tárolni; a reset-kísérleteket 6 percenként naplózni kell."
+      ],
+      "abilities": [
+        "a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba",
+        "a boot-napló sorról sorra ismétlődik, de a sorrend változatlan",
+        "a szektor egy 1993-as telepítőlemezről származik",
+        "8. megfigyelés után a rendszeróra 8 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-078-t a 09-es telephelyen, csak olvasható boot-képen, futtatás nélkül kell tartani. Az elfelejtett változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 6 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: Az elfelejtett változat 8. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 8.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. indítás előtt a napló már a 12. indítás azonosítóját mutatta. | EN: Before the 11th boot the log already showed the 12th boot ID.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-043, SCP-PC-093"
+      ],
+      "related": [
+        "SCP-PC-043",
+        "SCP-PC-093"
+      ],
+      "order": 78,
+      "slug": "scp-pc-078"
+    },
+    {
+      "code": "SCP-PC-079",
+      "name": "A jövőbeli Bootkit",
+      "alias": "Future Bootkit",
+      "concept": "a rendszerindítás előtt megjelenő, de dokumentált kód anomáliája – a jövőbeli változat",
+      "danger_class": "Euclid",
+      "status": "Karanténban",
+      "role": "A boot folyamatot 11 másodperccel megelőző, csendes kódot hordozó entitás. A jövőbeli változat különösen a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba.",
+      "quote": "A jövőbeli Bootkit: a boot is előre naplóz.",
+      "description": [
+        "Az SCP-PC-079 egy 512 bájtos boot-szektor, amely a 09-es telephely rendszerindító padján jelent meg. A jövőbeli változat a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a boot-napló sorról sorra ismétlődik, de a sorrend változatlan. A telephely IT-naplója 9 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a szektor egy 1993-as telepítőlemezről származik. A jövőbeli példányt ezért csak olvasható boot-képen, futtatás nélkül kell tárolni; a reset-kísérleteket 6 percenként naplózni kell."
+      ],
+      "abilities": [
+        "a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba",
+        "a boot-napló sorról sorra ismétlődik, de a sorrend változatlan",
+        "a szektor egy 1993-as telepítőlemezről származik",
+        "9. megfigyelés után a rendszeróra 9 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-079-t a 09-es telephelyen, csak olvasható boot-képen, futtatás nélkül kell tartani. A jövőbeli változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 6 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A jövőbeli változat 9. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 9.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. indítás előtt a napló már a 12. indítás azonosítóját mutatta. | EN: Before the 11th boot the log already showed the 12th boot ID.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-050, SCP-PC-100"
+      ],
+      "related": [
+        "SCP-PC-050",
+        "SCP-PC-100"
+      ],
+      "order": 79,
+      "slug": "scp-pc-079"
+    },
+    {
+      "code": "SCP-PC-080",
+      "name": "A néma Bootkit",
+      "alias": "Silent Bootkit",
+      "concept": "a rendszerindítás előtt megjelenő, de dokumentált kód anomáliája – a néma változat",
+      "danger_class": "Keter",
+      "status": "Offline",
+      "role": "A boot folyamatot 11 másodperccel megelőző, csendes kódot hordozó entitás. A néma változat különösen a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba.",
+      "quote": "A néma Bootkit: a boot is előre naplóz.",
+      "description": [
+        "Az SCP-PC-080 egy 512 bájtos boot-szektor, amely a 09-es telephely rendszerindító padján jelent meg. A néma változat a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a boot-napló sorról sorra ismétlődik, de a sorrend változatlan. A telephely IT-naplója 10 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a szektor egy 1993-as telepítőlemezről származik. A néma példányt ezért csak olvasható boot-képen, futtatás nélkül kell tárolni; a reset-kísérleteket 6 percenként naplózni kell."
+      ],
+      "abilities": [
+        "a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba",
+        "a boot-napló sorról sorra ismétlődik, de a sorrend változatlan",
+        "a szektor egy 1993-as telepítőlemezről származik",
+        "10. megfigyelés után a rendszeróra 10 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-080-t a 09-es telephelyen, csak olvasható boot-képen, futtatás nélkül kell tartani. A néma változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 6 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A néma változat 10. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 10.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. indítás előtt a napló már a 12. indítás azonosítóját mutatta. | EN: Before the 11th boot the log already showed the 12th boot ID.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-057, SCP-PC-007"
+      ],
+      "related": [
+        "SCP-PC-057",
+        "SCP-PC-007"
+      ],
+      "order": 80,
+      "slug": "scp-pc-080"
+    },
+    {
+      "code": "SCP-PC-081",
+      "name": "Az éjszakai BIOS-árnyék",
+      "alias": "Nocturnal BIOS Shadow",
+      "concept": "a frissítés után is megőrzött régi kód anomáliája – az éjszakai változat",
+      "danger_class": "Safe",
+      "status": "Megfigyelt",
+      "role": "A firmware rétegei között csendesen visszalépő képet hordozó entitás. Az éjszakai változat különösen frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja.",
+      "quote": "Az éjszakai BIOS-árnyék: a régi kód is megmarad.",
+      "description": [
+        "Az SCP-PC-081 egy kis chip-kép, amely a 09-es telephely javítóműhelyében jelent meg. Az éjszakai változat frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a verziószám a frissítés előtti állapotot írja ki. A telephely IT-naplója 8 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a chipen egy ismeretlen gyártói jel található. Az éjszakai példányt ezért írásvédett programozóra kötve kell tárolni; a reset-kísérleteket 8 percenként naplózni kell."
+      ],
+      "abilities": [
+        "frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja",
+        "a verziószám a frissítés előtti állapotot írja ki",
+        "a chipen egy ismeretlen gyártói jel található",
+        "8. megfigyelés után a rendszeróra 8 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-081-t a 09-es telephelyen, írásvédett programozóra kötve kell tartani. Az éjszakai változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 8 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: Az éjszakai változat 8. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 8.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. frissítés után is az 1. verzió hash-e jelent meg. | EN: The hash of version 1 still appeared after the 11th update.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-064, SCP-PC-014"
+      ],
+      "related": [
+        "SCP-PC-064",
+        "SCP-PC-014"
+      ],
+      "order": 81,
+      "slug": "scp-pc-081"
+    },
+    {
+      "code": "SCP-PC-082",
+      "name": "A tükrözött BIOS-árnyék",
+      "alias": "Mirrored BIOS Shadow",
+      "concept": "a frissítés után is megőrzött régi kód anomáliája – a tükrözött változat",
+      "danger_class": "Euclid",
+      "status": "Tárolt",
+      "role": "A firmware rétegei között csendesen visszalépő képet hordozó entitás. A tükrözött változat különösen frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja.",
+      "quote": "A tükrözött BIOS-árnyék: a régi kód is megmarad.",
+      "description": [
+        "Az SCP-PC-082 egy kis chip-kép, amely a 09-es telephely javítóműhelyében jelent meg. A tükrözött változat frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a verziószám a frissítés előtti állapotot írja ki. A telephely IT-naplója 9 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a chipen egy ismeretlen gyártói jel található. A tükrözött példányt ezért írásvédett programozóra kötve kell tárolni; a reset-kísérleteket 8 percenként naplózni kell."
+      ],
+      "abilities": [
+        "frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja",
+        "a verziószám a frissítés előtti állapotot írja ki",
+        "a chipen egy ismeretlen gyártói jel található",
+        "9. megfigyelés után a rendszeróra 9 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-082-t a 09-es telephelyen, írásvédett programozóra kötve kell tartani. A tükrözött változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 8 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A tükrözött változat 9. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 9.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. frissítés után is az 1. verzió hash-e jelent meg. | EN: The hash of version 1 still appeared after the 11th update.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-071, SCP-PC-021"
+      ],
+      "related": [
+        "SCP-PC-071",
+        "SCP-PC-021"
+      ],
+      "order": 82,
+      "slug": "scp-pc-082"
+    },
+    {
+      "code": "SCP-PC-083",
+      "name": "Az elfelejtett BIOS-árnyék",
+      "alias": "Forgotten BIOS Shadow",
+      "concept": "a frissítés után is megőrzött régi kód anomáliája – az elfelejtett változat",
+      "danger_class": "Euclid",
+      "status": "Aktív",
+      "role": "A firmware rétegei között csendesen visszalépő képet hordozó entitás. Az elfelejtett változat különösen frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja.",
+      "quote": "Az elfelejtett BIOS-árnyék: a régi kód is megmarad.",
+      "description": [
+        "Az SCP-PC-083 egy kis chip-kép, amely a 09-es telephely javítóműhelyében jelent meg. Az elfelejtett változat frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a verziószám a frissítés előtti állapotot írja ki. A telephely IT-naplója 10 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a chipen egy ismeretlen gyártói jel található. Az elfelejtett példányt ezért írásvédett programozóra kötve kell tárolni; a reset-kísérleteket 8 percenként naplózni kell."
+      ],
+      "abilities": [
+        "frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja",
+        "a verziószám a frissítés előtti állapotot írja ki",
+        "a chipen egy ismeretlen gyártói jel található",
+        "10. megfigyelés után a rendszeróra 10 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-083-t a 09-es telephelyen, írásvédett programozóra kötve kell tartani. Az elfelejtett változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 8 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: Az elfelejtett változat 10. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 10.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. frissítés után is az 1. verzió hash-e jelent meg. | EN: The hash of version 1 still appeared after the 11th update.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-078, SCP-PC-028"
+      ],
+      "related": [
+        "SCP-PC-078",
+        "SCP-PC-028"
+      ],
+      "order": 83,
+      "slug": "scp-pc-083"
+    },
+    {
+      "code": "SCP-PC-084",
+      "name": "A jövőbeli BIOS-árnyék",
+      "alias": "Future BIOS Shadow",
+      "concept": "a frissítés után is megőrzött régi kód anomáliája – a jövőbeli változat",
+      "danger_class": "Keter",
+      "status": "Karanténban",
+      "role": "A firmware rétegei között csendesen visszalépő képet hordozó entitás. A jövőbeli változat különösen frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja.",
+      "quote": "A jövőbeli BIOS-árnyék: a régi kód is megmarad.",
+      "description": [
+        "Az SCP-PC-084 egy kis chip-kép, amely a 09-es telephely javítóműhelyében jelent meg. A jövőbeli változat frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a verziószám a frissítés előtti állapotot írja ki. A telephely IT-naplója 11 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a chipen egy ismeretlen gyártói jel található. A jövőbeli példányt ezért írásvédett programozóra kötve kell tárolni; a reset-kísérleteket 8 percenként naplózni kell."
+      ],
+      "abilities": [
+        "frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja",
+        "a verziószám a frissítés előtti állapotot írja ki",
+        "a chipen egy ismeretlen gyártói jel található",
+        "11. megfigyelés után a rendszeróra 11 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-084-t a 09-es telephelyen, írásvédett programozóra kötve kell tartani. A jövőbeli változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 8 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A jövőbeli változat 11. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 11.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. frissítés után is az 1. verzió hash-e jelent meg. | EN: The hash of version 1 still appeared after the 11th update.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-085, SCP-PC-035"
+      ],
+      "related": [
+        "SCP-PC-085",
+        "SCP-PC-035"
+      ],
+      "order": 84,
+      "slug": "scp-pc-084"
+    },
+    {
+      "code": "SCP-PC-085",
+      "name": "A néma BIOS-árnyék",
+      "alias": "Silent BIOS Shadow",
+      "concept": "a frissítés után is megőrzött régi kód anomáliája – a néma változat",
+      "danger_class": "Euclid",
+      "status": "Offline",
+      "role": "A firmware rétegei között csendesen visszalépő képet hordozó entitás. A néma változat különösen frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja.",
+      "quote": "A néma BIOS-árnyék: a régi kód is megmarad.",
+      "description": [
+        "Az SCP-PC-085 egy kis chip-kép, amely a 09-es telephely javítóműhelyében jelent meg. A néma változat frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a verziószám a frissítés előtti állapotot írja ki. A telephely IT-naplója 12 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a chipen egy ismeretlen gyártói jel található. A néma példányt ezért írásvédett programozóra kötve kell tárolni; a reset-kísérleteket 8 percenként naplózni kell."
+      ],
+      "abilities": [
+        "frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja",
+        "a verziószám a frissítés előtti állapotot írja ki",
+        "a chipen egy ismeretlen gyártói jel található",
+        "12. megfigyelés után a rendszeróra 12 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-085-t a 09-es telephelyen, írásvédett programozóra kötve kell tartani. A néma változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 8 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A néma változat 12. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 12.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. frissítés után is az 1. verzió hash-e jelent meg. | EN: The hash of version 1 still appeared after the 11th update.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-092, SCP-PC-042"
+      ],
+      "related": [
+        "SCP-PC-092",
+        "SCP-PC-042"
+      ],
+      "order": 85,
+      "slug": "scp-pc-085"
+    },
+    {
+      "code": "SCP-PC-086",
+      "name": "Az éjszakai Gyorsítótár-mérgezés",
+      "alias": "Nocturnal Cache Poisoning",
+      "concept": "a gyorsítótárba kerülő, de mindig azonosítható idegen bejegyzés anomáliája – az éjszakai változat",
+      "danger_class": "Safe",
+      "status": "Megfigyelt",
+      "role": "A cache-bejegyzéseket csendesen, de naplózhatóan felcserélő entitás. Az éjszakai változat különösen minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be.",
+      "quote": "Az éjszakai Gyorsítótár-mérgezés: a cache is előre válaszol.",
+      "description": [
+        "Az SCP-PC-086 egy kis DNS-gyorsítótár, amely a 09-es telephely hálózati szekrényében jelent meg. Az éjszakai változat minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a régi és az új cím a naplóban egymás mellett látszik. A telephely IT-naplója 12 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a bejegyzés egy 2009-es belső DNS-tesztből származik. Az éjszakai példányt ezért leválasztott DNS-környezetben, naplózással kell tárolni; a reset-kísérleteket 12 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be",
+        "a régi és az új cím a naplóban egymás mellett látszik",
+        "a bejegyzés egy 2009-es belső DNS-tesztből származik",
+        "12. megfigyelés után a rendszeróra 12 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-086-t a 09-es telephelyen, leválasztott DNS-környezetben, naplózással kell tartani. Az éjszakai változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 12 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: Az éjszakai változat 12. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 12.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. lekérdezésnél a cache már a 12. címet is előre beregisztrálta. | EN: On the 11th query the cache had already pre-registered the 12th address.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-099, SCP-PC-049"
+      ],
+      "related": [
+        "SCP-PC-099",
+        "SCP-PC-049"
+      ],
+      "order": 86,
+      "slug": "scp-pc-086"
+    },
+    {
+      "code": "SCP-PC-087",
+      "name": "A tükrözött Gyorsítótár-mérgezés",
+      "alias": "Mirrored Cache Poisoning",
+      "concept": "a gyorsítótárba kerülő, de mindig azonosítható idegen bejegyzés anomáliája – a tükrözött változat",
+      "danger_class": "Euclid",
+      "status": "Tárolt",
+      "role": "A cache-bejegyzéseket csendesen, de naplózhatóan felcserélő entitás. A tükrözött változat különösen minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be.",
+      "quote": "A tükrözött Gyorsítótár-mérgezés: a cache is előre válaszol.",
+      "description": [
+        "Az SCP-PC-087 egy kis DNS-gyorsítótár, amely a 09-es telephely hálózati szekrényében jelent meg. A tükrözött változat minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a régi és az új cím a naplóban egymás mellett látszik. A telephely IT-naplója 13 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a bejegyzés egy 2009-es belső DNS-tesztből származik. A tükrözött példányt ezért leválasztott DNS-környezetben, naplózással kell tárolni; a reset-kísérleteket 12 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be",
+        "a régi és az új cím a naplóban egymás mellett látszik",
+        "a bejegyzés egy 2009-es belső DNS-tesztből származik",
+        "13. megfigyelés után a rendszeróra 13 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-087-t a 09-es telephelyen, leválasztott DNS-környezetben, naplózással kell tartani. A tükrözött változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 12 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A tükrözött változat 13. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 13.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. lekérdezésnél a cache már a 12. címet is előre beregisztrálta. | EN: On the 11th query the cache had already pre-registered the 12th address.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-006, SCP-PC-056"
+      ],
+      "related": [
+        "SCP-PC-006",
+        "SCP-PC-056"
+      ],
+      "order": 87,
+      "slug": "scp-pc-087"
+    },
+    {
+      "code": "SCP-PC-088",
+      "name": "Az elfelejtett Gyorsítótár-mérgezés",
+      "alias": "Forgotten Cache Poisoning",
+      "concept": "a gyorsítótárba kerülő, de mindig azonosítható idegen bejegyzés anomáliája – az elfelejtett változat",
+      "danger_class": "Keter",
+      "status": "Aktív",
+      "role": "A cache-bejegyzéseket csendesen, de naplózhatóan felcserélő entitás. Az elfelejtett változat különösen minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be.",
+      "quote": "Az elfelejtett Gyorsítótár-mérgezés: a cache is előre válaszol.",
+      "description": [
+        "Az SCP-PC-088 egy kis DNS-gyorsítótár, amely a 09-es telephely hálózati szekrényében jelent meg. Az elfelejtett változat minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a régi és az új cím a naplóban egymás mellett látszik. A telephely IT-naplója 14 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a bejegyzés egy 2009-es belső DNS-tesztből származik. Az elfelejtett példányt ezért leválasztott DNS-környezetben, naplózással kell tárolni; a reset-kísérleteket 12 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be",
+        "a régi és az új cím a naplóban egymás mellett látszik",
+        "a bejegyzés egy 2009-es belső DNS-tesztből származik",
+        "14. megfigyelés után a rendszeróra 14 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-088-t a 09-es telephelyen, leválasztott DNS-környezetben, naplózással kell tartani. Az elfelejtett változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 12 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: Az elfelejtett változat 14. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 14.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. lekérdezésnél a cache már a 12. címet is előre beregisztrálta. | EN: On the 11th query the cache had already pre-registered the 12th address.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-013, SCP-PC-063"
+      ],
+      "related": [
+        "SCP-PC-013",
+        "SCP-PC-063"
+      ],
+      "order": 88,
+      "slug": "scp-pc-088"
+    },
+    {
+      "code": "SCP-PC-089",
+      "name": "A jövőbeli Gyorsítótár-mérgezés",
+      "alias": "Future Cache Poisoning",
+      "concept": "a gyorsítótárba kerülő, de mindig azonosítható idegen bejegyzés anomáliája – a jövőbeli változat",
+      "danger_class": "Euclid",
+      "status": "Karanténban",
+      "role": "A cache-bejegyzéseket csendesen, de naplózhatóan felcserélő entitás. A jövőbeli változat különösen minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be.",
+      "quote": "A jövőbeli Gyorsítótár-mérgezés: a cache is előre válaszol.",
+      "description": [
+        "Az SCP-PC-089 egy kis DNS-gyorsítótár, amely a 09-es telephely hálózati szekrényében jelent meg. A jövőbeli változat minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a régi és az új cím a naplóban egymás mellett látszik. A telephely IT-naplója 15 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a bejegyzés egy 2009-es belső DNS-tesztből származik. A jövőbeli példányt ezért leválasztott DNS-környezetben, naplózással kell tárolni; a reset-kísérleteket 12 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be",
+        "a régi és az új cím a naplóban egymás mellett látszik",
+        "a bejegyzés egy 2009-es belső DNS-tesztből származik",
+        "15. megfigyelés után a rendszeróra 15 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-089-t a 09-es telephelyen, leválasztott DNS-környezetben, naplózással kell tartani. A jövőbeli változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 12 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A jövőbeli változat 15. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 15.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. lekérdezésnél a cache már a 12. címet is előre beregisztrálta. | EN: On the 11th query the cache had already pre-registered the 12th address.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-020, SCP-PC-070"
+      ],
+      "related": [
+        "SCP-PC-020",
+        "SCP-PC-070"
+      ],
+      "order": 89,
+      "slug": "scp-pc-089"
+    },
+    {
+      "code": "SCP-PC-090",
+      "name": "A néma Gyorsítótár-mérgezés",
+      "alias": "Silent Cache Poisoning",
+      "concept": "a gyorsítótárba kerülő, de mindig azonosítható idegen bejegyzés anomáliája – a néma változat",
+      "danger_class": "Keter",
+      "status": "Offline",
+      "role": "A cache-bejegyzéseket csendesen, de naplózhatóan felcserélő entitás. A néma változat különösen minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be.",
+      "quote": "A néma Gyorsítótár-mérgezés: a cache is előre válaszol.",
+      "description": [
+        "Az SCP-PC-090 egy kis DNS-gyorsítótár, amely a 09-es telephely hálózati szekrényében jelent meg. A néma változat minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a régi és az új cím a naplóban egymás mellett látszik. A telephely IT-naplója 16 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a bejegyzés egy 2009-es belső DNS-tesztből származik. A néma példányt ezért leválasztott DNS-környezetben, naplózással kell tárolni; a reset-kísérleteket 12 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be",
+        "a régi és az új cím a naplóban egymás mellett látszik",
+        "a bejegyzés egy 2009-es belső DNS-tesztből származik",
+        "16. megfigyelés után a rendszeróra 16 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-090-t a 09-es telephelyen, leválasztott DNS-környezetben, naplózással kell tartani. A néma változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 12 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A néma változat 16. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 16.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. lekérdezésnél a cache már a 12. címet is előre beregisztrálta. | EN: On the 11th query the cache had already pre-registered the 12th address.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-027, SCP-PC-077"
+      ],
+      "related": [
+        "SCP-PC-027",
+        "SCP-PC-077"
+      ],
+      "order": 90,
+      "slug": "scp-pc-090"
+    },
+    {
+      "code": "SCP-PC-091",
+      "name": "Az éjszakai Illesztő-árnyék",
+      "alias": "Nocturnal Driver Shadow",
+      "concept": "a betöltés után is megjelenő párhuzamos könyvtár anomáliája – az éjszakai változat",
+      "danger_class": "Safe",
+      "status": "Megfigyelt",
+      "role": "A modul mellé mindig egy azonos, de más néven betöltődő könyvtárat rendelő entitás. Az éjszakai változat különösen minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál.",
+      "quote": "Az éjszakai Illesztő-árnyék: a párhuzamos is ugyanaz.",
+      "description": [
+        "Az SCP-PC-091 egy közepes könyvtárfájl, amely a 09-es telephely illesztőtesztjén jelent meg. Az éjszakai változat minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a két modul verziószáma felcserélődik a naplóban. A telephely IT-naplója 10 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a fájl egy 2005-ös driver-csomagból maradt. Az éjszakai példányt ezért aláírt könyvtárban, betöltés nélkül kell tárolni; a reset-kísérleteket 10 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál",
+        "a két modul verziószáma felcserélődik a naplóban",
+        "a fájl egy 2005-ös driver-csomagból maradt",
+        "10. megfigyelés után a rendszeróra 10 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-091-t a 09-es telephelyen, aláírt könyvtárban, betöltés nélkül kell tartani. Az éjszakai változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 10 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: Az éjszakai változat 10. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 10.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. betöltésnél a párhuzamos DLL már a 12. verziószámot mutatta. | EN: On the 11th load the shadow DLL already showed version 12.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-034, SCP-PC-084"
+      ],
+      "related": [
+        "SCP-PC-034",
+        "SCP-PC-084"
+      ],
+      "order": 91,
+      "slug": "scp-pc-091"
+    },
+    {
+      "code": "SCP-PC-092",
+      "name": "A tükrözött Illesztő-árnyék",
+      "alias": "Mirrored Driver Shadow",
+      "concept": "a betöltés után is megjelenő párhuzamos könyvtár anomáliája – a tükrözött változat",
+      "danger_class": "Euclid",
+      "status": "Tárolt",
+      "role": "A modul mellé mindig egy azonos, de más néven betöltődő könyvtárat rendelő entitás. A tükrözött változat különösen minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál.",
+      "quote": "A tükrözött Illesztő-árnyék: a párhuzamos is ugyanaz.",
+      "description": [
+        "Az SCP-PC-092 egy közepes könyvtárfájl, amely a 09-es telephely illesztőtesztjén jelent meg. A tükrözött változat minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a két modul verziószáma felcserélődik a naplóban. A telephely IT-naplója 11 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a fájl egy 2005-ös driver-csomagból maradt. A tükrözött példányt ezért aláírt könyvtárban, betöltés nélkül kell tárolni; a reset-kísérleteket 10 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál",
+        "a két modul verziószáma felcserélődik a naplóban",
+        "a fájl egy 2005-ös driver-csomagból maradt",
+        "11. megfigyelés után a rendszeróra 11 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-092-t a 09-es telephelyen, aláírt könyvtárban, betöltés nélkül kell tartani. A tükrözött változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 10 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A tükrözött változat 11. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 11.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. betöltésnél a párhuzamos DLL már a 12. verziószámot mutatta. | EN: On the 11th load the shadow DLL already showed version 12.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-041, SCP-PC-091"
+      ],
+      "related": [
+        "SCP-PC-041",
+        "SCP-PC-091"
+      ],
+      "order": 92,
+      "slug": "scp-pc-092"
+    },
+    {
+      "code": "SCP-PC-093",
+      "name": "Az elfelejtett Illesztő-árnyék",
+      "alias": "Forgotten Driver Shadow",
+      "concept": "a betöltés után is megjelenő párhuzamos könyvtár anomáliája – az elfelejtett változat",
+      "danger_class": "Euclid",
+      "status": "Aktív",
+      "role": "A modul mellé mindig egy azonos, de más néven betöltődő könyvtárat rendelő entitás. Az elfelejtett változat különösen minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál.",
+      "quote": "Az elfelejtett Illesztő-árnyék: a párhuzamos is ugyanaz.",
+      "description": [
+        "Az SCP-PC-093 egy közepes könyvtárfájl, amely a 09-es telephely illesztőtesztjén jelent meg. Az elfelejtett változat minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a két modul verziószáma felcserélődik a naplóban. A telephely IT-naplója 12 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a fájl egy 2005-ös driver-csomagból maradt. Az elfelejtett példányt ezért aláírt könyvtárban, betöltés nélkül kell tárolni; a reset-kísérleteket 10 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál",
+        "a két modul verziószáma felcserélődik a naplóban",
+        "a fájl egy 2005-ös driver-csomagból maradt",
+        "12. megfigyelés után a rendszeróra 12 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-093-t a 09-es telephelyen, aláírt könyvtárban, betöltés nélkül kell tartani. Az elfelejtett változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 10 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: Az elfelejtett változat 12. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 12.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. betöltésnél a párhuzamos DLL már a 12. verziószámot mutatta. | EN: On the 11th load the shadow DLL already showed version 12.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-048, SCP-PC-098"
+      ],
+      "related": [
+        "SCP-PC-048",
+        "SCP-PC-098"
+      ],
+      "order": 93,
+      "slug": "scp-pc-093"
+    },
+    {
+      "code": "SCP-PC-094",
+      "name": "A jövőbeli Illesztő-árnyék",
+      "alias": "Future Driver Shadow",
+      "concept": "a betöltés után is megjelenő párhuzamos könyvtár anomáliája – a jövőbeli változat",
+      "danger_class": "Keter",
+      "status": "Karanténban",
+      "role": "A modul mellé mindig egy azonos, de más néven betöltődő könyvtárat rendelő entitás. A jövőbeli változat különösen minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál.",
+      "quote": "A jövőbeli Illesztő-árnyék: a párhuzamos is ugyanaz.",
+      "description": [
+        "Az SCP-PC-094 egy közepes könyvtárfájl, amely a 09-es telephely illesztőtesztjén jelent meg. A jövőbeli változat minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a két modul verziószáma felcserélődik a naplóban. A telephely IT-naplója 13 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a fájl egy 2005-ös driver-csomagból maradt. A jövőbeli példányt ezért aláírt könyvtárban, betöltés nélkül kell tárolni; a reset-kísérleteket 10 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál",
+        "a két modul verziószáma felcserélődik a naplóban",
+        "a fájl egy 2005-ös driver-csomagból maradt",
+        "13. megfigyelés után a rendszeróra 13 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-094-t a 09-es telephelyen, aláírt könyvtárban, betöltés nélkül kell tartani. A jövőbeli változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 10 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A jövőbeli változat 13. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 13.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. betöltésnél a párhuzamos DLL már a 12. verziószámot mutatta. | EN: On the 11th load the shadow DLL already showed version 12.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-055, SCP-PC-005"
+      ],
+      "related": [
+        "SCP-PC-055",
+        "SCP-PC-005"
+      ],
+      "order": 94,
+      "slug": "scp-pc-094"
+    },
+    {
+      "code": "SCP-PC-095",
+      "name": "A néma Illesztő-árnyék",
+      "alias": "Silent Driver Shadow",
+      "concept": "a betöltés után is megjelenő párhuzamos könyvtár anomáliája – a néma változat",
+      "danger_class": "Euclid",
+      "status": "Offline",
+      "role": "A modul mellé mindig egy azonos, de más néven betöltődő könyvtárat rendelő entitás. A néma változat különösen minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál.",
+      "quote": "A néma Illesztő-árnyék: a párhuzamos is ugyanaz.",
+      "description": [
+        "Az SCP-PC-095 egy közepes könyvtárfájl, amely a 09-es telephely illesztőtesztjén jelent meg. A néma változat minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a két modul verziószáma felcserélődik a naplóban. A telephely IT-naplója 14 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a fájl egy 2005-ös driver-csomagból maradt. A néma példányt ezért aláírt könyvtárban, betöltés nélkül kell tárolni; a reset-kísérleteket 10 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál",
+        "a két modul verziószáma felcserélődik a naplóban",
+        "a fájl egy 2005-ös driver-csomagból maradt",
+        "14. megfigyelés után a rendszeróra 14 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-095-t a 09-es telephelyen, aláírt könyvtárban, betöltés nélkül kell tartani. A néma változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 10 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A néma változat 14. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 14.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. betöltésnél a párhuzamos DLL már a 12. verziószámot mutatta. | EN: On the 11th load the shadow DLL already showed version 12.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-062, SCP-PC-012"
+      ],
+      "related": [
+        "SCP-PC-062",
+        "SCP-PC-012"
+      ],
+      "order": 95,
+      "slug": "scp-pc-095"
+    },
+    {
+      "code": "SCP-PC-096",
+      "name": "Az éjszakai Folyamat-szellem",
+      "alias": "Nocturnal Process Ghost",
+      "concept": "a leállított, de naplóban tovább élő folyamat anomáliája – az éjszakai változat",
+      "danger_class": "Safe",
+      "status": "Megfigyelt",
+      "role": "A kilépés után is egy csendes, dokumentált sort hátrahagyó entitás. Az éjszakai változat különösen minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban.",
+      "quote": "Az éjszakai Folyamat-szellem: a kilépett folyamat is mesél.",
+      "description": [
+        "Az SCP-PC-096 egy kis folyamatleíró, amely a 09-es telephely megfigyelő terminálján jelent meg. Az éjszakai változat minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a sor a következő folyamat nevét tartalmazza. A telephely IT-naplója 14 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a minta egy 2013-as monitoringszkriptből származik. Az éjszakai példányt ezért csak olvasható naplóban, futtatás nélkül kell tárolni; a reset-kísérleteket 14 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban",
+        "a sor a következő folyamat nevét tartalmazza",
+        "a minta egy 2013-as monitoringszkriptből származik",
+        "14. megfigyelés után a rendszeróra 14 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-096-t a 09-es telephelyen, csak olvasható naplóban, futtatás nélkül kell tartani. Az éjszakai változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 14 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: Az éjszakai változat 14. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 14.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. kilépés után a napló már a 12. folyamat nevét írta ki. | EN: After the 11th exit the log already printed the 12th process name.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-069, SCP-PC-019"
+      ],
+      "related": [
+        "SCP-PC-069",
+        "SCP-PC-019"
+      ],
+      "order": 96,
+      "slug": "scp-pc-096"
+    },
+    {
+      "code": "SCP-PC-097",
+      "name": "A tükrözött Folyamat-szellem",
+      "alias": "Mirrored Process Ghost",
+      "concept": "a leállított, de naplóban tovább élő folyamat anomáliája – a tükrözött változat",
+      "danger_class": "Euclid",
+      "status": "Tárolt",
+      "role": "A kilépés után is egy csendes, dokumentált sort hátrahagyó entitás. A tükrözött változat különösen minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban.",
+      "quote": "A tükrözött Folyamat-szellem: a kilépett folyamat is mesél.",
+      "description": [
+        "Az SCP-PC-097 egy kis folyamatleíró, amely a 09-es telephely megfigyelő terminálján jelent meg. A tükrözött változat minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a sor a következő folyamat nevét tartalmazza. A telephely IT-naplója 15 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a minta egy 2013-as monitoringszkriptből származik. A tükrözött példányt ezért csak olvasható naplóban, futtatás nélkül kell tárolni; a reset-kísérleteket 14 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban",
+        "a sor a következő folyamat nevét tartalmazza",
+        "a minta egy 2013-as monitoringszkriptből származik",
+        "15. megfigyelés után a rendszeróra 15 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-097-t a 09-es telephelyen, csak olvasható naplóban, futtatás nélkül kell tartani. A tükrözött változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 14 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A tükrözött változat 15. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 15.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. kilépés után a napló már a 12. folyamat nevét írta ki. | EN: After the 11th exit the log already printed the 12th process name.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-076, SCP-PC-026"
+      ],
+      "related": [
+        "SCP-PC-076",
+        "SCP-PC-026"
+      ],
+      "order": 97,
+      "slug": "scp-pc-097"
+    },
+    {
+      "code": "SCP-PC-098",
+      "name": "Az elfelejtett Folyamat-szellem",
+      "alias": "Forgotten Process Ghost",
+      "concept": "a leállított, de naplóban tovább élő folyamat anomáliája – az elfelejtett változat",
+      "danger_class": "Keter",
+      "status": "Aktív",
+      "role": "A kilépés után is egy csendes, dokumentált sort hátrahagyó entitás. Az elfelejtett változat különösen minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban.",
+      "quote": "Az elfelejtett Folyamat-szellem: a kilépett folyamat is mesél.",
+      "description": [
+        "Az SCP-PC-098 egy kis folyamatleíró, amely a 09-es telephely megfigyelő terminálján jelent meg. Az elfelejtett változat minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a sor a következő folyamat nevét tartalmazza. A telephely IT-naplója 16 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a minta egy 2013-as monitoringszkriptből származik. Az elfelejtett példányt ezért csak olvasható naplóban, futtatás nélkül kell tárolni; a reset-kísérleteket 14 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban",
+        "a sor a következő folyamat nevét tartalmazza",
+        "a minta egy 2013-as monitoringszkriptből származik",
+        "16. megfigyelés után a rendszeróra 16 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-098-t a 09-es telephelyen, csak olvasható naplóban, futtatás nélkül kell tartani. Az elfelejtett változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 14 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: Az elfelejtett változat 16. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 16.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. kilépés után a napló már a 12. folyamat nevét írta ki. | EN: After the 11th exit the log already printed the 12th process name.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-083, SCP-PC-033"
+      ],
+      "related": [
+        "SCP-PC-083",
+        "SCP-PC-033"
+      ],
+      "order": 98,
+      "slug": "scp-pc-098"
+    },
+    {
+      "code": "SCP-PC-099",
+      "name": "A jövőbeli Folyamat-szellem",
+      "alias": "Future Process Ghost",
+      "concept": "a leállított, de naplóban tovább élő folyamat anomáliája – a jövőbeli változat",
+      "danger_class": "Euclid",
+      "status": "Karanténban",
+      "role": "A kilépés után is egy csendes, dokumentált sort hátrahagyó entitás. A jövőbeli változat különösen minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban.",
+      "quote": "A jövőbeli Folyamat-szellem: a kilépett folyamat is mesél.",
+      "description": [
+        "Az SCP-PC-099 egy kis folyamatleíró, amely a 09-es telephely megfigyelő terminálján jelent meg. A jövőbeli változat minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a sor a következő folyamat nevét tartalmazza. A telephely IT-naplója 17 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a minta egy 2013-as monitoringszkriptből származik. A jövőbeli példányt ezért csak olvasható naplóban, futtatás nélkül kell tárolni; a reset-kísérleteket 14 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban",
+        "a sor a következő folyamat nevét tartalmazza",
+        "a minta egy 2013-as monitoringszkriptből származik",
+        "17. megfigyelés után a rendszeróra 17 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-099-t a 09-es telephelyen, csak olvasható naplóban, futtatás nélkül kell tartani. A jövőbeli változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 14 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A jövőbeli változat 17. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 17.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. kilépés után a napló már a 12. folyamat nevét írta ki. | EN: After the 11th exit the log already printed the 12th process name.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-090, SCP-PC-040"
+      ],
+      "related": [
+        "SCP-PC-090",
+        "SCP-PC-040"
+      ],
+      "order": 99,
+      "slug": "scp-pc-099"
+    },
+    {
+      "code": "SCP-PC-100",
+      "name": "A néma Folyamat-szellem",
+      "alias": "Silent Process Ghost",
+      "concept": "a leállított, de naplóban tovább élő folyamat anomáliája – a néma változat",
+      "danger_class": "Keter",
+      "status": "Offline",
+      "role": "A kilépés után is egy csendes, dokumentált sort hátrahagyó entitás. A néma változat különösen minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban.",
+      "quote": "A néma Folyamat-szellem: a kilépett folyamat is mesél.",
+      "description": [
+        "Az SCP-PC-100 egy kis folyamatleíró, amely a 09-es telephely megfigyelő terminálján jelent meg. A néma változat minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban; a jelenség a karanténban is kiszámíthatóan, emberi beavatkozás nélkül viselkedik.",
+        "A dosszié szerint a sor a következő folyamat nevét tartalmazza. A telephely IT-naplója 18 alkalommal rögzítette ugyanazt a mintát, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a minta egy 2013-as monitoringszkriptből származik. A néma példányt ezért csak olvasható naplóban, futtatás nélkül kell tárolni; a reset-kísérleteket 14 percenként naplózni kell."
+      ],
+      "abilities": [
+        "minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban",
+        "a sor a következő folyamat nevét tartalmazza",
+        "a minta egy 2013-as monitoringszkriptből származik",
+        "18. megfigyelés után a rendszeróra 18 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-100-t a 09-es telephelyen, csak olvasható naplóban, futtatás nélkül kell tartani. A néma változatot csak az O9 Tanács engedélyével szabad újraindítani; a karantén-naplót 14 percenként ellenőrizni kell.",
+      "logs": [
+        "Karantén-napló / Quarantine log — HU: A néma változat 18. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 18.",
+        "IT-jegyzőkönyv / IT note — HU: A 11. kilépés után a napló már a 12. folyamat nevét írta ki. | EN: After the 11th exit the log already printed the 12th process name.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-097, SCP-PC-047"
+      ],
+      "related": [
+        "SCP-PC-097",
+        "SCP-PC-047"
+      ],
+      "order": 100,
+      "slug": "scp-pc-100"
     }
   ]
 }

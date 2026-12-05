@@ -20,13 +20,13 @@ def test_pc_count_and_identifiers_are_separate():
     devils = json.loads(DEVIL_FILE.read_text(encoding="utf-8"))["devils"]
     scps = json.loads(SCP_FILE.read_text(encoding="utf-8"))["scps"]
 
-    assert len(pcs) == 50
+    assert len(pcs) == 100
     assert [item["code"] for item in pcs] == [
-        f"SCP-PC-{index:03d}" for index in range(1, 51)
+        f"SCP-PC-{index:03d}" for index in range(1, 101)
     ]
-    assert [item["order"] for item in pcs] == list(range(1, 51))
-    assert len({item["name"] for item in pcs}) == 50
-    assert len({item["slug"] for item in pcs}) == 50
+    assert [item["order"] for item in pcs] == list(range(1, 101))
+    assert len({item["name"] for item in pcs}) == 100
+    assert len({item["slug"] for item in pcs}) == 100
     assert all(item["code"].startswith("SCP-PC-") for item in pcs)
     assert all(item["slug"] == item["code"].lower() for item in pcs)
     assert {item["code"] for item in pcs}.isdisjoint(
@@ -75,4 +75,23 @@ def test_pc_class_distribution():
         name: sum(item["danger_class"] == name for item in pcs)
         for name in ("Safe", "Euclid", "Keter")
     }
-    assert counts == {"Safe": 15, "Euclid": 20, "Keter": 15}
+    assert counts == {"Safe": 25, "Euclid": 45, "Keter": 30}
+
+
+def test_pc_virus_and_it_topics_present():
+    pcs = load_pcs()
+    blob = " ".join(
+        " ".join(
+            [
+                item["name"],
+                item["concept"],
+                item["role"],
+                *item["description"],
+                *item["abilities"],
+                *item["logs"],
+            ]
+        )
+        for item in pcs
+    ).casefold()
+    for topic in ("vírus", "féreg", "trójai", "rootkit", "bootkit", "firmware", "cache", "dll", "folyamat"):
+        assert topic in blob, topic

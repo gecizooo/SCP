@@ -17,7 +17,7 @@ def test_health():
     assert payload["scps"] == 3000
     assert payload["mtf"] == 100
     assert payload["devil"] == 400
-    assert payload["pc"] == 50
+    assert payload["pc"] == 100
     assert payload["item"] == 100
     assert payload["gates"] == 100
     assert payload["anomaly"] == 100
@@ -165,12 +165,22 @@ def test_pc_index_and_detail():
     response = client.get("/pc/index.html")
     assert response.status_code == 200
     assert "SCP-PC-001" in response.text
-    assert "SCP-PC-050" in response.text
+    assert "SCP-PC-051" in response.text
+    assert "SCP-PC-100" in response.text
     assert "Reset" in response.text
+    assert "Vírus" in response.text
 
     detail = client.get("/pc/scp-pc-001.html")
     assert detail.status_code == 200
     assert "Az éjszakai Reset-hurok" in detail.text
+
+    virus_detail = client.get("/pc/scp-pc-051.html")
+    assert virus_detail.status_code == 200
+    assert "Az éjszakai Vírus" in virus_detail.text
+
+    last_detail = client.get("/pc/scp-pc-100.html")
+    assert last_detail.status_code == 200
+    assert "A néma Folyamat-szellem" in last_detail.text
 
 
 def test_pc_alias_redirects():
@@ -182,12 +192,16 @@ def test_pc_alias_redirects():
     assert response.status_code == 307
     assert response.headers["location"] == "/pc/scp-pc-050.html"
 
+    response = client.get("/pc/100", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/pc/scp-pc-100.html"
+
 
 def test_pc_api():
     response = client.get("/api/pc")
     assert response.status_code == 200
     payload = response.json()
-    assert payload["total"] == 50
+    assert payload["total"] == 100
     assert payload["limit"] == 50
     assert payload["count"] == 50
     assert len(payload["items"]) == 50
@@ -195,7 +209,7 @@ def test_pc_api():
     filtered = client.get("/api/pc", params={"class": "safe"})
     assert filtered.status_code == 200
     filtered_payload = filtered.json()
-    assert filtered_payload["total"] == 15
+    assert filtered_payload["total"] == 25
     assert all(
         item["danger_class"] == "Safe" for item in filtered_payload["items"]
     )
@@ -204,9 +218,9 @@ def test_pc_api():
     assert detail.status_code == 200
     assert detail.json()["url"] == "/pc/scp-pc-001.html"
 
-    last = client.get("/api/pc/050")
+    last = client.get("/api/pc/100")
     assert last.status_code == 200
-    assert last.json()["url"] == "/pc/scp-pc-050.html"
+    assert last.json()["url"] == "/pc/scp-pc-100.html"
 
 
 def test_item_index_and_detail():

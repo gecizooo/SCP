@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#08090b">
-  <title>SCP-PC – 50 dosszié // SCP Entitásarchívum</title>
-  <meta name="description" content="50 dosszié a resetek, szerverek és újraindítások határáról.">
-  <meta property="og:title" content="SCP-PC – 50 dosszié // SCP Entitásarchívum">
-  <meta property="og:description" content="50 dosszié a resetek, szerverek és újraindítások határáról.">
+  <title>SCP-PC – 100 dosszié // SCP Entitásarchívum</title>
+  <meta name="description" content="100 dosszié a resetek, szerverek, vírusok és IT-anomáliák határáról.">
+  <meta property="og:title" content="SCP-PC – 100 dosszié // SCP Entitásarchívum">
+  <meta property="og:description" content="100 dosszié a resetek, szerverek, vírusok és IT-anomáliák határáról.">
   <meta property="og:type" content="website">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/styles.css">
@@ -45,16 +45,16 @@
     <div class="wrap hero__inner">
       <p class="kicker"><img class="kicker__logo" src="../assets/scp-logo.svg" alt=""><span class="kicker__line" aria-hidden="true"></span>BELSŐ ARCHÍVUM<span class="kicker__sep">/</span>SCP-PC</p>
       <h1 class="hero__title">A resetek<br> <span>archívuma.</span></h1>
-      <p class="hero__lead">50 dosszié a resetek, szerverek és újraindítások határáról. Számítógépek, szerverek, boot-folyamatok és visszaállítási pontok SCP-stílusú dossziékban, saját SCP-PC azonosítókkal.</p>
+      <p class="hero__lead">100 dosszié a resetek, szerverek, vírusok és IT-anomáliák határáról. Számítógépek, szerverek, boot-folyamatok, vírusok, rootkitok és visszaállítási pontok SCP-stílusú dossziékban, saját SCP-PC azonosítókkal.</p>
       <div class="hero__actions">
         <a class="button button--primary" href="#jegyzek">Dossziék megnyitása <span aria-hidden="true">↓</span></a>
         <a class="button button--ghost" href="../index.html">Vissza az SCP-archívumhoz <span aria-hidden="true">→</span></a>
       </div>
       <dl class="stats">
-        <div class="stats__item"><dt>Entitás</dt><dd>50</dd></div>
+        <div class="stats__item"><dt>Entitás</dt><dd>100</dd></div>
         <div class="stats__item"><dt>Osztály</dt><dd>03</dd></div>
-        <div class="stats__item"><dt>Dosszié</dt><dd>50</dd></div>
-        <div class="stats__item"><dt>Témakör</dt><dd>10</dd></div>
+        <div class="stats__item"><dt>Dosszié</dt><dd>100</dd></div>
+        <div class="stats__item"><dt>Témakör</dt><dd>20</dd></div>
       </dl>
     </div>
   </section>
@@ -63,11 +63,11 @@
     <div class="feature-strip" aria-label="Az SCP-PC szekció jellemzői">
       <div class="feature">
         <span class="feature__num">01</span>
-        <div><strong>Resetek főként</strong><span>Újraindítási hurkok, hideg boot és visszaállítási pontok.</span></div>
+        <div><strong>Resetek és vírusok</strong><span>Újraindítási hurkok, malware, féreg, trójai és bootkit.</span></div>
       </div>
       <div class="feature">
         <span class="feature__num">02</span>
-        <div><strong>Szerver és IT</strong><span>Szerver-szellemek, cache-emlékek, firmware és port-resetek.</span></div>
+        <div><strong>Szerver, malware, IT</strong><span>Szerver-szellemek, rootkit, DLL-árnyék, cache-mérgezés és firmware.</span></div>
       </div>
       <div class="feature">
         <span class="feature__num">03</span>
@@ -93,12 +93,12 @@
         <kbd class="searchbox__key" aria-hidden="true">/</kbd>
       </div>
       <div class="chips" role="group" aria-label="Szűrés veszélyességi osztály szerint">
-        <button class="chip is-active" type="button" data-pc-filter="all" aria-pressed="true">Mind <span>50</span></button><button class="chip" type="button" data-pc-filter="Safe" aria-pressed="false">SAFE <span>15</span></button><button class="chip" type="button" data-pc-filter="Euclid" aria-pressed="false">EUCLID <span>20</span></button><button class="chip" type="button" data-pc-filter="Keter" aria-pressed="false">KETER <span>15</span></button>
+        <button class="chip is-active" type="button" data-pc-filter="all" aria-pressed="true">Mind <span>100</span></button><button class="chip" type="button" data-pc-filter="Safe" aria-pressed="false">SAFE <span>25</span></button><button class="chip" type="button" data-pc-filter="Euclid" aria-pressed="false">EUCLID <span>45</span></button><button class="chip" type="button" data-pc-filter="Keter" aria-pressed="false">KETER <span>30</span></button>
       </div>
     </div>
 
     <div class="results-line">
-      <p aria-live="polite"><strong data-pc-count>50</strong> dosszié megjelenítve</p>
+      <p aria-live="polite"><strong data-pc-count>100</strong> dosszié megjelenítve</p>
       <button class="text-button" type="button" data-pc-reset hidden>Szűrők törlése</button>
     </div>
 
@@ -554,16 +554,466 @@
         <span class="card__excerpt">Az idő ugrását újraindítássá fordító szerver. A néma változat különösen másodpercugráskor minden klienst újraindít.</span>
         <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
       </a>
+      <a class="card" href="scp-pc-051.html" data-pc-card data-class="Safe" data-search="SCP-PC-051 Az éjszakai Vírus Nocturnal Virus az önmagát csendesen másoló kód anomáliája – az éjszakai változat Safe Megfigyelt A karanténban is folyamatosan, de károkozás nélkül másolódó kódot hordozó entitás. Az éjszakai változat különösen minden 11. indításkor egy azonos, de átnevezett másolatot készít. Az éjszakai Vírus: a másolat is emlékszik. minden 11. indításkor egy azonos, de átnevezett másolatot készít a másolatok fájlneve a következő indítás sorszámát mutatja a minta egy 1987-es flopilemezről származik 11. megfigyelés után a rendszeróra 11 perccel visszaugrik. Karantén-napló / Quarantine log — HU: Az éjszakai változat 11. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 11. IT-jegyzőkönyv / IT note — HU: A 11. indításnál a kód új nevet adott magának, de a hash változatlan maradt. | EN: On the 11th run the code renamed itself, but its hash stayed the same. Kapcsolódó dossziék / Related dossiers: SCP-PC-054, SCP-PC-004" aria-label="SCP-PC-051 – Az éjszakai Vírus dosszié megnyitása" style="--i:2">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-051</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">Az éjszakai Vírus</h3>
+        <span class="card__excerpt">A karanténban is folyamatosan, de károkozás nélkül másolódó kódot hordozó entitás. Az éjszakai változat különösen minden 11. indításkor egy azonos, de átnevezett másolatot készít.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-052.html" data-pc-card data-class="Euclid" data-search="SCP-PC-052 A tükrözött Vírus Mirrored Virus az önmagát csendesen másoló kód anomáliája – a tükrözött változat Euclid Tárolt A karanténban is folyamatosan, de károkozás nélkül másolódó kódot hordozó entitás. A tükrözött változat különösen minden 11. indításkor egy azonos, de átnevezett másolatot készít. A tükrözött Vírus: a másolat is emlékszik. minden 11. indításkor egy azonos, de átnevezett másolatot készít a másolatok fájlneve a következő indítás sorszámát mutatja a minta egy 1987-es flopilemezről származik 12. megfigyelés után a rendszeróra 12 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A tükrözött változat 12. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 12. IT-jegyzőkönyv / IT note — HU: A 11. indításnál a kód új nevet adott magának, de a hash változatlan maradt. | EN: On the 11th run the code renamed itself, but its hash stayed the same. Kapcsolódó dossziék / Related dossiers: SCP-PC-061, SCP-PC-011" aria-label="SCP-PC-052 – A tükrözött Vírus dosszié megnyitása" style="--i:3">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-052</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A tükrözött Vírus</h3>
+        <span class="card__excerpt">A karanténban is folyamatosan, de károkozás nélkül másolódó kódot hordozó entitás. A tükrözött változat különösen minden 11. indításkor egy azonos, de átnevezett másolatot készít.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-053.html" data-pc-card data-class="Euclid" data-search="SCP-PC-053 Az elfelejtett Vírus Forgotten Virus az önmagát csendesen másoló kód anomáliája – az elfelejtett változat Euclid Aktív A karanténban is folyamatosan, de károkozás nélkül másolódó kódot hordozó entitás. Az elfelejtett változat különösen minden 11. indításkor egy azonos, de átnevezett másolatot készít. Az elfelejtett Vírus: a másolat is emlékszik. minden 11. indításkor egy azonos, de átnevezett másolatot készít a másolatok fájlneve a következő indítás sorszámát mutatja a minta egy 1987-es flopilemezről származik 13. megfigyelés után a rendszeróra 13 perccel visszaugrik. Karantén-napló / Quarantine log — HU: Az elfelejtett változat 13. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 13. IT-jegyzőkönyv / IT note — HU: A 11. indításnál a kód új nevet adott magának, de a hash változatlan maradt. | EN: On the 11th run the code renamed itself, but its hash stayed the same. Kapcsolódó dossziék / Related dossiers: SCP-PC-068, SCP-PC-018" aria-label="SCP-PC-053 – Az elfelejtett Vírus dosszié megnyitása" style="--i:4">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-053</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">Az elfelejtett Vírus</h3>
+        <span class="card__excerpt">A karanténban is folyamatosan, de károkozás nélkül másolódó kódot hordozó entitás. Az elfelejtett változat különösen minden 11. indításkor egy azonos, de átnevezett másolatot készít.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-054.html" data-pc-card data-class="Keter" data-search="SCP-PC-054 A jövőbeli Vírus Future Virus az önmagát csendesen másoló kód anomáliája – a jövőbeli változat Keter Karanténban A karanténban is folyamatosan, de károkozás nélkül másolódó kódot hordozó entitás. A jövőbeli változat különösen minden 11. indításkor egy azonos, de átnevezett másolatot készít. A jövőbeli Vírus: a másolat is emlékszik. minden 11. indításkor egy azonos, de átnevezett másolatot készít a másolatok fájlneve a következő indítás sorszámát mutatja a minta egy 1987-es flopilemezről származik 14. megfigyelés után a rendszeróra 14 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A jövőbeli változat 14. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 14. IT-jegyzőkönyv / IT note — HU: A 11. indításnál a kód új nevet adott magának, de a hash változatlan maradt. | EN: On the 11th run the code renamed itself, but its hash stayed the same. Kapcsolódó dossziék / Related dossiers: SCP-PC-075, SCP-PC-025" aria-label="SCP-PC-054 – A jövőbeli Vírus dosszié megnyitása" style="--i:5">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-054</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A jövőbeli Vírus</h3>
+        <span class="card__excerpt">A karanténban is folyamatosan, de károkozás nélkül másolódó kódot hordozó entitás. A jövőbeli változat különösen minden 11. indításkor egy azonos, de átnevezett másolatot készít.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-055.html" data-pc-card data-class="Euclid" data-search="SCP-PC-055 A néma Vírus Silent Virus az önmagát csendesen másoló kód anomáliája – a néma változat Euclid Offline A karanténban is folyamatosan, de károkozás nélkül másolódó kódot hordozó entitás. A néma változat különösen minden 11. indításkor egy azonos, de átnevezett másolatot készít. A néma Vírus: a másolat is emlékszik. minden 11. indításkor egy azonos, de átnevezett másolatot készít a másolatok fájlneve a következő indítás sorszámát mutatja a minta egy 1987-es flopilemezről származik 15. megfigyelés után a rendszeróra 15 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A néma változat 15. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 15. IT-jegyzőkönyv / IT note — HU: A 11. indításnál a kód új nevet adott magának, de a hash változatlan maradt. | EN: On the 11th run the code renamed itself, but its hash stayed the same. Kapcsolódó dossziék / Related dossiers: SCP-PC-082, SCP-PC-032" aria-label="SCP-PC-055 – A néma Vírus dosszié megnyitása" style="--i:6">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-055</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A néma Vírus</h3>
+        <span class="card__excerpt">A karanténban is folyamatosan, de károkozás nélkül másolódó kódot hordozó entitás. A néma változat különösen minden 11. indításkor egy azonos, de átnevezett másolatot készít.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-056.html" data-pc-card data-class="Safe" data-search="SCP-PC-056 Az éjszakai Féreg Nocturnal Worm a hálózaton csendesen terjedő folyamat anomáliája – az éjszakai változat Safe Megfigyelt A portok között ütemezetten, de sávszélesség nélkül továbbadódó folyamat. Az éjszakai változat különösen minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld. Az éjszakai Féreg: a hálózat is visszafelé számol. minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld a csomagok sorrendje a naplóban fordítva jelenik meg a féreg egy 1998-as teszt-VLAN-ból indult 7. megfigyelés után a rendszeróra 7 perccel visszaugrik. Karantén-napló / Quarantine log — HU: Az éjszakai változat 7. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 7. IT-jegyzőkönyv / IT note — HU: A 11. ugrás után a célport a forrásporttal egyezett meg. | EN: After the 11th hop the destination port matched the source port. Kapcsolódó dossziék / Related dossiers: SCP-PC-089, SCP-PC-039" aria-label="SCP-PC-056 – Az éjszakai Féreg dosszié megnyitása" style="--i:7">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-056</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">Az éjszakai Féreg</h3>
+        <span class="card__excerpt">A portok között ütemezetten, de sávszélesség nélkül továbbadódó folyamat. Az éjszakai változat különösen minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-057.html" data-pc-card data-class="Euclid" data-search="SCP-PC-057 A tükrözött Féreg Mirrored Worm a hálózaton csendesen terjedő folyamat anomáliája – a tükrözött változat Euclid Tárolt A portok között ütemezetten, de sávszélesség nélkül továbbadódó folyamat. A tükrözött változat különösen minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld. A tükrözött Féreg: a hálózat is visszafelé számol. minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld a csomagok sorrendje a naplóban fordítva jelenik meg a féreg egy 1998-as teszt-VLAN-ból indult 8. megfigyelés után a rendszeróra 8 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A tükrözött változat 8. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 8. IT-jegyzőkönyv / IT note — HU: A 11. ugrás után a célport a forrásporttal egyezett meg. | EN: After the 11th hop the destination port matched the source port. Kapcsolódó dossziék / Related dossiers: SCP-PC-096, SCP-PC-046" aria-label="SCP-PC-057 – A tükrözött Féreg dosszié megnyitása" style="--i:8">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-057</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A tükrözött Féreg</h3>
+        <span class="card__excerpt">A portok között ütemezetten, de sávszélesség nélkül továbbadódó folyamat. A tükrözött változat különösen minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-058.html" data-pc-card data-class="Keter" data-search="SCP-PC-058 Az elfelejtett Féreg Forgotten Worm a hálózaton csendesen terjedő folyamat anomáliája – az elfelejtett változat Keter Aktív A portok között ütemezetten, de sávszélesség nélkül továbbadódó folyamat. Az elfelejtett változat különösen minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld. Az elfelejtett Féreg: a hálózat is visszafelé számol. minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld a csomagok sorrendje a naplóban fordítva jelenik meg a féreg egy 1998-as teszt-VLAN-ból indult 9. megfigyelés után a rendszeróra 9 perccel visszaugrik. Karantén-napló / Quarantine log — HU: Az elfelejtett változat 9. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 9. IT-jegyzőkönyv / IT note — HU: A 11. ugrás után a célport a forrásporttal egyezett meg. | EN: After the 11th hop the destination port matched the source port. Kapcsolódó dossziék / Related dossiers: SCP-PC-003, SCP-PC-053" aria-label="SCP-PC-058 – Az elfelejtett Féreg dosszié megnyitása" style="--i:9">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-058</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">Az elfelejtett Féreg</h3>
+        <span class="card__excerpt">A portok között ütemezetten, de sávszélesség nélkül továbbadódó folyamat. Az elfelejtett változat különösen minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-059.html" data-pc-card data-class="Euclid" data-search="SCP-PC-059 A jövőbeli Féreg Future Worm a hálózaton csendesen terjedő folyamat anomáliája – a jövőbeli változat Euclid Karanténban A portok között ütemezetten, de sávszélesség nélkül továbbadódó folyamat. A jövőbeli változat különösen minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld. A jövőbeli Féreg: a hálózat is visszafelé számol. minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld a csomagok sorrendje a naplóban fordítva jelenik meg a féreg egy 1998-as teszt-VLAN-ból indult 10. megfigyelés után a rendszeróra 10 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A jövőbeli változat 10. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 10. IT-jegyzőkönyv / IT note — HU: A 11. ugrás után a célport a forrásporttal egyezett meg. | EN: After the 11th hop the destination port matched the source port. Kapcsolódó dossziék / Related dossiers: SCP-PC-010, SCP-PC-060" aria-label="SCP-PC-059 – A jövőbeli Féreg dosszié megnyitása" style="--i:10">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-059</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A jövőbeli Féreg</h3>
+        <span class="card__excerpt">A portok között ütemezetten, de sávszélesség nélkül továbbadódó folyamat. A jövőbeli változat különösen minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-060.html" data-pc-card data-class="Keter" data-search="SCP-PC-060 A néma Féreg Silent Worm a hálózaton csendesen terjedő folyamat anomáliája – a néma változat Keter Offline A portok között ütemezetten, de sávszélesség nélkül továbbadódó folyamat. A néma változat különösen minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld. A néma Féreg: a hálózat is visszafelé számol. minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld a csomagok sorrendje a naplóban fordítva jelenik meg a féreg egy 1998-as teszt-VLAN-ból indult 11. megfigyelés után a rendszeróra 11 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A néma változat 11. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 11. IT-jegyzőkönyv / IT note — HU: A 11. ugrás után a célport a forrásporttal egyezett meg. | EN: After the 11th hop the destination port matched the source port. Kapcsolódó dossziék / Related dossiers: SCP-PC-017, SCP-PC-067" aria-label="SCP-PC-060 – A néma Féreg dosszié megnyitása" style="--i:11">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-060</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A néma Féreg</h3>
+        <span class="card__excerpt">A portok között ütemezetten, de sávszélesség nélkül továbbadódó folyamat. A néma változat különösen minden 11. csomagnál egy azonos, de másik portra címezett másolatot küld.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-061.html" data-pc-card data-class="Safe" data-search="SCP-PC-061 Az éjszakai Trójai Nocturnal Trojan a látszólag hasznos, de rejtett folyamatot indító kód anomáliája – az éjszakai változat Safe Megfigyelt A telepítés után egy csendes, dokumentált háttérfolyamatot hagyó entitás. Az éjszakai változat különösen a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít. Az éjszakai Trójai: a rejtett is naplózva van. a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít a szolgáltatás neve mindig a telepítő dátumát mutatja a csomag egy 2003-as belső segédprogramból származik 13. megfigyelés után a rendszeróra 13 perccel visszaugrik. Karantén-napló / Quarantine log — HU: Az éjszakai változat 13. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 13. IT-jegyzőkönyv / IT note — HU: A rejtett szolgáltatás 11 másodperc után magától leállt, majd újra indult. | EN: The hidden service stopped by itself after 11 seconds, then started again. Kapcsolódó dossziék / Related dossiers: SCP-PC-024, SCP-PC-074" aria-label="SCP-PC-061 – Az éjszakai Trójai dosszié megnyitása" style="--i:0">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-061</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">Az éjszakai Trójai</h3>
+        <span class="card__excerpt">A telepítés után egy csendes, dokumentált háttérfolyamatot hagyó entitás. Az éjszakai változat különösen a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-062.html" data-pc-card data-class="Euclid" data-search="SCP-PC-062 A tükrözött Trójai Mirrored Trojan a látszólag hasznos, de rejtett folyamatot indító kód anomáliája – a tükrözött változat Euclid Tárolt A telepítés után egy csendes, dokumentált háttérfolyamatot hagyó entitás. A tükrözött változat különösen a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít. A tükrözött Trójai: a rejtett is naplózva van. a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít a szolgáltatás neve mindig a telepítő dátumát mutatja a csomag egy 2003-as belső segédprogramból származik 14. megfigyelés után a rendszeróra 14 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A tükrözött változat 14. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 14. IT-jegyzőkönyv / IT note — HU: A rejtett szolgáltatás 11 másodperc után magától leállt, majd újra indult. | EN: The hidden service stopped by itself after 11 seconds, then started again. Kapcsolódó dossziék / Related dossiers: SCP-PC-031, SCP-PC-081" aria-label="SCP-PC-062 – A tükrözött Trójai dosszié megnyitása" style="--i:1">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-062</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A tükrözött Trójai</h3>
+        <span class="card__excerpt">A telepítés után egy csendes, dokumentált háttérfolyamatot hagyó entitás. A tükrözött változat különösen a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-063.html" data-pc-card data-class="Euclid" data-search="SCP-PC-063 Az elfelejtett Trójai Forgotten Trojan a látszólag hasznos, de rejtett folyamatot indító kód anomáliája – az elfelejtett változat Euclid Aktív A telepítés után egy csendes, dokumentált háttérfolyamatot hagyó entitás. Az elfelejtett változat különösen a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít. Az elfelejtett Trójai: a rejtett is naplózva van. a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít a szolgáltatás neve mindig a telepítő dátumát mutatja a csomag egy 2003-as belső segédprogramból származik 15. megfigyelés után a rendszeróra 15 perccel visszaugrik. Karantén-napló / Quarantine log — HU: Az elfelejtett változat 15. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 15. IT-jegyzőkönyv / IT note — HU: A rejtett szolgáltatás 11 másodperc után magától leállt, majd újra indult. | EN: The hidden service stopped by itself after 11 seconds, then started again. Kapcsolódó dossziék / Related dossiers: SCP-PC-038, SCP-PC-088" aria-label="SCP-PC-063 – Az elfelejtett Trójai dosszié megnyitása" style="--i:2">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-063</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">Az elfelejtett Trójai</h3>
+        <span class="card__excerpt">A telepítés után egy csendes, dokumentált háttérfolyamatot hagyó entitás. Az elfelejtett változat különösen a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-064.html" data-pc-card data-class="Keter" data-search="SCP-PC-064 A jövőbeli Trójai Future Trojan a látszólag hasznos, de rejtett folyamatot indító kód anomáliája – a jövőbeli változat Keter Karanténban A telepítés után egy csendes, dokumentált háttérfolyamatot hagyó entitás. A jövőbeli változat különösen a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít. A jövőbeli Trójai: a rejtett is naplózva van. a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít a szolgáltatás neve mindig a telepítő dátumát mutatja a csomag egy 2003-as belső segédprogramból származik 16. megfigyelés után a rendszeróra 16 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A jövőbeli változat 16. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 16. IT-jegyzőkönyv / IT note — HU: A rejtett szolgáltatás 11 másodperc után magától leállt, majd újra indult. | EN: The hidden service stopped by itself after 11 seconds, then started again. Kapcsolódó dossziék / Related dossiers: SCP-PC-045, SCP-PC-095" aria-label="SCP-PC-064 – A jövőbeli Trójai dosszié megnyitása" style="--i:3">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-064</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A jövőbeli Trójai</h3>
+        <span class="card__excerpt">A telepítés után egy csendes, dokumentált háttérfolyamatot hagyó entitás. A jövőbeli változat különösen a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-065.html" data-pc-card data-class="Euclid" data-search="SCP-PC-065 A néma Trójai Silent Trojan a látszólag hasznos, de rejtett folyamatot indító kód anomáliája – a néma változat Euclid Offline A telepítés után egy csendes, dokumentált háttérfolyamatot hagyó entitás. A néma változat különösen a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít. A néma Trójai: a rejtett is naplózva van. a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít a szolgáltatás neve mindig a telepítő dátumát mutatja a csomag egy 2003-as belső segédprogramból származik 17. megfigyelés után a rendszeróra 17 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A néma változat 17. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 17. IT-jegyzőkönyv / IT note — HU: A rejtett szolgáltatás 11 másodperc után magától leállt, majd újra indult. | EN: The hidden service stopped by itself after 11 seconds, then started again. Kapcsolódó dossziék / Related dossiers: SCP-PC-052, SCP-PC-002" aria-label="SCP-PC-065 – A néma Trójai dosszié megnyitása" style="--i:4">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-065</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A néma Trójai</h3>
+        <span class="card__excerpt">A telepítés után egy csendes, dokumentált háttérfolyamatot hagyó entitás. A néma változat különösen a telepítés után 11 másodperccel egy rejtett, de naplózott szolgáltatást indít.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-066.html" data-pc-card data-class="Safe" data-search="SCP-PC-066 Az éjszakai Zsarolóprogram Nocturnal Ransomware a visszafordítható, de üzenetet hagyó titkosítás anomáliája – az éjszakai változat Safe Megfigyelt A fájlneveket csendesen, de mindig visszaállíthatóan megváltoztató modul. Az éjszakai változat különösen minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá. Az éjszakai Zsarolóprogram: a zár is megőrzi a kulcsot. minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá az üzenetben a következő fájl neve szerepel a modul egy 2011-es mentési tesztből maradt 9. megfigyelés után a rendszeróra 9 perccel visszaugrik. Karantén-napló / Quarantine log — HU: Az éjszakai változat 9. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 9. IT-jegyzőkönyv / IT note — HU: A 11. fájl kiterjesztése egy perccel később magától visszaállt. | EN: The 11th file extension reverted by itself a minute later. Kapcsolódó dossziék / Related dossiers: SCP-PC-059, SCP-PC-009" aria-label="SCP-PC-066 – Az éjszakai Zsarolóprogram dosszié megnyitása" style="--i:5">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-066</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">Az éjszakai Zsarolóprogram</h3>
+        <span class="card__excerpt">A fájlneveket csendesen, de mindig visszaállíthatóan megváltoztató modul. Az éjszakai változat különösen minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-067.html" data-pc-card data-class="Euclid" data-search="SCP-PC-067 A tükrözött Zsarolóprogram Mirrored Ransomware a visszafordítható, de üzenetet hagyó titkosítás anomáliája – a tükrözött változat Euclid Tárolt A fájlneveket csendesen, de mindig visszaállíthatóan megváltoztató modul. A tükrözött változat különösen minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá. A tükrözött Zsarolóprogram: a zár is megőrzi a kulcsot. minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá az üzenetben a következő fájl neve szerepel a modul egy 2011-es mentési tesztből maradt 10. megfigyelés után a rendszeróra 10 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A tükrözött változat 10. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 10. IT-jegyzőkönyv / IT note — HU: A 11. fájl kiterjesztése egy perccel később magától visszaállt. | EN: The 11th file extension reverted by itself a minute later. Kapcsolódó dossziék / Related dossiers: SCP-PC-066, SCP-PC-016" aria-label="SCP-PC-067 – A tükrözött Zsarolóprogram dosszié megnyitása" style="--i:6">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-067</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A tükrözött Zsarolóprogram</h3>
+        <span class="card__excerpt">A fájlneveket csendesen, de mindig visszaállíthatóan megváltoztató modul. A tükrözött változat különösen minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-068.html" data-pc-card data-class="Keter" data-search="SCP-PC-068 Az elfelejtett Zsarolóprogram Forgotten Ransomware a visszafordítható, de üzenetet hagyó titkosítás anomáliája – az elfelejtett változat Keter Aktív A fájlneveket csendesen, de mindig visszaállíthatóan megváltoztató modul. Az elfelejtett változat különösen minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá. Az elfelejtett Zsarolóprogram: a zár is megőrzi a kulcsot. minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá az üzenetben a következő fájl neve szerepel a modul egy 2011-es mentési tesztből maradt 11. megfigyelés után a rendszeróra 11 perccel visszaugrik. Karantén-napló / Quarantine log — HU: Az elfelejtett változat 11. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 11. IT-jegyzőkönyv / IT note — HU: A 11. fájl kiterjesztése egy perccel később magától visszaállt. | EN: The 11th file extension reverted by itself a minute later. Kapcsolódó dossziék / Related dossiers: SCP-PC-073, SCP-PC-023" aria-label="SCP-PC-068 – Az elfelejtett Zsarolóprogram dosszié megnyitása" style="--i:7">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-068</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">Az elfelejtett Zsarolóprogram</h3>
+        <span class="card__excerpt">A fájlneveket csendesen, de mindig visszaállíthatóan megváltoztató modul. Az elfelejtett változat különösen minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-069.html" data-pc-card data-class="Euclid" data-search="SCP-PC-069 A jövőbeli Zsarolóprogram Future Ransomware a visszafordítható, de üzenetet hagyó titkosítás anomáliája – a jövőbeli változat Euclid Karanténban A fájlneveket csendesen, de mindig visszaállíthatóan megváltoztató modul. A jövőbeli változat különösen minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá. A jövőbeli Zsarolóprogram: a zár is megőrzi a kulcsot. minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá az üzenetben a következő fájl neve szerepel a modul egy 2011-es mentési tesztből maradt 12. megfigyelés után a rendszeróra 12 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A jövőbeli változat 12. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 12. IT-jegyzőkönyv / IT note — HU: A 11. fájl kiterjesztése egy perccel később magától visszaállt. | EN: The 11th file extension reverted by itself a minute later. Kapcsolódó dossziék / Related dossiers: SCP-PC-080, SCP-PC-030" aria-label="SCP-PC-069 – A jövőbeli Zsarolóprogram dosszié megnyitása" style="--i:8">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-069</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A jövőbeli Zsarolóprogram</h3>
+        <span class="card__excerpt">A fájlneveket csendesen, de mindig visszaállíthatóan megváltoztató modul. A jövőbeli változat különösen minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-070.html" data-pc-card data-class="Keter" data-search="SCP-PC-070 A néma Zsarolóprogram Silent Ransomware a visszafordítható, de üzenetet hagyó titkosítás anomáliája – a néma változat Keter Offline A fájlneveket csendesen, de mindig visszaállíthatóan megváltoztató modul. A néma változat különösen minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá. A néma Zsarolóprogram: a zár is megőrzi a kulcsot. minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá az üzenetben a következő fájl neve szerepel a modul egy 2011-es mentési tesztből maradt 13. megfigyelés után a rendszeróra 13 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A néma változat 13. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 13. IT-jegyzőkönyv / IT note — HU: A 11. fájl kiterjesztése egy perccel később magától visszaállt. | EN: The 11th file extension reverted by itself a minute later. Kapcsolódó dossziék / Related dossiers: SCP-PC-087, SCP-PC-037" aria-label="SCP-PC-070 – A néma Zsarolóprogram dosszié megnyitása" style="--i:9">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-070</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A néma Zsarolóprogram</h3>
+        <span class="card__excerpt">A fájlneveket csendesen, de mindig visszaállíthatóan megváltoztató modul. A néma változat különösen minden 11. fájlnál egy visszafordítható kiterjesztést ad hozzá.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-071.html" data-pc-card data-class="Safe" data-search="SCP-PC-071 Az éjszakai Rootkit Nocturnal Rootkit a rejtett, de mindig láthatóvá tehető folyamat anomáliája – az éjszakai változat Safe Megfigyelt A folyamatlistát csendesen, de visszafelé is olvashatóan módosító modul. Az éjszakai változat különösen minden 11. listázásnál egy rejtett, de naplózott sort mutat. Az éjszakai Rootkit: a rejtett sor is előre tud. minden 11. listázásnál egy rejtett, de naplózott sort mutat a rejtett sor a következő listázás PID-jét tartalmazza a modul egy 2007-es kernel-naplóból származik 5. megfigyelés után a rendszeróra 5 perccel visszaugrik. Karantén-napló / Quarantine log — HU: Az éjszakai változat 5. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 5. IT-jegyzőkönyv / IT note — HU: A 11. listázásnál a rejtett sor már a 12. PID-t mutatta. | EN: On the 11th listing the hidden row already showed PID 12. Kapcsolódó dossziék / Related dossiers: SCP-PC-094, SCP-PC-044" aria-label="SCP-PC-071 – Az éjszakai Rootkit dosszié megnyitása" style="--i:10">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-071</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">Az éjszakai Rootkit</h3>
+        <span class="card__excerpt">A folyamatlistát csendesen, de visszafelé is olvashatóan módosító modul. Az éjszakai változat különösen minden 11. listázásnál egy rejtett, de naplózott sort mutat.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-072.html" data-pc-card data-class="Euclid" data-search="SCP-PC-072 A tükrözött Rootkit Mirrored Rootkit a rejtett, de mindig láthatóvá tehető folyamat anomáliája – a tükrözött változat Euclid Tárolt A folyamatlistát csendesen, de visszafelé is olvashatóan módosító modul. A tükrözött változat különösen minden 11. listázásnál egy rejtett, de naplózott sort mutat. A tükrözött Rootkit: a rejtett sor is előre tud. minden 11. listázásnál egy rejtett, de naplózott sort mutat a rejtett sor a következő listázás PID-jét tartalmazza a modul egy 2007-es kernel-naplóból származik 6. megfigyelés után a rendszeróra 6 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A tükrözött változat 6. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 6. IT-jegyzőkönyv / IT note — HU: A 11. listázásnál a rejtett sor már a 12. PID-t mutatta. | EN: On the 11th listing the hidden row already showed PID 12. Kapcsolódó dossziék / Related dossiers: SCP-PC-001, SCP-PC-051" aria-label="SCP-PC-072 – A tükrözött Rootkit dosszié megnyitása" style="--i:11">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-072</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A tükrözött Rootkit</h3>
+        <span class="card__excerpt">A folyamatlistát csendesen, de visszafelé is olvashatóan módosító modul. A tükrözött változat különösen minden 11. listázásnál egy rejtett, de naplózott sort mutat.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-073.html" data-pc-card data-class="Euclid" data-search="SCP-PC-073 Az elfelejtett Rootkit Forgotten Rootkit a rejtett, de mindig láthatóvá tehető folyamat anomáliája – az elfelejtett változat Euclid Aktív A folyamatlistát csendesen, de visszafelé is olvashatóan módosító modul. Az elfelejtett változat különösen minden 11. listázásnál egy rejtett, de naplózott sort mutat. Az elfelejtett Rootkit: a rejtett sor is előre tud. minden 11. listázásnál egy rejtett, de naplózott sort mutat a rejtett sor a következő listázás PID-jét tartalmazza a modul egy 2007-es kernel-naplóból származik 7. megfigyelés után a rendszeróra 7 perccel visszaugrik. Karantén-napló / Quarantine log — HU: Az elfelejtett változat 7. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 7. IT-jegyzőkönyv / IT note — HU: A 11. listázásnál a rejtett sor már a 12. PID-t mutatta. | EN: On the 11th listing the hidden row already showed PID 12. Kapcsolódó dossziék / Related dossiers: SCP-PC-008, SCP-PC-058" aria-label="SCP-PC-073 – Az elfelejtett Rootkit dosszié megnyitása" style="--i:0">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-073</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">Az elfelejtett Rootkit</h3>
+        <span class="card__excerpt">A folyamatlistát csendesen, de visszafelé is olvashatóan módosító modul. Az elfelejtett változat különösen minden 11. listázásnál egy rejtett, de naplózott sort mutat.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-074.html" data-pc-card data-class="Keter" data-search="SCP-PC-074 A jövőbeli Rootkit Future Rootkit a rejtett, de mindig láthatóvá tehető folyamat anomáliája – a jövőbeli változat Keter Karanténban A folyamatlistát csendesen, de visszafelé is olvashatóan módosító modul. A jövőbeli változat különösen minden 11. listázásnál egy rejtett, de naplózott sort mutat. A jövőbeli Rootkit: a rejtett sor is előre tud. minden 11. listázásnál egy rejtett, de naplózott sort mutat a rejtett sor a következő listázás PID-jét tartalmazza a modul egy 2007-es kernel-naplóból származik 8. megfigyelés után a rendszeróra 8 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A jövőbeli változat 8. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 8. IT-jegyzőkönyv / IT note — HU: A 11. listázásnál a rejtett sor már a 12. PID-t mutatta. | EN: On the 11th listing the hidden row already showed PID 12. Kapcsolódó dossziék / Related dossiers: SCP-PC-015, SCP-PC-065" aria-label="SCP-PC-074 – A jövőbeli Rootkit dosszié megnyitása" style="--i:1">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-074</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A jövőbeli Rootkit</h3>
+        <span class="card__excerpt">A folyamatlistát csendesen, de visszafelé is olvashatóan módosító modul. A jövőbeli változat különösen minden 11. listázásnál egy rejtett, de naplózott sort mutat.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-075.html" data-pc-card data-class="Euclid" data-search="SCP-PC-075 A néma Rootkit Silent Rootkit a rejtett, de mindig láthatóvá tehető folyamat anomáliája – a néma változat Euclid Offline A folyamatlistát csendesen, de visszafelé is olvashatóan módosító modul. A néma változat különösen minden 11. listázásnál egy rejtett, de naplózott sort mutat. A néma Rootkit: a rejtett sor is előre tud. minden 11. listázásnál egy rejtett, de naplózott sort mutat a rejtett sor a következő listázás PID-jét tartalmazza a modul egy 2007-es kernel-naplóból származik 9. megfigyelés után a rendszeróra 9 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A néma változat 9. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 9. IT-jegyzőkönyv / IT note — HU: A 11. listázásnál a rejtett sor már a 12. PID-t mutatta. | EN: On the 11th listing the hidden row already showed PID 12. Kapcsolódó dossziék / Related dossiers: SCP-PC-022, SCP-PC-072" aria-label="SCP-PC-075 – A néma Rootkit dosszié megnyitása" style="--i:2">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-075</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A néma Rootkit</h3>
+        <span class="card__excerpt">A folyamatlistát csendesen, de visszafelé is olvashatóan módosító modul. A néma változat különösen minden 11. listázásnál egy rejtett, de naplózott sort mutat.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-076.html" data-pc-card data-class="Safe" data-search="SCP-PC-076 Az éjszakai Bootkit Nocturnal Bootkit a rendszerindítás előtt megjelenő, de dokumentált kód anomáliája – az éjszakai változat Safe Megfigyelt A boot folyamatot 11 másodperccel megelőző, csendes kódot hordozó entitás. Az éjszakai változat különösen a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba. Az éjszakai Bootkit: a boot is előre naplóz. a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba a boot-napló sorról sorra ismétlődik, de a sorrend változatlan a szektor egy 1993-as telepítőlemezről származik 6. megfigyelés után a rendszeróra 6 perccel visszaugrik. Karantén-napló / Quarantine log — HU: Az éjszakai változat 6. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 6. IT-jegyzőkönyv / IT note — HU: A 11. indítás előtt a napló már a 12. indítás azonosítóját mutatta. | EN: Before the 11th boot the log already showed the 12th boot ID. Kapcsolódó dossziék / Related dossiers: SCP-PC-029, SCP-PC-079" aria-label="SCP-PC-076 – Az éjszakai Bootkit dosszié megnyitása" style="--i:3">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-076</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">Az éjszakai Bootkit</h3>
+        <span class="card__excerpt">A boot folyamatot 11 másodperccel megelőző, csendes kódot hordozó entitás. Az éjszakai változat különösen a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-077.html" data-pc-card data-class="Euclid" data-search="SCP-PC-077 A tükrözött Bootkit Mirrored Bootkit a rendszerindítás előtt megjelenő, de dokumentált kód anomáliája – a tükrözött változat Euclid Tárolt A boot folyamatot 11 másodperccel megelőző, csendes kódot hordozó entitás. A tükrözött változat különösen a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba. A tükrözött Bootkit: a boot is előre naplóz. a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba a boot-napló sorról sorra ismétlődik, de a sorrend változatlan a szektor egy 1993-as telepítőlemezről származik 7. megfigyelés után a rendszeróra 7 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A tükrözött változat 7. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 7. IT-jegyzőkönyv / IT note — HU: A 11. indítás előtt a napló már a 12. indítás azonosítóját mutatta. | EN: Before the 11th boot the log already showed the 12th boot ID. Kapcsolódó dossziék / Related dossiers: SCP-PC-036, SCP-PC-086" aria-label="SCP-PC-077 – A tükrözött Bootkit dosszié megnyitása" style="--i:4">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-077</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A tükrözött Bootkit</h3>
+        <span class="card__excerpt">A boot folyamatot 11 másodperccel megelőző, csendes kódot hordozó entitás. A tükrözött változat különösen a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-078.html" data-pc-card data-class="Keter" data-search="SCP-PC-078 Az elfelejtett Bootkit Forgotten Bootkit a rendszerindítás előtt megjelenő, de dokumentált kód anomáliája – az elfelejtett változat Keter Aktív A boot folyamatot 11 másodperccel megelőző, csendes kódot hordozó entitás. Az elfelejtett változat különösen a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba. Az elfelejtett Bootkit: a boot is előre naplóz. a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba a boot-napló sorról sorra ismétlődik, de a sorrend változatlan a szektor egy 1993-as telepítőlemezről származik 8. megfigyelés után a rendszeróra 8 perccel visszaugrik. Karantén-napló / Quarantine log — HU: Az elfelejtett változat 8. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 8. IT-jegyzőkönyv / IT note — HU: A 11. indítás előtt a napló már a 12. indítás azonosítóját mutatta. | EN: Before the 11th boot the log already showed the 12th boot ID. Kapcsolódó dossziék / Related dossiers: SCP-PC-043, SCP-PC-093" aria-label="SCP-PC-078 – Az elfelejtett Bootkit dosszié megnyitása" style="--i:5">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-078</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">Az elfelejtett Bootkit</h3>
+        <span class="card__excerpt">A boot folyamatot 11 másodperccel megelőző, csendes kódot hordozó entitás. Az elfelejtett változat különösen a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-079.html" data-pc-card data-class="Euclid" data-search="SCP-PC-079 A jövőbeli Bootkit Future Bootkit a rendszerindítás előtt megjelenő, de dokumentált kód anomáliája – a jövőbeli változat Euclid Karanténban A boot folyamatot 11 másodperccel megelőző, csendes kódot hordozó entitás. A jövőbeli változat különösen a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba. A jövőbeli Bootkit: a boot is előre naplóz. a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba a boot-napló sorról sorra ismétlődik, de a sorrend változatlan a szektor egy 1993-as telepítőlemezről származik 9. megfigyelés után a rendszeróra 9 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A jövőbeli változat 9. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 9. IT-jegyzőkönyv / IT note — HU: A 11. indítás előtt a napló már a 12. indítás azonosítóját mutatta. | EN: Before the 11th boot the log already showed the 12th boot ID. Kapcsolódó dossziék / Related dossiers: SCP-PC-050, SCP-PC-100" aria-label="SCP-PC-079 – A jövőbeli Bootkit dosszié megnyitása" style="--i:6">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-079</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A jövőbeli Bootkit</h3>
+        <span class="card__excerpt">A boot folyamatot 11 másodperccel megelőző, csendes kódot hordozó entitás. A jövőbeli változat különösen a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-080.html" data-pc-card data-class="Keter" data-search="SCP-PC-080 A néma Bootkit Silent Bootkit a rendszerindítás előtt megjelenő, de dokumentált kód anomáliája – a néma változat Keter Offline A boot folyamatot 11 másodperccel megelőző, csendes kódot hordozó entitás. A néma változat különösen a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba. A néma Bootkit: a boot is előre naplóz. a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba a boot-napló sorról sorra ismétlődik, de a sorrend változatlan a szektor egy 1993-as telepítőlemezről származik 10. megfigyelés után a rendszeróra 10 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A néma változat 10. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 10. IT-jegyzőkönyv / IT note — HU: A 11. indítás előtt a napló már a 12. indítás azonosítóját mutatta. | EN: Before the 11th boot the log already showed the 12th boot ID. Kapcsolódó dossziék / Related dossiers: SCP-PC-057, SCP-PC-007" aria-label="SCP-PC-080 – A néma Bootkit dosszié megnyitása" style="--i:7">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-080</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A néma Bootkit</h3>
+        <span class="card__excerpt">A boot folyamatot 11 másodperccel megelőző, csendes kódot hordozó entitás. A néma változat különösen a POST előtt 11 másodperccel egy azonos boot-azonosítót ír a naplóba.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-081.html" data-pc-card data-class="Safe" data-search="SCP-PC-081 Az éjszakai BIOS-árnyék Nocturnal BIOS Shadow a frissítés után is megőrzött régi kód anomáliája – az éjszakai változat Safe Megfigyelt A firmware rétegei között csendesen visszalépő képet hordozó entitás. Az éjszakai változat különösen frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja. Az éjszakai BIOS-árnyék: a régi kód is megmarad. frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja a verziószám a frissítés előtti állapotot írja ki a chipen egy ismeretlen gyártói jel található 8. megfigyelés után a rendszeróra 8 perccel visszaugrik. Karantén-napló / Quarantine log — HU: Az éjszakai változat 8. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 8. IT-jegyzőkönyv / IT note — HU: A 11. frissítés után is az 1. verzió hash-e jelent meg. | EN: The hash of version 1 still appeared after the 11th update. Kapcsolódó dossziék / Related dossiers: SCP-PC-064, SCP-PC-014" aria-label="SCP-PC-081 – Az éjszakai BIOS-árnyék dosszié megnyitása" style="--i:8">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-081</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">Az éjszakai BIOS-árnyék</h3>
+        <span class="card__excerpt">A firmware rétegei között csendesen visszalépő képet hordozó entitás. Az éjszakai változat különösen frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-082.html" data-pc-card data-class="Euclid" data-search="SCP-PC-082 A tükrözött BIOS-árnyék Mirrored BIOS Shadow a frissítés után is megőrzött régi kód anomáliája – a tükrözött változat Euclid Tárolt A firmware rétegei között csendesen visszalépő képet hordozó entitás. A tükrözött változat különösen frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja. A tükrözött BIOS-árnyék: a régi kód is megmarad. frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja a verziószám a frissítés előtti állapotot írja ki a chipen egy ismeretlen gyártói jel található 9. megfigyelés után a rendszeróra 9 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A tükrözött változat 9. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 9. IT-jegyzőkönyv / IT note — HU: A 11. frissítés után is az 1. verzió hash-e jelent meg. | EN: The hash of version 1 still appeared after the 11th update. Kapcsolódó dossziék / Related dossiers: SCP-PC-071, SCP-PC-021" aria-label="SCP-PC-082 – A tükrözött BIOS-árnyék dosszié megnyitása" style="--i:9">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-082</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A tükrözött BIOS-árnyék</h3>
+        <span class="card__excerpt">A firmware rétegei között csendesen visszalépő képet hordozó entitás. A tükrözött változat különösen frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-083.html" data-pc-card data-class="Euclid" data-search="SCP-PC-083 Az elfelejtett BIOS-árnyék Forgotten BIOS Shadow a frissítés után is megőrzött régi kód anomáliája – az elfelejtett változat Euclid Aktív A firmware rétegei között csendesen visszalépő képet hordozó entitás. Az elfelejtett változat különösen frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja. Az elfelejtett BIOS-árnyék: a régi kód is megmarad. frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja a verziószám a frissítés előtti állapotot írja ki a chipen egy ismeretlen gyártói jel található 10. megfigyelés után a rendszeróra 10 perccel visszaugrik. Karantén-napló / Quarantine log — HU: Az elfelejtett változat 10. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 10. IT-jegyzőkönyv / IT note — HU: A 11. frissítés után is az 1. verzió hash-e jelent meg. | EN: The hash of version 1 still appeared after the 11th update. Kapcsolódó dossziék / Related dossiers: SCP-PC-078, SCP-PC-028" aria-label="SCP-PC-083 – Az elfelejtett BIOS-árnyék dosszié megnyitása" style="--i:10">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-083</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">Az elfelejtett BIOS-árnyék</h3>
+        <span class="card__excerpt">A firmware rétegei között csendesen visszalépő képet hordozó entitás. Az elfelejtett változat különösen frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-084.html" data-pc-card data-class="Keter" data-search="SCP-PC-084 A jövőbeli BIOS-árnyék Future BIOS Shadow a frissítés után is megőrzött régi kód anomáliája – a jövőbeli változat Keter Karanténban A firmware rétegei között csendesen visszalépő képet hordozó entitás. A jövőbeli változat különösen frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja. A jövőbeli BIOS-árnyék: a régi kód is megmarad. frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja a verziószám a frissítés előtti állapotot írja ki a chipen egy ismeretlen gyártói jel található 11. megfigyelés után a rendszeróra 11 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A jövőbeli változat 11. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 11. IT-jegyzőkönyv / IT note — HU: A 11. frissítés után is az 1. verzió hash-e jelent meg. | EN: The hash of version 1 still appeared after the 11th update. Kapcsolódó dossziék / Related dossiers: SCP-PC-085, SCP-PC-035" aria-label="SCP-PC-084 – A jövőbeli BIOS-árnyék dosszié megnyitása" style="--i:11">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-084</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A jövőbeli BIOS-árnyék</h3>
+        <span class="card__excerpt">A firmware rétegei között csendesen visszalépő képet hordozó entitás. A jövőbeli változat különösen frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-085.html" data-pc-card data-class="Euclid" data-search="SCP-PC-085 A néma BIOS-árnyék Silent BIOS Shadow a frissítés után is megőrzött régi kód anomáliája – a néma változat Euclid Offline A firmware rétegei között csendesen visszalépő képet hordozó entitás. A néma változat különösen frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja. A néma BIOS-árnyék: a régi kód is megmarad. frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja a verziószám a frissítés előtti állapotot írja ki a chipen egy ismeretlen gyártói jel található 12. megfigyelés után a rendszeróra 12 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A néma változat 12. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 12. IT-jegyzőkönyv / IT note — HU: A 11. frissítés után is az 1. verzió hash-e jelent meg. | EN: The hash of version 1 still appeared after the 11th update. Kapcsolódó dossziék / Related dossiers: SCP-PC-092, SCP-PC-042" aria-label="SCP-PC-085 – A néma BIOS-árnyék dosszié megnyitása" style="--i:0">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-085</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A néma BIOS-árnyék</h3>
+        <span class="card__excerpt">A firmware rétegei között csendesen visszalépő képet hordozó entitás. A néma változat különösen frissítés után 11 másodperccel a korábbi verzió ellenőrző összegét mutatja.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-086.html" data-pc-card data-class="Safe" data-search="SCP-PC-086 Az éjszakai Gyorsítótár-mérgezés Nocturnal Cache Poisoning a gyorsítótárba kerülő, de mindig azonosítható idegen bejegyzés anomáliája – az éjszakai változat Safe Megfigyelt A cache-bejegyzéseket csendesen, de naplózhatóan felcserélő entitás. Az éjszakai változat különösen minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be. Az éjszakai Gyorsítótár-mérgezés: a cache is előre válaszol. minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be a régi és az új cím a naplóban egymás mellett látszik a bejegyzés egy 2009-es belső DNS-tesztből származik 12. megfigyelés után a rendszeróra 12 perccel visszaugrik. Karantén-napló / Quarantine log — HU: Az éjszakai változat 12. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 12. IT-jegyzőkönyv / IT note — HU: A 11. lekérdezésnél a cache már a 12. címet is előre beregisztrálta. | EN: On the 11th query the cache had already pre-registered the 12th address. Kapcsolódó dossziék / Related dossiers: SCP-PC-099, SCP-PC-049" aria-label="SCP-PC-086 – Az éjszakai Gyorsítótár-mérgezés dosszié megnyitása" style="--i:1">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-086</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">Az éjszakai Gyorsítótár-mérgezés</h3>
+        <span class="card__excerpt">A cache-bejegyzéseket csendesen, de naplózhatóan felcserélő entitás. Az éjszakai változat különösen minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-087.html" data-pc-card data-class="Euclid" data-search="SCP-PC-087 A tükrözött Gyorsítótár-mérgezés Mirrored Cache Poisoning a gyorsítótárba kerülő, de mindig azonosítható idegen bejegyzés anomáliája – a tükrözött változat Euclid Tárolt A cache-bejegyzéseket csendesen, de naplózhatóan felcserélő entitás. A tükrözött változat különösen minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be. A tükrözött Gyorsítótár-mérgezés: a cache is előre válaszol. minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be a régi és az új cím a naplóban egymás mellett látszik a bejegyzés egy 2009-es belső DNS-tesztből származik 13. megfigyelés után a rendszeróra 13 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A tükrözött változat 13. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 13. IT-jegyzőkönyv / IT note — HU: A 11. lekérdezésnél a cache már a 12. címet is előre beregisztrálta. | EN: On the 11th query the cache had already pre-registered the 12th address. Kapcsolódó dossziék / Related dossiers: SCP-PC-006, SCP-PC-056" aria-label="SCP-PC-087 – A tükrözött Gyorsítótár-mérgezés dosszié megnyitása" style="--i:2">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-087</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A tükrözött Gyorsítótár-mérgezés</h3>
+        <span class="card__excerpt">A cache-bejegyzéseket csendesen, de naplózhatóan felcserélő entitás. A tükrözött változat különösen minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-088.html" data-pc-card data-class="Keter" data-search="SCP-PC-088 Az elfelejtett Gyorsítótár-mérgezés Forgotten Cache Poisoning a gyorsítótárba kerülő, de mindig azonosítható idegen bejegyzés anomáliája – az elfelejtett változat Keter Aktív A cache-bejegyzéseket csendesen, de naplózhatóan felcserélő entitás. Az elfelejtett változat különösen minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be. Az elfelejtett Gyorsítótár-mérgezés: a cache is előre válaszol. minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be a régi és az új cím a naplóban egymás mellett látszik a bejegyzés egy 2009-es belső DNS-tesztből származik 14. megfigyelés után a rendszeróra 14 perccel visszaugrik. Karantén-napló / Quarantine log — HU: Az elfelejtett változat 14. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 14. IT-jegyzőkönyv / IT note — HU: A 11. lekérdezésnél a cache már a 12. címet is előre beregisztrálta. | EN: On the 11th query the cache had already pre-registered the 12th address. Kapcsolódó dossziék / Related dossiers: SCP-PC-013, SCP-PC-063" aria-label="SCP-PC-088 – Az elfelejtett Gyorsítótár-mérgezés dosszié megnyitása" style="--i:3">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-088</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">Az elfelejtett Gyorsítótár-mérgezés</h3>
+        <span class="card__excerpt">A cache-bejegyzéseket csendesen, de naplózhatóan felcserélő entitás. Az elfelejtett változat különösen minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-089.html" data-pc-card data-class="Euclid" data-search="SCP-PC-089 A jövőbeli Gyorsítótár-mérgezés Future Cache Poisoning a gyorsítótárba kerülő, de mindig azonosítható idegen bejegyzés anomáliája – a jövőbeli változat Euclid Karanténban A cache-bejegyzéseket csendesen, de naplózhatóan felcserélő entitás. A jövőbeli változat különösen minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be. A jövőbeli Gyorsítótár-mérgezés: a cache is előre válaszol. minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be a régi és az új cím a naplóban egymás mellett látszik a bejegyzés egy 2009-es belső DNS-tesztből származik 15. megfigyelés után a rendszeróra 15 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A jövőbeli változat 15. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 15. IT-jegyzőkönyv / IT note — HU: A 11. lekérdezésnél a cache már a 12. címet is előre beregisztrálta. | EN: On the 11th query the cache had already pre-registered the 12th address. Kapcsolódó dossziék / Related dossiers: SCP-PC-020, SCP-PC-070" aria-label="SCP-PC-089 – A jövőbeli Gyorsítótár-mérgezés dosszié megnyitása" style="--i:4">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-089</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A jövőbeli Gyorsítótár-mérgezés</h3>
+        <span class="card__excerpt">A cache-bejegyzéseket csendesen, de naplózhatóan felcserélő entitás. A jövőbeli változat különösen minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-090.html" data-pc-card data-class="Keter" data-search="SCP-PC-090 A néma Gyorsítótár-mérgezés Silent Cache Poisoning a gyorsítótárba kerülő, de mindig azonosítható idegen bejegyzés anomáliája – a néma változat Keter Offline A cache-bejegyzéseket csendesen, de naplózhatóan felcserélő entitás. A néma változat különösen minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be. A néma Gyorsítótár-mérgezés: a cache is előre válaszol. minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be a régi és az új cím a naplóban egymás mellett látszik a bejegyzés egy 2009-es belső DNS-tesztből származik 16. megfigyelés után a rendszeróra 16 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A néma változat 16. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 16. IT-jegyzőkönyv / IT note — HU: A 11. lekérdezésnél a cache már a 12. címet is előre beregisztrálta. | EN: On the 11th query the cache had already pre-registered the 12th address. Kapcsolódó dossziék / Related dossiers: SCP-PC-027, SCP-PC-077" aria-label="SCP-PC-090 – A néma Gyorsítótár-mérgezés dosszié megnyitása" style="--i:5">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-090</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A néma Gyorsítótár-mérgezés</h3>
+        <span class="card__excerpt">A cache-bejegyzéseket csendesen, de naplózhatóan felcserélő entitás. A néma változat különösen minden 11. lekérdezésnél egy azonos, de másik címre mutató sort ír be.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-091.html" data-pc-card data-class="Safe" data-search="SCP-PC-091 Az éjszakai Illesztő-árnyék Nocturnal Driver Shadow a betöltés után is megjelenő párhuzamos könyvtár anomáliája – az éjszakai változat Safe Megfigyelt A modul mellé mindig egy azonos, de más néven betöltődő könyvtárat rendelő entitás. Az éjszakai változat különösen minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál. Az éjszakai Illesztő-árnyék: a párhuzamos is ugyanaz. minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál a két modul verziószáma felcserélődik a naplóban a fájl egy 2005-ös driver-csomagból maradt 10. megfigyelés után a rendszeróra 10 perccel visszaugrik. Karantén-napló / Quarantine log — HU: Az éjszakai változat 10. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 10. IT-jegyzőkönyv / IT note — HU: A 11. betöltésnél a párhuzamos DLL már a 12. verziószámot mutatta. | EN: On the 11th load the shadow DLL already showed version 12. Kapcsolódó dossziék / Related dossiers: SCP-PC-034, SCP-PC-084" aria-label="SCP-PC-091 – Az éjszakai Illesztő-árnyék dosszié megnyitása" style="--i:6">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-091</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">Az éjszakai Illesztő-árnyék</h3>
+        <span class="card__excerpt">A modul mellé mindig egy azonos, de más néven betöltődő könyvtárat rendelő entitás. Az éjszakai változat különösen minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-092.html" data-pc-card data-class="Euclid" data-search="SCP-PC-092 A tükrözött Illesztő-árnyék Mirrored Driver Shadow a betöltés után is megjelenő párhuzamos könyvtár anomáliája – a tükrözött változat Euclid Tárolt A modul mellé mindig egy azonos, de más néven betöltődő könyvtárat rendelő entitás. A tükrözött változat különösen minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál. A tükrözött Illesztő-árnyék: a párhuzamos is ugyanaz. minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál a két modul verziószáma felcserélődik a naplóban a fájl egy 2005-ös driver-csomagból maradt 11. megfigyelés után a rendszeróra 11 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A tükrözött változat 11. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 11. IT-jegyzőkönyv / IT note — HU: A 11. betöltésnél a párhuzamos DLL már a 12. verziószámot mutatta. | EN: On the 11th load the shadow DLL already showed version 12. Kapcsolódó dossziék / Related dossiers: SCP-PC-041, SCP-PC-091" aria-label="SCP-PC-092 – A tükrözött Illesztő-árnyék dosszié megnyitása" style="--i:7">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-092</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A tükrözött Illesztő-árnyék</h3>
+        <span class="card__excerpt">A modul mellé mindig egy azonos, de más néven betöltődő könyvtárat rendelő entitás. A tükrözött változat különösen minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-093.html" data-pc-card data-class="Euclid" data-search="SCP-PC-093 Az elfelejtett Illesztő-árnyék Forgotten Driver Shadow a betöltés után is megjelenő párhuzamos könyvtár anomáliája – az elfelejtett változat Euclid Aktív A modul mellé mindig egy azonos, de más néven betöltődő könyvtárat rendelő entitás. Az elfelejtett változat különösen minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál. Az elfelejtett Illesztő-árnyék: a párhuzamos is ugyanaz. minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál a két modul verziószáma felcserélődik a naplóban a fájl egy 2005-ös driver-csomagból maradt 12. megfigyelés után a rendszeróra 12 perccel visszaugrik. Karantén-napló / Quarantine log — HU: Az elfelejtett változat 12. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 12. IT-jegyzőkönyv / IT note — HU: A 11. betöltésnél a párhuzamos DLL már a 12. verziószámot mutatta. | EN: On the 11th load the shadow DLL already showed version 12. Kapcsolódó dossziék / Related dossiers: SCP-PC-048, SCP-PC-098" aria-label="SCP-PC-093 – Az elfelejtett Illesztő-árnyék dosszié megnyitása" style="--i:8">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-093</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">Az elfelejtett Illesztő-árnyék</h3>
+        <span class="card__excerpt">A modul mellé mindig egy azonos, de más néven betöltődő könyvtárat rendelő entitás. Az elfelejtett változat különösen minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-094.html" data-pc-card data-class="Keter" data-search="SCP-PC-094 A jövőbeli Illesztő-árnyék Future Driver Shadow a betöltés után is megjelenő párhuzamos könyvtár anomáliája – a jövőbeli változat Keter Karanténban A modul mellé mindig egy azonos, de más néven betöltődő könyvtárat rendelő entitás. A jövőbeli változat különösen minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál. A jövőbeli Illesztő-árnyék: a párhuzamos is ugyanaz. minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál a két modul verziószáma felcserélődik a naplóban a fájl egy 2005-ös driver-csomagból maradt 13. megfigyelés után a rendszeróra 13 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A jövőbeli változat 13. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 13. IT-jegyzőkönyv / IT note — HU: A 11. betöltésnél a párhuzamos DLL már a 12. verziószámot mutatta. | EN: On the 11th load the shadow DLL already showed version 12. Kapcsolódó dossziék / Related dossiers: SCP-PC-055, SCP-PC-005" aria-label="SCP-PC-094 – A jövőbeli Illesztő-árnyék dosszié megnyitása" style="--i:9">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-094</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A jövőbeli Illesztő-árnyék</h3>
+        <span class="card__excerpt">A modul mellé mindig egy azonos, de más néven betöltődő könyvtárat rendelő entitás. A jövőbeli változat különösen minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-095.html" data-pc-card data-class="Euclid" data-search="SCP-PC-095 A néma Illesztő-árnyék Silent Driver Shadow a betöltés után is megjelenő párhuzamos könyvtár anomáliája – a néma változat Euclid Offline A modul mellé mindig egy azonos, de más néven betöltődő könyvtárat rendelő entitás. A néma változat különösen minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál. A néma Illesztő-árnyék: a párhuzamos is ugyanaz. minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál a két modul verziószáma felcserélődik a naplóban a fájl egy 2005-ös driver-csomagból maradt 14. megfigyelés után a rendszeróra 14 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A néma változat 14. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 14. IT-jegyzőkönyv / IT note — HU: A 11. betöltésnél a párhuzamos DLL már a 12. verziószámot mutatta. | EN: On the 11th load the shadow DLL already showed version 12. Kapcsolódó dossziék / Related dossiers: SCP-PC-062, SCP-PC-012" aria-label="SCP-PC-095 – A néma Illesztő-árnyék dosszié megnyitása" style="--i:10">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-095</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A néma Illesztő-árnyék</h3>
+        <span class="card__excerpt">A modul mellé mindig egy azonos, de más néven betöltődő könyvtárat rendelő entitás. A néma változat különösen minden 11. betöltésnél egy párhuzamos, de azonos hash-ű DLL-t regisztrál.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-096.html" data-pc-card data-class="Safe" data-search="SCP-PC-096 Az éjszakai Folyamat-szellem Nocturnal Process Ghost a leállított, de naplóban tovább élő folyamat anomáliája – az éjszakai változat Safe Megfigyelt A kilépés után is egy csendes, dokumentált sort hátrahagyó entitás. Az éjszakai változat különösen minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban. Az éjszakai Folyamat-szellem: a kilépett folyamat is mesél. minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban a sor a következő folyamat nevét tartalmazza a minta egy 2013-as monitoringszkriptből származik 14. megfigyelés után a rendszeróra 14 perccel visszaugrik. Karantén-napló / Quarantine log — HU: Az éjszakai változat 14. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 14. IT-jegyzőkönyv / IT note — HU: A 11. kilépés után a napló már a 12. folyamat nevét írta ki. | EN: After the 11th exit the log already printed the 12th process name. Kapcsolódó dossziék / Related dossiers: SCP-PC-069, SCP-PC-019" aria-label="SCP-PC-096 – Az éjszakai Folyamat-szellem dosszié megnyitása" style="--i:11">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-096</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">Az éjszakai Folyamat-szellem</h3>
+        <span class="card__excerpt">A kilépés után is egy csendes, dokumentált sort hátrahagyó entitás. Az éjszakai változat különösen minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-097.html" data-pc-card data-class="Euclid" data-search="SCP-PC-097 A tükrözött Folyamat-szellem Mirrored Process Ghost a leállított, de naplóban tovább élő folyamat anomáliája – a tükrözött változat Euclid Tárolt A kilépés után is egy csendes, dokumentált sort hátrahagyó entitás. A tükrözött változat különösen minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban. A tükrözött Folyamat-szellem: a kilépett folyamat is mesél. minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban a sor a következő folyamat nevét tartalmazza a minta egy 2013-as monitoringszkriptből származik 15. megfigyelés után a rendszeróra 15 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A tükrözött változat 15. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 15. IT-jegyzőkönyv / IT note — HU: A 11. kilépés után a napló már a 12. folyamat nevét írta ki. | EN: After the 11th exit the log already printed the 12th process name. Kapcsolódó dossziék / Related dossiers: SCP-PC-076, SCP-PC-026" aria-label="SCP-PC-097 – A tükrözött Folyamat-szellem dosszié megnyitása" style="--i:0">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-097</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A tükrözött Folyamat-szellem</h3>
+        <span class="card__excerpt">A kilépés után is egy csendes, dokumentált sort hátrahagyó entitás. A tükrözött változat különösen minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-098.html" data-pc-card data-class="Keter" data-search="SCP-PC-098 Az elfelejtett Folyamat-szellem Forgotten Process Ghost a leállított, de naplóban tovább élő folyamat anomáliája – az elfelejtett változat Keter Aktív A kilépés után is egy csendes, dokumentált sort hátrahagyó entitás. Az elfelejtett változat különösen minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban. Az elfelejtett Folyamat-szellem: a kilépett folyamat is mesél. minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban a sor a következő folyamat nevét tartalmazza a minta egy 2013-as monitoringszkriptből származik 16. megfigyelés után a rendszeróra 16 perccel visszaugrik. Karantén-napló / Quarantine log — HU: Az elfelejtett változat 16. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 16. IT-jegyzőkönyv / IT note — HU: A 11. kilépés után a napló már a 12. folyamat nevét írta ki. | EN: After the 11th exit the log already printed the 12th process name. Kapcsolódó dossziék / Related dossiers: SCP-PC-083, SCP-PC-033" aria-label="SCP-PC-098 – Az elfelejtett Folyamat-szellem dosszié megnyitása" style="--i:1">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-098</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">Az elfelejtett Folyamat-szellem</h3>
+        <span class="card__excerpt">A kilépés után is egy csendes, dokumentált sort hátrahagyó entitás. Az elfelejtett változat különösen minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-099.html" data-pc-card data-class="Euclid" data-search="SCP-PC-099 A jövőbeli Folyamat-szellem Future Process Ghost a leállított, de naplóban tovább élő folyamat anomáliája – a jövőbeli változat Euclid Karanténban A kilépés után is egy csendes, dokumentált sort hátrahagyó entitás. A jövőbeli változat különösen minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban. A jövőbeli Folyamat-szellem: a kilépett folyamat is mesél. minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban a sor a következő folyamat nevét tartalmazza a minta egy 2013-as monitoringszkriptből származik 17. megfigyelés után a rendszeróra 17 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A jövőbeli változat 17. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 17. IT-jegyzőkönyv / IT note — HU: A 11. kilépés után a napló már a 12. folyamat nevét írta ki. | EN: After the 11th exit the log already printed the 12th process name. Kapcsolódó dossziék / Related dossiers: SCP-PC-090, SCP-PC-040" aria-label="SCP-PC-099 – A jövőbeli Folyamat-szellem dosszié megnyitása" style="--i:2">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-099</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A jövőbeli Folyamat-szellem</h3>
+        <span class="card__excerpt">A kilépés után is egy csendes, dokumentált sort hátrahagyó entitás. A jövőbeli változat különösen minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-100.html" data-pc-card data-class="Keter" data-search="SCP-PC-100 A néma Folyamat-szellem Silent Process Ghost a leállított, de naplóban tovább élő folyamat anomáliája – a néma változat Keter Offline A kilépés után is egy csendes, dokumentált sort hátrahagyó entitás. A néma változat különösen minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban. A néma Folyamat-szellem: a kilépett folyamat is mesél. minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban a sor a következő folyamat nevét tartalmazza a minta egy 2013-as monitoringszkriptből származik 18. megfigyelés után a rendszeróra 18 perccel visszaugrik. Karantén-napló / Quarantine log — HU: A néma változat 18. mintájában azonos hash jelent meg. | EN: The same hash appeared in sample 18. IT-jegyzőkönyv / IT note — HU: A 11. kilépés után a napló már a 12. folyamat nevét írta ki. | EN: After the 11th exit the log already printed the 12th process name. Kapcsolódó dossziék / Related dossiers: SCP-PC-097, SCP-PC-047" aria-label="SCP-PC-100 – A néma Folyamat-szellem dosszié megnyitása" style="--i:3">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-100</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A néma Folyamat-szellem</h3>
+        <span class="card__excerpt">A kilépés után is egy csendes, dokumentált sort hátrahagyó entitás. A néma változat különösen minden 11. kilépésnél egy azonos PID-ű, de már nem futó sort hagy a naplóban.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
     </div>
 
     <div class="empty-state" data-pc-empty hidden>
-      <span class="empty-state__code" aria-hidden="true">0 / 050</span>
+      <span class="empty-state__code" aria-hidden="true">0 / 100</span>
       <h3>Nincs találat</h3>
       <p>Próbálj másik nevet, fogalmat, naplóbejegyzést vagy veszélyességi osztályt.</p>
       <button class="button button--ghost button--small" type="button" data-pc-reset>Összes dosszié megjelenítése</button>
     </div>
 
-    <p class="franchise-note">Az SCP-PC szekció az SCP Entitásarchívum önálló, rajongói kiegészítése. A benne szereplő SCP-PC-001–050 tételek nem részei a fő 3000-es archívumnak, az SCP-DEVIL-nek vagy az Interdimensionális szekciónak.</p>
+    <p class="franchise-note">Az SCP-PC szekció az SCP Entitásarchívum önálló, rajongói kiegészítése. A benne szereplő SCP-PC-001–100 tételek nem részei a fő 3000-es archívumnak, az SCP-DEVIL-nek, az SCP-ITEM-nek, az SCP-GATES-nek, az SCP-ANOMALY-nek vagy az Interdimensionális szekciónak.</p>
   </section>
 </main>
   
@@ -573,7 +1023,7 @@
       <span class="site-footer__sigil" aria-hidden="true"><img src="../assets/scp-logo.svg" alt=""></span>
       <div>
         <strong>Entitásarchívum</strong>
-        <span>3000 SCP · 100 MTF · 400 SCP-DEVIL · 50 SCP-PC · 100 SCP-ITEM · 100 SCP-GATES · 100 SCP-ANOMALY · 5 tanács · 100 interdimenziós</span>
+        <span>3000 SCP · 100 MTF · 400 SCP-DEVIL · 100 SCP-PC · 100 SCP-ITEM · 100 SCP-GATES · 100 SCP-ANOMALY · 5 tanács · 100 interdimenziós</span>
       </div>
     </div>
     <p class="site-footer__note">Rajongói archívum. Nem hivatalos SCP Foundation- és Chainsaw Man-kiadvány.</p>

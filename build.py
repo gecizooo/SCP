@@ -551,7 +551,7 @@ def build_index() -> str:
       <a class="hub-card" href="pc/index.html">
         <span class="hub-card__meta">{PC_TOTAL:02d} dosszié</span>
         <strong>SCP-PC</strong>
-        <span>Reset-hurkok, szerver-szellemek és újraindítási anomáliák.</span>
+        <span>Reset-hurkok, vírusok, rootkitok és újraindítási anomáliák.</span>
         <span class="hub-card__arrow" aria-hidden="true">→</span>
       </a>
       <a class="hub-card" href="item/index.html">
@@ -1334,7 +1334,7 @@ def build_pc_index() -> str:
     <div class="wrap hero__inner">
       <p class="kicker"><img class="kicker__logo" src="../assets/scp-logo.svg" alt=""><span class="kicker__line" aria-hidden="true"></span>BELSŐ ARCHÍVUM<span class="kicker__sep">/</span>SCP-PC</p>
       <h1 class="hero__title">A resetek<br> <span>archívuma.</span></h1>
-      <p class="hero__lead">{esc(PC_SITE['meta']['subtitle'])} Számítógépek, szerverek, boot-folyamatok és visszaállítási pontok SCP-stílusú dossziékban, saját SCP-PC azonosítókkal.</p>
+      <p class="hero__lead">{esc(PC_SITE['meta']['subtitle'])} Számítógépek, szerverek, boot-folyamatok, vírusok, rootkitok és visszaállítási pontok SCP-stílusú dossziékban, saját SCP-PC azonosítókkal.</p>
       <div class="hero__actions">
         <a class="button button--primary" href="#jegyzek">Dossziék megnyitása <span aria-hidden="true">↓</span></a>
         <a class="button button--ghost" href="../index.html">Vissza az SCP-archívumhoz <span aria-hidden="true">→</span></a>
@@ -1343,7 +1343,7 @@ def build_pc_index() -> str:
         <div class="stats__item"><dt>Entitás</dt><dd>{PC_TOTAL:02d}</dd></div>
         <div class="stats__item"><dt>Osztály</dt><dd>{len(PC_CLASSES):02d}</dd></div>
         <div class="stats__item"><dt>Dosszié</dt><dd>{PC_TOTAL:02d}</dd></div>
-        <div class="stats__item"><dt>Témakör</dt><dd>10</dd></div>
+        <div class="stats__item"><dt>Témakör</dt><dd>20</dd></div>
       </dl>
     </div>
   </section>
@@ -1352,11 +1352,11 @@ def build_pc_index() -> str:
     <div class="feature-strip" aria-label="Az SCP-PC szekció jellemzői">
       <div class="feature">
         <span class="feature__num">01</span>
-        <div><strong>Resetek főként</strong><span>Újraindítási hurkok, hideg boot és visszaállítási pontok.</span></div>
+        <div><strong>Resetek és vírusok</strong><span>Újraindítási hurkok, malware, féreg, trójai és bootkit.</span></div>
       </div>
       <div class="feature">
         <span class="feature__num">02</span>
-        <div><strong>Szerver és IT</strong><span>Szerver-szellemek, cache-emlékek, firmware és port-resetek.</span></div>
+        <div><strong>Szerver, malware, IT</strong><span>Szerver-szellemek, rootkit, DLL-árnyék, cache-mérgezés és firmware.</span></div>
       </div>
       <div class="feature">
         <span class="feature__num">03</span>
