@@ -1503,7 +1503,7 @@ def build_dimension_index() -> str:
     <div class="wrap hero__inner">
       <p class="kicker"><img class="kicker__logo" src="../assets/scp-logo.svg" alt=""><span class="kicker__line" aria-hidden="true"></span>BELSŐ ARCHÍVUM<span class="kicker__sep">/</span>INTERDIMENSIONÁLIS</p>
       <h1 class="hero__title">A dimenziók<br> <span>határán.</span></h1>
-      <p class="hero__lead">{esc(DIMENSION_SITE['meta']['subtitle'])} Az SCP-1001–1010 külön szekciót alkotnak: nem részei a fő 1000-es archívumnak, de ugyanolyan SCP-stílusú dossziékkal rendelkeznek. A szekciót az <a class="meta-link" href="../council/o9.html">O9 Tanács</a> felügyeli.</p>
+      <p class="hero__lead">{esc(DIMENSION_SITE['meta']['subtitle'])} Az SCP-1001–1010 külön szekciót alkotnak: nem részei a fő 3000-es archívumnak, de ugyanolyan SCP-stílusú dossziékkal rendelkeznek. A szekciót az <a class="meta-link" href="../council/o9.html">O9 Tanács</a> felügyeli.</p>
       <div class="hero__actions">
         <a class="button button--primary" href="#jegyzek">Dossziék megnyitása <span aria-hidden="true">↓</span></a>
         <a class="button button--ghost" href="../council/index.html">Tanácsok <span aria-hidden="true">→</span></a>
@@ -1521,7 +1521,7 @@ def build_dimension_index() -> str:
     <div class="feature-strip" aria-label="Az Interdimensionális szekció jellemzői">
       <div class="feature">
         <span class="feature__num">01</span>
-        <div><strong>Külön szekció</strong><span>Az SCP-1001–1010 nem keveredik a fő 1000-es SCP-listába.</span></div>
+        <div><strong>Külön szekció</strong><span>Az SCP-1001–1010 nem keveredik a fő 3000-es SCP-listába.</span></div>
       </div>
       <div class="feature">
         <span class="feature__num">02</span>
@@ -1727,7 +1727,7 @@ def build_dimension_detail(item: dict) -> str:
           {render_body(item, "../")}
           <p class="link-note">
             <span class="link-note__mark" aria-hidden="true">↗</span>
-            Ez az entitás a külön Interdimensionális szekció része, nem a fő 1000-es SCP-archívumé. A szövegben szereplő SCP-azonosítók a megfelelő dossziéra mutatnak.
+            Ez az entitás a külön Interdimensionális szekció része, nem a fő 3000-es SCP-archívumé. A szövegben szereplő SCP-azonosítók a megfelelő dossziéra mutatnak.
           </p>
         </section>
 
@@ -1827,15 +1827,12 @@ def archive_map(current_id: str) -> str:
         for sid in IDS:
             if series_key(sid) != key:
                 continue
-            target_title = esc(BY_ID[sid]["title"])
             if sid == current_id:
                 attr = ' class="map__item is-current" aria-current="page"'
             else:
                 attr = ' class="map__item"'
             links.append(
-                f'<a{attr} href="../scp/scp-{sid}.html" '
-                f'title="SCP-{sid} – {target_title}" '
-                f'aria-label="SCP-{sid} – {target_title}">SCP-{sid}</a>'
+                f'<a{attr} href="../scp/scp-{sid}.html">SCP-{sid}</a>'
             )
         groups.append(
             f'<div class="map-group">'

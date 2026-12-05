@@ -16,12 +16,12 @@ def load_devils() -> list[dict]:
 def test_devil_count_and_identifiers_are_separate():
     devils = load_devils()
 
-    assert len(devils) == 200
+    assert len(devils) == 400
     assert [item["code"] for item in devils] == [
-        f"SCP-DEVIL-{index:03d}" for index in range(1, 201)
+        f"SCP-DEVIL-{index:03d}" for index in range(1, 401)
     ]
-    assert len({item["name"] for item in devils}) == 200
-    assert len({item["slug"] for item in devils}) == 200
+    assert len({item["name"] for item in devils}) == 400
+    assert len({item["slug"] for item in devils}) == 400
     assert all(item["code"].startswith("SCP-DEVIL-") for item in devils)
 
 

@@ -14,9 +14,9 @@ def test_health():
     assert response.status_code == 200
     payload = response.json()
     assert payload["status"] == "ok"
-    assert payload["scps"] == 1000
+    assert payload["scps"] == 3000
     assert payload["mtf"] == 100
-    assert payload["devil"] == 200
+    assert payload["devil"] == 400
     assert payload["council"] == 5
     assert payload["dimension"] == 10
 
@@ -25,7 +25,7 @@ def test_home_page():
     response = client.get("/")
     assert response.status_code == 200
     assert "Minden entitás" in response.text
-    assert "1000" in response.text
+    assert "3000" in response.text
     assert "council/index.html" in response.text
     assert "dimension/index.html" in response.text
 
@@ -88,15 +88,15 @@ def test_scp_api_detail():
 
 
 def test_four_digit_scp_support():
-    response = client.get("/api/scps/1000")
+    response = client.get("/api/scps/3010")
     assert response.status_code == 200
-    assert response.json()["id"] == "1000"
-    page = client.get("/scp/scp-1000.html")
+    assert response.json()["id"] == "3010"
+    page = client.get("/scp/scp-3010.html")
     assert page.status_code == 200
-    assert "SCP-1000" in page.text
-    redirect = client.get("/scp/1000", follow_redirects=False)
+    assert "SCP-3010" in page.text
+    redirect = client.get("/scp/3010", follow_redirects=False)
     assert redirect.status_code == 307
-    assert redirect.headers["location"] == "/scp/scp-1000.html"
+    assert redirect.headers["location"] == "/scp/scp-3010.html"
 
 
 def test_mtf_api_filter():
@@ -137,7 +137,7 @@ def test_devil_api():
     response = client.get("/api/devil")
     assert response.status_code == 200
     payload = response.json()
-    assert payload["total"] == 200
+    assert payload["total"] == 400
     assert payload["limit"] == 50
     assert payload["count"] == 50
     assert len(payload["items"]) == 50
@@ -152,9 +152,9 @@ def test_devil_api():
     assert detail.status_code == 200
     assert detail.json()["url"] == "/devil/scp-devil-001.html"
 
-    last = client.get("/api/devil/200")
+    last = client.get("/api/devil/400")
     assert last.status_code == 200
-    assert last.json()["url"] == "/devil/scp-devil-200.html"
+    assert last.json()["url"] == "/devil/scp-devil-400.html"
 
 
 def test_council_index_and_detail():
