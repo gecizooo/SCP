@@ -23,8 +23,8 @@ ROOT = Path(__file__).resolve().parent
 DATA_FILE = ROOT / "data" / "scps.json"
 BUILD_SCRIPT = ROOT / "build.py"
 
-ID_RE = re.compile(r"^\d{3}$")
-SCP_REF_RE = re.compile(r"SCP-(\d{3})\b")
+ID_RE = re.compile(r"^\d{3,4}$")
+SCP_REF_RE = re.compile(r"SCP-(\d{3,4})\b")
 
 DEFAULT_META: dict[str, str] = {
     "title": "SCP Entitásarchívum",
@@ -106,7 +106,7 @@ def normalize_site(raw: Any) -> dict[str, Any]:
         if not ID_RE.fullmatch(sid):
             raise SiteError(
                 f"A(z) {index}. bejegyzés azonosítója érvénytelen: {sid!r}. "
-                "Háromjegyű számot kell használni (pl. 042)."
+                "Három- vagy négyjegyű számot kell használni (pl. 042 vagy 1000)."
             )
         if sid in seen:
             raise SiteError(f"Az SCP-{sid} azonosító többször szerepel.")
@@ -199,8 +199,8 @@ def next_id(scps: list[dict[str, Any]]) -> str:
         if ID_RE.fullmatch(_clean_text(entry.get("id")))
     ]
     candidate = max(numbers, default=0) + 1
-    if candidate > 999:
-        raise SiteError("Minden háromjegyű azonosító foglalt (SCP-001–SCP-999).")
+    if candidate > 9999:
+        raise SiteError("Minden elérhető azonosító foglalt (SCP-001–SCP-9999).")
     return f"{candidate:03d}"
 
 
@@ -291,7 +291,7 @@ def validate_entry(
     sid = _clean_text(entry.get("id"))
 
     if not ID_RE.fullmatch(sid):
-        errors.append("Az azonosító pontosan háromjegyű szám legyen (pl. 042).")
+        errors.append("Az azonosító három- vagy négyjegyű szám legyen (pl. 042 vagy 1000).")
     if not _clean_text(entry.get("title")):
         errors.append("A cím nem lehet üres.")
 

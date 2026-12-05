@@ -189,11 +189,11 @@ def home_file() -> FileResponse:
 @app.get("/scp/{name}")
 def scp_page(name: str):
     if name.endswith(".html"):
-        match = re.fullmatch(r"scp-(\d{3})\.html", name)
+        match = re.fullmatch(r"scp-(\d{3,4})\.html", name)
         if not match or scp_by_id(match.group(1)) is None:
             raise HTTPException(status_code=404)
         return html_file(ROOT / "scp" / name)
-    if re.fullmatch(r"\d{3}", name):
+    if re.fullmatch(r"\d{3,4}", name):
         if scp_by_id(name) is None:
             raise HTTPException(status_code=404)
         return RedirectResponse(f"/scp/scp-{name}.html", status_code=307)
@@ -276,7 +276,7 @@ def api_scps(
 
 @app.get("/api/scps/{scp_id}")
 def api_scp(scp_id: str) -> dict[str, Any]:
-    match = re.fullmatch(r"(?:scp-)?(\d{3})", scp_id.strip(), re.IGNORECASE)
+    match = re.fullmatch(r"(?:scp-)?(\d{3,4})", scp_id.strip(), re.IGNORECASE)
     if not match:
         raise HTTPException(status_code=404)
     entry = scp_by_id(match.group(1))

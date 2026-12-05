@@ -14,7 +14,7 @@ def test_health():
     assert response.status_code == 200
     payload = response.json()
     assert payload["status"] == "ok"
-    assert payload["scps"] == 500
+    assert payload["scps"] == 1000
     assert payload["mtf"] == 100
 
 
@@ -22,7 +22,7 @@ def test_home_page():
     response = client.get("/")
     assert response.status_code == 200
     assert "Minden entitás" in response.text
-    assert "500" in response.text
+    assert "1000" in response.text
 
 
 def test_scp_page():
@@ -82,6 +82,18 @@ def test_scp_api_detail():
     assert payload["url"] == "/scp/scp-001.html"
 
 
+def test_four_digit_scp_support():
+    response = client.get("/api/scps/1000")
+    assert response.status_code == 200
+    assert response.json()["id"] == "1000"
+    page = client.get("/scp/scp-1000.html")
+    assert page.status_code == 200
+    assert "SCP-1000" in page.text
+    redirect = client.get("/scp/1000", follow_redirects=False)
+    assert redirect.status_code == 307
+    assert redirect.headers["location"] == "/scp/scp-1000.html"
+
+
 def test_mtf_api_filter():
     response = client.get("/api/mtf", params={"category": "language"})
     assert response.status_code == 200
@@ -100,12 +112,12 @@ def test_mtf_api_detail():
 
 
 def test_api_404_is_json():
-    response = client.get("/api/scps/999")
+    response = client.get("/api/scps/1001")
     assert response.status_code == 404
     assert response.headers["content-type"].startswith("application/json")
 
 
 def test_html_404():
-    response = client.get("/scp/999")
+    response = client.get("/scp/1001")
     assert response.status_code == 404
     assert "404" in response.text

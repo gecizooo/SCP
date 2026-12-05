@@ -59,7 +59,7 @@ def test_load_rejects_invalid_id(tmp_path: Path):
     site["scps"][0]["id"] = "1"
     write_site(path, site)
 
-    with pytest.raises(model.SiteError, match="Háromjegyű"):
+    with pytest.raises(model.SiteError, match="Három- vagy négyjegyű"):
         model.load_site(path)
 
 
@@ -85,8 +85,11 @@ def test_next_id():
     assert model.next_id([]) == "001"
     assert model.next_id([{"id": "001"}, {"id": "089"}]) == "090"
 
+    assert model.next_id([{"id": "999"}]) == "1000"
+    assert model.next_id([{"id": "1000"}]) == "1001"
+
     with pytest.raises(model.SiteError, match="foglalt"):
-        model.next_id([{"id": "999"}])
+        model.next_id([{"id": "9999"}])
 
 
 def test_template_entry():

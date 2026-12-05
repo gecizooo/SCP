@@ -1174,7 +1174,7 @@ class AdminApp(App):
         fields = BoxLayout(size_hint_y=None, height=dp(64), spacing=dp(14))
         self.id_field = Field(
             "Azonosító",
-            hint="pl. 042",
+            hint="pl. 042 vagy 1000",
             input_height=42,
             font_size=13,
             mono_font=True,
@@ -1545,7 +1545,7 @@ class AdminApp(App):
     def _on_id_changed(self, input_widget, value: str) -> None:
         if self._syncing:
             return
-        clean = "".join(char for char in value if char.isdigit())[:3]
+        clean = "".join(char for char in value if char.isdigit())[:4]
         if clean != value:
             self._syncing = True
             try:

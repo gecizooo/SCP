@@ -68,7 +68,7 @@
 
     const updateQuery = (rawValue) => {
       query = normalize(rawValue);
-      query = query.replace(/\bscp[\s-]+(\d{1,3})\b/g, (_match, digits) => {
+      query = query.replace(/\bscp[\s-]+(\d{1,4})\b/g, (_match, digits) => {
         return `scp-${digits.padStart(3, "0")}`;
       });
       applyFilters();

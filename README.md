@@ -1,11 +1,11 @@
 # SCP Entitásarchívum
 
-Statikus, teljesen összelinkelt HTML-archívum 500 SCP-entitásdokumentumhoz és 100 mobilis feladatcsoporthoz.
+Statikus, teljesen összelinkelt HTML-archívum 1000 SCP-entitásdokumentumhoz és 100 mobilis feladatcsoporthoz.
 
 ## Mit tartalmaz?
 
 - **`index.html`** – nyitóoldal keresővel, sorozatszűrővel és az összes SCP kártyájával.
-- **`scp/scp-001.html` … `scp/scp-500.html`** – minden azonosítóhoz külön, önálló dokumentumoldal.
+- **`scp/scp-001.html` … `scp/scp-1000.html`** – minden azonosítóhoz külön, önálló dokumentumoldal.
 - **`mtf/index.html`** – az MTF-archívum kereshető, kategóriaszűrős áttekintője.
 - **`mtf/<kod>.html`** – 100 önálló MTF-dosszié.
 - **`404.html`** – saját hibaoldal.
@@ -131,8 +131,10 @@ A felület főbb részei:
   a `data/scps.backup-263-before-rewrite.json` (a leírások újraírása előtti),
   a `data/scps.backup-263-before-cleanup.json` (a régi felsorolások
   eltávolítása előtti) és a `data/scps.backup-263-before-500.json`
-  (az 500-ra bővítés előtti), valamint a `data/scps.backup-500-before-enrich.json`
-  (az új bejegyzések szövegeinek egyedivé tétele előtti) állapotok is megmaradtak.
+  (az 500-ra bővítés előtti), a `data/scps.backup-500-before-enrich.json`
+  (az új bejegyzések szövegeinek egyedivé tétele előtti) és a
+  `data/scps.backup-500-before-1000.json` (az 1000-re bővítés előtti)
+  állapotok is megmaradtak.
 - **Előnézet böngészőben** – mentés után megnyitja az adott SCP generált oldalát.
 - **Törlés** – megerősítés után eltávolítja a bejegyzést, majd újragenerál.
 
@@ -163,10 +165,10 @@ A generátor minden szinten külön oldalra mutató hivatkozásokat készít:
 2. **Szövegen belüli hivatkozások** – a `description` és `bullets` mezőkben szereplő összes `SCP-XXX` automatikusan a megfelelő dokumentumra linkel.
 3. **Kimenő és bejövő hivatkozások** – a részoldal oldalsávja kiszámolja, mely dokumentumokra hivatkozik az adott bejegyzés, és melyek hivatkoznak rá vissza.
 4. **Előző / következő dokumentum** – minden oldal alján lapozható.
-5. **Archívumtérkép** – minden részoldalon megtalálható mind az 500 azonosító, közvetlen linkkel.
+5. **Archívumtérkép** – minden részoldalon megtalálható mind az 1000 azonosító, közvetlen linkkel.
 6. **Morzsamenü, fejléc, lábléc** – szintén a megfelelő oldalakra mutatnak.
 
-A generálás után a linkek ellenőrizhetők; a jelenlegi buildben nincs törött belső hivatkozás, és 1039 egyedi kereszthivatkozás szerepel az archívumban.
+A generálás után a linkek ellenőrizhetők; a jelenlegi buildben nincs törött belső hivatkozás, és 2039 egyedi kereszthivatkozás szerepel az archívumban.
 
 ## A bejegyzések szerkezete
 
@@ -183,10 +185,10 @@ Minden dokumentum egységes, kétnyelvű SCP-vázlatot követ:
 A magyar leírás a dokumentum bevezetője, az angol szövegek pedig összefoglaló
 jellegűek. A 241 nem manuális bejegyzés magyar leírása 2–4 mondatos, egységes
 SCP-stílusú szöveg; a 179–200 közötti 22 bejegyzés külön, kétnyelvű
-kidolgozást kapott. A 090–103 és a 278–500 közötti azonosítókat generált
-bejegyzésekkel töltöttem fel, így az archívum 001–500-ig folyamatos. A 237 új
-bejegyzés egyedi viselkedés-, megjegyzés- és angol összefoglaló szöveget kapott;
-a korábbi 263 bejegyzés tartalma változatlan maradt. A régi, töredékes felsoroláspontokat eltávolítottam, a
+kidolgozást kapott. A 090–103, 278–500 és 501–1000 közötti azonosítókat generált
+bejegyzésekkel töltöttem fel, így az archívum 001–1000-ig folyamatos. A 237
+és az 500 új bejegyzés egyedi viselkedés-, megjegyzés- és angol összefoglaló
+szöveget kapott; a korábbi 263 bejegyzés tartalma változatlan maradt. A régi, töredékes felsoroláspontokat eltávolítottam, a
 201–277 közötti névmezők pedig „Alternatív név / Alternative name” címkével
 szerepelnek. A vázlat az admin felület „Sablon” gombjával új bejegyzésekhez is
 beszúrható.
@@ -202,7 +204,7 @@ fájlt, és vegyél fel egy új elemet a `scps` tömbbe:
 
 ```json
 {
-  "id": "501",
+  "id": "1001",
   "title": "Az új entitás címe",
   "description": "Opcionális leírás. Az SCP-001 hivatkozás automatikusan linkelődik.",
   "bullets": [
@@ -220,13 +222,13 @@ python3 build.py
 
 A generátor:
 
-- létrehozza az új `scp/scp-501.html` oldalt,
+- létrehozza az új `scp/scp-1001.html` oldalt,
 - frissíti a főoldalt, a statisztikákat és az archívumtérképeket,
 - újraszámolja a bejövő/kimenő hivatkozásokat,
 - újragenerálja az MTF-indexet és mind a 100 dossziét a `data/mtf.json` alapján,
 - eltávolítja a már nem létező, korábban generált részoldalakat.
 
-Az azonosító háromjegyű, csupa szám legyen. A címek és a szövegek szabadon szerkeszthetők; a HTML-escape-elést és a linkelést a generátor végzi.
+Az azonosító három- vagy négyjegyű, csupa szám legyen. A címek és a szövegek szabadon szerkeszthetők; a HTML-escape-elést és a linkelést a generátor végzi.
 
 ## Testreszabás
 

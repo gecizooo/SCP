@@ -39,7 +39,7 @@ MTF_CATEGORY_SHORT = {
     for category in MTF_CATEGORIES
 }
 
-SCP_PATTERN = re.compile(r"SCP-(\d{3})\b")
+SCP_PATTERN = re.compile(r"SCP-(\d{3,4})\b")
 
 SERIES = {
     "early": {"label": "Első sorozat", "upper": "ELSŐ SOROZAT"},
@@ -951,8 +951,8 @@ def main() -> None:
     if len(IDS) != len(set(IDS)):
         raise SystemExit("Hiba: ismétlődő SCP-azonosító a data/scps.json fájlban.")
     for sid in IDS:
-        if not re.fullmatch(r"\d{3}", sid):
-            raise SystemExit(f"Hiba: érvénytelen azonosító: {sid!r} (háromjegyű szám kell).")
+        if not re.fullmatch(r"\d{3,4}", sid):
+            raise SystemExit(f"Hiba: érvénytelen azonosító: {sid!r} (három- vagy négyjegyű szám kell).")
     if len(MTFS) != len({item["code"] for item in MTFS}):
         raise SystemExit("Hiba: ismétlődő MTF-kód a data/mtf.json fájlban.")
 
