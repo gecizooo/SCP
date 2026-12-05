@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#08090b">
+  <title>SCP-PC – 50 dosszié // SCP Entitásarchívum</title>
+  <meta name="description" content="50 dosszié a resetek, szerverek és újraindítások határáról.">
+  <meta property="og:title" content="SCP-PC – 50 dosszié // SCP Entitásarchívum">
+  <meta property="og:description" content="50 dosszié a resetek, szerverek és újraindítások határáról.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body id="top" class="page-pc-index">
+  <a class="skip-link" href="#tartalom">Ugrás a tartalomhoz</a>
+  
+  
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../index.html" aria-label="SCP Entitásarchívum – főoldal">
+      <span class="brand__mark brand__mark--logo" aria-hidden="true"><img src="../assets/scp-logo.svg" alt=""></span>
+      <span class="brand__text"><strong>SCP</strong><small>ENTITÁS-ARCHÍVUM</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Fő navigáció">
+      <a class="site-nav__link" href="../index.html">Archívum</a>
+      <a class="site-nav__link" href="../index.html#jegyzek">Jegyzék</a>
+      <a class="site-nav__link" href="../mtf/index.html">MTF</a>
+      <a class="site-nav__link" href="../devil/index.html">SCP-DEVIL</a>
+      <a class="site-nav__link" href="../pc/index.html" aria-current="page">SCP-PC</a>
+      <a class="site-nav__link" href="../council/index.html">Tanácsok</a>
+      <a class="site-nav__link" href="../dimension/index.html">Dimenzió</a>
+      
+      <span class="system-status"><span class="system-status__dot" aria-hidden="true"></span>ONLINE</span>
+    </nav>
+  </div>
+</header>
+  
+<main id="tartalom">
+  <section class="hero">
+    <div class="wrap hero__inner">
+      <p class="kicker"><img class="kicker__logo" src="../assets/scp-logo.svg" alt=""><span class="kicker__line" aria-hidden="true"></span>BELSŐ ARCHÍVUM<span class="kicker__sep">/</span>SCP-PC</p>
+      <h1 class="hero__title">A resetek<br> <span>archívuma.</span></h1>
+      <p class="hero__lead">50 dosszié a resetek, szerverek és újraindítások határáról. Számítógépek, szerverek, boot-folyamatok és visszaállítási pontok SCP-stílusú dossziékban, saját SCP-PC azonosítókkal.</p>
+      <div class="hero__actions">
+        <a class="button button--primary" href="#jegyzek">Dossziék megnyitása <span aria-hidden="true">↓</span></a>
+        <a class="button button--ghost" href="../index.html">Vissza az SCP-archívumhoz <span aria-hidden="true">→</span></a>
+      </div>
+      <dl class="stats">
+        <div class="stats__item"><dt>Entitás</dt><dd>50</dd></div>
+        <div class="stats__item"><dt>Osztály</dt><dd>03</dd></div>
+        <div class="stats__item"><dt>Dosszié</dt><dd>50</dd></div>
+        <div class="stats__item"><dt>Témakör</dt><dd>10</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="feature-strip" aria-label="Az SCP-PC szekció jellemzői">
+      <div class="feature">
+        <span class="feature__num">01</span>
+        <div><strong>Resetek főként</strong><span>Újraindítási hurkok, hideg boot és visszaállítási pontok.</span></div>
+      </div>
+      <div class="feature">
+        <span class="feature__num">02</span>
+        <div><strong>Szerver és IT</strong><span>Szerver-szellemek, cache-emlékek, firmware és port-resetek.</span></div>
+      </div>
+      <div class="feature">
+        <span class="feature__num">03</span>
+        <div><strong>Külön azonosítók</strong><span>Az SCP-PC sorozat nem keveredik a numerikus SCP- vagy SCP-DEVIL-kódokkal.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="archive wrap" id="jegyzek" aria-labelledby="pc-jegyzek-cim">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">01 / SCP-PC JEGYZÉK</p>
+        <h2 id="pc-jegyzek-cim">Az összes dosszié</h2>
+      </div>
+      <p class="section-head__note">Válassz veszélyességi osztályt, vagy keress névre, fogalomra és reset-naplóra. A kártyák teljes felülete kattintható.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="searchbox">
+        <svg class="searchbox__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.2 4.2"></path></svg>
+        <label class="sr-only" for="pc-search">Keresés az SCP-PC archívumban</label>
+        <input id="pc-search" type="search" placeholder="Keresés névre, fogalomra, naplóra…" autocomplete="off" spellcheck="false" data-pc-search>
+        <kbd class="searchbox__key" aria-hidden="true">/</kbd>
+      </div>
+      <div class="chips" role="group" aria-label="Szűrés veszélyességi osztály szerint">
+        <button class="chip is-active" type="button" data-pc-filter="all" aria-pressed="true">Mind <span>50</span></button><button class="chip" type="button" data-pc-filter="Safe" aria-pressed="false">SAFE <span>15</span></button><button class="chip" type="button" data-pc-filter="Euclid" aria-pressed="false">EUCLID <span>20</span></button><button class="chip" type="button" data-pc-filter="Keter" aria-pressed="false">KETER <span>15</span></button>
+      </div>
+    </div>
+
+    <div class="results-line">
+      <p aria-live="polite"><strong data-pc-count>50</strong> dosszié megjelenítve</p>
+      <button class="text-button" type="button" data-pc-reset hidden>Szűrők törlése</button>
+    </div>
+
+    <div class="card-grid" data-pc-grid>
+      
+      <a class="card" href="scp-pc-001.html" data-pc-card data-class="Safe" data-search="SCP-PC-001 Az éjszakai Reset-hurok Nocturnal Reset Loop a végtelen újraindítás anomáliája – az éjszakai változat Safe Tárolt Az újraindítások sorozatát tároló entitás, amely minden reset után ugyanabba az állapotba tér vissza. Az éjszakai változat különösen minden indítás után visszaáll az előző munkamenetre. Az éjszakai Reset-hurok: a reset nem felejt. minden indítás után visszaáll az előző munkamenetre a képernyőn a boot-napló sorról sorra ismétlődik a gép BIOS-ában egy 1970 előtti dátum szerepel 11. újraindítás után a rendszeróra 11 perccel visszaugrik. Reset-napló / Reset log — HU: Az éjszakai változat 11. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 11. Szerverjegyzőkönyv / Server note — HU: A reset-gomb lenyomása után a gép 11 másodperccel később magától újraindult. | EN: The machine rebooted itself eleven seconds after the reset button was pressed. Kapcsolódó dossziék / Related dossiers: SCP-PC-004, SCP-PC-030" aria-label="SCP-PC-001 – Az éjszakai Reset-hurok dosszié megnyitása" style="--i:0">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-001</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">Az éjszakai Reset-hurok</h3>
+        <span class="card__excerpt">Az újraindítások sorozatát tároló entitás, amely minden reset után ugyanabba az állapotba tér vissza. Az éjszakai változat különösen minden indítás után visszaáll az előző munkamenetre.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-002.html" data-pc-card data-class="Euclid" data-search="SCP-PC-002 A tükrözött Reset-hurok Mirrored Reset Loop a végtelen újraindítás anomáliája – a tükrözött változat Euclid Megfigyelt Az újraindítások sorozatát tároló entitás, amely minden reset után ugyanabba az állapotba tér vissza. A tükrözött változat különösen minden indítás után visszaáll az előző munkamenetre. A tükrözött Reset-hurok: a reset nem felejt. minden indítás után visszaáll az előző munkamenetre a képernyőn a boot-napló sorról sorra ismétlődik a gép BIOS-ában egy 1970 előtti dátum szerepel 12. újraindítás után a rendszeróra 12 perccel visszaugrik. Reset-napló / Reset log — HU: A tükrözött változat 12. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 12. Szerverjegyzőkönyv / Server note — HU: A reset-gomb lenyomása után a gép 11 másodperccel később magától újraindult. | EN: The machine rebooted itself eleven seconds after the reset button was pressed. Kapcsolódó dossziék / Related dossiers: SCP-PC-011, SCP-PC-037" aria-label="SCP-PC-002 – A tükrözött Reset-hurok dosszié megnyitása" style="--i:1">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-002</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A tükrözött Reset-hurok</h3>
+        <span class="card__excerpt">Az újraindítások sorozatát tároló entitás, amely minden reset után ugyanabba az állapotba tér vissza. A tükrözött változat különösen minden indítás után visszaáll az előző munkamenetre.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-003.html" data-pc-card data-class="Euclid" data-search="SCP-PC-003 Az elfelejtett Reset-hurok Forgotten Reset Loop a végtelen újraindítás anomáliája – az elfelejtett változat Euclid Aktív Az újraindítások sorozatát tároló entitás, amely minden reset után ugyanabba az állapotba tér vissza. Az elfelejtett változat különösen minden indítás után visszaáll az előző munkamenetre. Az elfelejtett Reset-hurok: a reset nem felejt. minden indítás után visszaáll az előző munkamenetre a képernyőn a boot-napló sorról sorra ismétlődik a gép BIOS-ában egy 1970 előtti dátum szerepel 13. újraindítás után a rendszeróra 13 perccel visszaugrik. Reset-napló / Reset log — HU: Az elfelejtett változat 13. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 13. Szerverjegyzőkönyv / Server note — HU: A reset-gomb lenyomása után a gép 11 másodperccel később magától újraindult. | EN: The machine rebooted itself eleven seconds after the reset button was pressed. Kapcsolódó dossziék / Related dossiers: SCP-PC-018, SCP-PC-044" aria-label="SCP-PC-003 – Az elfelejtett Reset-hurok dosszié megnyitása" style="--i:2">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-003</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">Az elfelejtett Reset-hurok</h3>
+        <span class="card__excerpt">Az újraindítások sorozatát tároló entitás, amely minden reset után ugyanabba az állapotba tér vissza. Az elfelejtett változat különösen minden indítás után visszaáll az előző munkamenetre.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-004.html" data-pc-card data-class="Keter" data-search="SCP-PC-004 A jövőbeli Reset-hurok Future Reset Loop a végtelen újraindítás anomáliája – a jövőbeli változat Keter Karanténban Az újraindítások sorozatát tároló entitás, amely minden reset után ugyanabba az állapotba tér vissza. A jövőbeli változat különösen minden indítás után visszaáll az előző munkamenetre. A jövőbeli Reset-hurok: a reset nem felejt. minden indítás után visszaáll az előző munkamenetre a képernyőn a boot-napló sorról sorra ismétlődik a gép BIOS-ában egy 1970 előtti dátum szerepel 14. újraindítás után a rendszeróra 14 perccel visszaugrik. Reset-napló / Reset log — HU: A jövőbeli változat 14. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 14. Szerverjegyzőkönyv / Server note — HU: A reset-gomb lenyomása után a gép 11 másodperccel később magától újraindult. | EN: The machine rebooted itself eleven seconds after the reset button was pressed. Kapcsolódó dossziék / Related dossiers: SCP-PC-025, SCP-PC-001" aria-label="SCP-PC-004 – A jövőbeli Reset-hurok dosszié megnyitása" style="--i:3">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-004</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A jövőbeli Reset-hurok</h3>
+        <span class="card__excerpt">Az újraindítások sorozatát tároló entitás, amely minden reset után ugyanabba az állapotba tér vissza. A jövőbeli változat különösen minden indítás után visszaáll az előző munkamenetre.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-005.html" data-pc-card data-class="Safe" data-search="SCP-PC-005 A néma Reset-hurok Silent Reset Loop a végtelen újraindítás anomáliája – a néma változat Safe Offline Az újraindítások sorozatát tároló entitás, amely minden reset után ugyanabba az állapotba tér vissza. A néma változat különösen minden indítás után visszaáll az előző munkamenetre. A néma Reset-hurok: a reset nem felejt. minden indítás után visszaáll az előző munkamenetre a képernyőn a boot-napló sorról sorra ismétlődik a gép BIOS-ában egy 1970 előtti dátum szerepel 15. újraindítás után a rendszeróra 15 perccel visszaugrik. Reset-napló / Reset log — HU: A néma változat 15. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 15. Szerverjegyzőkönyv / Server note — HU: A reset-gomb lenyomása után a gép 11 másodperccel később magától újraindult. | EN: The machine rebooted itself eleven seconds after the reset button was pressed. Kapcsolódó dossziék / Related dossiers: SCP-PC-032, SCP-PC-008" aria-label="SCP-PC-005 – A néma Reset-hurok dosszié megnyitása" style="--i:4">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-005</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">A néma Reset-hurok</h3>
+        <span class="card__excerpt">Az újraindítások sorozatát tároló entitás, amely minden reset után ugyanabba az állapotba tér vissza. A néma változat különösen minden indítás után visszaáll az előző munkamenetre.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-006.html" data-pc-card data-class="Euclid" data-search="SCP-PC-006 Az éjszakai Hideg Boot Nocturnal Cold Boot a hidegindítás okozta állapotvesztés – az éjszakai változat Euclid Tárolt A hidegindításkor eltűnt memória visszatérését okozó rack. Az éjszakai változat különösen áramtalanítás után is megőrzi a RAM tartalmát. Az éjszakai Hideg Boot: a hideg is emlékszik. áramtalanítás után is megőrzi a RAM tartalmát a ventilátorok leállnak, de a processzor tovább számol a POST-üzenetek egy másik telephely sorszámait mutatják 7. újraindítás után a rendszeróra 7 perccel visszaugrik. Reset-napló / Reset log — HU: Az éjszakai változat 7. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 7. Szerverjegyzőkönyv / Server note — HU: A hideg boot után a cache-ben 11 órával korábbi képek maradtak. | EN: Images from eleven hours earlier remained in the cache after the cold boot. Kapcsolódó dossziék / Related dossiers: SCP-PC-039, SCP-PC-015" aria-label="SCP-PC-006 – Az éjszakai Hideg Boot dosszié megnyitása" style="--i:5">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-006</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">Az éjszakai Hideg Boot</h3>
+        <span class="card__excerpt">A hidegindításkor eltűnt memória visszatérését okozó rack. Az éjszakai változat különösen áramtalanítás után is megőrzi a RAM tartalmát.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-007.html" data-pc-card data-class="Keter" data-search="SCP-PC-007 A tükrözött Hideg Boot Mirrored Cold Boot a hidegindítás okozta állapotvesztés – a tükrözött változat Keter Megfigyelt A hidegindításkor eltűnt memória visszatérését okozó rack. A tükrözött változat különösen áramtalanítás után is megőrzi a RAM tartalmát. A tükrözött Hideg Boot: a hideg is emlékszik. áramtalanítás után is megőrzi a RAM tartalmát a ventilátorok leállnak, de a processzor tovább számol a POST-üzenetek egy másik telephely sorszámait mutatják 8. újraindítás után a rendszeróra 8 perccel visszaugrik. Reset-napló / Reset log — HU: A tükrözött változat 8. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 8. Szerverjegyzőkönyv / Server note — HU: A hideg boot után a cache-ben 11 órával korábbi képek maradtak. | EN: Images from eleven hours earlier remained in the cache after the cold boot. Kapcsolódó dossziék / Related dossiers: SCP-PC-046, SCP-PC-022" aria-label="SCP-PC-007 – A tükrözött Hideg Boot dosszié megnyitása" style="--i:6">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-007</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A tükrözött Hideg Boot</h3>
+        <span class="card__excerpt">A hidegindításkor eltűnt memória visszatérését okozó rack. A tükrözött változat különösen áramtalanítás után is megőrzi a RAM tartalmát.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-008.html" data-pc-card data-class="Safe" data-search="SCP-PC-008 Az elfelejtett Hideg Boot Forgotten Cold Boot a hidegindítás okozta állapotvesztés – az elfelejtett változat Safe Aktív A hidegindításkor eltűnt memória visszatérését okozó rack. Az elfelejtett változat különösen áramtalanítás után is megőrzi a RAM tartalmát. Az elfelejtett Hideg Boot: a hideg is emlékszik. áramtalanítás után is megőrzi a RAM tartalmát a ventilátorok leállnak, de a processzor tovább számol a POST-üzenetek egy másik telephely sorszámait mutatják 9. újraindítás után a rendszeróra 9 perccel visszaugrik. Reset-napló / Reset log — HU: Az elfelejtett változat 9. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 9. Szerverjegyzőkönyv / Server note — HU: A hideg boot után a cache-ben 11 órával korábbi képek maradtak. | EN: Images from eleven hours earlier remained in the cache after the cold boot. Kapcsolódó dossziék / Related dossiers: SCP-PC-003, SCP-PC-029" aria-label="SCP-PC-008 – Az elfelejtett Hideg Boot dosszié megnyitása" style="--i:7">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-008</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">Az elfelejtett Hideg Boot</h3>
+        <span class="card__excerpt">A hidegindításkor eltűnt memória visszatérését okozó rack. Az elfelejtett változat különösen áramtalanítás után is megőrzi a RAM tartalmát.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-009.html" data-pc-card data-class="Euclid" data-search="SCP-PC-009 A jövőbeli Hideg Boot Future Cold Boot a hidegindítás okozta állapotvesztés – a jövőbeli változat Euclid Karanténban A hidegindításkor eltűnt memória visszatérését okozó rack. A jövőbeli változat különösen áramtalanítás után is megőrzi a RAM tartalmát. A jövőbeli Hideg Boot: a hideg is emlékszik. áramtalanítás után is megőrzi a RAM tartalmát a ventilátorok leállnak, de a processzor tovább számol a POST-üzenetek egy másik telephely sorszámait mutatják 10. újraindítás után a rendszeróra 10 perccel visszaugrik. Reset-napló / Reset log — HU: A jövőbeli változat 10. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 10. Szerverjegyzőkönyv / Server note — HU: A hideg boot után a cache-ben 11 órával korábbi képek maradtak. | EN: Images from eleven hours earlier remained in the cache after the cold boot. Kapcsolódó dossziék / Related dossiers: SCP-PC-010, SCP-PC-036" aria-label="SCP-PC-009 – A jövőbeli Hideg Boot dosszié megnyitása" style="--i:8">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-009</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A jövőbeli Hideg Boot</h3>
+        <span class="card__excerpt">A hidegindításkor eltűnt memória visszatérését okozó rack. A jövőbeli változat különösen áramtalanítás után is megőrzi a RAM tartalmát.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-010.html" data-pc-card data-class="Keter" data-search="SCP-PC-010 A néma Hideg Boot Silent Cold Boot a hidegindítás okozta állapotvesztés – a néma változat Keter Offline A hidegindításkor eltűnt memória visszatérését okozó rack. A néma változat különösen áramtalanítás után is megőrzi a RAM tartalmát. A néma Hideg Boot: a hideg is emlékszik. áramtalanítás után is megőrzi a RAM tartalmát a ventilátorok leállnak, de a processzor tovább számol a POST-üzenetek egy másik telephely sorszámait mutatják 11. újraindítás után a rendszeróra 11 perccel visszaugrik. Reset-napló / Reset log — HU: A néma változat 11. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 11. Szerverjegyzőkönyv / Server note — HU: A hideg boot után a cache-ben 11 órával korábbi képek maradtak. | EN: Images from eleven hours earlier remained in the cache after the cold boot. Kapcsolódó dossziék / Related dossiers: SCP-PC-017, SCP-PC-043" aria-label="SCP-PC-010 – A néma Hideg Boot dosszié megnyitása" style="--i:9">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-010</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A néma Hideg Boot</h3>
+        <span class="card__excerpt">A hidegindításkor eltűnt memória visszatérését okozó rack. A néma változat különösen áramtalanítás után is megőrzi a RAM tartalmát.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-011.html" data-pc-card data-class="Safe" data-search="SCP-PC-011 Az éjszakai Szerver-szellem Nocturnal Server Ghost a leállított szerver továbbélő folyamata – az éjszakai változat Safe Tárolt A kikapcsolt hardverben tovább futó folyamatokat hordozó entitás. Az éjszakai változat különösen kikapcsolás után is fogad hálózati kéréseket. Az éjszakai Szerver-szellem: a szerver nem áll le. kikapcsolás után is fogad hálózati kéréseket a logokban idegen felhasználónevek jelennek meg a gép sorozatszáma nem szerepel a leltárban 13. újraindítás után a rendszeróra 13 perccel visszaugrik. Reset-napló / Reset log — HU: Az éjszakai változat 13. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 13. Szerverjegyzőkönyv / Server note — HU: A leállított node 11 perccel később válaszolt egy pingre. | EN: The shut-down node answered a ping eleven minutes later. Kapcsolódó dossziék / Related dossiers: SCP-PC-024, SCP-PC-050" aria-label="SCP-PC-011 – Az éjszakai Szerver-szellem dosszié megnyitása" style="--i:10">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-011</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">Az éjszakai Szerver-szellem</h3>
+        <span class="card__excerpt">A kikapcsolt hardverben tovább futó folyamatokat hordozó entitás. Az éjszakai változat különösen kikapcsolás után is fogad hálózati kéréseket.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-012.html" data-pc-card data-class="Euclid" data-search="SCP-PC-012 A tükrözött Szerver-szellem Mirrored Server Ghost a leállított szerver továbbélő folyamata – a tükrözött változat Euclid Megfigyelt A kikapcsolt hardverben tovább futó folyamatokat hordozó entitás. A tükrözött változat különösen kikapcsolás után is fogad hálózati kéréseket. A tükrözött Szerver-szellem: a szerver nem áll le. kikapcsolás után is fogad hálózati kéréseket a logokban idegen felhasználónevek jelennek meg a gép sorozatszáma nem szerepel a leltárban 14. újraindítás után a rendszeróra 14 perccel visszaugrik. Reset-napló / Reset log — HU: A tükrözött változat 14. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 14. Szerverjegyzőkönyv / Server note — HU: A leállított node 11 perccel később válaszolt egy pingre. | EN: The shut-down node answered a ping eleven minutes later. Kapcsolódó dossziék / Related dossiers: SCP-PC-031, SCP-PC-007" aria-label="SCP-PC-012 – A tükrözött Szerver-szellem dosszié megnyitása" style="--i:11">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-012</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A tükrözött Szerver-szellem</h3>
+        <span class="card__excerpt">A kikapcsolt hardverben tovább futó folyamatokat hordozó entitás. A tükrözött változat különösen kikapcsolás után is fogad hálózati kéréseket.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-013.html" data-pc-card data-class="Euclid" data-search="SCP-PC-013 Az elfelejtett Szerver-szellem Forgotten Server Ghost a leállított szerver továbbélő folyamata – az elfelejtett változat Euclid Aktív A kikapcsolt hardverben tovább futó folyamatokat hordozó entitás. Az elfelejtett változat különösen kikapcsolás után is fogad hálózati kéréseket. Az elfelejtett Szerver-szellem: a szerver nem áll le. kikapcsolás után is fogad hálózati kéréseket a logokban idegen felhasználónevek jelennek meg a gép sorozatszáma nem szerepel a leltárban 15. újraindítás után a rendszeróra 15 perccel visszaugrik. Reset-napló / Reset log — HU: Az elfelejtett változat 15. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 15. Szerverjegyzőkönyv / Server note — HU: A leállított node 11 perccel később válaszolt egy pingre. | EN: The shut-down node answered a ping eleven minutes later. Kapcsolódó dossziék / Related dossiers: SCP-PC-038, SCP-PC-014" aria-label="SCP-PC-013 – Az elfelejtett Szerver-szellem dosszié megnyitása" style="--i:0">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-013</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">Az elfelejtett Szerver-szellem</h3>
+        <span class="card__excerpt">A kikapcsolt hardverben tovább futó folyamatokat hordozó entitás. Az elfelejtett változat különösen kikapcsolás után is fogad hálózati kéréseket.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-014.html" data-pc-card data-class="Keter" data-search="SCP-PC-014 A jövőbeli Szerver-szellem Future Server Ghost a leállított szerver továbbélő folyamata – a jövőbeli változat Keter Karanténban A kikapcsolt hardverben tovább futó folyamatokat hordozó entitás. A jövőbeli változat különösen kikapcsolás után is fogad hálózati kéréseket. A jövőbeli Szerver-szellem: a szerver nem áll le. kikapcsolás után is fogad hálózati kéréseket a logokban idegen felhasználónevek jelennek meg a gép sorozatszáma nem szerepel a leltárban 16. újraindítás után a rendszeróra 16 perccel visszaugrik. Reset-napló / Reset log — HU: A jövőbeli változat 16. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 16. Szerverjegyzőkönyv / Server note — HU: A leállított node 11 perccel később válaszolt egy pingre. | EN: The shut-down node answered a ping eleven minutes later. Kapcsolódó dossziék / Related dossiers: SCP-PC-045, SCP-PC-021" aria-label="SCP-PC-014 – A jövőbeli Szerver-szellem dosszié megnyitása" style="--i:1">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-014</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A jövőbeli Szerver-szellem</h3>
+        <span class="card__excerpt">A kikapcsolt hardverben tovább futó folyamatokat hordozó entitás. A jövőbeli változat különösen kikapcsolás után is fogad hálózati kéréseket.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-015.html" data-pc-card data-class="Safe" data-search="SCP-PC-015 A néma Szerver-szellem Silent Server Ghost a leállított szerver továbbélő folyamata – a néma változat Safe Offline A kikapcsolt hardverben tovább futó folyamatokat hordozó entitás. A néma változat különösen kikapcsolás után is fogad hálózati kéréseket. A néma Szerver-szellem: a szerver nem áll le. kikapcsolás után is fogad hálózati kéréseket a logokban idegen felhasználónevek jelennek meg a gép sorozatszáma nem szerepel a leltárban 17. újraindítás után a rendszeróra 17 perccel visszaugrik. Reset-napló / Reset log — HU: A néma változat 17. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 17. Szerverjegyzőkönyv / Server note — HU: A leállított node 11 perccel később válaszolt egy pingre. | EN: The shut-down node answered a ping eleven minutes later. Kapcsolódó dossziék / Related dossiers: SCP-PC-002, SCP-PC-028" aria-label="SCP-PC-015 – A néma Szerver-szellem dosszié megnyitása" style="--i:2">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-015</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">A néma Szerver-szellem</h3>
+        <span class="card__excerpt">A kikapcsolt hardverben tovább futó folyamatokat hordozó entitás. A néma változat különösen kikapcsolás után is fogad hálózati kéréseket.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-016.html" data-pc-card data-class="Euclid" data-search="SCP-PC-016 Az éjszakai Cache-emlék Nocturnal Cache Memory a törölt gyorsítótár megőrzött emléke – az éjszakai változat Euclid Tárolt A törölt cache sorait visszatartó memóriamodul. Az éjszakai változat különösen a törölt adatokat a következő indításkor visszaírja. Az éjszakai Cache-emlék: a cache nem törlődik. a törölt adatokat a következő indításkor visszaírja a cache-sorok között nem létező címek jelennek meg a modul egy 1998-as kísérleti kártyáról származik 9. újraindítás után a rendszeróra 9 perccel visszaugrik. Reset-napló / Reset log — HU: Az éjszakai változat 9. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 9. Szerverjegyzőkönyv / Server note — HU: A cache törlése után 11 sor azonnal visszatért. | EN: Eleven cache lines returned immediately after the flush. Kapcsolódó dossziék / Related dossiers: SCP-PC-009, SCP-PC-035" aria-label="SCP-PC-016 – Az éjszakai Cache-emlék dosszié megnyitása" style="--i:3">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-016</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">Az éjszakai Cache-emlék</h3>
+        <span class="card__excerpt">A törölt cache sorait visszatartó memóriamodul. Az éjszakai változat különösen a törölt adatokat a következő indításkor visszaírja.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-017.html" data-pc-card data-class="Keter" data-search="SCP-PC-017 A tükrözött Cache-emlék Mirrored Cache Memory a törölt gyorsítótár megőrzött emléke – a tükrözött változat Keter Megfigyelt A törölt cache sorait visszatartó memóriamodul. A tükrözött változat különösen a törölt adatokat a következő indításkor visszaírja. A tükrözött Cache-emlék: a cache nem törlődik. a törölt adatokat a következő indításkor visszaírja a cache-sorok között nem létező címek jelennek meg a modul egy 1998-as kísérleti kártyáról származik 10. újraindítás után a rendszeróra 10 perccel visszaugrik. Reset-napló / Reset log — HU: A tükrözött változat 10. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 10. Szerverjegyzőkönyv / Server note — HU: A cache törlése után 11 sor azonnal visszatért. | EN: Eleven cache lines returned immediately after the flush. Kapcsolódó dossziék / Related dossiers: SCP-PC-016, SCP-PC-042" aria-label="SCP-PC-017 – A tükrözött Cache-emlék dosszié megnyitása" style="--i:4">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-017</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A tükrözött Cache-emlék</h3>
+        <span class="card__excerpt">A törölt cache sorait visszatartó memóriamodul. A tükrözött változat különösen a törölt adatokat a következő indításkor visszaírja.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-018.html" data-pc-card data-class="Safe" data-search="SCP-PC-018 Az elfelejtett Cache-emlék Forgotten Cache Memory a törölt gyorsítótár megőrzött emléke – az elfelejtett változat Safe Aktív A törölt cache sorait visszatartó memóriamodul. Az elfelejtett változat különösen a törölt adatokat a következő indításkor visszaírja. Az elfelejtett Cache-emlék: a cache nem törlődik. a törölt adatokat a következő indításkor visszaírja a cache-sorok között nem létező címek jelennek meg a modul egy 1998-as kísérleti kártyáról származik 11. újraindítás után a rendszeróra 11 perccel visszaugrik. Reset-napló / Reset log — HU: Az elfelejtett változat 11. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 11. Szerverjegyzőkönyv / Server note — HU: A cache törlése után 11 sor azonnal visszatért. | EN: Eleven cache lines returned immediately after the flush. Kapcsolódó dossziék / Related dossiers: SCP-PC-023, SCP-PC-049" aria-label="SCP-PC-018 – Az elfelejtett Cache-emlék dosszié megnyitása" style="--i:5">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-018</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">Az elfelejtett Cache-emlék</h3>
+        <span class="card__excerpt">A törölt cache sorait visszatartó memóriamodul. Az elfelejtett változat különösen a törölt adatokat a következő indításkor visszaírja.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-019.html" data-pc-card data-class="Euclid" data-search="SCP-PC-019 A jövőbeli Cache-emlék Future Cache Memory a törölt gyorsítótár megőrzött emléke – a jövőbeli változat Euclid Karanténban A törölt cache sorait visszatartó memóriamodul. A jövőbeli változat különösen a törölt adatokat a következő indításkor visszaírja. A jövőbeli Cache-emlék: a cache nem törlődik. a törölt adatokat a következő indításkor visszaírja a cache-sorok között nem létező címek jelennek meg a modul egy 1998-as kísérleti kártyáról származik 12. újraindítás után a rendszeróra 12 perccel visszaugrik. Reset-napló / Reset log — HU: A jövőbeli változat 12. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 12. Szerverjegyzőkönyv / Server note — HU: A cache törlése után 11 sor azonnal visszatért. | EN: Eleven cache lines returned immediately after the flush. Kapcsolódó dossziék / Related dossiers: SCP-PC-030, SCP-PC-006" aria-label="SCP-PC-019 – A jövőbeli Cache-emlék dosszié megnyitása" style="--i:6">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-019</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A jövőbeli Cache-emlék</h3>
+        <span class="card__excerpt">A törölt cache sorait visszatartó memóriamodul. A jövőbeli változat különösen a törölt adatokat a következő indításkor visszaírja.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-020.html" data-pc-card data-class="Keter" data-search="SCP-PC-020 A néma Cache-emlék Silent Cache Memory a törölt gyorsítótár megőrzött emléke – a néma változat Keter Offline A törölt cache sorait visszatartó memóriamodul. A néma változat különösen a törölt adatokat a következő indításkor visszaírja. A néma Cache-emlék: a cache nem törlődik. a törölt adatokat a következő indításkor visszaírja a cache-sorok között nem létező címek jelennek meg a modul egy 1998-as kísérleti kártyáról származik 13. újraindítás után a rendszeróra 13 perccel visszaugrik. Reset-napló / Reset log — HU: A néma változat 13. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 13. Szerverjegyzőkönyv / Server note — HU: A cache törlése után 11 sor azonnal visszatért. | EN: Eleven cache lines returned immediately after the flush. Kapcsolódó dossziék / Related dossiers: SCP-PC-037, SCP-PC-013" aria-label="SCP-PC-020 – A néma Cache-emlék dosszié megnyitása" style="--i:7">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-020</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A néma Cache-emlék</h3>
+        <span class="card__excerpt">A törölt cache sorait visszatartó memóriamodul. A néma változat különösen a törölt adatokat a következő indításkor visszaírja.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-021.html" data-pc-card data-class="Safe" data-search="SCP-PC-021 Az éjszakai Kernel-pánik Nocturnal Kernel Panic a rendszerösszeomlás tudatos ismétlődése – az éjszakai változat Safe Tárolt A kernel összeomlását ütemezetten előidéző entitás. Az éjszakai változat különösen minden 11. parancsnál kernel-pánikot generál. Az éjszakai Kernel-pánik: a pánik előre tud. minden 11. parancsnál kernel-pánikot generál a hibaüzenetben a következő parancs szerepel a dump-fájlok egy el nem készült buildből származnak 11. újraindítás után a rendszeróra 11 perccel visszaugrik. Reset-napló / Reset log — HU: Az éjszakai változat 11. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 11. Szerverjegyzőkönyv / Server note — HU: A 11. parancs előtt a kernel már kiírta a 12. parancs hash-ét. | EN: The kernel printed the hash of command 12 before command 11 ran. Kapcsolódó dossziék / Related dossiers: SCP-PC-044, SCP-PC-020" aria-label="SCP-PC-021 – Az éjszakai Kernel-pánik dosszié megnyitása" style="--i:8">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-021</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">Az éjszakai Kernel-pánik</h3>
+        <span class="card__excerpt">A kernel összeomlását ütemezetten előidéző entitás. Az éjszakai változat különösen minden 11. parancsnál kernel-pánikot generál.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-022.html" data-pc-card data-class="Euclid" data-search="SCP-PC-022 A tükrözött Kernel-pánik Mirrored Kernel Panic a rendszerösszeomlás tudatos ismétlődése – a tükrözött változat Euclid Megfigyelt A kernel összeomlását ütemezetten előidéző entitás. A tükrözött változat különösen minden 11. parancsnál kernel-pánikot generál. A tükrözött Kernel-pánik: a pánik előre tud. minden 11. parancsnál kernel-pánikot generál a hibaüzenetben a következő parancs szerepel a dump-fájlok egy el nem készült buildből származnak 12. újraindítás után a rendszeróra 12 perccel visszaugrik. Reset-napló / Reset log — HU: A tükrözött változat 12. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 12. Szerverjegyzőkönyv / Server note — HU: A 11. parancs előtt a kernel már kiírta a 12. parancs hash-ét. | EN: The kernel printed the hash of command 12 before command 11 ran. Kapcsolódó dossziék / Related dossiers: SCP-PC-001, SCP-PC-027" aria-label="SCP-PC-022 – A tükrözött Kernel-pánik dosszié megnyitása" style="--i:9">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-022</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A tükrözött Kernel-pánik</h3>
+        <span class="card__excerpt">A kernel összeomlását ütemezetten előidéző entitás. A tükrözött változat különösen minden 11. parancsnál kernel-pánikot generál.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-023.html" data-pc-card data-class="Euclid" data-search="SCP-PC-023 Az elfelejtett Kernel-pánik Forgotten Kernel Panic a rendszerösszeomlás tudatos ismétlődése – az elfelejtett változat Euclid Aktív A kernel összeomlását ütemezetten előidéző entitás. Az elfelejtett változat különösen minden 11. parancsnál kernel-pánikot generál. Az elfelejtett Kernel-pánik: a pánik előre tud. minden 11. parancsnál kernel-pánikot generál a hibaüzenetben a következő parancs szerepel a dump-fájlok egy el nem készült buildből származnak 13. újraindítás után a rendszeróra 13 perccel visszaugrik. Reset-napló / Reset log — HU: Az elfelejtett változat 13. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 13. Szerverjegyzőkönyv / Server note — HU: A 11. parancs előtt a kernel már kiírta a 12. parancs hash-ét. | EN: The kernel printed the hash of command 12 before command 11 ran. Kapcsolódó dossziék / Related dossiers: SCP-PC-008, SCP-PC-034" aria-label="SCP-PC-023 – Az elfelejtett Kernel-pánik dosszié megnyitása" style="--i:10">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-023</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">Az elfelejtett Kernel-pánik</h3>
+        <span class="card__excerpt">A kernel összeomlását ütemezetten előidéző entitás. Az elfelejtett változat különösen minden 11. parancsnál kernel-pánikot generál.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-024.html" data-pc-card data-class="Keter" data-search="SCP-PC-024 A jövőbeli Kernel-pánik Future Kernel Panic a rendszerösszeomlás tudatos ismétlődése – a jövőbeli változat Keter Karanténban A kernel összeomlását ütemezetten előidéző entitás. A jövőbeli változat különösen minden 11. parancsnál kernel-pánikot generál. A jövőbeli Kernel-pánik: a pánik előre tud. minden 11. parancsnál kernel-pánikot generál a hibaüzenetben a következő parancs szerepel a dump-fájlok egy el nem készült buildből származnak 14. újraindítás után a rendszeróra 14 perccel visszaugrik. Reset-napló / Reset log — HU: A jövőbeli változat 14. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 14. Szerverjegyzőkönyv / Server note — HU: A 11. parancs előtt a kernel már kiírta a 12. parancs hash-ét. | EN: The kernel printed the hash of command 12 before command 11 ran. Kapcsolódó dossziék / Related dossiers: SCP-PC-015, SCP-PC-041" aria-label="SCP-PC-024 – A jövőbeli Kernel-pánik dosszié megnyitása" style="--i:11">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-024</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A jövőbeli Kernel-pánik</h3>
+        <span class="card__excerpt">A kernel összeomlását ütemezetten előidéző entitás. A jövőbeli változat különösen minden 11. parancsnál kernel-pánikot generál.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-025.html" data-pc-card data-class="Safe" data-search="SCP-PC-025 A néma Kernel-pánik Silent Kernel Panic a rendszerösszeomlás tudatos ismétlődése – a néma változat Safe Offline A kernel összeomlását ütemezetten előidéző entitás. A néma változat különösen minden 11. parancsnál kernel-pánikot generál. A néma Kernel-pánik: a pánik előre tud. minden 11. parancsnál kernel-pánikot generál a hibaüzenetben a következő parancs szerepel a dump-fájlok egy el nem készült buildből származnak 15. újraindítás után a rendszeróra 15 perccel visszaugrik. Reset-napló / Reset log — HU: A néma változat 15. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 15. Szerverjegyzőkönyv / Server note — HU: A 11. parancs előtt a kernel már kiírta a 12. parancs hash-ét. | EN: The kernel printed the hash of command 12 before command 11 ran. Kapcsolódó dossziék / Related dossiers: SCP-PC-022, SCP-PC-048" aria-label="SCP-PC-025 – A néma Kernel-pánik dosszié megnyitása" style="--i:0">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-025</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">A néma Kernel-pánik</h3>
+        <span class="card__excerpt">A kernel összeomlását ütemezetten előidéző entitás. A néma változat különösen minden 11. parancsnál kernel-pánikot generál.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-026.html" data-pc-card data-class="Euclid" data-search="SCP-PC-026 Az éjszakai Firmware Nocturnal Firmware a frissítés után megváltozott alaplapi kód – az éjszakai változat Euclid Tárolt A firmware-frissítések között visszalépő alaplap. Az éjszakai változat különösen frissítés után mindig a korábbi verziót tölti be. Az éjszakai Firmware: a frissítés visszafelé megy. frissítés után mindig a korábbi verziót tölti be a verziószám a frissítés előtti állapotot mutatja a chipen egy ismeretlen gyártói jel található 5. újraindítás után a rendszeróra 5 perccel visszaugrik. Reset-napló / Reset log — HU: Az éjszakai változat 5. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 5. Szerverjegyzőkönyv / Server note — HU: A firmware 11. frissítése után is az 1. verzió jelent meg. | EN: Version 1 still appeared after the eleventh firmware update. Kapcsolódó dossziék / Related dossiers: SCP-PC-029, SCP-PC-005" aria-label="SCP-PC-026 – Az éjszakai Firmware dosszié megnyitása" style="--i:1">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-026</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">Az éjszakai Firmware</h3>
+        <span class="card__excerpt">A firmware-frissítések között visszalépő alaplap. Az éjszakai változat különösen frissítés után mindig a korábbi verziót tölti be.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-027.html" data-pc-card data-class="Keter" data-search="SCP-PC-027 A tükrözött Firmware Mirrored Firmware a frissítés után megváltozott alaplapi kód – a tükrözött változat Keter Megfigyelt A firmware-frissítések között visszalépő alaplap. A tükrözött változat különösen frissítés után mindig a korábbi verziót tölti be. A tükrözött Firmware: a frissítés visszafelé megy. frissítés után mindig a korábbi verziót tölti be a verziószám a frissítés előtti állapotot mutatja a chipen egy ismeretlen gyártói jel található 6. újraindítás után a rendszeróra 6 perccel visszaugrik. Reset-napló / Reset log — HU: A tükrözött változat 6. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 6. Szerverjegyzőkönyv / Server note — HU: A firmware 11. frissítése után is az 1. verzió jelent meg. | EN: Version 1 still appeared after the eleventh firmware update. Kapcsolódó dossziék / Related dossiers: SCP-PC-036, SCP-PC-012" aria-label="SCP-PC-027 – A tükrözött Firmware dosszié megnyitása" style="--i:2">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-027</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A tükrözött Firmware</h3>
+        <span class="card__excerpt">A firmware-frissítések között visszalépő alaplap. A tükrözött változat különösen frissítés után mindig a korábbi verziót tölti be.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-028.html" data-pc-card data-class="Safe" data-search="SCP-PC-028 Az elfelejtett Firmware Forgotten Firmware a frissítés után megváltozott alaplapi kód – az elfelejtett változat Safe Aktív A firmware-frissítések között visszalépő alaplap. Az elfelejtett változat különösen frissítés után mindig a korábbi verziót tölti be. Az elfelejtett Firmware: a frissítés visszafelé megy. frissítés után mindig a korábbi verziót tölti be a verziószám a frissítés előtti állapotot mutatja a chipen egy ismeretlen gyártói jel található 7. újraindítás után a rendszeróra 7 perccel visszaugrik. Reset-napló / Reset log — HU: Az elfelejtett változat 7. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 7. Szerverjegyzőkönyv / Server note — HU: A firmware 11. frissítése után is az 1. verzió jelent meg. | EN: Version 1 still appeared after the eleventh firmware update. Kapcsolódó dossziék / Related dossiers: SCP-PC-043, SCP-PC-019" aria-label="SCP-PC-028 – Az elfelejtett Firmware dosszié megnyitása" style="--i:3">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-028</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">Az elfelejtett Firmware</h3>
+        <span class="card__excerpt">A firmware-frissítések között visszalépő alaplap. Az elfelejtett változat különösen frissítés után mindig a korábbi verziót tölti be.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-029.html" data-pc-card data-class="Euclid" data-search="SCP-PC-029 A jövőbeli Firmware Future Firmware a frissítés után megváltozott alaplapi kód – a jövőbeli változat Euclid Karanténban A firmware-frissítések között visszalépő alaplap. A jövőbeli változat különösen frissítés után mindig a korábbi verziót tölti be. A jövőbeli Firmware: a frissítés visszafelé megy. frissítés után mindig a korábbi verziót tölti be a verziószám a frissítés előtti állapotot mutatja a chipen egy ismeretlen gyártói jel található 8. újraindítás után a rendszeróra 8 perccel visszaugrik. Reset-napló / Reset log — HU: A jövőbeli változat 8. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 8. Szerverjegyzőkönyv / Server note — HU: A firmware 11. frissítése után is az 1. verzió jelent meg. | EN: Version 1 still appeared after the eleventh firmware update. Kapcsolódó dossziék / Related dossiers: SCP-PC-050, SCP-PC-026" aria-label="SCP-PC-029 – A jövőbeli Firmware dosszié megnyitása" style="--i:4">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-029</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A jövőbeli Firmware</h3>
+        <span class="card__excerpt">A firmware-frissítések között visszalépő alaplap. A jövőbeli változat különösen frissítés után mindig a korábbi verziót tölti be.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-030.html" data-pc-card data-class="Keter" data-search="SCP-PC-030 A néma Firmware Silent Firmware a frissítés után megváltozott alaplapi kód – a néma változat Keter Offline A firmware-frissítések között visszalépő alaplap. A néma változat különösen frissítés után mindig a korábbi verziót tölti be. A néma Firmware: a frissítés visszafelé megy. frissítés után mindig a korábbi verziót tölti be a verziószám a frissítés előtti állapotot mutatja a chipen egy ismeretlen gyártói jel található 9. újraindítás után a rendszeróra 9 perccel visszaugrik. Reset-napló / Reset log — HU: A néma változat 9. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 9. Szerverjegyzőkönyv / Server note — HU: A firmware 11. frissítése után is az 1. verzió jelent meg. | EN: Version 1 still appeared after the eleventh firmware update. Kapcsolódó dossziék / Related dossiers: SCP-PC-007, SCP-PC-033" aria-label="SCP-PC-030 – A néma Firmware dosszié megnyitása" style="--i:5">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-030</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A néma Firmware</h3>
+        <span class="card__excerpt">A firmware-frissítések között visszalépő alaplap. A néma változat különösen frissítés után mindig a korábbi verziót tölti be.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-031.html" data-pc-card data-class="Safe" data-search="SCP-PC-031 Az éjszakai Áramhurok Nocturnal Power Loop az áramkimaradás által indított reset – az éjszakai változat Safe Tárolt Az áramkimaradást újraindítási ciklussá alakító tápegység. Az éjszakai változat különösen áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet. Az éjszakai Áramhurok: a sötét is indít. áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet a feszültséggörbe 11 másodpercenként ugyanazt a mintát mutatja a napló szerint a hálózat soha nem szakadt meg 6. újraindítás után a rendszeróra 6 perccel visszaugrik. Reset-napló / Reset log — HU: Az éjszakai változat 6. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 6. Szerverjegyzőkönyv / Server note — HU: A 11. áramszünetnél a UPS minden gépet egyszerre indított újra. | EN: At the eleventh outage the UPS rebooted every machine at once. Kapcsolódó dossziék / Related dossiers: SCP-PC-014, SCP-PC-040" aria-label="SCP-PC-031 – Az éjszakai Áramhurok dosszié megnyitása" style="--i:6">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-031</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">Az éjszakai Áramhurok</h3>
+        <span class="card__excerpt">Az áramkimaradást újraindítási ciklussá alakító tápegység. Az éjszakai változat különösen áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-032.html" data-pc-card data-class="Euclid" data-search="SCP-PC-032 A tükrözött Áramhurok Mirrored Power Loop az áramkimaradás által indított reset – a tükrözött változat Euclid Megfigyelt Az áramkimaradást újraindítási ciklussá alakító tápegység. A tükrözött változat különösen áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet. A tükrözött Áramhurok: a sötét is indít. áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet a feszültséggörbe 11 másodpercenként ugyanazt a mintát mutatja a napló szerint a hálózat soha nem szakadt meg 7. újraindítás után a rendszeróra 7 perccel visszaugrik. Reset-napló / Reset log — HU: A tükrözött változat 7. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 7. Szerverjegyzőkönyv / Server note — HU: A 11. áramszünetnél a UPS minden gépet egyszerre indított újra. | EN: At the eleventh outage the UPS rebooted every machine at once. Kapcsolódó dossziék / Related dossiers: SCP-PC-021, SCP-PC-047" aria-label="SCP-PC-032 – A tükrözött Áramhurok dosszié megnyitása" style="--i:7">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-032</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A tükrözött Áramhurok</h3>
+        <span class="card__excerpt">Az áramkimaradást újraindítási ciklussá alakító tápegység. A tükrözött változat különösen áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-033.html" data-pc-card data-class="Euclid" data-search="SCP-PC-033 Az elfelejtett Áramhurok Forgotten Power Loop az áramkimaradás által indított reset – az elfelejtett változat Euclid Aktív Az áramkimaradást újraindítási ciklussá alakító tápegység. Az elfelejtett változat különösen áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet. Az elfelejtett Áramhurok: a sötét is indít. áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet a feszültséggörbe 11 másodpercenként ugyanazt a mintát mutatja a napló szerint a hálózat soha nem szakadt meg 8. újraindítás után a rendszeróra 8 perccel visszaugrik. Reset-napló / Reset log — HU: Az elfelejtett változat 8. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 8. Szerverjegyzőkönyv / Server note — HU: A 11. áramszünetnél a UPS minden gépet egyszerre indított újra. | EN: At the eleventh outage the UPS rebooted every machine at once. Kapcsolódó dossziék / Related dossiers: SCP-PC-028, SCP-PC-004" aria-label="SCP-PC-033 – Az elfelejtett Áramhurok dosszié megnyitása" style="--i:8">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-033</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">Az elfelejtett Áramhurok</h3>
+        <span class="card__excerpt">Az áramkimaradást újraindítási ciklussá alakító tápegység. Az elfelejtett változat különösen áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-034.html" data-pc-card data-class="Keter" data-search="SCP-PC-034 A jövőbeli Áramhurok Future Power Loop az áramkimaradás által indított reset – a jövőbeli változat Keter Karanténban Az áramkimaradást újraindítási ciklussá alakító tápegység. A jövőbeli változat különösen áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet. A jövőbeli Áramhurok: a sötét is indít. áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet a feszültséggörbe 11 másodpercenként ugyanazt a mintát mutatja a napló szerint a hálózat soha nem szakadt meg 9. újraindítás után a rendszeróra 9 perccel visszaugrik. Reset-napló / Reset log — HU: A jövőbeli változat 9. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 9. Szerverjegyzőkönyv / Server note — HU: A 11. áramszünetnél a UPS minden gépet egyszerre indított újra. | EN: At the eleventh outage the UPS rebooted every machine at once. Kapcsolódó dossziék / Related dossiers: SCP-PC-035, SCP-PC-011" aria-label="SCP-PC-034 – A jövőbeli Áramhurok dosszié megnyitása" style="--i:9">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-034</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A jövőbeli Áramhurok</h3>
+        <span class="card__excerpt">Az áramkimaradást újraindítási ciklussá alakító tápegység. A jövőbeli változat különösen áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-035.html" data-pc-card data-class="Safe" data-search="SCP-PC-035 A néma Áramhurok Silent Power Loop az áramkimaradás által indított reset – a néma változat Safe Offline Az áramkimaradást újraindítási ciklussá alakító tápegység. A néma változat különösen áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet. A néma Áramhurok: a sötét is indít. áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet a feszültséggörbe 11 másodpercenként ugyanazt a mintát mutatja a napló szerint a hálózat soha nem szakadt meg 10. újraindítás után a rendszeróra 10 perccel visszaugrik. Reset-napló / Reset log — HU: A néma változat 10. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 10. Szerverjegyzőkönyv / Server note — HU: A 11. áramszünetnél a UPS minden gépet egyszerre indított újra. | EN: At the eleventh outage the UPS rebooted every machine at once. Kapcsolódó dossziék / Related dossiers: SCP-PC-042, SCP-PC-018" aria-label="SCP-PC-035 – A néma Áramhurok dosszié megnyitása" style="--i:10">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-035</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">A néma Áramhurok</h3>
+        <span class="card__excerpt">Az áramkimaradást újraindítási ciklussá alakító tápegység. A néma változat különösen áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-036.html" data-pc-card data-class="Euclid" data-search="SCP-PC-036 Az éjszakai Visszaállítási Pont Nocturnal Restore Point a visszaállítás után megjelenő jövőbeli állapot – az éjszakai változat Euclid Tárolt A visszaállítási pontokat a jövőből olvasó adathordozó. Az éjszakai változat különösen visszaállításkor a még el nem készült fájlokat is visszaírja. Az éjszakai Visszaállítási Pont: a mentés előre ment. visszaállításkor a még el nem készült fájlokat is visszaírja a szalag címkéjén a következő napi dátum olvasható a mentés ellenőrző összege egy másik archívumra mutat 12. újraindítás után a rendszeróra 12 perccel visszaugrik. Reset-napló / Reset log — HU: Az éjszakai változat 12. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 12. Szerverjegyzőkönyv / Server note — HU: A visszaállítás 11 órával későbbi mappát hozott létre. | EN: The restore created a folder dated eleven hours later. Kapcsolódó dossziék / Related dossiers: SCP-PC-049, SCP-PC-025" aria-label="SCP-PC-036 – Az éjszakai Visszaállítási Pont dosszié megnyitása" style="--i:11">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-036</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">Az éjszakai Visszaállítási Pont</h3>
+        <span class="card__excerpt">A visszaállítási pontokat a jövőből olvasó adathordozó. Az éjszakai változat különösen visszaállításkor a még el nem készült fájlokat is visszaírja.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-037.html" data-pc-card data-class="Keter" data-search="SCP-PC-037 A tükrözött Visszaállítási Pont Mirrored Restore Point a visszaállítás után megjelenő jövőbeli állapot – a tükrözött változat Keter Megfigyelt A visszaállítási pontokat a jövőből olvasó adathordozó. A tükrözött változat különösen visszaállításkor a még el nem készült fájlokat is visszaírja. A tükrözött Visszaállítási Pont: a mentés előre ment. visszaállításkor a még el nem készült fájlokat is visszaírja a szalag címkéjén a következő napi dátum olvasható a mentés ellenőrző összege egy másik archívumra mutat 13. újraindítás után a rendszeróra 13 perccel visszaugrik. Reset-napló / Reset log — HU: A tükrözött változat 13. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 13. Szerverjegyzőkönyv / Server note — HU: A visszaállítás 11 órával későbbi mappát hozott létre. | EN: The restore created a folder dated eleven hours later. Kapcsolódó dossziék / Related dossiers: SCP-PC-006, SCP-PC-032" aria-label="SCP-PC-037 – A tükrözött Visszaállítási Pont dosszié megnyitása" style="--i:0">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-037</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A tükrözött Visszaállítási Pont</h3>
+        <span class="card__excerpt">A visszaállítási pontokat a jövőből olvasó adathordozó. A tükrözött változat különösen visszaállításkor a még el nem készült fájlokat is visszaírja.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-038.html" data-pc-card data-class="Safe" data-search="SCP-PC-038 Az elfelejtett Visszaállítási Pont Forgotten Restore Point a visszaállítás után megjelenő jövőbeli állapot – az elfelejtett változat Safe Aktív A visszaállítási pontokat a jövőből olvasó adathordozó. Az elfelejtett változat különösen visszaállításkor a még el nem készült fájlokat is visszaírja. Az elfelejtett Visszaállítási Pont: a mentés előre ment. visszaállításkor a még el nem készült fájlokat is visszaírja a szalag címkéjén a következő napi dátum olvasható a mentés ellenőrző összege egy másik archívumra mutat 14. újraindítás után a rendszeróra 14 perccel visszaugrik. Reset-napló / Reset log — HU: Az elfelejtett változat 14. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 14. Szerverjegyzőkönyv / Server note — HU: A visszaállítás 11 órával későbbi mappát hozott létre. | EN: The restore created a folder dated eleven hours later. Kapcsolódó dossziék / Related dossiers: SCP-PC-013, SCP-PC-039" aria-label="SCP-PC-038 – Az elfelejtett Visszaállítási Pont dosszié megnyitása" style="--i:1">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-038</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">Az elfelejtett Visszaállítási Pont</h3>
+        <span class="card__excerpt">A visszaállítási pontokat a jövőből olvasó adathordozó. Az elfelejtett változat különösen visszaállításkor a még el nem készült fájlokat is visszaírja.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-039.html" data-pc-card data-class="Euclid" data-search="SCP-PC-039 A jövőbeli Visszaállítási Pont Future Restore Point a visszaállítás után megjelenő jövőbeli állapot – a jövőbeli változat Euclid Karanténban A visszaállítási pontokat a jövőből olvasó adathordozó. A jövőbeli változat különösen visszaállításkor a még el nem készült fájlokat is visszaírja. A jövőbeli Visszaállítási Pont: a mentés előre ment. visszaállításkor a még el nem készült fájlokat is visszaírja a szalag címkéjén a következő napi dátum olvasható a mentés ellenőrző összege egy másik archívumra mutat 15. újraindítás után a rendszeróra 15 perccel visszaugrik. Reset-napló / Reset log — HU: A jövőbeli változat 15. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 15. Szerverjegyzőkönyv / Server note — HU: A visszaállítás 11 órával későbbi mappát hozott létre. | EN: The restore created a folder dated eleven hours later. Kapcsolódó dossziék / Related dossiers: SCP-PC-020, SCP-PC-046" aria-label="SCP-PC-039 – A jövőbeli Visszaállítási Pont dosszié megnyitása" style="--i:2">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-039</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A jövőbeli Visszaállítási Pont</h3>
+        <span class="card__excerpt">A visszaállítási pontokat a jövőből olvasó adathordozó. A jövőbeli változat különösen visszaállításkor a még el nem készült fájlokat is visszaírja.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-040.html" data-pc-card data-class="Keter" data-search="SCP-PC-040 A néma Visszaállítási Pont Silent Restore Point a visszaállítás után megjelenő jövőbeli állapot – a néma változat Keter Offline A visszaállítási pontokat a jövőből olvasó adathordozó. A néma változat különösen visszaállításkor a még el nem készült fájlokat is visszaírja. A néma Visszaállítási Pont: a mentés előre ment. visszaállításkor a még el nem készült fájlokat is visszaírja a szalag címkéjén a következő napi dátum olvasható a mentés ellenőrző összege egy másik archívumra mutat 16. újraindítás után a rendszeróra 16 perccel visszaugrik. Reset-napló / Reset log — HU: A néma változat 16. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 16. Szerverjegyzőkönyv / Server note — HU: A visszaállítás 11 órával későbbi mappát hozott létre. | EN: The restore created a folder dated eleven hours later. Kapcsolódó dossziék / Related dossiers: SCP-PC-027, SCP-PC-003" aria-label="SCP-PC-040 – A néma Visszaállítási Pont dosszié megnyitása" style="--i:3">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-040</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A néma Visszaállítási Pont</h3>
+        <span class="card__excerpt">A visszaállítási pontokat a jövőből olvasó adathordozó. A néma változat különösen visszaállításkor a még el nem készült fájlokat is visszaírja.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-041.html" data-pc-card data-class="Safe" data-search="SCP-PC-041 Az éjszakai Port-reset Nocturnal Port Reset a portok újraindításának visszatérő ciklusa – az éjszakai változat Safe Tárolt A portokat ütemezetten resetelő kapcsoló. Az éjszakai változat különösen minden 11. csomagnál újraindítja az érintett portot. Az éjszakai Port-reset: a port magát indítja. minden 11. csomagnál újraindítja az érintett portot a link LED-jei a reset után fordított sorrendben gyulladnak a MAC-táblában egy nem létező eszköz címe szerepel 8. újraindítás után a rendszeróra 8 perccel visszaugrik. Reset-napló / Reset log — HU: Az éjszakai változat 8. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 8. Szerverjegyzőkönyv / Server note — HU: A 11. reset után a port saját magától adott DHCP-választ. | EN: After the eleventh reset the port answered DHCP by itself. Kapcsolódó dossziék / Related dossiers: SCP-PC-034, SCP-PC-010" aria-label="SCP-PC-041 – Az éjszakai Port-reset dosszié megnyitása" style="--i:4">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-041</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">Az éjszakai Port-reset</h3>
+        <span class="card__excerpt">A portokat ütemezetten resetelő kapcsoló. Az éjszakai változat különösen minden 11. csomagnál újraindítja az érintett portot.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-042.html" data-pc-card data-class="Euclid" data-search="SCP-PC-042 A tükrözött Port-reset Mirrored Port Reset a portok újraindításának visszatérő ciklusa – a tükrözött változat Euclid Megfigyelt A portokat ütemezetten resetelő kapcsoló. A tükrözött változat különösen minden 11. csomagnál újraindítja az érintett portot. A tükrözött Port-reset: a port magát indítja. minden 11. csomagnál újraindítja az érintett portot a link LED-jei a reset után fordított sorrendben gyulladnak a MAC-táblában egy nem létező eszköz címe szerepel 9. újraindítás után a rendszeróra 9 perccel visszaugrik. Reset-napló / Reset log — HU: A tükrözött változat 9. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 9. Szerverjegyzőkönyv / Server note — HU: A 11. reset után a port saját magától adott DHCP-választ. | EN: After the eleventh reset the port answered DHCP by itself. Kapcsolódó dossziék / Related dossiers: SCP-PC-041, SCP-PC-017" aria-label="SCP-PC-042 – A tükrözött Port-reset dosszié megnyitása" style="--i:5">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-042</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A tükrözött Port-reset</h3>
+        <span class="card__excerpt">A portokat ütemezetten resetelő kapcsoló. A tükrözött változat különösen minden 11. csomagnál újraindítja az érintett portot.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-043.html" data-pc-card data-class="Euclid" data-search="SCP-PC-043 Az elfelejtett Port-reset Forgotten Port Reset a portok újraindításának visszatérő ciklusa – az elfelejtett változat Euclid Aktív A portokat ütemezetten resetelő kapcsoló. Az elfelejtett változat különösen minden 11. csomagnál újraindítja az érintett portot. Az elfelejtett Port-reset: a port magát indítja. minden 11. csomagnál újraindítja az érintett portot a link LED-jei a reset után fordított sorrendben gyulladnak a MAC-táblában egy nem létező eszköz címe szerepel 10. újraindítás után a rendszeróra 10 perccel visszaugrik. Reset-napló / Reset log — HU: Az elfelejtett változat 10. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 10. Szerverjegyzőkönyv / Server note — HU: A 11. reset után a port saját magától adott DHCP-választ. | EN: After the eleventh reset the port answered DHCP by itself. Kapcsolódó dossziék / Related dossiers: SCP-PC-048, SCP-PC-024" aria-label="SCP-PC-043 – Az elfelejtett Port-reset dosszié megnyitása" style="--i:6">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-043</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">Az elfelejtett Port-reset</h3>
+        <span class="card__excerpt">A portokat ütemezetten resetelő kapcsoló. Az elfelejtett változat különösen minden 11. csomagnál újraindítja az érintett portot.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-044.html" data-pc-card data-class="Keter" data-search="SCP-PC-044 A jövőbeli Port-reset Future Port Reset a portok újraindításának visszatérő ciklusa – a jövőbeli változat Keter Karanténban A portokat ütemezetten resetelő kapcsoló. A jövőbeli változat különösen minden 11. csomagnál újraindítja az érintett portot. A jövőbeli Port-reset: a port magát indítja. minden 11. csomagnál újraindítja az érintett portot a link LED-jei a reset után fordított sorrendben gyulladnak a MAC-táblában egy nem létező eszköz címe szerepel 11. újraindítás után a rendszeróra 11 perccel visszaugrik. Reset-napló / Reset log — HU: A jövőbeli változat 11. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 11. Szerverjegyzőkönyv / Server note — HU: A 11. reset után a port saját magától adott DHCP-választ. | EN: After the eleventh reset the port answered DHCP by itself. Kapcsolódó dossziék / Related dossiers: SCP-PC-005, SCP-PC-031" aria-label="SCP-PC-044 – A jövőbeli Port-reset dosszié megnyitása" style="--i:7">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-044</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A jövőbeli Port-reset</h3>
+        <span class="card__excerpt">A portokat ütemezetten resetelő kapcsoló. A jövőbeli változat különösen minden 11. csomagnál újraindítja az érintett portot.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-045.html" data-pc-card data-class="Safe" data-search="SCP-PC-045 A néma Port-reset Silent Port Reset a portok újraindításának visszatérő ciklusa – a néma változat Safe Offline A portokat ütemezetten resetelő kapcsoló. A néma változat különösen minden 11. csomagnál újraindítja az érintett portot. A néma Port-reset: a port magát indítja. minden 11. csomagnál újraindítja az érintett portot a link LED-jei a reset után fordított sorrendben gyulladnak a MAC-táblában egy nem létező eszköz címe szerepel 12. újraindítás után a rendszeróra 12 perccel visszaugrik. Reset-napló / Reset log — HU: A néma változat 12. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 12. Szerverjegyzőkönyv / Server note — HU: A 11. reset után a port saját magától adott DHCP-választ. | EN: After the eleventh reset the port answered DHCP by itself. Kapcsolódó dossziék / Related dossiers: SCP-PC-012, SCP-PC-038" aria-label="SCP-PC-045 – A néma Port-reset dosszié megnyitása" style="--i:8">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-045</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">A néma Port-reset</h3>
+        <span class="card__excerpt">A portokat ütemezetten resetelő kapcsoló. A néma változat különösen minden 11. csomagnál újraindítja az érintett portot.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-046.html" data-pc-card data-class="Euclid" data-search="SCP-PC-046 Az éjszakai Időszinkron Nocturnal Time Sync az időszinkron által okozott reset – az éjszakai változat Euclid Tárolt Az idő ugrását újraindítássá fordító szerver. Az éjszakai változat különösen másodpercugráskor minden klienst újraindít. Az éjszakai Időszinkron: az idő újraindít. másodpercugráskor minden klienst újraindít a szinkron naplója 11 perccel a jelen előtt íródik a referenciaóra egy 1907-es telephelyi órára mutat 14. újraindítás után a rendszeróra 14 perccel visszaugrik. Reset-napló / Reset log — HU: Az éjszakai változat 14. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 14. Szerverjegyzőkönyv / Server note — HU: A 11. szinkronnál a kliensek órája egyszerre ugrott vissza. | EN: At the eleventh sync every client clock jumped backwards at once. Kapcsolódó dossziék / Related dossiers: SCP-PC-019, SCP-PC-045" aria-label="SCP-PC-046 – Az éjszakai Időszinkron dosszié megnyitása" style="--i:9">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-046</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">Az éjszakai Időszinkron</h3>
+        <span class="card__excerpt">Az idő ugrását újraindítássá fordító szerver. Az éjszakai változat különösen másodpercugráskor minden klienst újraindít.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-047.html" data-pc-card data-class="Keter" data-search="SCP-PC-047 A tükrözött Időszinkron Mirrored Time Sync az időszinkron által okozott reset – a tükrözött változat Keter Megfigyelt Az idő ugrását újraindítássá fordító szerver. A tükrözött változat különösen másodpercugráskor minden klienst újraindít. A tükrözött Időszinkron: az idő újraindít. másodpercugráskor minden klienst újraindít a szinkron naplója 11 perccel a jelen előtt íródik a referenciaóra egy 1907-es telephelyi órára mutat 15. újraindítás után a rendszeróra 15 perccel visszaugrik. Reset-napló / Reset log — HU: A tükrözött változat 15. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 15. Szerverjegyzőkönyv / Server note — HU: A 11. szinkronnál a kliensek órája egyszerre ugrott vissza. | EN: At the eleventh sync every client clock jumped backwards at once. Kapcsolódó dossziék / Related dossiers: SCP-PC-026, SCP-PC-002" aria-label="SCP-PC-047 – A tükrözött Időszinkron dosszié megnyitása" style="--i:10">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-047</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A tükrözött Időszinkron</h3>
+        <span class="card__excerpt">Az idő ugrását újraindítássá fordító szerver. A tükrözött változat különösen másodpercugráskor minden klienst újraindít.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-048.html" data-pc-card data-class="Safe" data-search="SCP-PC-048 Az elfelejtett Időszinkron Forgotten Time Sync az időszinkron által okozott reset – az elfelejtett változat Safe Aktív Az idő ugrását újraindítássá fordító szerver. Az elfelejtett változat különösen másodpercugráskor minden klienst újraindít. Az elfelejtett Időszinkron: az idő újraindít. másodpercugráskor minden klienst újraindít a szinkron naplója 11 perccel a jelen előtt íródik a referenciaóra egy 1907-es telephelyi órára mutat 16. újraindítás után a rendszeróra 16 perccel visszaugrik. Reset-napló / Reset log — HU: Az elfelejtett változat 16. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 16. Szerverjegyzőkönyv / Server note — HU: A 11. szinkronnál a kliensek órája egyszerre ugrott vissza. | EN: At the eleventh sync every client clock jumped backwards at once. Kapcsolódó dossziék / Related dossiers: SCP-PC-033, SCP-PC-009" aria-label="SCP-PC-048 – Az elfelejtett Időszinkron dosszié megnyitása" style="--i:11">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-048</span>
+          <span class="card__series">SAFE</span>
+        </span>
+        <h3 class="card__title">Az elfelejtett Időszinkron</h3>
+        <span class="card__excerpt">Az idő ugrását újraindítássá fordító szerver. Az elfelejtett változat különösen másodpercugráskor minden klienst újraindít.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-049.html" data-pc-card data-class="Euclid" data-search="SCP-PC-049 A jövőbeli Időszinkron Future Time Sync az időszinkron által okozott reset – a jövőbeli változat Euclid Karanténban Az idő ugrását újraindítássá fordító szerver. A jövőbeli változat különösen másodpercugráskor minden klienst újraindít. A jövőbeli Időszinkron: az idő újraindít. másodpercugráskor minden klienst újraindít a szinkron naplója 11 perccel a jelen előtt íródik a referenciaóra egy 1907-es telephelyi órára mutat 17. újraindítás után a rendszeróra 17 perccel visszaugrik. Reset-napló / Reset log — HU: A jövőbeli változat 17. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 17. Szerverjegyzőkönyv / Server note — HU: A 11. szinkronnál a kliensek órája egyszerre ugrott vissza. | EN: At the eleventh sync every client clock jumped backwards at once. Kapcsolódó dossziék / Related dossiers: SCP-PC-040, SCP-PC-016" aria-label="SCP-PC-049 – A jövőbeli Időszinkron dosszié megnyitása" style="--i:0">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-049</span>
+          <span class="card__series">EUCLID</span>
+        </span>
+        <h3 class="card__title">A jövőbeli Időszinkron</h3>
+        <span class="card__excerpt">Az idő ugrását újraindítássá fordító szerver. A jövőbeli változat különösen másodpercugráskor minden klienst újraindít.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="card" href="scp-pc-050.html" data-pc-card data-class="Keter" data-search="SCP-PC-050 A néma Időszinkron Silent Time Sync az időszinkron által okozott reset – a néma változat Keter Offline Az idő ugrását újraindítássá fordító szerver. A néma változat különösen másodpercugráskor minden klienst újraindít. A néma Időszinkron: az idő újraindít. másodpercugráskor minden klienst újraindít a szinkron naplója 11 perccel a jelen előtt íródik a referenciaóra egy 1907-es telephelyi órára mutat 18. újraindítás után a rendszeróra 18 perccel visszaugrik. Reset-napló / Reset log — HU: A néma változat 18. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 18. Szerverjegyzőkönyv / Server note — HU: A 11. szinkronnál a kliensek órája egyszerre ugrott vissza. | EN: At the eleventh sync every client clock jumped backwards at once. Kapcsolódó dossziék / Related dossiers: SCP-PC-047, SCP-PC-023" aria-label="SCP-PC-050 – A néma Időszinkron dosszié megnyitása" style="--i:1">
+        <span class="card__top">
+          <span class="card__id">SCP-PC-050</span>
+          <span class="card__series">KETER</span>
+        </span>
+        <h3 class="card__title">A néma Időszinkron</h3>
+        <span class="card__excerpt">Az idő ugrását újraindítássá fordító szerver. A néma változat különösen másodpercugráskor minden klienst újraindít.</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>
+    </div>
+
+    <div class="empty-state" data-pc-empty hidden>
+      <span class="empty-state__code" aria-hidden="true">0 / 050</span>
+      <h3>Nincs találat</h3>
+      <p>Próbálj másik nevet, fogalmat, naplóbejegyzést vagy veszélyességi osztályt.</p>
+      <button class="button button--ghost button--small" type="button" data-pc-reset>Összes dosszié megjelenítése</button>
+    </div>
+
+    <p class="franchise-note">Az SCP-PC szekció az SCP Entitásarchívum önálló, rajongói kiegészítése. A benne szereplő SCP-PC-001–050 tételek nem részei a fő 3000-es archívumnak, az SCP-DEVIL-nek vagy az Interdimensionális szekciónak.</p>
+  </section>
+</main>
+  
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div class="site-footer__brand">
+      <span class="site-footer__sigil" aria-hidden="true"><img src="../assets/scp-logo.svg" alt=""></span>
+      <div>
+        <strong>Entitásarchívum</strong>
+        <span>3000 SCP · 100 MTF · 400 SCP-DEVIL · 50 SCP-PC · 5 tanács · 100 interdimenziós</span>
+      </div>
+    </div>
+    <p class="site-footer__note">Rajongói archívum. Nem hivatalos SCP Foundation- és Chainsaw Man-kiadvány.</p>
+    <div class="site-footer__links">
+      <a href="../index.html">Archívum</a>
+      <a href="../mtf/index.html">MTF</a>
+      <a href="../devil/index.html">SCP-DEVIL</a>
+      <a href="../pc/index.html">SCP-PC</a>
+      <a href="../council/index.html">Tanácsok</a>
+      <a href="../dimension/index.html">Dimenzió</a>
+      <a href="#top">Oldal tetejére ↑</a>
+    </div>
+  </div>
+</footer>
+  <script src="../assets/app.js" defer></script>
+  <script src="../assets/pc.js" defer></script>
+</body>
+</html>

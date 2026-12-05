@@ -1,6 +1,6 @@
 # SCP Entitásarchívum
 
-Statikus, teljesen összelinkelt HTML-archívum 3000 SCP-entitásdokumentumhoz, 100 mobilis feladatcsoporthoz, 400 SCP-DEVIL-dossziéhoz, öt külön tanácshoz és 100 interdimenziós entitáshoz.
+Statikus, teljesen összelinkelt HTML-archívum 3000 SCP-entitásdokumentumhoz, 100 mobilis feladatcsoporthoz, 400 SCP-DEVIL-dossziéhoz, 50 SCP-PC-dossziéhoz, öt külön tanácshoz és 100 interdimenziós entitáshoz.
 
 ## Mit tartalmaz?
 
@@ -10,6 +10,8 @@ Statikus, teljesen összelinkelt HTML-archívum 3000 SCP-entitásdokumentumhoz, 
 - **`mtf/<kod>.html`** – 100 önálló MTF-dosszié.
 - **`devil/index.html`** – a 400 SCP-DEVIL-dosszié kereshető, objektumosztály szerint szűrhető áttekintője.
 - **`devil/<kod>.html`** – 400 önálló SCP-DEVIL-dosszié.
+- **`pc/index.html`** – az 50 SCP-PC-dosszié kereshető, objektumosztály szerint szűrhető áttekintője.
+- **`pc/<kod>.html`** – 50 önálló SCP-PC-dosszié.
 - **`council/index.html`** – az öt külön tanács (O3, O5, O7, O9, O11) áttekintője.
 - **`council/o3.html` … `council/o11.html`** – öt önálló tanácsi dosszié.
 - **`dimension/index.html`** – az interdimenziós szekció áttekintője, objektumosztály-szűrővel.
@@ -19,10 +21,12 @@ Statikus, teljesen összelinkelt HTML-archívum 3000 SCP-entitásdokumentumhoz, 
 - **`assets/app.js`** – SCP-keresés, szűrés, linkmásolás, nyomtatás, olvasási folyamatjelző.
 - **`assets/mtf.js`** – az MTF-index keresése és kategóriaszűrése.
 - **`assets/devil.js`** – az SCP-DEVIL-index keresése és szűrése.
+- **`assets/pc.js`** – az SCP-PC-index keresése és szűrése.
 - **`assets/section.js`** – a Tanácsok és az Interdimensionális szekció közös keresője és szűrője.
 - **`data/scps.json`** – a 3000 fő SCP-tartalom forrásfájlja.
 - **`data/mtf.json`** – a 100 MTF-dosszié forrásfájlja.
 - **`data/devils.json`** – a 400 SCP-DEVIL-dosszié forrásfájlja.
+- **`data/pcs.json`** – 50 SCP-PC-dosszié forrásfájlja.
 - **`data/councils.json`** – az öt külön tanács forrásfájlja.
 - **`data/interdimensional.json`** – az SCP-1001–1010 és SCP-3011–3100 interdimenziós forrásfájlja.
 - **`build.py`** – az oldalak újragenerálása a JSON-fájlokból.
@@ -72,6 +76,20 @@ SCP-archívumnak, és az oldalak saját keresővel, valamint Safe / Euclid / Ket
 szűrővel rendelkeznek. A főoldal, a fejléc és a lábléc is közvetlenül linkel a
 szekcióra. A 201–400 közötti bővítés 50 félelemtémára épül, témánként négy
 külön hangvételű és státuszú variánssal.
+
+## SCP-PC szekció
+
+A `pc/index.html` 50 önálló, `SCP-PC-001`–`SCP-PC-050` azonosítójú dossziét
+tartalmaz. Fő témái a **resetek**, újraindítási hurkok, hideg boot,
+szerver-szellemek, cache-emlékek, kernel-pánik, firmware, áramkimaradás,
+visszaállítási pontok, port-resetek és időszinkron – vagyis a szerveres,
+IT-anomáliás vonal. A szekció 10 témacsalád öt-öt variánsából épül fel;
+osztályeloszlása 15 Safe, 20 Euclid és 15 Keter.
+
+Az azonosítók nem részei a fő 3000-es archívumnak, az SCP-DEVIL-nek vagy az
+Interdimensionális szekciónak. Az oldalak saját keresővel, Safe / Euclid /
+Keter szűrővel, reset-naplóval, kapcsolódó dossziékkal, előző/következő
+lapozóval és archívumtérképpel rendelkeznek.
 
 ## Tanácsok – öt külön testület
 
@@ -136,15 +154,18 @@ Ezután:
 - <http://localhost:9000/scp/scp-001.html> – SCP-dosszié
 - <http://localhost:9000/mtf/index.html> – MTF-index
 - <http://localhost:9000/devil/index.html> – SCP-DEVIL-index
+- <http://localhost:9000/pc/index.html> – SCP-PC-index
 - <http://localhost:9000/council/index.html> – Tanácsok
 - <http://localhost:9000/dimension/index.html> – Interdimensionális szekció
 - <http://localhost:9000/docs> – automatikus Swagger dokumentáció
 
 Rövid címek is működnek: a `/scp/001` átirányít a `scp-001.html` oldalra,
 a `/mtf/Lexicon-1` pedig a `lexicon-1.html` dossziéra. A `/mtf`, `/devil`,
-`/council` és `/dimension` cím a megfelelő `index.html` oldalra irányít.
+`/pc`, `/council` és `/dimension` cím a megfelelő `index.html` oldalra irányít.
 A `/council/O3` a `council/o3.html`, a `/dimension/1001`, a `/dimension/3011`
 és a `/dimension/3100` pedig a megfelelő `dimension/scp-XXXX.html` oldalra mutat.
+A `/pc/001` és a `/pc/050` az `scp-pc-001.html`, illetve az `scp-pc-050.html`
+dossziéra mutat.
 
 Fontosabb API-végpontok:
 
@@ -157,6 +178,9 @@ Fontosabb API-végpontok:
 | `GET /api/mtf/Lexicon-1` | Egy MTF teljes dossziéja |
 | `GET /api/devil` | SCP-DEVIL-keresés: `q`, `class`, `limit`, `offset` |
 | `GET /api/devil/001` | Egy SCP-DEVIL teljes dossziéja |
+| `GET /api/pc` | SCP-PC-keresés: `q`, `class`, `limit`, `offset` |
+| `GET /api/pc/001` | Egy SCP-PC teljes dossziéja |
+| `GET /api/pc/050` | Az ötvenedik SCP-PC teljes dossziéja |
 | `GET /api/council` | Tanácsok listája: `q`, `limit`, `offset` |
 | `GET /api/council/O9` | Egy tanács teljes dossziéja |
 | `GET /api/dimension` | Interdimensionális keresés: `q`, `class`, `limit`, `offset` |
@@ -166,8 +190,8 @@ Fontosabb API-végpontok:
 A HTML-oldalak a `build.py` által generált fájlokból származnak, ezért adatváltozás
 után futtasd a `python3 build.py` parancsot (az admin ezt mentéskor automatikusan
 megteszi). Az API közvetlenül a `data/scps.json`, `data/mtf.json`,
-`data/devils.json`, `data/councils.json` és `data/interdimensional.json`
-fájlokból olvas.
+`data/devils.json`, `data/pcs.json`, `data/councils.json` és
+`data/interdimensional.json` fájlokból olvas.
 
 ## Admin felület (Kivy)
 
@@ -232,11 +256,11 @@ A generátor minden szinten külön oldalra mutató hivatkozásokat készít:
 1. **Főoldali kártyák** – a kártya teljes felülete az adott SCP saját oldalára visz.
 2. **Szövegen belüli hivatkozások** – a `description` és `bullets` mezőkben szereplő összes `SCP-XXX` automatikusan a megfelelő dokumentumra linkel. Az SCP-1001–1010 és SCP-3011–3100 az interdimenziós szekcióba mutat.
 3. **Kimenő és bejövő hivatkozások** – a részoldal oldalsávja kiszámolja, mely dokumentumokra hivatkozik az adott bejegyzés, és melyek hivatkoznak rá vissza.
-4. **Előző / következő dokumentum** – minden oldal alján lapozható; ez a Tanácsok és az Interdimensionális szekció dossziéira is igaz.
-5. **Archívumtérkép** – a fő SCP-részoldalakon mind a 3000 azonosító, a tanácsoldalakon mind az öt tanács, az interdimenziós oldalakon pedig mind a 100 entitás közvetlen linkkel szerepel.
-6. **Morzsamenü, fejléc, lábléc** – szintén a megfelelő oldalakra mutatnak, beleértve a Tanácsok és a Dimenzió szekciót.
+4. **Előző / következő dokumentum** – minden oldal alján lapozható; ez a Tanácsok, az SCP-PC és az Interdimensionális szekció dossziéira is igaz.
+5. **Archívumtérkép** – a fő SCP-részoldalakon mind a 3000 azonosító, a tanácsoldalakon mind az öt tanács, az SCP-PC oldalakon mind az 50 dosszié, az interdimenziós oldalakon pedig mind a 100 entitás közvetlen linkkel szerepel.
+6. **Morzsamenü, fejléc, lábléc** – szintén a megfelelő oldalakra mutatnak, beleértve a Tanácsok, az SCP-PC és a Dimenzió szekciót.
 
-A generálás után a linkek ellenőrizhetők; a jelenlegi buildben 3611 HTML-fájlon 9 336 682 belső hivatkozás ellenőrizhető, törött hivatkozás nélkül. A fő SCP-archívumban 10039 egyedi kimenő hivatkozás szerepel.
+A generálás után a linkek ellenőrizhetők; a jelenlegi buildben 3662 HTML-fájlon 9 347 829 belső hivatkozás ellenőrizhető, törött hivatkozás nélkül. A fő SCP-archívumban 10039 egyedi kimenő hivatkozás szerepel.
 
 ## A bejegyzések szerkezete
 
@@ -257,8 +281,8 @@ A 001–1000 közötti törzsanyag változatlanul megmaradt. A 1011–3010 köz�
 nyolc felsoroláspontot, magyar és angol tárolási, viselkedési, felfedezési és
 naplórészt, valamint automatikusan linkelt kapcsolódó dokumentumokat tartalmaz.
 Az új bejegyzések osztályeloszlása: 500 Safe, 900 Euclid, 500 Keter, 60 Thaumiel
-és 40 Apollyon. Az SCP-1001–1010 és SCP-3011–3100 továbbra is külön
-interdimenzionális szekciót alkot, ezért a fő archívum azonosítói 001–1000 és
+és 40 Apollyon. Az SCP-1001–1010, SCP-3011–3100 és SCP-PC-001–050 továbbra
+is külön szekciókat alkotnak, ezért a fő archívum azonosítói 001–1000 és
 1011–3010 között folytonosak.
 
 A SCP-DEVIL-dossziék 001–200 közötti törzsanyaga szintén változatlan. A 201–400
@@ -289,8 +313,8 @@ fájlt, és vegyél fel egy új elemet a `scps` tömbbe:
 }
 ```
 
-> Az SCP-1001–1010 és SCP-3011–3100 azonosítók az Interdimensionális
-> szekcióhoz tartoznak, ezért új fő archívumi bejegyzéshez használj 3101-es
+> Az SCP-1001–1010, SCP-3011–3100 és SCP-PC-001–050 azonosítók külön
+> szekciókhoz tartoznak, ezért új fő archívumi bejegyzéshez használj 3101-es
 > vagy annál nagyobb azonosítót.
 
 Majd futtasd:
@@ -305,6 +329,7 @@ A generátor:
 - frissíti a főoldalt, a statisztikákat és az archívumtérképeket,
 - újraszámolja a bejövő/kimenő hivatkozásokat,
 - újragenerálja az MTF-indexet és mind a 100 dossziét a `data/mtf.json` alapján,
+- újragenerálja az SCP-PC-indexet és mind az 50 dossziét a `data/pcs.json` alapján,
 - eltávolítja a már nem létező, korábban generált részoldalakat.
 
 Az azonosító három- vagy négyjegyű, csupa szám legyen. A címek és a szövegek szabadon szerkeszthetők; a HTML-escape-elést és a linkelést a generátor végzi.
@@ -314,9 +339,11 @@ Az azonosító három- vagy négyjegyű, csupa szám legyen. A címek és a szö
 - **Színek, tipográfia, térközök:** `assets/styles.css` – a fájl elején található `:root` blokk.
 - **Oldalcím, alcím, dátum:** `data/scps.json` → `meta`.
 - **MTF-tartalom:** `data/mtf.json` – kategóriák és dossziék.
+- **SCP-PC-tartalom:** `data/pcs.json` – 50 reset-/szerver-dosszié.
 - **Fejléc/lábléc szövegei, kereső, gombok:** `build.py` megfelelő sablonfüggvényei.
 - **SCP-keresés viselkedése:** `assets/app.js`.
 - **MTF-keresés viselkedése:** `assets/mtf.js`.
+- **SCP-PC-keresés viselkedése:** `assets/pc.js`.
 - **API és FastAPI oldalak:** `app.py`.
 - **Admin megjelenése:** `admin.py` elején a szín- és betűtípus-állandók.
 - **Új dokumentum sablonja:** `admin_model.py` → `TEMPLATE_DESCRIPTION`, `TEMPLATE_BULLETS`.
@@ -324,7 +351,7 @@ Az azonosító három- vagy négyjegyű, csupa szám legyen. A címek és a szö
 ## Projekt szerkezete
 
 ```
-build.py         – statikus oldalgenerátor (SCP + MTF)
+build.py         – statikus oldalgenerátor (SCP, MTF, DEVIL, PC, tanácsok, dimenziók)
 app.py           – FastAPI webalkalmazás és JSON API
 run_server.sh    – FastAPI szerver indítása
 admin.py         – Kivy asztali admin felület
@@ -333,12 +360,14 @@ run_admin.sh     – admin indítása
 data/scps.json   – a 3000 SCP-dosszié forrásadatai
 data/mtf.json    – a 100 MTF-dosszié forrásadatai
 data/devils.json – a 400 SCP-DEVIL-dosszié forrásadatai
+data/pcs.json    – 50 SCP-PC-dosszié forrásadatai
 data/councils.json – az öt tanács forrásadatai
 data/interdimensional.json – az SCP-1001–1010 és SCP-3011–3100 forrásadatai
-assets/          – CSS, JavaScript, favicon
+assets/          – CSS, JavaScript (app.js, mtf.js, devil.js, pc.js, section.js), favicon
 scp/             – generált SCP-dokumentumoldalak
 mtf/             – generált MTF-index és dossziék
 devil/           – generált SCP-DEVIL-index és dossziék
+pc/              – generált SCP-PC-index és dossziék
 council/         – generált tanácsindex és dossziék
 dimension/       – generált interdimenziós index és dossziék
 index.html       – generált SCP-főoldal

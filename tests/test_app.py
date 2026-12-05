@@ -17,6 +17,7 @@ def test_health():
     assert payload["scps"] == 3000
     assert payload["mtf"] == 100
     assert payload["devil"] == 400
+    assert payload["pc"] == 50
     assert payload["council"] == 5
     assert payload["dimension"] == 100
 
@@ -155,6 +156,54 @@ def test_devil_api():
     last = client.get("/api/devil/400")
     assert last.status_code == 200
     assert last.json()["url"] == "/devil/scp-devil-400.html"
+
+
+def test_pc_index_and_detail():
+    response = client.get("/pc/index.html")
+    assert response.status_code == 200
+    assert "SCP-PC-001" in response.text
+    assert "SCP-PC-050" in response.text
+    assert "Reset" in response.text
+
+    detail = client.get("/pc/scp-pc-001.html")
+    assert detail.status_code == 200
+    assert "Az éjszakai Reset-hurok" in detail.text
+
+
+def test_pc_alias_redirects():
+    response = client.get("/pc/001", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/pc/scp-pc-001.html"
+
+    response = client.get("/pc/scp-pc-050", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/pc/scp-pc-050.html"
+
+
+def test_pc_api():
+    response = client.get("/api/pc")
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["total"] == 50
+    assert payload["limit"] == 50
+    assert payload["count"] == 50
+    assert len(payload["items"]) == 50
+
+    filtered = client.get("/api/pc", params={"class": "safe"})
+    assert filtered.status_code == 200
+    filtered_payload = filtered.json()
+    assert filtered_payload["total"] == 15
+    assert all(
+        item["danger_class"] == "Safe" for item in filtered_payload["items"]
+    )
+
+    detail = client.get("/api/pc/001")
+    assert detail.status_code == 200
+    assert detail.json()["url"] == "/pc/scp-pc-001.html"
+
+    last = client.get("/api/pc/050")
+    assert last.status_code == 200
+    assert last.json()["url"] == "/pc/scp-pc-050.html"
 
 
 def test_council_index_and_detail():

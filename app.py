@@ -4,8 +4,8 @@ Indítás:
     python3 -m uvicorn app:app --host 0.0.0.0 --port 9000
 
 A FastAPI a generált statikus oldalakat szolgálja ki, valamint JSON API-t ad
-az SCP-, MTF-, SCP-DEVIL-, tanácsi és interdimenziós adatokhoz. Az oldalak
-újragenerálása továbbra is a build.py feladata.
+az SCP-, MTF-, SCP-DEVIL-, SCP-PC-, tanácsi és interdimenziós adatokhoz. Az
+oldalak újragenerálása továbbra is a build.py feladata.
 """
 
 from __future__ import annotations
@@ -26,6 +26,7 @@ ROOT = Path(__file__).resolve().parent
 SCP_FILE = ROOT / "data" / "scps.json"
 MTF_FILE = ROOT / "data" / "mtf.json"
 DEVIL_FILE = ROOT / "data" / "devils.json"
+PC_FILE = ROOT / "data" / "pcs.json"
 COUNCIL_FILE = ROOT / "data" / "councils.json"
 DIMENSION_FILE = ROOT / "data" / "interdimensional.json"
 INDEX_FILE = ROOT / "index.html"
@@ -35,8 +36,8 @@ app = FastAPI(
     title="SCP Entitásarchívum – FastAPI",
     version="1.1.0",
     description=(
-        "Az SCP Entitásarchívum, az MTF-, az SCP-DEVIL-, a Tanácsok és az "
-        "Interdimensionális szekció FastAPI-s kiszolgálója. A HTML-oldalak "
+        "Az SCP Entitásarchívum, az MTF-, az SCP-DEVIL-, az SCP-PC-, a Tanácsok "
+        "és az Interdimensionális szekció FastAPI-s kiszolgálója. A HTML-oldalak "
         "mellett JSON API is elérhető."
     ),
 )
@@ -66,6 +67,10 @@ def devil_data() -> dict[str, Any]:
     return _read_json(str(DEVIL_FILE), DEVIL_FILE.stat().st_mtime_ns)
 
 
+def pc_data() -> dict[str, Any]:
+    return _read_json(str(PC_FILE), PC_FILE.stat().st_mtime_ns)
+
+
 def council_data() -> dict[str, Any]:
     return _read_json(str(COUNCIL_FILE), COUNCIL_FILE.stat().st_mtime_ns)
 
@@ -84,6 +89,10 @@ def mtfs() -> list[dict[str, Any]]:
 
 def devils() -> list[dict[str, Any]]:
     return devil_data()["devils"]
+
+
+def pcs() -> list[dict[str, Any]]:
+    return pc_data()["pcs"]
 
 
 def councils() -> list[dict[str, Any]]:
@@ -113,6 +122,18 @@ def devil_by_name(value: str) -> dict[str, Any] | None:
     elif value.startswith("devil-"):
         value = f"scp-{value}"
     for item in devils():
+        if item["code"].casefold() == value or item["slug"].casefold() == value:
+            return item
+    return None
+
+
+def pc_by_name(value: str) -> dict[str, Any] | None:
+    value = value.strip().casefold()
+    if value.isdigit():
+        value = f"scp-pc-{int(value):03d}"
+    elif value.startswith("pc-"):
+        value = f"scp-{value}"
+    for item in pcs():
         if item["code"].casefold() == value or item["slug"].casefold() == value:
             return item
     return None
@@ -213,6 +234,25 @@ def devil_blob(entry: dict[str, Any]) -> str:
     )
 
 
+def pc_blob(entry: dict[str, Any]) -> str:
+    return fold(
+        " ".join(
+            [
+                entry.get("code", ""),
+                entry.get("name", ""),
+                entry.get("alias", ""),
+                entry.get("concept", ""),
+                entry.get("danger_class", ""),
+                entry.get("status", ""),
+                entry.get("role", ""),
+                entry.get("quote", ""),
+                *[str(item) for item in entry.get("abilities", [])],
+                *[str(line) for line in entry.get("logs", [])],
+            ]
+        )
+    )
+
+
 def scp_summary(entry: dict[str, Any]) -> dict[str, Any]:
     return {
         "id": entry["id"],
@@ -246,6 +286,19 @@ def devil_summary(entry: dict[str, Any]) -> dict[str, Any]:
         "status": entry.get("status", ""),
         "role": entry.get("role", ""),
         "url": f"/devil/{entry['slug']}.html",
+    }
+
+
+def pc_summary(entry: dict[str, Any]) -> dict[str, Any]:
+    return {
+        "code": entry["code"],
+        "name": entry.get("name", ""),
+        "alias": entry.get("alias", ""),
+        "concept": entry.get("concept", ""),
+        "danger_class": entry.get("danger_class", ""),
+        "status": entry.get("status", ""),
+        "role": entry.get("role", ""),
+        "url": f"/pc/{entry['slug']}.html",
     }
 
 
@@ -400,6 +453,31 @@ def devil_page(name: str):
     return RedirectResponse(f"/devil/{entry['slug']}.html", status_code=307)
 
 
+@app.get("/pc")
+def pc_index() -> RedirectResponse:
+    return RedirectResponse("/pc/index.html", status_code=307)
+
+
+@app.get("/pc/")
+def pc_index_slash() -> RedirectResponse:
+    return RedirectResponse("/pc/index.html", status_code=307)
+
+
+@app.get("/pc/{name}")
+def pc_page(name: str):
+    if name == "index.html":
+        return html_file(ROOT / "pc" / "index.html")
+    if name.endswith(".html"):
+        entry = pc_by_name(name[:-5])
+        if entry is None:
+            raise HTTPException(status_code=404)
+        return html_file(ROOT / "pc" / f"{entry['slug']}.html")
+    entry = pc_by_name(name)
+    if entry is None:
+        raise HTTPException(status_code=404)
+    return RedirectResponse(f"/pc/{entry['slug']}.html", status_code=307)
+
+
 @app.get("/council")
 def council_index() -> RedirectResponse:
     return RedirectResponse("/council/index.html", status_code=307)
@@ -467,11 +545,13 @@ def api_health() -> dict[str, Any]:
         "scps": len(scps()),
         "mtf": len(mtfs()),
         "devil": len(devils()),
+        "pc": len(pcs()),
         "council": len(councils()),
         "dimension": len(dimensions()),
         "scp_updated": scp_data().get("meta", {}).get("updated", ""),
         "mtf_updated": mtf_data().get("meta", {}).get("updated", ""),
         "devil_updated": devil_data().get("meta", {}).get("updated", ""),
+        "pc_updated": pc_data().get("meta", {}).get("updated", ""),
         "council_updated": council_data().get("meta", {}).get("updated", ""),
         "dimension_updated": dimension_data().get("meta", {}).get("updated", ""),
     }
@@ -593,6 +673,44 @@ def api_devil_detail(code: str) -> dict[str, Any]:
     if entry is None:
         raise HTTPException(status_code=404)
     return {**entry, "url": f"/devil/{entry['slug']}.html"}
+
+
+@app.get("/api/pc")
+def api_pc(
+    q: str | None = None,
+    class_filter: str | None = Query(default=None, alias="class"),
+    limit: int = Query(default=50, ge=1, le=100),
+    offset: int = Query(default=0, ge=0),
+) -> dict[str, Any]:
+    query = fold(q or "")
+    danger_class = (class_filter or "").strip().casefold()
+    items = [
+        entry
+        for entry in pcs()
+        if (
+            not danger_class
+            or entry.get("danger_class", "").casefold() == danger_class
+        )
+        and (not query or query in pc_blob(entry))
+    ]
+    items.sort(key=lambda entry: entry.get("order", 0))
+    total = len(items)
+    page = items[offset : offset + limit]
+    return {
+        "total": total,
+        "count": len(page),
+        "offset": offset,
+        "limit": limit,
+        "items": [pc_summary(entry) for entry in page],
+    }
+
+
+@app.get("/api/pc/{code}")
+def api_pc_detail(code: str) -> dict[str, Any]:
+    entry = pc_by_name(code)
+    if entry is None:
+        raise HTTPException(status_code=404)
+    return {**entry, "url": f"/pc/{entry['slug']}.html"}
 
 
 @app.get("/api/council")

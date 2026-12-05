@@ -1,0 +1,1660 @@
+{
+  "meta": {
+    "title": "SCP-PC – Számítógép- és szerveranomáliák",
+    "subtitle": "50 dosszié a resetek, szerverek és újraindítások határáról.",
+    "updated": "2026-12-05",
+    "disclaimer": "Az SCP-PC szekció az SCP Entitásarchívum önálló, rajongói kiegészítése. A benne szereplő SCP-PC-001–050 tételek nem részei a fő 3000-es archívumnak, az SCP-DEVIL-nek vagy az Interdimensionális szekciónak."
+  },
+  "pcs": [
+    {
+      "code": "SCP-PC-001",
+      "name": "Az éjszakai Reset-hurok",
+      "alias": "Nocturnal Reset Loop",
+      "concept": "a végtelen újraindítás anomáliája – az éjszakai változat",
+      "danger_class": "Safe",
+      "status": "Tárolt",
+      "role": "Az újraindítások sorozatát tároló entitás, amely minden reset után ugyanabba az állapotba tér vissza. Az éjszakai változat különösen minden indítás után visszaáll az előző munkamenetre.",
+      "quote": "Az éjszakai Reset-hurok: a reset nem felejt.",
+      "description": [
+        "Az SCP-PC-001 egy 1980-as évekbeli asztali számítógép, amely a 09-es telephely IT-raktárában jelent meg. Az éjszakai változat minden indítás után visszaáll az előző munkamenetre; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a képernyőn a boot-napló sorról sorra ismétlődik. A telephely IT-naplója 11 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a gép BIOS-ában egy 1970 előtti dátum szerepel. Az éjszakai példányt ezért külön, leválasztott hálózaton, áramszünetmentes tápegységről kell tárolni."
+      ],
+      "abilities": [
+        "minden indítás után visszaáll az előző munkamenetre",
+        "a képernyőn a boot-napló sorról sorra ismétlődik",
+        "a gép BIOS-ában egy 1970 előtti dátum szerepel",
+        "11. újraindítás után a rendszeróra 11 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-001-t a 09-es telephelyen, leválasztott hálózaton, áramszünetmentes tápegységről kell tartani. Az éjszakai változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 11 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: Az éjszakai változat 11. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 11.",
+        "Szerverjegyzőkönyv / Server note — HU: A reset-gomb lenyomása után a gép 11 másodperccel később magától újraindult. | EN: The machine rebooted itself eleven seconds after the reset button was pressed.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-004, SCP-PC-030"
+      ],
+      "related": [
+        "SCP-PC-004",
+        "SCP-PC-030"
+      ],
+      "order": 1,
+      "slug": "scp-pc-001"
+    },
+    {
+      "code": "SCP-PC-002",
+      "name": "A tükrözött Reset-hurok",
+      "alias": "Mirrored Reset Loop",
+      "concept": "a végtelen újraindítás anomáliája – a tükrözött változat",
+      "danger_class": "Euclid",
+      "status": "Megfigyelt",
+      "role": "Az újraindítások sorozatát tároló entitás, amely minden reset után ugyanabba az állapotba tér vissza. A tükrözött változat különösen minden indítás után visszaáll az előző munkamenetre.",
+      "quote": "A tükrözött Reset-hurok: a reset nem felejt.",
+      "description": [
+        "Az SCP-PC-002 egy 1980-as évekbeli asztali számítógép, amely a 09-es telephely IT-raktárában jelent meg. A tükrözött változat minden indítás után visszaáll az előző munkamenetre; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a képernyőn a boot-napló sorról sorra ismétlődik. A telephely IT-naplója 12 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a gép BIOS-ában egy 1970 előtti dátum szerepel. A tükrözött példányt ezért külön, leválasztott hálózaton, áramszünetmentes tápegységről kell tárolni."
+      ],
+      "abilities": [
+        "minden indítás után visszaáll az előző munkamenetre",
+        "a képernyőn a boot-napló sorról sorra ismétlődik",
+        "a gép BIOS-ában egy 1970 előtti dátum szerepel",
+        "12. újraindítás után a rendszeróra 12 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-002-t a 09-es telephelyen, leválasztott hálózaton, áramszünetmentes tápegységről kell tartani. A tükrözött változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 11 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A tükrözött változat 12. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 12.",
+        "Szerverjegyzőkönyv / Server note — HU: A reset-gomb lenyomása után a gép 11 másodperccel később magától újraindult. | EN: The machine rebooted itself eleven seconds after the reset button was pressed.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-011, SCP-PC-037"
+      ],
+      "related": [
+        "SCP-PC-011",
+        "SCP-PC-037"
+      ],
+      "order": 2,
+      "slug": "scp-pc-002"
+    },
+    {
+      "code": "SCP-PC-003",
+      "name": "Az elfelejtett Reset-hurok",
+      "alias": "Forgotten Reset Loop",
+      "concept": "a végtelen újraindítás anomáliája – az elfelejtett változat",
+      "danger_class": "Euclid",
+      "status": "Aktív",
+      "role": "Az újraindítások sorozatát tároló entitás, amely minden reset után ugyanabba az állapotba tér vissza. Az elfelejtett változat különösen minden indítás után visszaáll az előző munkamenetre.",
+      "quote": "Az elfelejtett Reset-hurok: a reset nem felejt.",
+      "description": [
+        "Az SCP-PC-003 egy 1980-as évekbeli asztali számítógép, amely a 09-es telephely IT-raktárában jelent meg. Az elfelejtett változat minden indítás után visszaáll az előző munkamenetre; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a képernyőn a boot-napló sorról sorra ismétlődik. A telephely IT-naplója 13 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a gép BIOS-ában egy 1970 előtti dátum szerepel. Az elfelejtett példányt ezért külön, leválasztott hálózaton, áramszünetmentes tápegységről kell tárolni."
+      ],
+      "abilities": [
+        "minden indítás után visszaáll az előző munkamenetre",
+        "a képernyőn a boot-napló sorról sorra ismétlődik",
+        "a gép BIOS-ában egy 1970 előtti dátum szerepel",
+        "13. újraindítás után a rendszeróra 13 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-003-t a 09-es telephelyen, leválasztott hálózaton, áramszünetmentes tápegységről kell tartani. Az elfelejtett változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 11 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: Az elfelejtett változat 13. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 13.",
+        "Szerverjegyzőkönyv / Server note — HU: A reset-gomb lenyomása után a gép 11 másodperccel később magától újraindult. | EN: The machine rebooted itself eleven seconds after the reset button was pressed.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-018, SCP-PC-044"
+      ],
+      "related": [
+        "SCP-PC-018",
+        "SCP-PC-044"
+      ],
+      "order": 3,
+      "slug": "scp-pc-003"
+    },
+    {
+      "code": "SCP-PC-004",
+      "name": "A jövőbeli Reset-hurok",
+      "alias": "Future Reset Loop",
+      "concept": "a végtelen újraindítás anomáliája – a jövőbeli változat",
+      "danger_class": "Keter",
+      "status": "Karanténban",
+      "role": "Az újraindítások sorozatát tároló entitás, amely minden reset után ugyanabba az állapotba tér vissza. A jövőbeli változat különösen minden indítás után visszaáll az előző munkamenetre.",
+      "quote": "A jövőbeli Reset-hurok: a reset nem felejt.",
+      "description": [
+        "Az SCP-PC-004 egy 1980-as évekbeli asztali számítógép, amely a 09-es telephely IT-raktárában jelent meg. A jövőbeli változat minden indítás után visszaáll az előző munkamenetre; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a képernyőn a boot-napló sorról sorra ismétlődik. A telephely IT-naplója 14 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a gép BIOS-ában egy 1970 előtti dátum szerepel. A jövőbeli példányt ezért külön, leválasztott hálózaton, áramszünetmentes tápegységről kell tárolni."
+      ],
+      "abilities": [
+        "minden indítás után visszaáll az előző munkamenetre",
+        "a képernyőn a boot-napló sorról sorra ismétlődik",
+        "a gép BIOS-ában egy 1970 előtti dátum szerepel",
+        "14. újraindítás után a rendszeróra 14 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-004-t a 09-es telephelyen, leválasztott hálózaton, áramszünetmentes tápegységről kell tartani. A jövőbeli változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 11 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A jövőbeli változat 14. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 14.",
+        "Szerverjegyzőkönyv / Server note — HU: A reset-gomb lenyomása után a gép 11 másodperccel később magától újraindult. | EN: The machine rebooted itself eleven seconds after the reset button was pressed.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-025, SCP-PC-001"
+      ],
+      "related": [
+        "SCP-PC-025",
+        "SCP-PC-001"
+      ],
+      "order": 4,
+      "slug": "scp-pc-004"
+    },
+    {
+      "code": "SCP-PC-005",
+      "name": "A néma Reset-hurok",
+      "alias": "Silent Reset Loop",
+      "concept": "a végtelen újraindítás anomáliája – a néma változat",
+      "danger_class": "Safe",
+      "status": "Offline",
+      "role": "Az újraindítások sorozatát tároló entitás, amely minden reset után ugyanabba az állapotba tér vissza. A néma változat különösen minden indítás után visszaáll az előző munkamenetre.",
+      "quote": "A néma Reset-hurok: a reset nem felejt.",
+      "description": [
+        "Az SCP-PC-005 egy 1980-as évekbeli asztali számítógép, amely a 09-es telephely IT-raktárában jelent meg. A néma változat minden indítás után visszaáll az előző munkamenetre; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a képernyőn a boot-napló sorról sorra ismétlődik. A telephely IT-naplója 15 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a gép BIOS-ában egy 1970 előtti dátum szerepel. A néma példányt ezért külön, leválasztott hálózaton, áramszünetmentes tápegységről kell tárolni."
+      ],
+      "abilities": [
+        "minden indítás után visszaáll az előző munkamenetre",
+        "a képernyőn a boot-napló sorról sorra ismétlődik",
+        "a gép BIOS-ában egy 1970 előtti dátum szerepel",
+        "15. újraindítás után a rendszeróra 15 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-005-t a 09-es telephelyen, leválasztott hálózaton, áramszünetmentes tápegységről kell tartani. A néma változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 11 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A néma változat 15. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 15.",
+        "Szerverjegyzőkönyv / Server note — HU: A reset-gomb lenyomása után a gép 11 másodperccel később magától újraindult. | EN: The machine rebooted itself eleven seconds after the reset button was pressed.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-032, SCP-PC-008"
+      ],
+      "related": [
+        "SCP-PC-032",
+        "SCP-PC-008"
+      ],
+      "order": 5,
+      "slug": "scp-pc-005"
+    },
+    {
+      "code": "SCP-PC-006",
+      "name": "Az éjszakai Hideg Boot",
+      "alias": "Nocturnal Cold Boot",
+      "concept": "a hidegindítás okozta állapotvesztés – az éjszakai változat",
+      "danger_class": "Euclid",
+      "status": "Tárolt",
+      "role": "A hidegindításkor eltűnt memória visszatérését okozó rack. Az éjszakai változat különösen áramtalanítás után is megőrzi a RAM tartalmát.",
+      "quote": "Az éjszakai Hideg Boot: a hideg is emlékszik.",
+      "description": [
+        "Az SCP-PC-006 egy 42U-s szerverház, amely a 09-es telephely szervertermében jelent meg. Az éjszakai változat áramtalanítás után is megőrzi a RAM tartalmát; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a ventilátorok leállnak, de a processzor tovább számol. A telephely IT-naplója 7 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a POST-üzenetek egy másik telephely sorszámait mutatják. Az éjszakai példányt ezért külön, külön áramkörön, földelt rackben kell tárolni."
+      ],
+      "abilities": [
+        "áramtalanítás után is megőrzi a RAM tartalmát",
+        "a ventilátorok leállnak, de a processzor tovább számol",
+        "a POST-üzenetek egy másik telephely sorszámait mutatják",
+        "7. újraindítás után a rendszeróra 7 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-006-t a 09-es telephelyen, külön áramkörön, földelt rackben kell tartani. Az éjszakai változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 7 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: Az éjszakai változat 7. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 7.",
+        "Szerverjegyzőkönyv / Server note — HU: A hideg boot után a cache-ben 11 órával korábbi képek maradtak. | EN: Images from eleven hours earlier remained in the cache after the cold boot.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-039, SCP-PC-015"
+      ],
+      "related": [
+        "SCP-PC-039",
+        "SCP-PC-015"
+      ],
+      "order": 6,
+      "slug": "scp-pc-006"
+    },
+    {
+      "code": "SCP-PC-007",
+      "name": "A tükrözött Hideg Boot",
+      "alias": "Mirrored Cold Boot",
+      "concept": "a hidegindítás okozta állapotvesztés – a tükrözött változat",
+      "danger_class": "Keter",
+      "status": "Megfigyelt",
+      "role": "A hidegindításkor eltűnt memória visszatérését okozó rack. A tükrözött változat különösen áramtalanítás után is megőrzi a RAM tartalmát.",
+      "quote": "A tükrözött Hideg Boot: a hideg is emlékszik.",
+      "description": [
+        "Az SCP-PC-007 egy 42U-s szerverház, amely a 09-es telephely szervertermében jelent meg. A tükrözött változat áramtalanítás után is megőrzi a RAM tartalmát; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a ventilátorok leállnak, de a processzor tovább számol. A telephely IT-naplója 8 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a POST-üzenetek egy másik telephely sorszámait mutatják. A tükrözött példányt ezért külön, külön áramkörön, földelt rackben kell tárolni."
+      ],
+      "abilities": [
+        "áramtalanítás után is megőrzi a RAM tartalmát",
+        "a ventilátorok leállnak, de a processzor tovább számol",
+        "a POST-üzenetek egy másik telephely sorszámait mutatják",
+        "8. újraindítás után a rendszeróra 8 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-007-t a 09-es telephelyen, külön áramkörön, földelt rackben kell tartani. A tükrözött változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 7 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A tükrözött változat 8. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 8.",
+        "Szerverjegyzőkönyv / Server note — HU: A hideg boot után a cache-ben 11 órával korábbi képek maradtak. | EN: Images from eleven hours earlier remained in the cache after the cold boot.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-046, SCP-PC-022"
+      ],
+      "related": [
+        "SCP-PC-046",
+        "SCP-PC-022"
+      ],
+      "order": 7,
+      "slug": "scp-pc-007"
+    },
+    {
+      "code": "SCP-PC-008",
+      "name": "Az elfelejtett Hideg Boot",
+      "alias": "Forgotten Cold Boot",
+      "concept": "a hidegindítás okozta állapotvesztés – az elfelejtett változat",
+      "danger_class": "Safe",
+      "status": "Aktív",
+      "role": "A hidegindításkor eltűnt memória visszatérését okozó rack. Az elfelejtett változat különösen áramtalanítás után is megőrzi a RAM tartalmát.",
+      "quote": "Az elfelejtett Hideg Boot: a hideg is emlékszik.",
+      "description": [
+        "Az SCP-PC-008 egy 42U-s szerverház, amely a 09-es telephely szervertermében jelent meg. Az elfelejtett változat áramtalanítás után is megőrzi a RAM tartalmát; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a ventilátorok leállnak, de a processzor tovább számol. A telephely IT-naplója 9 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a POST-üzenetek egy másik telephely sorszámait mutatják. Az elfelejtett példányt ezért külön, külön áramkörön, földelt rackben kell tárolni."
+      ],
+      "abilities": [
+        "áramtalanítás után is megőrzi a RAM tartalmát",
+        "a ventilátorok leállnak, de a processzor tovább számol",
+        "a POST-üzenetek egy másik telephely sorszámait mutatják",
+        "9. újraindítás után a rendszeróra 9 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-008-t a 09-es telephelyen, külön áramkörön, földelt rackben kell tartani. Az elfelejtett változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 7 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: Az elfelejtett változat 9. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 9.",
+        "Szerverjegyzőkönyv / Server note — HU: A hideg boot után a cache-ben 11 órával korábbi képek maradtak. | EN: Images from eleven hours earlier remained in the cache after the cold boot.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-003, SCP-PC-029"
+      ],
+      "related": [
+        "SCP-PC-003",
+        "SCP-PC-029"
+      ],
+      "order": 8,
+      "slug": "scp-pc-008"
+    },
+    {
+      "code": "SCP-PC-009",
+      "name": "A jövőbeli Hideg Boot",
+      "alias": "Future Cold Boot",
+      "concept": "a hidegindítás okozta állapotvesztés – a jövőbeli változat",
+      "danger_class": "Euclid",
+      "status": "Karanténban",
+      "role": "A hidegindításkor eltűnt memória visszatérését okozó rack. A jövőbeli változat különösen áramtalanítás után is megőrzi a RAM tartalmát.",
+      "quote": "A jövőbeli Hideg Boot: a hideg is emlékszik.",
+      "description": [
+        "Az SCP-PC-009 egy 42U-s szerverház, amely a 09-es telephely szervertermében jelent meg. A jövőbeli változat áramtalanítás után is megőrzi a RAM tartalmát; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a ventilátorok leállnak, de a processzor tovább számol. A telephely IT-naplója 10 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a POST-üzenetek egy másik telephely sorszámait mutatják. A jövőbeli példányt ezért külön, külön áramkörön, földelt rackben kell tárolni."
+      ],
+      "abilities": [
+        "áramtalanítás után is megőrzi a RAM tartalmát",
+        "a ventilátorok leállnak, de a processzor tovább számol",
+        "a POST-üzenetek egy másik telephely sorszámait mutatják",
+        "10. újraindítás után a rendszeróra 10 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-009-t a 09-es telephelyen, külön áramkörön, földelt rackben kell tartani. A jövőbeli változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 7 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A jövőbeli változat 10. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 10.",
+        "Szerverjegyzőkönyv / Server note — HU: A hideg boot után a cache-ben 11 órával korábbi képek maradtak. | EN: Images from eleven hours earlier remained in the cache after the cold boot.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-010, SCP-PC-036"
+      ],
+      "related": [
+        "SCP-PC-010",
+        "SCP-PC-036"
+      ],
+      "order": 9,
+      "slug": "scp-pc-009"
+    },
+    {
+      "code": "SCP-PC-010",
+      "name": "A néma Hideg Boot",
+      "alias": "Silent Cold Boot",
+      "concept": "a hidegindítás okozta állapotvesztés – a néma változat",
+      "danger_class": "Keter",
+      "status": "Offline",
+      "role": "A hidegindításkor eltűnt memória visszatérését okozó rack. A néma változat különösen áramtalanítás után is megőrzi a RAM tartalmát.",
+      "quote": "A néma Hideg Boot: a hideg is emlékszik.",
+      "description": [
+        "Az SCP-PC-010 egy 42U-s szerverház, amely a 09-es telephely szervertermében jelent meg. A néma változat áramtalanítás után is megőrzi a RAM tartalmát; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a ventilátorok leállnak, de a processzor tovább számol. A telephely IT-naplója 11 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a POST-üzenetek egy másik telephely sorszámait mutatják. A néma példányt ezért külön, külön áramkörön, földelt rackben kell tárolni."
+      ],
+      "abilities": [
+        "áramtalanítás után is megőrzi a RAM tartalmát",
+        "a ventilátorok leállnak, de a processzor tovább számol",
+        "a POST-üzenetek egy másik telephely sorszámait mutatják",
+        "11. újraindítás után a rendszeróra 11 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-010-t a 09-es telephelyen, külön áramkörön, földelt rackben kell tartani. A néma változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 7 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A néma változat 11. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 11.",
+        "Szerverjegyzőkönyv / Server note — HU: A hideg boot után a cache-ben 11 órával korábbi képek maradtak. | EN: Images from eleven hours earlier remained in the cache after the cold boot.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-017, SCP-PC-043"
+      ],
+      "related": [
+        "SCP-PC-017",
+        "SCP-PC-043"
+      ],
+      "order": 10,
+      "slug": "scp-pc-010"
+    },
+    {
+      "code": "SCP-PC-011",
+      "name": "Az éjszakai Szerver-szellem",
+      "alias": "Nocturnal Server Ghost",
+      "concept": "a leállított szerver továbbélő folyamata – az éjszakai változat",
+      "danger_class": "Safe",
+      "status": "Tárolt",
+      "role": "A kikapcsolt hardverben tovább futó folyamatokat hordozó entitás. Az éjszakai változat különösen kikapcsolás után is fogad hálózati kéréseket.",
+      "quote": "Az éjszakai Szerver-szellem: a szerver nem áll le.",
+      "description": [
+        "Az SCP-PC-011 egy 1U-s 1U-s szerver, amely a 09-es telephely archív szerverpolcán jelent meg. Az éjszakai változat kikapcsolás után is fogad hálózati kéréseket; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a logokban idegen felhasználónevek jelennek meg. A telephely IT-naplója 13 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a gép sorozatszáma nem szerepel a leltárban. Az éjszakai példányt ezért külön, hálózatról fizikailag leválasztva, lepecsételt rackben kell tárolni."
+      ],
+      "abilities": [
+        "kikapcsolás után is fogad hálózati kéréseket",
+        "a logokban idegen felhasználónevek jelennek meg",
+        "a gép sorozatszáma nem szerepel a leltárban",
+        "13. újraindítás után a rendszeróra 13 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-011-t a 09-es telephelyen, hálózatról fizikailag leválasztva, lepecsételt rackben kell tartani. Az éjszakai változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 13 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: Az éjszakai változat 13. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 13.",
+        "Szerverjegyzőkönyv / Server note — HU: A leállított node 11 perccel később válaszolt egy pingre. | EN: The shut-down node answered a ping eleven minutes later.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-024, SCP-PC-050"
+      ],
+      "related": [
+        "SCP-PC-024",
+        "SCP-PC-050"
+      ],
+      "order": 11,
+      "slug": "scp-pc-011"
+    },
+    {
+      "code": "SCP-PC-012",
+      "name": "A tükrözött Szerver-szellem",
+      "alias": "Mirrored Server Ghost",
+      "concept": "a leállított szerver továbbélő folyamata – a tükrözött változat",
+      "danger_class": "Euclid",
+      "status": "Megfigyelt",
+      "role": "A kikapcsolt hardverben tovább futó folyamatokat hordozó entitás. A tükrözött változat különösen kikapcsolás után is fogad hálózati kéréseket.",
+      "quote": "A tükrözött Szerver-szellem: a szerver nem áll le.",
+      "description": [
+        "Az SCP-PC-012 egy 1U-s 1U-s szerver, amely a 09-es telephely archív szerverpolcán jelent meg. A tükrözött változat kikapcsolás után is fogad hálózati kéréseket; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a logokban idegen felhasználónevek jelennek meg. A telephely IT-naplója 14 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a gép sorozatszáma nem szerepel a leltárban. A tükrözött példányt ezért külön, hálózatról fizikailag leválasztva, lepecsételt rackben kell tárolni."
+      ],
+      "abilities": [
+        "kikapcsolás után is fogad hálózati kéréseket",
+        "a logokban idegen felhasználónevek jelennek meg",
+        "a gép sorozatszáma nem szerepel a leltárban",
+        "14. újraindítás után a rendszeróra 14 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-012-t a 09-es telephelyen, hálózatról fizikailag leválasztva, lepecsételt rackben kell tartani. A tükrözött változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 13 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A tükrözött változat 14. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 14.",
+        "Szerverjegyzőkönyv / Server note — HU: A leállított node 11 perccel később válaszolt egy pingre. | EN: The shut-down node answered a ping eleven minutes later.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-031, SCP-PC-007"
+      ],
+      "related": [
+        "SCP-PC-031",
+        "SCP-PC-007"
+      ],
+      "order": 12,
+      "slug": "scp-pc-012"
+    },
+    {
+      "code": "SCP-PC-013",
+      "name": "Az elfelejtett Szerver-szellem",
+      "alias": "Forgotten Server Ghost",
+      "concept": "a leállított szerver továbbélő folyamata – az elfelejtett változat",
+      "danger_class": "Euclid",
+      "status": "Aktív",
+      "role": "A kikapcsolt hardverben tovább futó folyamatokat hordozó entitás. Az elfelejtett változat különösen kikapcsolás után is fogad hálózati kéréseket.",
+      "quote": "Az elfelejtett Szerver-szellem: a szerver nem áll le.",
+      "description": [
+        "Az SCP-PC-013 egy 1U-s 1U-s szerver, amely a 09-es telephely archív szerverpolcán jelent meg. Az elfelejtett változat kikapcsolás után is fogad hálózati kéréseket; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a logokban idegen felhasználónevek jelennek meg. A telephely IT-naplója 15 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a gép sorozatszáma nem szerepel a leltárban. Az elfelejtett példányt ezért külön, hálózatról fizikailag leválasztva, lepecsételt rackben kell tárolni."
+      ],
+      "abilities": [
+        "kikapcsolás után is fogad hálózati kéréseket",
+        "a logokban idegen felhasználónevek jelennek meg",
+        "a gép sorozatszáma nem szerepel a leltárban",
+        "15. újraindítás után a rendszeróra 15 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-013-t a 09-es telephelyen, hálózatról fizikailag leválasztva, lepecsételt rackben kell tartani. Az elfelejtett változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 13 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: Az elfelejtett változat 15. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 15.",
+        "Szerverjegyzőkönyv / Server note — HU: A leállított node 11 perccel később válaszolt egy pingre. | EN: The shut-down node answered a ping eleven minutes later.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-038, SCP-PC-014"
+      ],
+      "related": [
+        "SCP-PC-038",
+        "SCP-PC-014"
+      ],
+      "order": 13,
+      "slug": "scp-pc-013"
+    },
+    {
+      "code": "SCP-PC-014",
+      "name": "A jövőbeli Szerver-szellem",
+      "alias": "Future Server Ghost",
+      "concept": "a leállított szerver továbbélő folyamata – a jövőbeli változat",
+      "danger_class": "Keter",
+      "status": "Karanténban",
+      "role": "A kikapcsolt hardverben tovább futó folyamatokat hordozó entitás. A jövőbeli változat különösen kikapcsolás után is fogad hálózati kéréseket.",
+      "quote": "A jövőbeli Szerver-szellem: a szerver nem áll le.",
+      "description": [
+        "Az SCP-PC-014 egy 1U-s 1U-s szerver, amely a 09-es telephely archív szerverpolcán jelent meg. A jövőbeli változat kikapcsolás után is fogad hálózati kéréseket; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a logokban idegen felhasználónevek jelennek meg. A telephely IT-naplója 16 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a gép sorozatszáma nem szerepel a leltárban. A jövőbeli példányt ezért külön, hálózatról fizikailag leválasztva, lepecsételt rackben kell tárolni."
+      ],
+      "abilities": [
+        "kikapcsolás után is fogad hálózati kéréseket",
+        "a logokban idegen felhasználónevek jelennek meg",
+        "a gép sorozatszáma nem szerepel a leltárban",
+        "16. újraindítás után a rendszeróra 16 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-014-t a 09-es telephelyen, hálózatról fizikailag leválasztva, lepecsételt rackben kell tartani. A jövőbeli változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 13 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A jövőbeli változat 16. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 16.",
+        "Szerverjegyzőkönyv / Server note — HU: A leállított node 11 perccel később válaszolt egy pingre. | EN: The shut-down node answered a ping eleven minutes later.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-045, SCP-PC-021"
+      ],
+      "related": [
+        "SCP-PC-045",
+        "SCP-PC-021"
+      ],
+      "order": 14,
+      "slug": "scp-pc-014"
+    },
+    {
+      "code": "SCP-PC-015",
+      "name": "A néma Szerver-szellem",
+      "alias": "Silent Server Ghost",
+      "concept": "a leállított szerver továbbélő folyamata – a néma változat",
+      "danger_class": "Safe",
+      "status": "Offline",
+      "role": "A kikapcsolt hardverben tovább futó folyamatokat hordozó entitás. A néma változat különösen kikapcsolás után is fogad hálózati kéréseket.",
+      "quote": "A néma Szerver-szellem: a szerver nem áll le.",
+      "description": [
+        "Az SCP-PC-015 egy 1U-s 1U-s szerver, amely a 09-es telephely archív szerverpolcán jelent meg. A néma változat kikapcsolás után is fogad hálózati kéréseket; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a logokban idegen felhasználónevek jelennek meg. A telephely IT-naplója 17 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a gép sorozatszáma nem szerepel a leltárban. A néma példányt ezért külön, hálózatról fizikailag leválasztva, lepecsételt rackben kell tárolni."
+      ],
+      "abilities": [
+        "kikapcsolás után is fogad hálózati kéréseket",
+        "a logokban idegen felhasználónevek jelennek meg",
+        "a gép sorozatszáma nem szerepel a leltárban",
+        "17. újraindítás után a rendszeróra 17 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-015-t a 09-es telephelyen, hálózatról fizikailag leválasztva, lepecsételt rackben kell tartani. A néma változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 13 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A néma változat 17. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 17.",
+        "Szerverjegyzőkönyv / Server note — HU: A leállított node 11 perccel később válaszolt egy pingre. | EN: The shut-down node answered a ping eleven minutes later.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-002, SCP-PC-028"
+      ],
+      "related": [
+        "SCP-PC-002",
+        "SCP-PC-028"
+      ],
+      "order": 15,
+      "slug": "scp-pc-015"
+    },
+    {
+      "code": "SCP-PC-016",
+      "name": "Az éjszakai Cache-emlék",
+      "alias": "Nocturnal Cache Memory",
+      "concept": "a törölt gyorsítótár megőrzött emléke – az éjszakai változat",
+      "danger_class": "Euclid",
+      "status": "Tárolt",
+      "role": "A törölt cache sorait visszatartó memóriamodul. Az éjszakai változat különösen a törölt adatokat a következő indításkor visszaírja.",
+      "quote": "Az éjszakai Cache-emlék: a cache nem törlődik.",
+      "description": [
+        "Az SCP-PC-016 egy 8 MB-os gyorsítótár-modul, amely a 09-es telephely tesztpadján jelent meg. Az éjszakai változat a törölt adatokat a következő indításkor visszaírja; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a cache-sorok között nem létező címek jelennek meg. A telephely IT-naplója 9 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a modul egy 1998-as kísérleti kártyáról származik. Az éjszakai példányt ezért külön, statikus, írásvédett tesztkörnyezetben kell tárolni."
+      ],
+      "abilities": [
+        "a törölt adatokat a következő indításkor visszaírja",
+        "a cache-sorok között nem létező címek jelennek meg",
+        "a modul egy 1998-as kísérleti kártyáról származik",
+        "9. újraindítás után a rendszeróra 9 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-016-t a 09-es telephelyen, statikus, írásvédett tesztkörnyezetben kell tartani. Az éjszakai változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 9 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: Az éjszakai változat 9. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 9.",
+        "Szerverjegyzőkönyv / Server note — HU: A cache törlése után 11 sor azonnal visszatért. | EN: Eleven cache lines returned immediately after the flush.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-009, SCP-PC-035"
+      ],
+      "related": [
+        "SCP-PC-009",
+        "SCP-PC-035"
+      ],
+      "order": 16,
+      "slug": "scp-pc-016"
+    },
+    {
+      "code": "SCP-PC-017",
+      "name": "A tükrözött Cache-emlék",
+      "alias": "Mirrored Cache Memory",
+      "concept": "a törölt gyorsítótár megőrzött emléke – a tükrözött változat",
+      "danger_class": "Keter",
+      "status": "Megfigyelt",
+      "role": "A törölt cache sorait visszatartó memóriamodul. A tükrözött változat különösen a törölt adatokat a következő indításkor visszaírja.",
+      "quote": "A tükrözött Cache-emlék: a cache nem törlődik.",
+      "description": [
+        "Az SCP-PC-017 egy 8 MB-os gyorsítótár-modul, amely a 09-es telephely tesztpadján jelent meg. A tükrözött változat a törölt adatokat a következő indításkor visszaírja; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a cache-sorok között nem létező címek jelennek meg. A telephely IT-naplója 10 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a modul egy 1998-as kísérleti kártyáról származik. A tükrözött példányt ezért külön, statikus, írásvédett tesztkörnyezetben kell tárolni."
+      ],
+      "abilities": [
+        "a törölt adatokat a következő indításkor visszaírja",
+        "a cache-sorok között nem létező címek jelennek meg",
+        "a modul egy 1998-as kísérleti kártyáról származik",
+        "10. újraindítás után a rendszeróra 10 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-017-t a 09-es telephelyen, statikus, írásvédett tesztkörnyezetben kell tartani. A tükrözött változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 9 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A tükrözött változat 10. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 10.",
+        "Szerverjegyzőkönyv / Server note — HU: A cache törlése után 11 sor azonnal visszatért. | EN: Eleven cache lines returned immediately after the flush.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-016, SCP-PC-042"
+      ],
+      "related": [
+        "SCP-PC-016",
+        "SCP-PC-042"
+      ],
+      "order": 17,
+      "slug": "scp-pc-017"
+    },
+    {
+      "code": "SCP-PC-018",
+      "name": "Az elfelejtett Cache-emlék",
+      "alias": "Forgotten Cache Memory",
+      "concept": "a törölt gyorsítótár megőrzött emléke – az elfelejtett változat",
+      "danger_class": "Safe",
+      "status": "Aktív",
+      "role": "A törölt cache sorait visszatartó memóriamodul. Az elfelejtett változat különösen a törölt adatokat a következő indításkor visszaírja.",
+      "quote": "Az elfelejtett Cache-emlék: a cache nem törlődik.",
+      "description": [
+        "Az SCP-PC-018 egy 8 MB-os gyorsítótár-modul, amely a 09-es telephely tesztpadján jelent meg. Az elfelejtett változat a törölt adatokat a következő indításkor visszaírja; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a cache-sorok között nem létező címek jelennek meg. A telephely IT-naplója 11 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a modul egy 1998-as kísérleti kártyáról származik. Az elfelejtett példányt ezért külön, statikus, írásvédett tesztkörnyezetben kell tárolni."
+      ],
+      "abilities": [
+        "a törölt adatokat a következő indításkor visszaírja",
+        "a cache-sorok között nem létező címek jelennek meg",
+        "a modul egy 1998-as kísérleti kártyáról származik",
+        "11. újraindítás után a rendszeróra 11 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-018-t a 09-es telephelyen, statikus, írásvédett tesztkörnyezetben kell tartani. Az elfelejtett változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 9 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: Az elfelejtett változat 11. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 11.",
+        "Szerverjegyzőkönyv / Server note — HU: A cache törlése után 11 sor azonnal visszatért. | EN: Eleven cache lines returned immediately after the flush.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-023, SCP-PC-049"
+      ],
+      "related": [
+        "SCP-PC-023",
+        "SCP-PC-049"
+      ],
+      "order": 18,
+      "slug": "scp-pc-018"
+    },
+    {
+      "code": "SCP-PC-019",
+      "name": "A jövőbeli Cache-emlék",
+      "alias": "Future Cache Memory",
+      "concept": "a törölt gyorsítótár megőrzött emléke – a jövőbeli változat",
+      "danger_class": "Euclid",
+      "status": "Karanténban",
+      "role": "A törölt cache sorait visszatartó memóriamodul. A jövőbeli változat különösen a törölt adatokat a következő indításkor visszaírja.",
+      "quote": "A jövőbeli Cache-emlék: a cache nem törlődik.",
+      "description": [
+        "Az SCP-PC-019 egy 8 MB-os gyorsítótár-modul, amely a 09-es telephely tesztpadján jelent meg. A jövőbeli változat a törölt adatokat a következő indításkor visszaírja; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a cache-sorok között nem létező címek jelennek meg. A telephely IT-naplója 12 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a modul egy 1998-as kísérleti kártyáról származik. A jövőbeli példányt ezért külön, statikus, írásvédett tesztkörnyezetben kell tárolni."
+      ],
+      "abilities": [
+        "a törölt adatokat a következő indításkor visszaírja",
+        "a cache-sorok között nem létező címek jelennek meg",
+        "a modul egy 1998-as kísérleti kártyáról származik",
+        "12. újraindítás után a rendszeróra 12 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-019-t a 09-es telephelyen, statikus, írásvédett tesztkörnyezetben kell tartani. A jövőbeli változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 9 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A jövőbeli változat 12. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 12.",
+        "Szerverjegyzőkönyv / Server note — HU: A cache törlése után 11 sor azonnal visszatért. | EN: Eleven cache lines returned immediately after the flush.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-030, SCP-PC-006"
+      ],
+      "related": [
+        "SCP-PC-030",
+        "SCP-PC-006"
+      ],
+      "order": 19,
+      "slug": "scp-pc-019"
+    },
+    {
+      "code": "SCP-PC-020",
+      "name": "A néma Cache-emlék",
+      "alias": "Silent Cache Memory",
+      "concept": "a törölt gyorsítótár megőrzött emléke – a néma változat",
+      "danger_class": "Keter",
+      "status": "Offline",
+      "role": "A törölt cache sorait visszatartó memóriamodul. A néma változat különösen a törölt adatokat a következő indításkor visszaírja.",
+      "quote": "A néma Cache-emlék: a cache nem törlődik.",
+      "description": [
+        "Az SCP-PC-020 egy 8 MB-os gyorsítótár-modul, amely a 09-es telephely tesztpadján jelent meg. A néma változat a törölt adatokat a következő indításkor visszaírja; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a cache-sorok között nem létező címek jelennek meg. A telephely IT-naplója 13 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a modul egy 1998-as kísérleti kártyáról származik. A néma példányt ezért külön, statikus, írásvédett tesztkörnyezetben kell tárolni."
+      ],
+      "abilities": [
+        "a törölt adatokat a következő indításkor visszaírja",
+        "a cache-sorok között nem létező címek jelennek meg",
+        "a modul egy 1998-as kísérleti kártyáról származik",
+        "13. újraindítás után a rendszeróra 13 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-020-t a 09-es telephelyen, statikus, írásvédett tesztkörnyezetben kell tartani. A néma változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 9 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A néma változat 13. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 13.",
+        "Szerverjegyzőkönyv / Server note — HU: A cache törlése után 11 sor azonnal visszatért. | EN: Eleven cache lines returned immediately after the flush.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-037, SCP-PC-013"
+      ],
+      "related": [
+        "SCP-PC-037",
+        "SCP-PC-013"
+      ],
+      "order": 20,
+      "slug": "scp-pc-020"
+    },
+    {
+      "code": "SCP-PC-021",
+      "name": "Az éjszakai Kernel-pánik",
+      "alias": "Nocturnal Kernel Panic",
+      "concept": "a rendszerösszeomlás tudatos ismétlődése – az éjszakai változat",
+      "danger_class": "Safe",
+      "status": "Tárolt",
+      "role": "A kernel összeomlását ütemezetten előidéző entitás. Az éjszakai változat különösen minden 11. parancsnál kernel-pánikot generál.",
+      "quote": "Az éjszakai Kernel-pánik: a pánik előre tud.",
+      "description": [
+        "Az SCP-PC-021 egy kétprocesszoros munkaállomás, amely a 09-es telephely fejlesztőszobájában jelent meg. Az éjszakai változat minden 11. parancsnál kernel-pánikot generál; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a hibaüzenetben a következő parancs szerepel. A telephely IT-naplója 11 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a dump-fájlok egy el nem készült buildből származnak. Az éjszakai példányt ezért külön, izolált virtuális környezetben, snapshot nélkül kell tárolni."
+      ],
+      "abilities": [
+        "minden 11. parancsnál kernel-pánikot generál",
+        "a hibaüzenetben a következő parancs szerepel",
+        "a dump-fájlok egy el nem készült buildből származnak",
+        "11. újraindítás után a rendszeróra 11 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-021-t a 09-es telephelyen, izolált virtuális környezetben, snapshot nélkül kell tartani. Az éjszakai változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 11 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: Az éjszakai változat 11. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 11.",
+        "Szerverjegyzőkönyv / Server note — HU: A 11. parancs előtt a kernel már kiírta a 12. parancs hash-ét. | EN: The kernel printed the hash of command 12 before command 11 ran.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-044, SCP-PC-020"
+      ],
+      "related": [
+        "SCP-PC-044",
+        "SCP-PC-020"
+      ],
+      "order": 21,
+      "slug": "scp-pc-021"
+    },
+    {
+      "code": "SCP-PC-022",
+      "name": "A tükrözött Kernel-pánik",
+      "alias": "Mirrored Kernel Panic",
+      "concept": "a rendszerösszeomlás tudatos ismétlődése – a tükrözött változat",
+      "danger_class": "Euclid",
+      "status": "Megfigyelt",
+      "role": "A kernel összeomlását ütemezetten előidéző entitás. A tükrözött változat különösen minden 11. parancsnál kernel-pánikot generál.",
+      "quote": "A tükrözött Kernel-pánik: a pánik előre tud.",
+      "description": [
+        "Az SCP-PC-022 egy kétprocesszoros munkaállomás, amely a 09-es telephely fejlesztőszobájában jelent meg. A tükrözött változat minden 11. parancsnál kernel-pánikot generál; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a hibaüzenetben a következő parancs szerepel. A telephely IT-naplója 12 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a dump-fájlok egy el nem készült buildből származnak. A tükrözött példányt ezért külön, izolált virtuális környezetben, snapshot nélkül kell tárolni."
+      ],
+      "abilities": [
+        "minden 11. parancsnál kernel-pánikot generál",
+        "a hibaüzenetben a következő parancs szerepel",
+        "a dump-fájlok egy el nem készült buildből származnak",
+        "12. újraindítás után a rendszeróra 12 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-022-t a 09-es telephelyen, izolált virtuális környezetben, snapshot nélkül kell tartani. A tükrözött változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 11 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A tükrözött változat 12. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 12.",
+        "Szerverjegyzőkönyv / Server note — HU: A 11. parancs előtt a kernel már kiírta a 12. parancs hash-ét. | EN: The kernel printed the hash of command 12 before command 11 ran.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-001, SCP-PC-027"
+      ],
+      "related": [
+        "SCP-PC-001",
+        "SCP-PC-027"
+      ],
+      "order": 22,
+      "slug": "scp-pc-022"
+    },
+    {
+      "code": "SCP-PC-023",
+      "name": "Az elfelejtett Kernel-pánik",
+      "alias": "Forgotten Kernel Panic",
+      "concept": "a rendszerösszeomlás tudatos ismétlődése – az elfelejtett változat",
+      "danger_class": "Euclid",
+      "status": "Aktív",
+      "role": "A kernel összeomlását ütemezetten előidéző entitás. Az elfelejtett változat különösen minden 11. parancsnál kernel-pánikot generál.",
+      "quote": "Az elfelejtett Kernel-pánik: a pánik előre tud.",
+      "description": [
+        "Az SCP-PC-023 egy kétprocesszoros munkaállomás, amely a 09-es telephely fejlesztőszobájában jelent meg. Az elfelejtett változat minden 11. parancsnál kernel-pánikot generál; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a hibaüzenetben a következő parancs szerepel. A telephely IT-naplója 13 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a dump-fájlok egy el nem készült buildből származnak. Az elfelejtett példányt ezért külön, izolált virtuális környezetben, snapshot nélkül kell tárolni."
+      ],
+      "abilities": [
+        "minden 11. parancsnál kernel-pánikot generál",
+        "a hibaüzenetben a következő parancs szerepel",
+        "a dump-fájlok egy el nem készült buildből származnak",
+        "13. újraindítás után a rendszeróra 13 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-023-t a 09-es telephelyen, izolált virtuális környezetben, snapshot nélkül kell tartani. Az elfelejtett változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 11 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: Az elfelejtett változat 13. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 13.",
+        "Szerverjegyzőkönyv / Server note — HU: A 11. parancs előtt a kernel már kiírta a 12. parancs hash-ét. | EN: The kernel printed the hash of command 12 before command 11 ran.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-008, SCP-PC-034"
+      ],
+      "related": [
+        "SCP-PC-008",
+        "SCP-PC-034"
+      ],
+      "order": 23,
+      "slug": "scp-pc-023"
+    },
+    {
+      "code": "SCP-PC-024",
+      "name": "A jövőbeli Kernel-pánik",
+      "alias": "Future Kernel Panic",
+      "concept": "a rendszerösszeomlás tudatos ismétlődése – a jövőbeli változat",
+      "danger_class": "Keter",
+      "status": "Karanténban",
+      "role": "A kernel összeomlását ütemezetten előidéző entitás. A jövőbeli változat különösen minden 11. parancsnál kernel-pánikot generál.",
+      "quote": "A jövőbeli Kernel-pánik: a pánik előre tud.",
+      "description": [
+        "Az SCP-PC-024 egy kétprocesszoros munkaállomás, amely a 09-es telephely fejlesztőszobájában jelent meg. A jövőbeli változat minden 11. parancsnál kernel-pánikot generál; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a hibaüzenetben a következő parancs szerepel. A telephely IT-naplója 14 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a dump-fájlok egy el nem készült buildből származnak. A jövőbeli példányt ezért külön, izolált virtuális környezetben, snapshot nélkül kell tárolni."
+      ],
+      "abilities": [
+        "minden 11. parancsnál kernel-pánikot generál",
+        "a hibaüzenetben a következő parancs szerepel",
+        "a dump-fájlok egy el nem készült buildből származnak",
+        "14. újraindítás után a rendszeróra 14 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-024-t a 09-es telephelyen, izolált virtuális környezetben, snapshot nélkül kell tartani. A jövőbeli változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 11 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A jövőbeli változat 14. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 14.",
+        "Szerverjegyzőkönyv / Server note — HU: A 11. parancs előtt a kernel már kiírta a 12. parancs hash-ét. | EN: The kernel printed the hash of command 12 before command 11 ran.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-015, SCP-PC-041"
+      ],
+      "related": [
+        "SCP-PC-015",
+        "SCP-PC-041"
+      ],
+      "order": 24,
+      "slug": "scp-pc-024"
+    },
+    {
+      "code": "SCP-PC-025",
+      "name": "A néma Kernel-pánik",
+      "alias": "Silent Kernel Panic",
+      "concept": "a rendszerösszeomlás tudatos ismétlődése – a néma változat",
+      "danger_class": "Safe",
+      "status": "Offline",
+      "role": "A kernel összeomlását ütemezetten előidéző entitás. A néma változat különösen minden 11. parancsnál kernel-pánikot generál.",
+      "quote": "A néma Kernel-pánik: a pánik előre tud.",
+      "description": [
+        "Az SCP-PC-025 egy kétprocesszoros munkaállomás, amely a 09-es telephely fejlesztőszobájában jelent meg. A néma változat minden 11. parancsnál kernel-pánikot generál; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a hibaüzenetben a következő parancs szerepel. A telephely IT-naplója 15 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a dump-fájlok egy el nem készült buildből származnak. A néma példányt ezért külön, izolált virtuális környezetben, snapshot nélkül kell tárolni."
+      ],
+      "abilities": [
+        "minden 11. parancsnál kernel-pánikot generál",
+        "a hibaüzenetben a következő parancs szerepel",
+        "a dump-fájlok egy el nem készült buildből származnak",
+        "15. újraindítás után a rendszeróra 15 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-025-t a 09-es telephelyen, izolált virtuális környezetben, snapshot nélkül kell tartani. A néma változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 11 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A néma változat 15. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 15.",
+        "Szerverjegyzőkönyv / Server note — HU: A 11. parancs előtt a kernel már kiírta a 12. parancs hash-ét. | EN: The kernel printed the hash of command 12 before command 11 ran.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-022, SCP-PC-048"
+      ],
+      "related": [
+        "SCP-PC-022",
+        "SCP-PC-048"
+      ],
+      "order": 25,
+      "slug": "scp-pc-025"
+    },
+    {
+      "code": "SCP-PC-026",
+      "name": "Az éjszakai Firmware",
+      "alias": "Nocturnal Firmware",
+      "concept": "a frissítés után megváltozott alaplapi kód – az éjszakai változat",
+      "danger_class": "Euclid",
+      "status": "Tárolt",
+      "role": "A firmware-frissítések között visszalépő alaplap. Az éjszakai változat különösen frissítés után mindig a korábbi verziót tölti be.",
+      "quote": "Az éjszakai Firmware: a frissítés visszafelé megy.",
+      "description": [
+        "Az SCP-PC-026 egy ATX alaplap, amely a 09-es telephely javítóműhelyében jelent meg. Az éjszakai változat frissítés után mindig a korábbi verziót tölti be; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a verziószám a frissítés előtti állapotot mutatja. A telephely IT-naplója 5 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a chipen egy ismeretlen gyártói jel található. Az éjszakai példányt ezért külön, írásvédett programozóra kötve, külön tápegységről kell tárolni."
+      ],
+      "abilities": [
+        "frissítés után mindig a korábbi verziót tölti be",
+        "a verziószám a frissítés előtti állapotot mutatja",
+        "a chipen egy ismeretlen gyártói jel található",
+        "5. újraindítás után a rendszeróra 5 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-026-t a 09-es telephelyen, írásvédett programozóra kötve, külön tápegységről kell tartani. Az éjszakai változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 5 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: Az éjszakai változat 5. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 5.",
+        "Szerverjegyzőkönyv / Server note — HU: A firmware 11. frissítése után is az 1. verzió jelent meg. | EN: Version 1 still appeared after the eleventh firmware update.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-029, SCP-PC-005"
+      ],
+      "related": [
+        "SCP-PC-029",
+        "SCP-PC-005"
+      ],
+      "order": 26,
+      "slug": "scp-pc-026"
+    },
+    {
+      "code": "SCP-PC-027",
+      "name": "A tükrözött Firmware",
+      "alias": "Mirrored Firmware",
+      "concept": "a frissítés után megváltozott alaplapi kód – a tükrözött változat",
+      "danger_class": "Keter",
+      "status": "Megfigyelt",
+      "role": "A firmware-frissítések között visszalépő alaplap. A tükrözött változat különösen frissítés után mindig a korábbi verziót tölti be.",
+      "quote": "A tükrözött Firmware: a frissítés visszafelé megy.",
+      "description": [
+        "Az SCP-PC-027 egy ATX alaplap, amely a 09-es telephely javítóműhelyében jelent meg. A tükrözött változat frissítés után mindig a korábbi verziót tölti be; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a verziószám a frissítés előtti állapotot mutatja. A telephely IT-naplója 6 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a chipen egy ismeretlen gyártói jel található. A tükrözött példányt ezért külön, írásvédett programozóra kötve, külön tápegységről kell tárolni."
+      ],
+      "abilities": [
+        "frissítés után mindig a korábbi verziót tölti be",
+        "a verziószám a frissítés előtti állapotot mutatja",
+        "a chipen egy ismeretlen gyártói jel található",
+        "6. újraindítás után a rendszeróra 6 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-027-t a 09-es telephelyen, írásvédett programozóra kötve, külön tápegységről kell tartani. A tükrözött változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 5 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A tükrözött változat 6. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 6.",
+        "Szerverjegyzőkönyv / Server note — HU: A firmware 11. frissítése után is az 1. verzió jelent meg. | EN: Version 1 still appeared after the eleventh firmware update.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-036, SCP-PC-012"
+      ],
+      "related": [
+        "SCP-PC-036",
+        "SCP-PC-012"
+      ],
+      "order": 27,
+      "slug": "scp-pc-027"
+    },
+    {
+      "code": "SCP-PC-028",
+      "name": "Az elfelejtett Firmware",
+      "alias": "Forgotten Firmware",
+      "concept": "a frissítés után megváltozott alaplapi kód – az elfelejtett változat",
+      "danger_class": "Safe",
+      "status": "Aktív",
+      "role": "A firmware-frissítések között visszalépő alaplap. Az elfelejtett változat különösen frissítés után mindig a korábbi verziót tölti be.",
+      "quote": "Az elfelejtett Firmware: a frissítés visszafelé megy.",
+      "description": [
+        "Az SCP-PC-028 egy ATX alaplap, amely a 09-es telephely javítóműhelyében jelent meg. Az elfelejtett változat frissítés után mindig a korábbi verziót tölti be; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a verziószám a frissítés előtti állapotot mutatja. A telephely IT-naplója 7 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a chipen egy ismeretlen gyártói jel található. Az elfelejtett példányt ezért külön, írásvédett programozóra kötve, külön tápegységről kell tárolni."
+      ],
+      "abilities": [
+        "frissítés után mindig a korábbi verziót tölti be",
+        "a verziószám a frissítés előtti állapotot mutatja",
+        "a chipen egy ismeretlen gyártói jel található",
+        "7. újraindítás után a rendszeróra 7 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-028-t a 09-es telephelyen, írásvédett programozóra kötve, külön tápegységről kell tartani. Az elfelejtett változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 5 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: Az elfelejtett változat 7. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 7.",
+        "Szerverjegyzőkönyv / Server note — HU: A firmware 11. frissítése után is az 1. verzió jelent meg. | EN: Version 1 still appeared after the eleventh firmware update.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-043, SCP-PC-019"
+      ],
+      "related": [
+        "SCP-PC-043",
+        "SCP-PC-019"
+      ],
+      "order": 28,
+      "slug": "scp-pc-028"
+    },
+    {
+      "code": "SCP-PC-029",
+      "name": "A jövőbeli Firmware",
+      "alias": "Future Firmware",
+      "concept": "a frissítés után megváltozott alaplapi kód – a jövőbeli változat",
+      "danger_class": "Euclid",
+      "status": "Karanténban",
+      "role": "A firmware-frissítések között visszalépő alaplap. A jövőbeli változat különösen frissítés után mindig a korábbi verziót tölti be.",
+      "quote": "A jövőbeli Firmware: a frissítés visszafelé megy.",
+      "description": [
+        "Az SCP-PC-029 egy ATX alaplap, amely a 09-es telephely javítóműhelyében jelent meg. A jövőbeli változat frissítés után mindig a korábbi verziót tölti be; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a verziószám a frissítés előtti állapotot mutatja. A telephely IT-naplója 8 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a chipen egy ismeretlen gyártói jel található. A jövőbeli példányt ezért külön, írásvédett programozóra kötve, külön tápegységről kell tárolni."
+      ],
+      "abilities": [
+        "frissítés után mindig a korábbi verziót tölti be",
+        "a verziószám a frissítés előtti állapotot mutatja",
+        "a chipen egy ismeretlen gyártói jel található",
+        "8. újraindítás után a rendszeróra 8 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-029-t a 09-es telephelyen, írásvédett programozóra kötve, külön tápegységről kell tartani. A jövőbeli változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 5 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A jövőbeli változat 8. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 8.",
+        "Szerverjegyzőkönyv / Server note — HU: A firmware 11. frissítése után is az 1. verzió jelent meg. | EN: Version 1 still appeared after the eleventh firmware update.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-050, SCP-PC-026"
+      ],
+      "related": [
+        "SCP-PC-050",
+        "SCP-PC-026"
+      ],
+      "order": 29,
+      "slug": "scp-pc-029"
+    },
+    {
+      "code": "SCP-PC-030",
+      "name": "A néma Firmware",
+      "alias": "Silent Firmware",
+      "concept": "a frissítés után megváltozott alaplapi kód – a néma változat",
+      "danger_class": "Keter",
+      "status": "Offline",
+      "role": "A firmware-frissítések között visszalépő alaplap. A néma változat különösen frissítés után mindig a korábbi verziót tölti be.",
+      "quote": "A néma Firmware: a frissítés visszafelé megy.",
+      "description": [
+        "Az SCP-PC-030 egy ATX alaplap, amely a 09-es telephely javítóműhelyében jelent meg. A néma változat frissítés után mindig a korábbi verziót tölti be; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a verziószám a frissítés előtti állapotot mutatja. A telephely IT-naplója 9 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a chipen egy ismeretlen gyártói jel található. A néma példányt ezért külön, írásvédett programozóra kötve, külön tápegységről kell tárolni."
+      ],
+      "abilities": [
+        "frissítés után mindig a korábbi verziót tölti be",
+        "a verziószám a frissítés előtti állapotot mutatja",
+        "a chipen egy ismeretlen gyártói jel található",
+        "9. újraindítás után a rendszeróra 9 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-030-t a 09-es telephelyen, írásvédett programozóra kötve, külön tápegységről kell tartani. A néma változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 5 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A néma változat 9. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 9.",
+        "Szerverjegyzőkönyv / Server note — HU: A firmware 11. frissítése után is az 1. verzió jelent meg. | EN: Version 1 still appeared after the eleventh firmware update.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-007, SCP-PC-033"
+      ],
+      "related": [
+        "SCP-PC-007",
+        "SCP-PC-033"
+      ],
+      "order": 30,
+      "slug": "scp-pc-030"
+    },
+    {
+      "code": "SCP-PC-031",
+      "name": "Az éjszakai Áramhurok",
+      "alias": "Nocturnal Power Loop",
+      "concept": "az áramkimaradás által indított reset – az éjszakai változat",
+      "danger_class": "Safe",
+      "status": "Tárolt",
+      "role": "Az áramkimaradást újraindítási ciklussá alakító tápegység. Az éjszakai változat különösen áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet.",
+      "quote": "Az éjszakai Áramhurok: a sötét is indít.",
+      "description": [
+        "Az SCP-PC-031 egy 3 kVA-s UPS-egység, amely a 09-es telephely áramellátó helyiségében jelent meg. Az éjszakai változat áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a feszültséggörbe 11 másodpercenként ugyanazt a mintát mutatja. A telephely IT-naplója 6 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a napló szerint a hálózat soha nem szakadt meg. Az éjszakai példányt ezért külön, saját, leválasztott tesztáramkörön kell tárolni."
+      ],
+      "abilities": [
+        "áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet",
+        "a feszültséggörbe 11 másodpercenként ugyanazt a mintát mutatja",
+        "a napló szerint a hálózat soha nem szakadt meg",
+        "6. újraindítás után a rendszeróra 6 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-031-t a 09-es telephelyen, saját, leválasztott tesztáramkörön kell tartani. Az éjszakai változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 6 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: Az éjszakai változat 6. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 6.",
+        "Szerverjegyzőkönyv / Server note — HU: A 11. áramszünetnél a UPS minden gépet egyszerre indított újra. | EN: At the eleventh outage the UPS rebooted every machine at once.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-014, SCP-PC-040"
+      ],
+      "related": [
+        "SCP-PC-014",
+        "SCP-PC-040"
+      ],
+      "order": 31,
+      "slug": "scp-pc-031"
+    },
+    {
+      "code": "SCP-PC-032",
+      "name": "A tükrözött Áramhurok",
+      "alias": "Mirrored Power Loop",
+      "concept": "az áramkimaradás által indított reset – a tükrözött változat",
+      "danger_class": "Euclid",
+      "status": "Megfigyelt",
+      "role": "Az áramkimaradást újraindítási ciklussá alakító tápegység. A tükrözött változat különösen áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet.",
+      "quote": "A tükrözött Áramhurok: a sötét is indít.",
+      "description": [
+        "Az SCP-PC-032 egy 3 kVA-s UPS-egység, amely a 09-es telephely áramellátó helyiségében jelent meg. A tükrözött változat áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a feszültséggörbe 11 másodpercenként ugyanazt a mintát mutatja. A telephely IT-naplója 7 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a napló szerint a hálózat soha nem szakadt meg. A tükrözött példányt ezért külön, saját, leválasztott tesztáramkörön kell tárolni."
+      ],
+      "abilities": [
+        "áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet",
+        "a feszültséggörbe 11 másodpercenként ugyanazt a mintát mutatja",
+        "a napló szerint a hálózat soha nem szakadt meg",
+        "7. újraindítás után a rendszeróra 7 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-032-t a 09-es telephelyen, saját, leválasztott tesztáramkörön kell tartani. A tükrözött változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 6 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A tükrözött változat 7. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 7.",
+        "Szerverjegyzőkönyv / Server note — HU: A 11. áramszünetnél a UPS minden gépet egyszerre indított újra. | EN: At the eleventh outage the UPS rebooted every machine at once.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-021, SCP-PC-047"
+      ],
+      "related": [
+        "SCP-PC-021",
+        "SCP-PC-047"
+      ],
+      "order": 32,
+      "slug": "scp-pc-032"
+    },
+    {
+      "code": "SCP-PC-033",
+      "name": "Az elfelejtett Áramhurok",
+      "alias": "Forgotten Power Loop",
+      "concept": "az áramkimaradás által indított reset – az elfelejtett változat",
+      "danger_class": "Euclid",
+      "status": "Aktív",
+      "role": "Az áramkimaradást újraindítási ciklussá alakító tápegység. Az elfelejtett változat különösen áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet.",
+      "quote": "Az elfelejtett Áramhurok: a sötét is indít.",
+      "description": [
+        "Az SCP-PC-033 egy 3 kVA-s UPS-egység, amely a 09-es telephely áramellátó helyiségében jelent meg. Az elfelejtett változat áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a feszültséggörbe 11 másodpercenként ugyanazt a mintát mutatja. A telephely IT-naplója 8 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a napló szerint a hálózat soha nem szakadt meg. Az elfelejtett példányt ezért külön, saját, leválasztott tesztáramkörön kell tárolni."
+      ],
+      "abilities": [
+        "áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet",
+        "a feszültséggörbe 11 másodpercenként ugyanazt a mintát mutatja",
+        "a napló szerint a hálózat soha nem szakadt meg",
+        "8. újraindítás után a rendszeróra 8 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-033-t a 09-es telephelyen, saját, leválasztott tesztáramkörön kell tartani. Az elfelejtett változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 6 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: Az elfelejtett változat 8. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 8.",
+        "Szerverjegyzőkönyv / Server note — HU: A 11. áramszünetnél a UPS minden gépet egyszerre indított újra. | EN: At the eleventh outage the UPS rebooted every machine at once.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-028, SCP-PC-004"
+      ],
+      "related": [
+        "SCP-PC-028",
+        "SCP-PC-004"
+      ],
+      "order": 33,
+      "slug": "scp-pc-033"
+    },
+    {
+      "code": "SCP-PC-034",
+      "name": "A jövőbeli Áramhurok",
+      "alias": "Future Power Loop",
+      "concept": "az áramkimaradás által indított reset – a jövőbeli változat",
+      "danger_class": "Keter",
+      "status": "Karanténban",
+      "role": "Az áramkimaradást újraindítási ciklussá alakító tápegység. A jövőbeli változat különösen áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet.",
+      "quote": "A jövőbeli Áramhurok: a sötét is indít.",
+      "description": [
+        "Az SCP-PC-034 egy 3 kVA-s UPS-egység, amely a 09-es telephely áramellátó helyiségében jelent meg. A jövőbeli változat áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a feszültséggörbe 11 másodpercenként ugyanazt a mintát mutatja. A telephely IT-naplója 9 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a napló szerint a hálózat soha nem szakadt meg. A jövőbeli példányt ezért külön, saját, leválasztott tesztáramkörön kell tárolni."
+      ],
+      "abilities": [
+        "áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet",
+        "a feszültséggörbe 11 másodpercenként ugyanazt a mintát mutatja",
+        "a napló szerint a hálózat soha nem szakadt meg",
+        "9. újraindítás után a rendszeróra 9 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-034-t a 09-es telephelyen, saját, leválasztott tesztáramkörön kell tartani. A jövőbeli változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 6 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A jövőbeli változat 9. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 9.",
+        "Szerverjegyzőkönyv / Server note — HU: A 11. áramszünetnél a UPS minden gépet egyszerre indított újra. | EN: At the eleventh outage the UPS rebooted every machine at once.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-035, SCP-PC-011"
+      ],
+      "related": [
+        "SCP-PC-035",
+        "SCP-PC-011"
+      ],
+      "order": 34,
+      "slug": "scp-pc-034"
+    },
+    {
+      "code": "SCP-PC-035",
+      "name": "A néma Áramhurok",
+      "alias": "Silent Power Loop",
+      "concept": "az áramkimaradás által indított reset – a néma változat",
+      "danger_class": "Safe",
+      "status": "Offline",
+      "role": "Az áramkimaradást újraindítási ciklussá alakító tápegység. A néma változat különösen áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet.",
+      "quote": "A néma Áramhurok: a sötét is indít.",
+      "description": [
+        "Az SCP-PC-035 egy 3 kVA-s UPS-egység, amely a 09-es telephely áramellátó helyiségében jelent meg. A néma változat áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a feszültséggörbe 11 másodpercenként ugyanazt a mintát mutatja. A telephely IT-naplója 10 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a napló szerint a hálózat soha nem szakadt meg. A néma példányt ezért külön, saját, leválasztott tesztáramkörön kell tárolni."
+      ],
+      "abilities": [
+        "áramszünetkor nem leáll, hanem újraindítja a rá kötött gépet",
+        "a feszültséggörbe 11 másodpercenként ugyanazt a mintát mutatja",
+        "a napló szerint a hálózat soha nem szakadt meg",
+        "10. újraindítás után a rendszeróra 10 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-035-t a 09-es telephelyen, saját, leválasztott tesztáramkörön kell tartani. A néma változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 6 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A néma változat 10. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 10.",
+        "Szerverjegyzőkönyv / Server note — HU: A 11. áramszünetnél a UPS minden gépet egyszerre indított újra. | EN: At the eleventh outage the UPS rebooted every machine at once.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-042, SCP-PC-018"
+      ],
+      "related": [
+        "SCP-PC-042",
+        "SCP-PC-018"
+      ],
+      "order": 35,
+      "slug": "scp-pc-035"
+    },
+    {
+      "code": "SCP-PC-036",
+      "name": "Az éjszakai Visszaállítási Pont",
+      "alias": "Nocturnal Restore Point",
+      "concept": "a visszaállítás után megjelenő jövőbeli állapot – az éjszakai változat",
+      "danger_class": "Euclid",
+      "status": "Tárolt",
+      "role": "A visszaállítási pontokat a jövőből olvasó adathordozó. Az éjszakai változat különösen visszaállításkor a még el nem készült fájlokat is visszaírja.",
+      "quote": "Az éjszakai Visszaállítási Pont: a mentés előre ment.",
+      "description": [
+        "Az SCP-PC-036 egy LTO-4-es mentési szalag, amely a 09-es telephely archívumában jelent meg. Az éjszakai változat visszaállításkor a még el nem készült fájlokat is visszaírja; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a szalag címkéjén a következő napi dátum olvasható. A telephely IT-naplója 12 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a mentés ellenőrző összege egy másik archívumra mutat. Az éjszakai példányt ezért külön, csak olvasható meghajtóban, időbélyeg nélkül kell tárolni."
+      ],
+      "abilities": [
+        "visszaállításkor a még el nem készült fájlokat is visszaírja",
+        "a szalag címkéjén a következő napi dátum olvasható",
+        "a mentés ellenőrző összege egy másik archívumra mutat",
+        "12. újraindítás után a rendszeróra 12 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-036-t a 09-es telephelyen, csak olvasható meghajtóban, időbélyeg nélkül kell tartani. Az éjszakai változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 12 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: Az éjszakai változat 12. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 12.",
+        "Szerverjegyzőkönyv / Server note — HU: A visszaállítás 11 órával későbbi mappát hozott létre. | EN: The restore created a folder dated eleven hours later.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-049, SCP-PC-025"
+      ],
+      "related": [
+        "SCP-PC-049",
+        "SCP-PC-025"
+      ],
+      "order": 36,
+      "slug": "scp-pc-036"
+    },
+    {
+      "code": "SCP-PC-037",
+      "name": "A tükrözött Visszaállítási Pont",
+      "alias": "Mirrored Restore Point",
+      "concept": "a visszaállítás után megjelenő jövőbeli állapot – a tükrözött változat",
+      "danger_class": "Keter",
+      "status": "Megfigyelt",
+      "role": "A visszaállítási pontokat a jövőből olvasó adathordozó. A tükrözött változat különösen visszaállításkor a még el nem készült fájlokat is visszaírja.",
+      "quote": "A tükrözött Visszaállítási Pont: a mentés előre ment.",
+      "description": [
+        "Az SCP-PC-037 egy LTO-4-es mentési szalag, amely a 09-es telephely archívumában jelent meg. A tükrözött változat visszaállításkor a még el nem készült fájlokat is visszaírja; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a szalag címkéjén a következő napi dátum olvasható. A telephely IT-naplója 13 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a mentés ellenőrző összege egy másik archívumra mutat. A tükrözött példányt ezért külön, csak olvasható meghajtóban, időbélyeg nélkül kell tárolni."
+      ],
+      "abilities": [
+        "visszaállításkor a még el nem készült fájlokat is visszaírja",
+        "a szalag címkéjén a következő napi dátum olvasható",
+        "a mentés ellenőrző összege egy másik archívumra mutat",
+        "13. újraindítás után a rendszeróra 13 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-037-t a 09-es telephelyen, csak olvasható meghajtóban, időbélyeg nélkül kell tartani. A tükrözött változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 12 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A tükrözött változat 13. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 13.",
+        "Szerverjegyzőkönyv / Server note — HU: A visszaállítás 11 órával későbbi mappát hozott létre. | EN: The restore created a folder dated eleven hours later.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-006, SCP-PC-032"
+      ],
+      "related": [
+        "SCP-PC-006",
+        "SCP-PC-032"
+      ],
+      "order": 37,
+      "slug": "scp-pc-037"
+    },
+    {
+      "code": "SCP-PC-038",
+      "name": "Az elfelejtett Visszaállítási Pont",
+      "alias": "Forgotten Restore Point",
+      "concept": "a visszaállítás után megjelenő jövőbeli állapot – az elfelejtett változat",
+      "danger_class": "Safe",
+      "status": "Aktív",
+      "role": "A visszaállítási pontokat a jövőből olvasó adathordozó. Az elfelejtett változat különösen visszaállításkor a még el nem készült fájlokat is visszaírja.",
+      "quote": "Az elfelejtett Visszaállítási Pont: a mentés előre ment.",
+      "description": [
+        "Az SCP-PC-038 egy LTO-4-es mentési szalag, amely a 09-es telephely archívumában jelent meg. Az elfelejtett változat visszaállításkor a még el nem készült fájlokat is visszaírja; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a szalag címkéjén a következő napi dátum olvasható. A telephely IT-naplója 14 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a mentés ellenőrző összege egy másik archívumra mutat. Az elfelejtett példányt ezért külön, csak olvasható meghajtóban, időbélyeg nélkül kell tárolni."
+      ],
+      "abilities": [
+        "visszaállításkor a még el nem készült fájlokat is visszaírja",
+        "a szalag címkéjén a következő napi dátum olvasható",
+        "a mentés ellenőrző összege egy másik archívumra mutat",
+        "14. újraindítás után a rendszeróra 14 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-038-t a 09-es telephelyen, csak olvasható meghajtóban, időbélyeg nélkül kell tartani. Az elfelejtett változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 12 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: Az elfelejtett változat 14. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 14.",
+        "Szerverjegyzőkönyv / Server note — HU: A visszaállítás 11 órával későbbi mappát hozott létre. | EN: The restore created a folder dated eleven hours later.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-013, SCP-PC-039"
+      ],
+      "related": [
+        "SCP-PC-013",
+        "SCP-PC-039"
+      ],
+      "order": 38,
+      "slug": "scp-pc-038"
+    },
+    {
+      "code": "SCP-PC-039",
+      "name": "A jövőbeli Visszaállítási Pont",
+      "alias": "Future Restore Point",
+      "concept": "a visszaállítás után megjelenő jövőbeli állapot – a jövőbeli változat",
+      "danger_class": "Euclid",
+      "status": "Karanténban",
+      "role": "A visszaállítási pontokat a jövőből olvasó adathordozó. A jövőbeli változat különösen visszaállításkor a még el nem készült fájlokat is visszaírja.",
+      "quote": "A jövőbeli Visszaállítási Pont: a mentés előre ment.",
+      "description": [
+        "Az SCP-PC-039 egy LTO-4-es mentési szalag, amely a 09-es telephely archívumában jelent meg. A jövőbeli változat visszaállításkor a még el nem készült fájlokat is visszaírja; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a szalag címkéjén a következő napi dátum olvasható. A telephely IT-naplója 15 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a mentés ellenőrző összege egy másik archívumra mutat. A jövőbeli példányt ezért külön, csak olvasható meghajtóban, időbélyeg nélkül kell tárolni."
+      ],
+      "abilities": [
+        "visszaállításkor a még el nem készült fájlokat is visszaírja",
+        "a szalag címkéjén a következő napi dátum olvasható",
+        "a mentés ellenőrző összege egy másik archívumra mutat",
+        "15. újraindítás után a rendszeróra 15 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-039-t a 09-es telephelyen, csak olvasható meghajtóban, időbélyeg nélkül kell tartani. A jövőbeli változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 12 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A jövőbeli változat 15. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 15.",
+        "Szerverjegyzőkönyv / Server note — HU: A visszaállítás 11 órával későbbi mappát hozott létre. | EN: The restore created a folder dated eleven hours later.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-020, SCP-PC-046"
+      ],
+      "related": [
+        "SCP-PC-020",
+        "SCP-PC-046"
+      ],
+      "order": 39,
+      "slug": "scp-pc-039"
+    },
+    {
+      "code": "SCP-PC-040",
+      "name": "A néma Visszaállítási Pont",
+      "alias": "Silent Restore Point",
+      "concept": "a visszaállítás után megjelenő jövőbeli állapot – a néma változat",
+      "danger_class": "Keter",
+      "status": "Offline",
+      "role": "A visszaállítási pontokat a jövőből olvasó adathordozó. A néma változat különösen visszaállításkor a még el nem készült fájlokat is visszaírja.",
+      "quote": "A néma Visszaállítási Pont: a mentés előre ment.",
+      "description": [
+        "Az SCP-PC-040 egy LTO-4-es mentési szalag, amely a 09-es telephely archívumában jelent meg. A néma változat visszaállításkor a még el nem készült fájlokat is visszaírja; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a szalag címkéjén a következő napi dátum olvasható. A telephely IT-naplója 16 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a mentés ellenőrző összege egy másik archívumra mutat. A néma példányt ezért külön, csak olvasható meghajtóban, időbélyeg nélkül kell tárolni."
+      ],
+      "abilities": [
+        "visszaállításkor a még el nem készült fájlokat is visszaírja",
+        "a szalag címkéjén a következő napi dátum olvasható",
+        "a mentés ellenőrző összege egy másik archívumra mutat",
+        "16. újraindítás után a rendszeróra 16 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-040-t a 09-es telephelyen, csak olvasható meghajtóban, időbélyeg nélkül kell tartani. A néma változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 12 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A néma változat 16. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 16.",
+        "Szerverjegyzőkönyv / Server note — HU: A visszaállítás 11 órával későbbi mappát hozott létre. | EN: The restore created a folder dated eleven hours later.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-027, SCP-PC-003"
+      ],
+      "related": [
+        "SCP-PC-027",
+        "SCP-PC-003"
+      ],
+      "order": 40,
+      "slug": "scp-pc-040"
+    },
+    {
+      "code": "SCP-PC-041",
+      "name": "Az éjszakai Port-reset",
+      "alias": "Nocturnal Port Reset",
+      "concept": "a portok újraindításának visszatérő ciklusa – az éjszakai változat",
+      "danger_class": "Safe",
+      "status": "Tárolt",
+      "role": "A portokat ütemezetten resetelő kapcsoló. Az éjszakai változat különösen minden 11. csomagnál újraindítja az érintett portot.",
+      "quote": "Az éjszakai Port-reset: a port magát indítja.",
+      "description": [
+        "Az SCP-PC-041 egy 24 portos hálózati switch, amely a 09-es telephely hálózati szekrényében jelent meg. Az éjszakai változat minden 11. csomagnál újraindítja az érintett portot; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a link LED-jei a reset után fordított sorrendben gyulladnak. A telephely IT-naplója 8 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a MAC-táblában egy nem létező eszköz címe szerepel. Az éjszakai példányt ezért külön, leválasztott VLAN-ban, loopback nélkül kell tárolni."
+      ],
+      "abilities": [
+        "minden 11. csomagnál újraindítja az érintett portot",
+        "a link LED-jei a reset után fordított sorrendben gyulladnak",
+        "a MAC-táblában egy nem létező eszköz címe szerepel",
+        "8. újraindítás után a rendszeróra 8 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-041-t a 09-es telephelyen, leválasztott VLAN-ban, loopback nélkül kell tartani. Az éjszakai változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 8 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: Az éjszakai változat 8. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 8.",
+        "Szerverjegyzőkönyv / Server note — HU: A 11. reset után a port saját magától adott DHCP-választ. | EN: After the eleventh reset the port answered DHCP by itself.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-034, SCP-PC-010"
+      ],
+      "related": [
+        "SCP-PC-034",
+        "SCP-PC-010"
+      ],
+      "order": 41,
+      "slug": "scp-pc-041"
+    },
+    {
+      "code": "SCP-PC-042",
+      "name": "A tükrözött Port-reset",
+      "alias": "Mirrored Port Reset",
+      "concept": "a portok újraindításának visszatérő ciklusa – a tükrözött változat",
+      "danger_class": "Euclid",
+      "status": "Megfigyelt",
+      "role": "A portokat ütemezetten resetelő kapcsoló. A tükrözött változat különösen minden 11. csomagnál újraindítja az érintett portot.",
+      "quote": "A tükrözött Port-reset: a port magát indítja.",
+      "description": [
+        "Az SCP-PC-042 egy 24 portos hálózati switch, amely a 09-es telephely hálózati szekrényében jelent meg. A tükrözött változat minden 11. csomagnál újraindítja az érintett portot; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a link LED-jei a reset után fordított sorrendben gyulladnak. A telephely IT-naplója 9 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a MAC-táblában egy nem létező eszköz címe szerepel. A tükrözött példányt ezért külön, leválasztott VLAN-ban, loopback nélkül kell tárolni."
+      ],
+      "abilities": [
+        "minden 11. csomagnál újraindítja az érintett portot",
+        "a link LED-jei a reset után fordított sorrendben gyulladnak",
+        "a MAC-táblában egy nem létező eszköz címe szerepel",
+        "9. újraindítás után a rendszeróra 9 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-042-t a 09-es telephelyen, leválasztott VLAN-ban, loopback nélkül kell tartani. A tükrözött változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 8 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A tükrözött változat 9. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 9.",
+        "Szerverjegyzőkönyv / Server note — HU: A 11. reset után a port saját magától adott DHCP-választ. | EN: After the eleventh reset the port answered DHCP by itself.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-041, SCP-PC-017"
+      ],
+      "related": [
+        "SCP-PC-041",
+        "SCP-PC-017"
+      ],
+      "order": 42,
+      "slug": "scp-pc-042"
+    },
+    {
+      "code": "SCP-PC-043",
+      "name": "Az elfelejtett Port-reset",
+      "alias": "Forgotten Port Reset",
+      "concept": "a portok újraindításának visszatérő ciklusa – az elfelejtett változat",
+      "danger_class": "Euclid",
+      "status": "Aktív",
+      "role": "A portokat ütemezetten resetelő kapcsoló. Az elfelejtett változat különösen minden 11. csomagnál újraindítja az érintett portot.",
+      "quote": "Az elfelejtett Port-reset: a port magát indítja.",
+      "description": [
+        "Az SCP-PC-043 egy 24 portos hálózati switch, amely a 09-es telephely hálózati szekrényében jelent meg. Az elfelejtett változat minden 11. csomagnál újraindítja az érintett portot; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a link LED-jei a reset után fordított sorrendben gyulladnak. A telephely IT-naplója 10 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a MAC-táblában egy nem létező eszköz címe szerepel. Az elfelejtett példányt ezért külön, leválasztott VLAN-ban, loopback nélkül kell tárolni."
+      ],
+      "abilities": [
+        "minden 11. csomagnál újraindítja az érintett portot",
+        "a link LED-jei a reset után fordított sorrendben gyulladnak",
+        "a MAC-táblában egy nem létező eszköz címe szerepel",
+        "10. újraindítás után a rendszeróra 10 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-043-t a 09-es telephelyen, leválasztott VLAN-ban, loopback nélkül kell tartani. Az elfelejtett változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 8 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: Az elfelejtett változat 10. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 10.",
+        "Szerverjegyzőkönyv / Server note — HU: A 11. reset után a port saját magától adott DHCP-választ. | EN: After the eleventh reset the port answered DHCP by itself.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-048, SCP-PC-024"
+      ],
+      "related": [
+        "SCP-PC-048",
+        "SCP-PC-024"
+      ],
+      "order": 43,
+      "slug": "scp-pc-043"
+    },
+    {
+      "code": "SCP-PC-044",
+      "name": "A jövőbeli Port-reset",
+      "alias": "Future Port Reset",
+      "concept": "a portok újraindításának visszatérő ciklusa – a jövőbeli változat",
+      "danger_class": "Keter",
+      "status": "Karanténban",
+      "role": "A portokat ütemezetten resetelő kapcsoló. A jövőbeli változat különösen minden 11. csomagnál újraindítja az érintett portot.",
+      "quote": "A jövőbeli Port-reset: a port magát indítja.",
+      "description": [
+        "Az SCP-PC-044 egy 24 portos hálózati switch, amely a 09-es telephely hálózati szekrényében jelent meg. A jövőbeli változat minden 11. csomagnál újraindítja az érintett portot; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a link LED-jei a reset után fordított sorrendben gyulladnak. A telephely IT-naplója 11 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a MAC-táblában egy nem létező eszköz címe szerepel. A jövőbeli példányt ezért külön, leválasztott VLAN-ban, loopback nélkül kell tárolni."
+      ],
+      "abilities": [
+        "minden 11. csomagnál újraindítja az érintett portot",
+        "a link LED-jei a reset után fordított sorrendben gyulladnak",
+        "a MAC-táblában egy nem létező eszköz címe szerepel",
+        "11. újraindítás után a rendszeróra 11 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-044-t a 09-es telephelyen, leválasztott VLAN-ban, loopback nélkül kell tartani. A jövőbeli változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 8 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A jövőbeli változat 11. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 11.",
+        "Szerverjegyzőkönyv / Server note — HU: A 11. reset után a port saját magától adott DHCP-választ. | EN: After the eleventh reset the port answered DHCP by itself.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-005, SCP-PC-031"
+      ],
+      "related": [
+        "SCP-PC-005",
+        "SCP-PC-031"
+      ],
+      "order": 44,
+      "slug": "scp-pc-044"
+    },
+    {
+      "code": "SCP-PC-045",
+      "name": "A néma Port-reset",
+      "alias": "Silent Port Reset",
+      "concept": "a portok újraindításának visszatérő ciklusa – a néma változat",
+      "danger_class": "Safe",
+      "status": "Offline",
+      "role": "A portokat ütemezetten resetelő kapcsoló. A néma változat különösen minden 11. csomagnál újraindítja az érintett portot.",
+      "quote": "A néma Port-reset: a port magát indítja.",
+      "description": [
+        "Az SCP-PC-045 egy 24 portos hálózati switch, amely a 09-es telephely hálózati szekrényében jelent meg. A néma változat minden 11. csomagnál újraindítja az érintett portot; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a link LED-jei a reset után fordított sorrendben gyulladnak. A telephely IT-naplója 12 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a MAC-táblában egy nem létező eszköz címe szerepel. A néma példányt ezért külön, leválasztott VLAN-ban, loopback nélkül kell tárolni."
+      ],
+      "abilities": [
+        "minden 11. csomagnál újraindítja az érintett portot",
+        "a link LED-jei a reset után fordított sorrendben gyulladnak",
+        "a MAC-táblában egy nem létező eszköz címe szerepel",
+        "12. újraindítás után a rendszeróra 12 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-045-t a 09-es telephelyen, leválasztott VLAN-ban, loopback nélkül kell tartani. A néma változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 8 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A néma változat 12. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 12.",
+        "Szerverjegyzőkönyv / Server note — HU: A 11. reset után a port saját magától adott DHCP-választ. | EN: After the eleventh reset the port answered DHCP by itself.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-012, SCP-PC-038"
+      ],
+      "related": [
+        "SCP-PC-012",
+        "SCP-PC-038"
+      ],
+      "order": 45,
+      "slug": "scp-pc-045"
+    },
+    {
+      "code": "SCP-PC-046",
+      "name": "Az éjszakai Időszinkron",
+      "alias": "Nocturnal Time Sync",
+      "concept": "az időszinkron által okozott reset – az éjszakai változat",
+      "danger_class": "Euclid",
+      "status": "Tárolt",
+      "role": "Az idő ugrását újraindítássá fordító szerver. Az éjszakai változat különösen másodpercugráskor minden klienst újraindít.",
+      "quote": "Az éjszakai Időszinkron: az idő újraindít.",
+      "description": [
+        "Az SCP-PC-046 egy rackbe szerelt NTP-szerver, amely a 09-es telephely óraszobájában jelent meg. Az éjszakai változat másodpercugráskor minden klienst újraindít; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a szinkron naplója 11 perccel a jelen előtt íródik. A telephely IT-naplója 14 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a referenciaóra egy 1907-es telephelyi órára mutat. Az éjszakai példányt ezért külön, külön időzónában, külső NTP nélkül kell tárolni."
+      ],
+      "abilities": [
+        "másodpercugráskor minden klienst újraindít",
+        "a szinkron naplója 11 perccel a jelen előtt íródik",
+        "a referenciaóra egy 1907-es telephelyi órára mutat",
+        "14. újraindítás után a rendszeróra 14 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-046-t a 09-es telephelyen, külön időzónában, külső NTP nélkül kell tartani. Az éjszakai változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 14 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: Az éjszakai változat 14. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 14.",
+        "Szerverjegyzőkönyv / Server note — HU: A 11. szinkronnál a kliensek órája egyszerre ugrott vissza. | EN: At the eleventh sync every client clock jumped backwards at once.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-019, SCP-PC-045"
+      ],
+      "related": [
+        "SCP-PC-019",
+        "SCP-PC-045"
+      ],
+      "order": 46,
+      "slug": "scp-pc-046"
+    },
+    {
+      "code": "SCP-PC-047",
+      "name": "A tükrözött Időszinkron",
+      "alias": "Mirrored Time Sync",
+      "concept": "az időszinkron által okozott reset – a tükrözött változat",
+      "danger_class": "Keter",
+      "status": "Megfigyelt",
+      "role": "Az idő ugrását újraindítássá fordító szerver. A tükrözött változat különösen másodpercugráskor minden klienst újraindít.",
+      "quote": "A tükrözött Időszinkron: az idő újraindít.",
+      "description": [
+        "Az SCP-PC-047 egy rackbe szerelt NTP-szerver, amely a 09-es telephely óraszobájában jelent meg. A tükrözött változat másodpercugráskor minden klienst újraindít; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a szinkron naplója 11 perccel a jelen előtt íródik. A telephely IT-naplója 15 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a referenciaóra egy 1907-es telephelyi órára mutat. A tükrözött példányt ezért külön, külön időzónában, külső NTP nélkül kell tárolni."
+      ],
+      "abilities": [
+        "másodpercugráskor minden klienst újraindít",
+        "a szinkron naplója 11 perccel a jelen előtt íródik",
+        "a referenciaóra egy 1907-es telephelyi órára mutat",
+        "15. újraindítás után a rendszeróra 15 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-047-t a 09-es telephelyen, külön időzónában, külső NTP nélkül kell tartani. A tükrözött változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 14 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A tükrözött változat 15. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 15.",
+        "Szerverjegyzőkönyv / Server note — HU: A 11. szinkronnál a kliensek órája egyszerre ugrott vissza. | EN: At the eleventh sync every client clock jumped backwards at once.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-026, SCP-PC-002"
+      ],
+      "related": [
+        "SCP-PC-026",
+        "SCP-PC-002"
+      ],
+      "order": 47,
+      "slug": "scp-pc-047"
+    },
+    {
+      "code": "SCP-PC-048",
+      "name": "Az elfelejtett Időszinkron",
+      "alias": "Forgotten Time Sync",
+      "concept": "az időszinkron által okozott reset – az elfelejtett változat",
+      "danger_class": "Safe",
+      "status": "Aktív",
+      "role": "Az idő ugrását újraindítássá fordító szerver. Az elfelejtett változat különösen másodpercugráskor minden klienst újraindít.",
+      "quote": "Az elfelejtett Időszinkron: az idő újraindít.",
+      "description": [
+        "Az SCP-PC-048 egy rackbe szerelt NTP-szerver, amely a 09-es telephely óraszobájában jelent meg. Az elfelejtett változat másodpercugráskor minden klienst újraindít; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a szinkron naplója 11 perccel a jelen előtt íródik. A telephely IT-naplója 16 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a referenciaóra egy 1907-es telephelyi órára mutat. Az elfelejtett példányt ezért külön, külön időzónában, külső NTP nélkül kell tárolni."
+      ],
+      "abilities": [
+        "másodpercugráskor minden klienst újraindít",
+        "a szinkron naplója 11 perccel a jelen előtt íródik",
+        "a referenciaóra egy 1907-es telephelyi órára mutat",
+        "16. újraindítás után a rendszeróra 16 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-048-t a 09-es telephelyen, külön időzónában, külső NTP nélkül kell tartani. Az elfelejtett változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 14 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: Az elfelejtett változat 16. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 16.",
+        "Szerverjegyzőkönyv / Server note — HU: A 11. szinkronnál a kliensek órája egyszerre ugrott vissza. | EN: At the eleventh sync every client clock jumped backwards at once.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-033, SCP-PC-009"
+      ],
+      "related": [
+        "SCP-PC-033",
+        "SCP-PC-009"
+      ],
+      "order": 48,
+      "slug": "scp-pc-048"
+    },
+    {
+      "code": "SCP-PC-049",
+      "name": "A jövőbeli Időszinkron",
+      "alias": "Future Time Sync",
+      "concept": "az időszinkron által okozott reset – a jövőbeli változat",
+      "danger_class": "Euclid",
+      "status": "Karanténban",
+      "role": "Az idő ugrását újraindítássá fordító szerver. A jövőbeli változat különösen másodpercugráskor minden klienst újraindít.",
+      "quote": "A jövőbeli Időszinkron: az idő újraindít.",
+      "description": [
+        "Az SCP-PC-049 egy rackbe szerelt NTP-szerver, amely a 09-es telephely óraszobájában jelent meg. A jövőbeli változat másodpercugráskor minden klienst újraindít; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a szinkron naplója 11 perccel a jelen előtt íródik. A telephely IT-naplója 17 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a referenciaóra egy 1907-es telephelyi órára mutat. A jövőbeli példányt ezért külön, külön időzónában, külső NTP nélkül kell tárolni."
+      ],
+      "abilities": [
+        "másodpercugráskor minden klienst újraindít",
+        "a szinkron naplója 11 perccel a jelen előtt íródik",
+        "a referenciaóra egy 1907-es telephelyi órára mutat",
+        "17. újraindítás után a rendszeróra 17 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-049-t a 09-es telephelyen, külön időzónában, külső NTP nélkül kell tartani. A jövőbeli változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 14 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A jövőbeli változat 17. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 17.",
+        "Szerverjegyzőkönyv / Server note — HU: A 11. szinkronnál a kliensek órája egyszerre ugrott vissza. | EN: At the eleventh sync every client clock jumped backwards at once.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-040, SCP-PC-016"
+      ],
+      "related": [
+        "SCP-PC-040",
+        "SCP-PC-016"
+      ],
+      "order": 49,
+      "slug": "scp-pc-049"
+    },
+    {
+      "code": "SCP-PC-050",
+      "name": "A néma Időszinkron",
+      "alias": "Silent Time Sync",
+      "concept": "az időszinkron által okozott reset – a néma változat",
+      "danger_class": "Keter",
+      "status": "Offline",
+      "role": "Az idő ugrását újraindítássá fordító szerver. A néma változat különösen másodpercugráskor minden klienst újraindít.",
+      "quote": "A néma Időszinkron: az idő újraindít.",
+      "description": [
+        "Az SCP-PC-050 egy rackbe szerelt NTP-szerver, amely a 09-es telephely óraszobájában jelent meg. A néma változat másodpercugráskor minden klienst újraindít; a jelenség minden újraindítás után újra előjön.",
+        "A dosszié szerint a szinkron naplója 11 perccel a jelen előtt íródik. A telephely IT-naplója 18 alkalommal rögzítette ugyanazt a rendszerindítási azonosítót, és a visszaállítási pontok száma közben nem változott.",
+        "Az O9 Tanács és az IT-biztonsági csoport közös jelentése szerint a referenciaóra egy 1907-es telephelyi órára mutat. A néma példányt ezért külön, külön időzónában, külső NTP nélkül kell tárolni."
+      ],
+      "abilities": [
+        "másodpercugráskor minden klienst újraindít",
+        "a szinkron naplója 11 perccel a jelen előtt íródik",
+        "a referenciaóra egy 1907-es telephelyi órára mutat",
+        "18. újraindítás után a rendszeróra 18 perccel visszaugrik."
+      ],
+      "containment": "Az SCP-PC-050-t a 09-es telephelyen, külön időzónában, külső NTP nélkül kell tartani. A néma változatot csak az O9 Tanács engedélyével szabad újraindítani; a reset-kísérleteket 14 percenként naplózni kell.",
+      "logs": [
+        "Reset-napló / Reset log — HU: A néma változat 18. indításakor azonos boot-ID jelent meg. | EN: The same boot ID appeared on restart 18.",
+        "Szerverjegyzőkönyv / Server note — HU: A 11. szinkronnál a kliensek órája egyszerre ugrott vissza. | EN: At the eleventh sync every client clock jumped backwards at once.",
+        "Kapcsolódó dossziék / Related dossiers: SCP-PC-047, SCP-PC-023"
+      ],
+      "related": [
+        "SCP-PC-047",
+        "SCP-PC-023"
+      ],
+      "order": 50,
+      "slug": "scp-pc-050"
+    }
+  ]
+}

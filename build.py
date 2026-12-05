@@ -59,6 +59,13 @@ DIMENSION_BY_ID = {item["id"]: item for item in DIMENSION_SCPS}
 DIMENSION_TOTAL = len(DIMENSION_SCPS)
 DIMENSION_CLASSES = ("Safe", "Euclid", "Keter")
 
+PC_FILE = ROOT / "data" / "pcs.json"
+PC_SITE = json.loads(PC_FILE.read_text(encoding="utf-8"))
+PCS = PC_SITE["pcs"]
+PC_BY_CODE = {item["code"]: item for item in PCS}
+PC_TOTAL = len(PCS)
+PC_CLASSES = ("Safe", "Euclid", "Keter")
+
 SCP_PATTERN = re.compile(r"SCP-(\d{3,4})\b")
 
 SERIES = {
@@ -225,6 +232,7 @@ def header(
     archive_current = ' aria-current="page"' if active_nav == "index" else ""
     mtf_current = ' aria-current="page"' if active_nav == "mtf" else ""
     devil_current = ' aria-current="page"' if active_nav == "devil" else ""
+    pc_current = ' aria-current="page"' if active_nav == "pc" else ""
     council_current = ' aria-current="page"' if active_nav == "council" else ""
     dimension_current = ' aria-current="page"' if active_nav == "dimension" else ""
 
@@ -240,6 +248,7 @@ def header(
       <a class="site-nav__link" href="{prefix}index.html#jegyzek">Jegyzék</a>
       <a class="site-nav__link" href="{prefix}mtf/index.html"{mtf_current}>MTF</a>
       <a class="site-nav__link" href="{prefix}devil/index.html"{devil_current}>SCP-DEVIL</a>
+      <a class="site-nav__link" href="{prefix}pc/index.html"{pc_current}>SCP-PC</a>
       <a class="site-nav__link" href="{prefix}council/index.html"{council_current}>Tanácsok</a>
       <a class="site-nav__link" href="{prefix}dimension/index.html"{dimension_current}>Dimenzió</a>
       {current}
@@ -257,7 +266,7 @@ def footer(prefix: str) -> str:
       <span class="site-footer__sigil" aria-hidden="true"><img src="{prefix}assets/scp-logo.svg" alt=""></span>
       <div>
         <strong>Entitásarchívum</strong>
-        <span>{TOTAL} SCP · {MTF_TOTAL} MTF · {DEVIL_TOTAL} SCP-DEVIL · {COUNCIL_TOTAL} tanács · {DIMENSION_TOTAL} interdimenziós</span>
+        <span>{TOTAL} SCP · {MTF_TOTAL} MTF · {DEVIL_TOTAL} SCP-DEVIL · {PC_TOTAL} SCP-PC · {COUNCIL_TOTAL} tanács · {DIMENSION_TOTAL} interdimenziós</span>
       </div>
     </div>
     <p class="site-footer__note">Rajongói archívum. Nem hivatalos SCP Foundation- és Chainsaw Man-kiadvány.</p>
@@ -265,6 +274,7 @@ def footer(prefix: str) -> str:
       <a href="{prefix}index.html">Archívum</a>
       <a href="{prefix}mtf/index.html">MTF</a>
       <a href="{prefix}devil/index.html">SCP-DEVIL</a>
+      <a href="{prefix}pc/index.html">SCP-PC</a>
       <a href="{prefix}council/index.html">Tanácsok</a>
       <a href="{prefix}dimension/index.html">Dimenzió</a>
       <a href="#top">Oldal tetejére ↑</a>
@@ -371,6 +381,7 @@ def build_index() -> str:
         <a class="button button--ghost" href="scp/scp-001.html">SCP-001 megnyitása <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="mtf/index.html">MTF-egységek <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="devil/index.html">SCP-DEVIL <span aria-hidden="true">→</span></a>
+        <a class="button button--ghost" href="pc/index.html">SCP-PC <span aria-hidden="true">→</span></a>
       </div>
       <dl class="stats">
         <div class="stats__item"><dt>Dokumentum</dt><dd>{TOTAL:02d}</dd></div>
@@ -404,7 +415,7 @@ def build_index() -> str:
         <p class="eyebrow">KÜLÖN SZEKCIÓK</p>
         <h2 id="szekciok-cim">Az archívum további részei</h2>
       </div>
-      <p class="section-head__note">A fő SCP-jegyzéken kívül négy önálló szekció érhető el. Mindegyik saját dossziékkal és keresővel rendelkezik.</p>
+      <p class="section-head__note">A fő SCP-jegyzéken kívül öt önálló szekció érhető el. Mindegyik saját dossziékkal és keresővel rendelkezik.</p>
     </div>
     <div class="hub-grid">
       <a class="hub-card" href="mtf/index.html">
@@ -417,6 +428,12 @@ def build_index() -> str:
         <span class="hub-card__meta">{DEVIL_TOTAL:02d} ördög</span>
         <strong>SCP-DEVIL</strong>
         <span>Chainsaw Man ihlette ördögdossziék külön azonosítókkal.</span>
+        <span class="hub-card__arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="hub-card" href="pc/index.html">
+        <span class="hub-card__meta">{PC_TOTAL:02d} dosszié</span>
+        <strong>SCP-PC</strong>
+        <span>Reset-hurkok, szerver-szellemek és újraindítási anomáliák.</span>
         <span class="hub-card__arrow" aria-hidden="true">→</span>
       </a>
       <a class="hub-card" href="council/index.html">
@@ -440,7 +457,7 @@ def build_index() -> str:
         <p class="eyebrow">01 / JEGYZÉK</p>
         <h2 id="jegyzek-cim">Az összes entitás</h2>
       </div>
-      <p class="section-head__note">Válassz egy azonosítót, vagy szűrj sorozat és szöveg alapján. A kártyák teljes felülete kattintható. Az MTF, SCP-DEVIL, a Tanácsok és az Interdimensionális szekció külön érhető el: <a class="meta-link" href="mtf/index.html">MTF →</a> · <a class="meta-link" href="devil/index.html">SCP-DEVIL →</a> · <a class="meta-link" href="council/index.html">Tanácsok →</a> · <a class="meta-link" href="dimension/index.html">Dimenzió →</a></p>
+      <p class="section-head__note">Válassz egy azonosítót, vagy szűrj sorozat és szöveg alapján. A kártyák teljes felülete kattintható. Az MTF, SCP-DEVIL, SCP-PC, a Tanácsok és az Interdimensionális szekció külön érhető el: <a class="meta-link" href="mtf/index.html">MTF →</a> · <a class="meta-link" href="devil/index.html">SCP-DEVIL →</a> · <a class="meta-link" href="pc/index.html">SCP-PC →</a> · <a class="meta-link" href="council/index.html">Tanácsok →</a> · <a class="meta-link" href="dimension/index.html">Dimenzió →</a></p>
     </div>
 
     <div class="toolbar">
@@ -1126,6 +1143,349 @@ def build_devil_detail(item: dict) -> str:
         body=body,
         page_class="page-devil-detail",
         active_nav="devil",
+    )
+
+
+def pc_search_blob(item: dict) -> str:
+    return " ".join(
+        [
+            item["code"],
+            item["name"],
+            item.get("alias", ""),
+            item.get("concept", ""),
+            item.get("danger_class", ""),
+            item.get("status", ""),
+            item.get("role", ""),
+            item.get("quote", ""),
+            *[str(ability) for ability in item.get("abilities", [])],
+            *[str(line) for line in item.get("logs", [])],
+        ]
+    )
+
+
+def pc_card(item: dict, index: int) -> str:
+    return f"""
+      <a class="card" href="{item['slug']}.html" data-pc-card data-class="{esc(item['danger_class'])}" data-search="{esc(pc_search_blob(item))}" aria-label="{esc(item['code'])} – {esc(item['name'])} dosszié megnyitása" style="--i:{index % 12}">
+        <span class="card__top">
+          <span class="card__id">{esc(item['code'])}</span>
+          <span class="card__series">{esc(item['danger_class'].upper())}</span>
+        </span>
+        <h3 class="card__title">{esc(item['name'])}</h3>
+        <span class="card__excerpt">{esc(item.get('role', ''))}</span>
+        <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
+      </a>"""
+
+
+def build_pc_index() -> str:
+    cards = "".join(pc_card(item, index) for index, item in enumerate(PCS))
+    class_counts = {
+        danger_class: sum(
+            1 for item in PCS if item["danger_class"] == danger_class
+        )
+        for danger_class in PC_CLASSES
+    }
+    chips = [
+        f'<button class="chip is-active" type="button" data-pc-filter="all" aria-pressed="true">Mind <span>{PC_TOTAL}</span></button>'
+    ]
+    for danger_class in PC_CLASSES:
+        chips.append(
+            f'<button class="chip" type="button" data-pc-filter="{danger_class}" aria-pressed="false">{danger_class.upper()} <span>{class_counts[danger_class]}</span></button>'
+        )
+
+    body = f"""
+<main id="tartalom">
+  <section class="hero">
+    <div class="wrap hero__inner">
+      <p class="kicker"><img class="kicker__logo" src="../assets/scp-logo.svg" alt=""><span class="kicker__line" aria-hidden="true"></span>BELSŐ ARCHÍVUM<span class="kicker__sep">/</span>SCP-PC</p>
+      <h1 class="hero__title">A resetek<br> <span>archívuma.</span></h1>
+      <p class="hero__lead">{esc(PC_SITE['meta']['subtitle'])} Számítógépek, szerverek, boot-folyamatok és visszaállítási pontok SCP-stílusú dossziékban, saját SCP-PC azonosítókkal.</p>
+      <div class="hero__actions">
+        <a class="button button--primary" href="#jegyzek">Dossziék megnyitása <span aria-hidden="true">↓</span></a>
+        <a class="button button--ghost" href="../index.html">Vissza az SCP-archívumhoz <span aria-hidden="true">→</span></a>
+      </div>
+      <dl class="stats">
+        <div class="stats__item"><dt>Entitás</dt><dd>{PC_TOTAL:02d}</dd></div>
+        <div class="stats__item"><dt>Osztály</dt><dd>{len(PC_CLASSES):02d}</dd></div>
+        <div class="stats__item"><dt>Dosszié</dt><dd>{PC_TOTAL:02d}</dd></div>
+        <div class="stats__item"><dt>Témakör</dt><dd>10</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="feature-strip" aria-label="Az SCP-PC szekció jellemzői">
+      <div class="feature">
+        <span class="feature__num">01</span>
+        <div><strong>Resetek főként</strong><span>Újraindítási hurkok, hideg boot és visszaállítási pontok.</span></div>
+      </div>
+      <div class="feature">
+        <span class="feature__num">02</span>
+        <div><strong>Szerver és IT</strong><span>Szerver-szellemek, cache-emlékek, firmware és port-resetek.</span></div>
+      </div>
+      <div class="feature">
+        <span class="feature__num">03</span>
+        <div><strong>Külön azonosítók</strong><span>Az SCP-PC sorozat nem keveredik a numerikus SCP- vagy SCP-DEVIL-kódokkal.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="archive wrap" id="jegyzek" aria-labelledby="pc-jegyzek-cim">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">01 / SCP-PC JEGYZÉK</p>
+        <h2 id="pc-jegyzek-cim">Az összes dosszié</h2>
+      </div>
+      <p class="section-head__note">Válassz veszélyességi osztályt, vagy keress névre, fogalomra és reset-naplóra. A kártyák teljes felülete kattintható.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="searchbox">
+        <svg class="searchbox__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.2 4.2"></path></svg>
+        <label class="sr-only" for="pc-search">Keresés az SCP-PC archívumban</label>
+        <input id="pc-search" type="search" placeholder="Keresés névre, fogalomra, naplóra…" autocomplete="off" spellcheck="false" data-pc-search>
+        <kbd class="searchbox__key" aria-hidden="true">/</kbd>
+      </div>
+      <div class="chips" role="group" aria-label="Szűrés veszélyességi osztály szerint">
+        {"".join(chips)}
+      </div>
+    </div>
+
+    <div class="results-line">
+      <p aria-live="polite"><strong data-pc-count>{PC_TOTAL}</strong> dosszié megjelenítve</p>
+      <button class="text-button" type="button" data-pc-reset hidden>Szűrők törlése</button>
+    </div>
+
+    <div class="card-grid" data-pc-grid>
+      {cards}
+    </div>
+
+    <div class="empty-state" data-pc-empty hidden>
+      <span class="empty-state__code" aria-hidden="true">0 / {PC_TOTAL:03d}</span>
+      <h3>Nincs találat</h3>
+      <p>Próbálj másik nevet, fogalmat, naplóbejegyzést vagy veszélyességi osztályt.</p>
+      <button class="button button--ghost button--small" type="button" data-pc-reset>Összes dosszié megjelenítése</button>
+    </div>
+
+    <p class="franchise-note">{esc(PC_SITE['meta']['disclaimer'])}</p>
+  </section>
+</main>"""
+
+    return shell(
+        title=f"SCP-PC – {PC_TOTAL} dosszié // {SITE['meta']['title']}",
+        description=PC_SITE["meta"]["subtitle"],
+        prefix="../",
+        body=body,
+        page_class="page-pc-index",
+        active_nav="pc",
+        extra_scripts=("pc.js",),
+    )
+
+
+def pc_pager(item: dict) -> str:
+    index = PCS.index(item)
+    previous = PCS[index - 1] if index > 0 else None
+    following = PCS[index + 1] if index < PC_TOTAL - 1 else None
+
+    if previous:
+        left = f"""
+        <a class="pager__link" href="{previous['slug']}.html">
+          <span class="pager__dir">← Előző dosszié</span>
+          <span class="pager__id">{esc(previous['code'])}</span>
+          <span class="pager__title">{esc(previous['name'])}</span>
+        </a>"""
+    else:
+        left = """
+        <a class="pager__link pager__link--archive" href="index.html">
+          <span class="pager__dir">← SCP-PC</span>
+          <span class="pager__id">Jegyzék</span>
+          <span class="pager__title">Vissza az összes dossziéhoz</span>
+        </a>"""
+
+    if following:
+        right = f"""
+        <a class="pager__link pager__link--next" href="{following['slug']}.html">
+          <span class="pager__dir">Következő dosszié →</span>
+          <span class="pager__id">{esc(following['code'])}</span>
+          <span class="pager__title">{esc(following['name'])}</span>
+        </a>"""
+    else:
+        right = """
+        <a class="pager__link pager__link--next pager__link--archive" href="index.html">
+          <span class="pager__dir">SCP-PC →</span>
+          <span class="pager__id">Jegyzék</span>
+          <span class="pager__title">Vissza az összes dossziéhoz</span>
+        </a>"""
+
+    return f'<nav class="pager" aria-label="Előző és következő SCP-PC">{left}{right}</nav>'
+
+
+def pc_map(item: dict) -> str:
+    groups = []
+    for danger_class in PC_CLASSES:
+        relatives = [
+            pc for pc in PCS if pc["danger_class"] == danger_class
+        ]
+        links = []
+        for pc in relatives:
+            if pc["code"] == item["code"]:
+                links.append(
+                    f'<a class="map__item is-current" href="{pc["slug"]}.html" '
+                    f'aria-current="page">{esc(pc["code"])}</a>'
+                )
+            else:
+                links.append(
+                    f'<a class="map__item" href="{pc["slug"]}.html" '
+                    f'title="{esc(pc["name"])}">{esc(pc["code"])}</a>'
+                )
+        groups.append(
+            f'<div class="map-group">'
+            f'<p class="map-group__label">{danger_class.upper()} <span>/ {len(relatives)} DOSSZIÉ</span></p>'
+            f'<div class="map-grid">{"".join(links)}</div>'
+            f"</div>"
+        )
+
+    return f"""
+<section class="archive-map wrap" aria-labelledby="pc-terkep-cim">
+  <div class="section-head section-head--compact">
+    <div>
+      <p class="eyebrow">02 / VESZÉLYESSÉGI OSZTÁLYOK</p>
+      <h2 id="pc-terkep-cim">Minden SCP-PC</h2>
+    </div>
+    <p class="section-head__note">Az éppen olvasott dosszié kiemelve látható.</p>
+  </div>
+  <div class="map-groups">
+    {"".join(groups)}
+  </div>
+</section>"""
+
+
+def build_pc_detail(item: dict) -> str:
+    paragraphs = "".join(
+        f"<p>{esc(paragraph)}</p>" for paragraph in item["description"][1:]
+    )
+    abilities = "".join(
+        f"<li>{esc(ability)}</li>" for ability in item["abilities"]
+    )
+    logs = "".join(f"<li>{esc(line)}</li>" for line in item["logs"])
+    related = "".join(
+        f'<li><a class="ref-link" href="{PC_BY_CODE[ref]["slug"]}.html">'
+        f'<span class="ref-link__id">{esc(ref)}</span>'
+        f'<span class="ref-link__title">{esc(PC_BY_CODE[ref]["name"])}</span>'
+        f'<span class="ref-link__arrow" aria-hidden="true">→</span></a></li>'
+        for ref in item.get("related", [])
+        if ref in PC_BY_CODE
+    )
+    if not related:
+        related = '<p class="side-empty">Nincs kapcsolódó dosszié.</p>'
+
+    body = f"""
+<main id="tartalom">
+  <div class="doc-chrome wrap">
+    <nav class="breadcrumb" aria-label="Morzsamenü">
+      <a href="../index.html">Archívum</a>
+      <span class="breadcrumb__sep" aria-hidden="true">/</span>
+      <a href="index.html">SCP-PC</a>
+      <span class="breadcrumb__sep" aria-hidden="true">/</span>
+      <a href="{item['slug']}.html" aria-current="page">{esc(item['code'])}</a>
+    </nav>
+    <div class="doc-actions">
+      <button class="action-button" type="button" data-copy-link>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="1.5"></rect><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"></path></svg>
+        <span data-copy-label aria-live="polite">Link másolása</span>
+      </button>
+      <button class="action-button" type="button" data-print>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5"></path><rect x="4" y="9" width="16" height="7" rx="1.5"></rect><path d="M7 14h10v6H7z"></path></svg>
+        <span>Nyomtatás</span>
+      </button>
+    </div>
+  </div>
+
+  <article class="doc wrap">
+    <header class="doc-hero">
+      <p class="doc-kicker"><img class="doc-kicker__logo" src="../assets/scp-logo.svg" alt="">SCP-PC<span class="doc-kicker__sep">/</span>IT-ANOMÁLIÁK</p>
+      <div class="doc-heading">
+        <span class="doc-id">{esc(item['code'])}</span>
+        <h1>{esc(item['name'])}</h1>
+      </div>
+      <dl class="doc-meta">
+        <div><dt>Kód</dt><dd>{esc(item['code'])}</dd></div>
+        <div><dt>Veszélyességi osztály</dt><dd><span class="danger-pill danger-pill--{item['danger_class'].lower()}">{esc(item['danger_class'])}</span></dd></div>
+        <div><dt>Eredet</dt><dd>Számítógépes anomália</dd></div>
+        <div><dt>Státusz</dt><dd>{esc(item['status'])}</dd></div>
+      </dl>
+    </header>
+
+    <div class="doc-layout">
+      <div class="doc-layout__main">
+        <section class="panel prose" aria-labelledby="pc-dosszie-cim">
+          <div class="panel-head">
+            <span class="panel-head__num">01</span>
+            <h2 id="pc-dosszie-cim">Dosszié</h2>
+            <span class="panel-head__rule" aria-hidden="true"></span>
+          </div>
+          <p class="doc-lead">{esc(item['description'][0])}</p>
+          {paragraphs}
+          <div class="mtf-subsection">
+            <h3>Anomáliák</h3>
+            <ul class="doc-list">{abilities}</ul>
+          </div>
+          <div class="mtf-subsection">
+            <h3>Tárolási eljárás</h3>
+            <p>{esc(item['containment'])}</p>
+          </div>
+          <div class="mtf-subsection">
+            <h3>Reset-napló / Eseményjegyzőkönyv</h3>
+            <ul class="doc-list">{logs}</ul>
+          </div>
+          <p class="franchise-note">{esc(PC_SITE['meta']['disclaimer'])}</p>
+        </section>
+
+        {pc_pager(item)}
+      </div>
+
+      <aside class="doc-side" aria-label="Az SCP-PC adatai">
+        <section class="panel side-panel">
+          <div class="panel-head">
+            <span class="panel-head__num">02</span>
+            <h2>Adatok</h2>
+          </div>
+          <dl class="detail-list">
+            <div><dt>Kód</dt><dd>{esc(item['code'])}</dd></div>
+            <div><dt>Osztály</dt><dd>{esc(item['danger_class'])}</dd></div>
+            <div><dt>Státusz</dt><dd>{esc(item['status'])}</dd></div>
+            <div><dt>Fogalom</dt><dd>{esc(item['concept'])}</dd></div>
+          </dl>
+        </section>
+
+        <section class="panel side-panel">
+          <div class="panel-head">
+            <span class="panel-head__num">03</span>
+            <h2>Idézet</h2>
+          </div>
+          <blockquote class="mtf-motto">„{esc(item['quote'])}”</blockquote>
+        </section>
+
+        <section class="panel side-panel">
+          <div class="panel-head">
+            <span class="panel-head__num">04</span>
+            <h2>Kapcsolódó dossziék</h2>
+          </div>
+          <ul class="ref-list">{related}</ul>
+        </section>
+      </aside>
+    </div>
+  </article>
+
+  {pc_map(item)}
+</main>"""
+
+    return shell(
+        title=f"{item['code']} – {item['name']} // {PC_SITE['meta']['title']}",
+        description=f"{item['code']} – {item['name']}. {item['concept']}. {item['role']}",
+        prefix="../",
+        body=body,
+        page_class="page-pc-detail",
+        active_nav="pc",
     )
 
 
@@ -2011,6 +2371,19 @@ def main() -> None:
                 raise SystemExit(
                     f"Hiba: érvénytelen SCP-DEVIL-hivatkozás: {item['code']} -> {ref}."
                 )
+    if len(PCS) != len({item["code"] for item in PCS}):
+        raise SystemExit("Hiba: ismétlődő SCP-PC-kód a data/pcs.json fájlban.")
+    if len(PCS) != len({item["slug"] for item in PCS}):
+        raise SystemExit("Hiba: ismétlődő SCP-PC-slug a data/pcs.json fájlban.")
+    pc_codes = {item["code"] for item in PCS}
+    if pc_codes & devil_codes:
+        raise SystemExit("Hiba: az SCP-PC és SCP-DEVIL kódok átfednek.")
+    for item in PCS:
+        for ref in item.get("related", []):
+            if ref not in pc_codes or ref == item["code"]:
+                raise SystemExit(
+                    f"Hiba: érvénytelen SCP-PC-hivatkozás: {item['code']} -> {ref}."
+                )
     if len(COUNCILS) != len({item["code"] for item in COUNCILS}):
         raise SystemExit("Hiba: ismétlődő tanácskód a data/councils.json fájlban.")
     if len(COUNCILS) != len({item["slug"] for item in COUNCILS}):
@@ -2039,6 +2412,11 @@ def main() -> None:
     for old in devil_dir.glob("*.html"):
         old.unlink()
 
+    pc_dir = ROOT / "pc"
+    pc_dir.mkdir(exist_ok=True)
+    for old in pc_dir.glob("*.html"):
+        old.unlink()
+
     council_dir = ROOT / "council"
     council_dir.mkdir(exist_ok=True)
     for old in council_dir.glob("*.html"):
@@ -2053,6 +2431,7 @@ def main() -> None:
     (ROOT / "404.html").write_text(build_404(), encoding="utf-8")
     (mtf_dir / "index.html").write_text(build_mtf_index(), encoding="utf-8")
     (devil_dir / "index.html").write_text(build_devil_index(), encoding="utf-8")
+    (pc_dir / "index.html").write_text(build_pc_index(), encoding="utf-8")
     (council_dir / "index.html").write_text(
         build_council_index(), encoding="utf-8"
     )
@@ -2072,6 +2451,10 @@ def main() -> None:
         (devil_dir / f"{item['slug']}.html").write_text(
             build_devil_detail(item), encoding="utf-8"
         )
+    for item in PCS:
+        (pc_dir / f"{item['slug']}.html").write_text(
+            build_pc_detail(item), encoding="utf-8"
+        )
     for item in COUNCILS:
         (council_dir / f"{item['slug']}.html").write_text(
             build_council_detail(item), encoding="utf-8"
@@ -2085,6 +2468,7 @@ def main() -> None:
         f"Kész: 1 index, 1 404, {TOTAL} dokumentumoldal, "
         f"1 MTF-index és {MTF_TOTAL} MTF-dosszié, "
         f"1 SCP-DEVIL-index és {DEVIL_TOTAL} SCP-DEVIL-dosszié, "
+        f"1 SCP-PC-index és {PC_TOTAL} SCP-PC-dosszié, "
         f"1 tanácsindex és {COUNCIL_TOTAL} tanácsdosszié, "
         f"1 interdimenziós index és {DIMENSION_TOTAL} interdimenziós dosszié."
     )
