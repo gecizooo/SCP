@@ -1,6 +1,6 @@
 # SCP Entitásarchívum
 
-Statikus, teljesen összelinkelt HTML-archívum 1000 SCP-entitásdokumentumhoz, 100 mobilis feladatcsoporthoz, 20 SCP-DEVIL-dossziéhoz, öt külön tanácshoz és 10 interdimenziós entitáshoz.
+Statikus, teljesen összelinkelt HTML-archívum 1000 SCP-entitásdokumentumhoz, 100 mobilis feladatcsoporthoz, 200 SCP-DEVIL-dossziéhoz, öt külön tanácshoz és 10 interdimenziós entitáshoz.
 
 ## Mit tartalmaz?
 
@@ -8,8 +8,8 @@ Statikus, teljesen összelinkelt HTML-archívum 1000 SCP-entitásdokumentumhoz, 
 - **`scp/scp-001.html` … `scp/scp-1000.html`** – minden azonosítóhoz külön, önálló dokumentumoldal.
 - **`mtf/index.html`** – az MTF-archívum kereshető, kategóriaszűrős áttekintője.
 - **`mtf/<kod>.html`** – 100 önálló MTF-dosszié.
-- **`devil/index.html`** – a 20 SCP-DEVIL-dosszié kereshető, objektumosztály szerint szűrhető áttekintője.
-- **`devil/<kod>.html`** – 20 önálló SCP-DEVIL-dosszié.
+- **`devil/index.html`** – a 200 SCP-DEVIL-dosszié kereshető, objektumosztály szerint szűrhető áttekintője.
+- **`devil/<kod>.html`** – 200 önálló SCP-DEVIL-dosszié.
 - **`council/index.html`** – az öt külön tanács (O3, O5, O7, O9, O11) áttekintője.
 - **`council/o3.html` … `council/o11.html`** – öt önálló tanácsi dosszié.
 - **`dimension/index.html`** – az interdimenziós szekció áttekintője, objektumosztály-szűrővel.
@@ -22,7 +22,7 @@ Statikus, teljesen összelinkelt HTML-archívum 1000 SCP-entitásdokumentumhoz, 
 - **`assets/section.js`** – a Tanácsok és az Interdimensionális szekció közös keresője és szűrője.
 - **`data/scps.json`** – az 1000 fő SCP-tartalom forrásfájlja.
 - **`data/mtf.json`** – a 100 MTF-dosszié forrásfájlja.
-- **`data/devils.json`** – a 20 SCP-DEVIL-dosszié forrásfájlja.
+- **`data/devils.json`** – a 200 SCP-DEVIL-dosszié forrásfájlja.
 - **`data/councils.json`** – az öt külön tanács forrásfájlja.
 - **`data/interdimensional.json`** – az SCP-1001–1010 interdimenziós forrásfájlja.
 - **`build.py`** – az oldalak újragenerálása a JSON-fájlokból.
@@ -65,10 +65,11 @@ MTF-szekció bármikor elérhető.
 
 ## SCP-DEVIL szekció
 
-A `devil/index.html` a Chainsaw Man ihlette, 20 önálló SCP-DEVIL-dossziét
-tartalmazó külön szekció. Az azonosítók nem részei a fő SCP-archívumnak, és
-az oldalak saját keresővel, valamint Safe / Euclid / Keter szűrővel
-rendelkeznek. A főoldal, a fejléc és a lábléc is közvetlenül linkel a
+A `devil/index.html` a Chainsaw Man ihlette, 200 önálló SCP-DEVIL-dossziét
+tartalmazó külön szekció. A 001–020 a klasszikus ihletésű alapkészlet, a
+021–200 saját, rajongói ördögdosszié. Az azonosítók nem részei a fő
+SCP-archívumnak, és az oldalak saját keresővel, valamint Safe / Euclid / Keter
+szűrővel rendelkeznek. A főoldal, a fejléc és a lábléc is közvetlenül linkel a
 szekcióra.
 
 ## Tanácsok – öt külön testület

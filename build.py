@@ -2003,6 +2003,17 @@ def main() -> None:
             raise SystemExit(f"Hiba: érvénytelen azonosító: {sid!r} (három- vagy négyjegyű szám kell).")
     if len(MTFS) != len({item["code"] for item in MTFS}):
         raise SystemExit("Hiba: ismétlődő MTF-kód a data/mtf.json fájlban.")
+    if len(DEVILS) != len({item["code"] for item in DEVILS}):
+        raise SystemExit("Hiba: ismétlődő SCP-DEVIL-kód a data/devils.json fájlban.")
+    if len(DEVILS) != len({item["slug"] for item in DEVILS}):
+        raise SystemExit("Hiba: ismétlődő SCP-DEVIL-slug a data/devils.json fájlban.")
+    devil_codes = {item["code"] for item in DEVILS}
+    for item in DEVILS:
+        for ref in item.get("related", []):
+            if ref not in devil_codes or ref == item["code"]:
+                raise SystemExit(
+                    f"Hiba: érvénytelen SCP-DEVIL-hivatkozás: {item['code']} -> {ref}."
+                )
     if len(COUNCILS) != len({item["code"] for item in COUNCILS}):
         raise SystemExit("Hiba: ismétlődő tanácskód a data/councils.json fájlban.")
     if len(COUNCILS) != len({item["slug"] for item in COUNCILS}):

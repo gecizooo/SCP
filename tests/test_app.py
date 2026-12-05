@@ -16,7 +16,7 @@ def test_health():
     assert payload["status"] == "ok"
     assert payload["scps"] == 1000
     assert payload["mtf"] == 100
-    assert payload["devil"] == 20
+    assert payload["devil"] == 200
     assert payload["council"] == 5
     assert payload["dimension"] == 10
 
@@ -137,8 +137,10 @@ def test_devil_api():
     response = client.get("/api/devil")
     assert response.status_code == 200
     payload = response.json()
-    assert payload["total"] == 20
-    assert payload["count"] == 20
+    assert payload["total"] == 200
+    assert payload["limit"] == 50
+    assert payload["count"] == 50
+    assert len(payload["items"]) == 50
 
     filtered = client.get("/api/devil", params={"class": "keter"})
     assert filtered.status_code == 200
@@ -149,6 +151,10 @@ def test_devil_api():
     detail = client.get("/api/devil/001")
     assert detail.status_code == 200
     assert detail.json()["url"] == "/devil/scp-devil-001.html"
+
+    last = client.get("/api/devil/200")
+    assert last.status_code == 200
+    assert last.json()["url"] == "/devil/scp-devil-200.html"
 
 
 def test_council_index_and_detail():
