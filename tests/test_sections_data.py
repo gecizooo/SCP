@@ -57,21 +57,14 @@ def test_interdimensional_ids_are_separate():
     entries = load(DIMENSION_FILE)["scps"]
     dimension_ids = {item["id"] for item in entries}
 
-    assert len(entries) == 10
-    assert [item["id"] for item in entries] == [
-        "1001",
-        "1002",
-        "1003",
-        "1004",
-        "1005",
-        "1006",
-        "1007",
-        "1008",
-        "1009",
-        "1010",
+    expected_ids = [f"{number:03d}" for number in range(1001, 1011)] + [
+        str(number) for number in range(3011, 3101)
     ]
+    assert len(entries) == 100
+    assert [item["id"] for item in entries] == expected_ids
     assert dimension_ids.isdisjoint(main_ids)
-    assert len({item["slug"] for item in entries}) == 10
+    assert len({item["slug"] for item in entries}) == 100
+    assert [item["order"] for item in entries] == list(range(1, 101))
 
 
 def test_interdimensional_required_fields_and_links():

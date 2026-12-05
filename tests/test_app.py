@@ -18,7 +18,7 @@ def test_health():
     assert payload["mtf"] == 100
     assert payload["devil"] == 400
     assert payload["council"] == 5
-    assert payload["dimension"] == 10
+    assert payload["dimension"] == 100
 
 
 def test_home_page():
@@ -181,12 +181,23 @@ def test_dimension_index_and_detail():
     assert response.status_code == 200
     assert "SCP-1001" in response.text
     assert "SCP-1010" in response.text
+    assert "SCP-3011" in response.text
+    assert "SCP-3021" in response.text
+    assert "SCP-3100" in response.text
     assert "O9 Tanács" in response.text
 
     detail = client.get("/dimension/scp-1001.html")
     assert detail.status_code == 200
     assert "A Tükörkapu" in detail.text
     assert "INTERDIMENSIONÁLIS" in detail.text
+
+    new_detail = client.get("/dimension/scp-3011.html")
+    assert new_detail.status_code == 200
+    assert "A Hangkút" in new_detail.text
+
+    last_detail = client.get("/dimension/scp-3100.html")
+    assert last_detail.status_code == 200
+    assert "A jövőbeli Töréspont" in last_detail.text
 
 
 def test_dimension_alias_redirects():
@@ -197,6 +208,22 @@ def test_dimension_alias_redirects():
     response = client.get("/dimension/scp-1010", follow_redirects=False)
     assert response.status_code == 307
     assert response.headers["location"] == "/dimension/scp-1010.html"
+
+    response = client.get("/dimension/3011", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/dimension/scp-3011.html"
+
+    response = client.get("/dimension/scp-3020", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/dimension/scp-3020.html"
+
+    response = client.get("/dimension/3021", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/dimension/scp-3021.html"
+
+    response = client.get("/dimension/scp-3100", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/dimension/scp-3100.html"
 
 
 def test_council_api():
@@ -213,16 +240,16 @@ def test_council_api():
 
 
 def test_dimension_api():
-    response = client.get("/api/dimension")
+    response = client.get("/api/dimension", params={"limit": 100})
     assert response.status_code == 200
     payload = response.json()
-    assert payload["total"] == 10
-    assert payload["count"] == 10
+    assert payload["total"] == 100
+    assert payload["count"] == 100
 
     filtered = client.get("/api/dimension", params={"class": "safe"})
     assert filtered.status_code == 200
     filtered_payload = filtered.json()
-    assert filtered_payload["total"] == 2
+    assert filtered_payload["total"] == 25
     assert all(
         item["object_class"] == "Safe" for item in filtered_payload["items"]
     )
@@ -231,6 +258,16 @@ def test_dimension_api():
     assert detail.status_code == 200
     assert detail.json()["title"] == "A Tükörkapu"
     assert detail.json()["url"] == "/dimension/scp-1001.html"
+
+    new_detail = client.get("/api/dimension/3011")
+    assert new_detail.status_code == 200
+    assert new_detail.json()["title"] == "A Hangkút"
+    assert new_detail.json()["url"] == "/dimension/scp-3011.html"
+
+    last_detail = client.get("/api/dimension/3100")
+    assert last_detail.status_code == 200
+    assert last_detail.json()["title"] == "A jövőbeli Töréspont"
+    assert last_detail.json()["url"] == "/dimension/scp-3100.html"
 
 
 def test_dimension_api_404():

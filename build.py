@@ -428,7 +428,7 @@ def build_index() -> str:
       <a class="hub-card" href="dimension/index.html">
         <span class="hub-card__meta">{DIMENSION_TOTAL:02d} entitás</span>
         <strong>Interdimensionális</strong>
-        <span>SCP-1001–1010 – külön szekció a dimenziók határáról.</span>
+        <span>SCP-1001–1010 és SCP-3011–3100 – külön szekció a dimenziók határáról.</span>
         <span class="hub-card__arrow" aria-hidden="true">→</span>
       </a>
     </div>
@@ -1503,7 +1503,7 @@ def build_dimension_index() -> str:
     <div class="wrap hero__inner">
       <p class="kicker"><img class="kicker__logo" src="../assets/scp-logo.svg" alt=""><span class="kicker__line" aria-hidden="true"></span>BELSŐ ARCHÍVUM<span class="kicker__sep">/</span>INTERDIMENSIONÁLIS</p>
       <h1 class="hero__title">A dimenziók<br> <span>határán.</span></h1>
-      <p class="hero__lead">{esc(DIMENSION_SITE['meta']['subtitle'])} Az SCP-1001–1010 külön szekciót alkotnak: nem részei a fő 3000-es archívumnak, de ugyanolyan SCP-stílusú dossziékkal rendelkeznek. A szekciót az <a class="meta-link" href="../council/o9.html">O9 Tanács</a> felügyeli.</p>
+      <p class="hero__lead">{esc(DIMENSION_SITE['meta']['subtitle'])} Az SCP-1001–1010 és SCP-3011–3100 külön szekciót alkotnak: nem részei a fő 3000-es archívumnak, de ugyanolyan SCP-stílusú dossziékkal rendelkeznek. A szekciót az <a class="meta-link" href="../council/o9.html">O9 Tanács</a> felügyeli.</p>
       <div class="hero__actions">
         <a class="button button--primary" href="#jegyzek">Dossziék megnyitása <span aria-hidden="true">↓</span></a>
         <a class="button button--ghost" href="../council/index.html">Tanácsok <span aria-hidden="true">→</span></a>
@@ -1521,11 +1521,11 @@ def build_dimension_index() -> str:
     <div class="feature-strip" aria-label="Az Interdimensionális szekció jellemzői">
       <div class="feature">
         <span class="feature__num">01</span>
-        <div><strong>Külön szekció</strong><span>Az SCP-1001–1010 nem keveredik a fő 3000-es SCP-listába.</span></div>
+        <div><strong>Külön szekció</strong><span>Az SCP-1001–1010 és SCP-3011–3100 nem keveredik a fő 3000-es SCP-listába.</span></div>
       </div>
       <div class="feature">
         <span class="feature__num">02</span>
-        <div><strong>Dimenziók határa</strong><span>Tükörsík, zsebdimenzió, átjáró, vetület és határlény.</span></div>
+        <div><strong>Dimenziók határa</strong><span>{dimension_classes} féle dimenziótípus, a tükörsíktól a kristálytérig.</span></div>
       </div>
       <div class="feature">
         <span class="feature__num">03</span>
