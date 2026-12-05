@@ -1,0 +1,2128 @@
+{
+  "meta": {
+    "title": "SCP Entitásarchívum",
+    "subtitle": "263 entitásdokumentum egyetlen, teljesen összelinkelt archívumban.",
+    "updated": "2026-12-05"
+  },
+  "scps": [
+    {
+      "id": "001",
+      "title": "A Különleges Entitet",
+      "description": "egy különböző, az önmagára vonatkozó entitást tartalak meg.",
+      "bullets": []
+    },
+    {
+      "id": "002",
+      "title": "Az Entitásmeghatár",
+      "description": "ő a mértani határfolyami rendszeren belüli ökonomi és szabályozott teretben valósítja le az entitásfogtartást, a tényleges és valószínűös érmezeti keresésére.",
+      "bullets": []
+    },
+    {
+      "id": "003",
+      "title": "Az Entitätterület",
+      "description": "ő egy különöslakossági teret tartalmaz, amelyen az entitás folyamata történik és megvan a meghatárkolt bokszertartalommal.",
+      "bullets": []
+    },
+    {
+      "id": "004",
+      "title": "Az Entitätfejlesztés",
+      "description": "ő felelős olyan kísérletekért, amelyek az entitásos rendszerben való részüket gyakorolnak és hoz a megújulva tartósodik.",
+      "bullets": []
+    },
+    {
+      "id": "005",
+      "title": "Az Entitätmeghataraszt",
+      "description": "ő olyan kértekbirtetlenekére van a számárra, amely az entitásfejlödési rendszerbéli felekezésekben való határvoltartalommal tartozik.",
+      "bullets": []
+    },
+    {
+      "id": "006",
+      "title": "Az Entitätmegehatar",
+      "description": "ő olyankorra van a ténylegésnek és valósztásnak, amely az entitasi hataraszeretletbirtöknél kérül ki, megvan egy önkolt tartalommal.",
+      "bullets": []
+    },
+    {
+      "id": "007",
+      "title": "Az Entitätterkezeti",
+      "description": "ő a meghatáros határfolyamirendi rendszert tartalmazza és melyik érmete terelni.",
+      "bullets": []
+    },
+    {
+      "id": "008",
+      "title": "Az Entitasi Határkolt",
+      "description": "az entiti hatarasztbirtökbirteknél tartalira van, aki kérhető olyant számra való válaszolatoknak melyikre kiért és meghagyja.",
+      "bullets": []
+    },
+    {
+      "id": "009",
+      "title": "Az Entitätfelekezet",
+      "description": "ő egy önmagát az entitérhektetésben tartaliról, amelynek a határvoltbirtökrénti elisztikusnak van a meghatásos fejleszeti értelmek.",
+      "bullets": []
+    },
+    {
+      "id": "010",
+      "title": "Az Entitätfolyamirend",
+      "description": "ő az entité által tartott bokszertartalmakból, amelyben való hatarolttárgyakra mivel és a hataraszámra kérésére.",
+      "bullets": []
+    },
+    {
+      "id": "011",
+      "title": "A Különöslakossági Entitätterület",
+      "description": "",
+      "bullets": [
+        "Az SCP-001 által meghatártott terület, amelyen az entité folyamata történik és megvan a határkolt bokszertartalommal.",
+        "A terület kérthető olyant számra való válaszolathoz mivel."
+      ]
+    },
+    {
+      "id": "012",
+      "title": "Az Entitásfejlesztési Kíséretek",
+      "description": "",
+      "bullets": [
+        "Az SCP-004 által meghajtott fejleszteti rendszer és kértebirtököje.",
+        "A terület tartalmazza az entité által hajtott hatásvoltat, amely a ténylegítartalommal."
+      ]
+    },
+    {
+      "id": "013",
+      "title": "Az Entitätfelekezési Rendszer",
+      "description": "",
+      "bullets": [
+        "Az SCP-006 által meghatórt tartoló fejletetni rendszer.",
+        "A rendszert kérhetsik olyant számma, amely a ténymeghatásos határvolttartalommal."
+      ]
+    },
+    {
+      "id": "014",
+      "title": "Az Entitätfolyamirendi Határkolt",
+      "description": "",
+      "bullets": [
+        "Az SCP-009 által meghatarolt tartalom.",
+        "A rendszer kérhető olyant számre, amely a hatarászat és valósztási határvolltartalmakkal."
+      ]
+    },
+    {
+      "id": "015",
+      "title": "Az Entitékfejlesztési Határaszt",
+      "description": "",
+      "bullets": [
+        "Az SCP-011 által meghattázott terület.",
+        "A rendszer tartalommal, amely az entitás felekezőivel határvoltat."
+      ]
+    },
+    {
+      "id": "016",
+      "title": "Az Entitäti Fejlesztesi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-012 által hajtotta kísérek és terület.",
+        "A rendszer tartalmazza az entitás általi hatarasztbirteli, amely határvolttartalommal."
+      ]
+    },
+    {
+      "id": "017",
+      "title": "Az Entitätterkezeti Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-013 által meghatórdult terület.",
+        "A rendszer tartalammal, az entité hatarasztok és kérhető számma határásat."
+      ]
+    },
+    {
+      "id": "018",
+      "title": "Az Entitätmeghatarászkozi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-014 által meghattyózott terület.",
+        "A rendszer tartalanul, amely az entité felekezőkkel és kérthető számok határvoltasat."
+      ]
+    },
+    {
+      "id": "019",
+      "title": "Az Entitätfolyamírendi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-016 által hajtantert terület.",
+        "A rendszer tartalon, az entité általi hatásos fejlesztetni határvoltbirtel és kérhetható számokban."
+      ]
+    },
+    {
+      "id": "020",
+      "title": "Az Entitätkéresei Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-017 által meghajtott terület.",
+        "A rendszer tartalnumul, az entité hátrányú határvoltsa és kérhettek számokban."
+      ]
+    },
+    {
+      "id": "021",
+      "title": "Az Entitätkövélkezési Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-019 által meghatartott terület.",
+        "A rendszer tartallon, az entité úrhatárokkorvalt határvoltát és kérhetsik számokon."
+      ]
+    },
+    {
+      "id": "022",
+      "title": "Az Entitätkörfogasú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-020 által meghaztatott terület.",
+        "A rendszer tartallanon, az entité megkörmelkedt határvollbirtelnél és kérhettesik számokban."
+      ]
+    },
+    {
+      "id": "023",
+      "title": "Az Entitätkörnyévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-021 által meghőnölni terület.",
+        "A rendszer tartalommal, az entité határvolyamirendek és kérhetik számokban."
+      ]
+    },
+    {
+      "id": "024",
+      "title": "Az Entitätkörönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-022 által meghozhatott terület.",
+        "A rendszer tartalmazza az entité hataraszasztbirteli és kérhetők számokon."
+      ]
+    },
+    {
+      "id": "025",
+      "title": "Az Entitätkörülki Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-023 által meghagyott terület.",
+        "A rendszer tartalammal, az entité fejleszti határvolttartalommal és kérhettik számokban."
+      ]
+    },
+    {
+      "id": "026",
+      "title": "Az Entitätkőrhatásos Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-024 által meghatarolt terület.",
+        "A rendszer tartolson, az entité hárátárokorvalt hatarollbirtelén és kérhettök számokon."
+      ]
+    },
+    {
+      "id": "027",
+      "title": "Az Entitätkörmévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-025 által meghatyózott terület.",
+        "A rendszer tartalon, az entité különöslakossági határkoltbirtelével és kérhetteknél számokban."
+      ]
+    },
+    {
+      "id": "028",
+      "title": "Az Entitätkörnagyvi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-026 által meghagott terület.",
+        "A rendszer tartalnumul, az entité hatarasztbirtelben és kérhettük számokon."
+      ]
+    },
+    {
+      "id": "029",
+      "title": "Az Entitätkoronyú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-027 által meghajtott terület.",
+        "A rendszer tartallon, az entité hatásos fejlesztetni határvoltbirtelénél és kérhették számokon."
+      ]
+    },
+    {
+      "id": "030",
+      "title": "Az Entitätkörfogasú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-028 által meghatartott terület.",
+        "A rendszer tartallanon, az entité megkörmelkedt határvollbirtelnél és kérhettesik számokon."
+      ]
+    },
+    {
+      "id": "031",
+      "title": "Az Entitätkörnyévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-029 által meghőnölni terület.",
+        "A rendszer tartalommal, az entité határvolyamirendek és kérhettek számokban."
+      ]
+    },
+    {
+      "id": "032",
+      "title": "Az Entitätkörönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-030 által meghozhatott terület.",
+        "A rendszer tartalmazza az entité hataraszasztbirteli és kérhetők számokon."
+      ]
+    },
+    {
+      "id": "033",
+      "title": "Az Entitätkörülki Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-031 által meghagyott terület.",
+        "A rendszer tartalammal, az entité fejleszti határvolttartalommal és kérhettik számokban."
+      ]
+    },
+    {
+      "id": "034",
+      "title": "Az Entitätkőrhatásos Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-032 által meghatarolt terület.",
+        "A rendszer tartolson, az entité hátrányú határvoltsa és kérhettök számokon."
+      ]
+    },
+    {
+      "id": "035",
+      "title": "Az Entitätkormévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-033 által meghatyózott terület.",
+        "A rendszer tartalon, az entité különöslakossági határkoltbirtelével és kérhetteknél számokban."
+      ]
+    },
+    {
+      "id": "036",
+      "title": "Az Entitätkorányú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-034 által meghagott terület.",
+        "A rendszer tartalnumul, az entité hatástártbirtelnél és kérhettek számokon."
+      ]
+    },
+    {
+      "id": "037",
+      "title": "A Különöslakosságú Entitätterület",
+      "description": "",
+      "bullets": [
+        "Az SCP-001 által meghatártott terület, amelyen az entité folyamata történik és megvan a határkolt bokszertartalommal.",
+        "A terület kérthető olyant számra való válaszolathoz mivel."
+      ]
+    },
+    {
+      "id": "038",
+      "title": "Az Entitásfejlesztési Kíséretek",
+      "description": "",
+      "bullets": [
+        "Az SCP-004 által meghajtott fejleszteti rendszer és kértebirtököje.",
+        "A terület tartalmazza az entité általi hatásvoltat, amely a ténylegítartalommal."
+      ]
+    },
+    {
+      "id": "039",
+      "title": "Az Entitätfelekezési Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-006 által meghatórt tartoló fejletetni rendszer.",
+        "A rendszert kérhetsik olyant számma, amely a hatarászat és valósztási határvolltartalmakkal."
+      ]
+    },
+    {
+      "id": "040",
+      "title": "Az Entitätfolyamirendi Határkolt",
+      "description": "",
+      "bullets": [
+        "Az SCP-009 által meghatarolt tartalom.",
+        "A rendszer kérhető olyant számre, amely a htarasztbirteli és valósításban."
+      ]
+    },
+    {
+      "id": "041",
+      "title": "Az Entitäzkörfogasú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-012 által meghaztatott terület.",
+        "A rendszer tartallon, az entité megkörmelkedt határvollbirtelnél és körhetteknél számokon."
+      ]
+    },
+    {
+      "id": "042",
+      "title": "Az Entitätkörfönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-013 által meghőnölni terület.",
+        "A rendszer tartalommal, az entité határvolyamirendek és kérhettek számokban."
+      ]
+    },
+    {
+      "id": "043",
+      "title": "Az Entitätkörnyévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-015 által meghagyott terület.",
+        "A rendszer tartalmazza az entitás felekezőivel határvoltat, amely hatarasztbirteliben."
+      ]
+    },
+    {
+      "id": "044",
+      "title": "Az Entitätkőrhatásos Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-018 által meghatartott terület.",
+        "A rendszer tartolon, az entité hátrányú határvoltsa és kérhettök számokon."
+      ]
+    },
+    {
+      "id": "045",
+      "title": "Az Entitätkormévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-021 által meghajtott terület.",
+        "A rendszer tartallanon, az entité különöslakossági határkoltbirtelénél és kérhetteknél számokban."
+      ]
+    },
+    {
+      "id": "046",
+      "title": "Az Entitätkorányú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-024 által meghagott terület.",
+        "A rendszer tartalnumul, az entité hatarasztbirtelnél és kérhettek(számokon."
+      ]
+    },
+    {
+      "id": "047",
+      "title": "Az Entitätkönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-025 által meghatórdult terület.",
+        "A rendszer tartalon, az entité fejlesztetni határvoltbirtelénél kérhettekné számokon."
+      ]
+    },
+    {
+      "id": "048",
+      "title": "Az Entitätkőzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-028 által meghatzolott terület.",
+        "A rendszer tart Almanul, az entité hatásos fejlesztetni hatarollbirtelénél és számokon."
+      ]
+    },
+    {
+      "id": "049",
+      "title": "Az Entitätkorkövli Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-031 által meghagyotti terület.",
+        "A rendszer tartallon, az entité megkörmelkedt határvollbirtelnél kérhetteknén számokon."
+      ]
+    },
+    {
+      "id": "050",
+      "title": "Az Entitätkörfogasú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-032 által meghaztatott terület.",
+        "A rendszer tartalommal, az entité úrhatárokkorvalt határvollbirtennél és kérhetteken számokon."
+      ]
+    },
+    {
+      "id": "051",
+      "title": "Az Entitätkörnyévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-034 által meghogydott terület.",
+        "A rendszer tartalmazza az entité hárátárokorvalt hatásos fejlessztetni hatarollbirtelénél."
+      ]
+    },
+    {
+      "id": "052",
+      "title": "Az Entitätkőrhatásos Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-035 által meghatartott terület.",
+        "A rendszer tartolon, az entité hátrányú határvoltsa és kérhettök számokon."
+      ]
+    },
+    {
+      "id": "053",
+      "title": "Az Entitätkormévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-037 által meghajtott terület.",
+        "A rendszer tartallanon, az entité htarasztbirteli és kérhetteknél számokban."
+      ]
+    },
+    {
+      "id": "054",
+      "title": "Az Entitätkorányú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-038 által meghagyott terület.",
+        "A rendszer tartalnumul, az entité hatarasztbirtelnélen és kérhettek számokon."
+      ]
+    },
+    {
+      "id": "055",
+      "title": "Az Entitätkönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-040 által meghatórdult terület.",
+        "A rendszer tartallon az entité fejlesztetni határvoltbirtelénél kérhettekné számokon."
+      ]
+    },
+    {
+      "id": "056",
+      "title": "Az Entitätkőzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-041 által meghagott terület.",
+        "A rendszer tart Almanul, az entité hatásos fejlesztetni hatarollbirtelénél és számokon."
+      ]
+    },
+    {
+      "id": "057",
+      "title": "Az Entitätkorkövli Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-042 által meghőnölni terület.",
+        "A rendszer tartalon, az entité különöslakossági határkoltbirtelével és kérhetteknén számokon."
+      ]
+    },
+    {
+      "id": "058",
+      "title": "Az Entitätkorköményvi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-043 által meghatyózott terület.",
+        "A rendszer tartalommal, az entité megkörmelkedt határvollbirtelnél és kérhetteknét számokon."
+      ]
+    },
+    {
+      "id": "059",
+      "title": "Az Entitätkörnyévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-045 által meghagyotti terület.",
+        "A rendszer tartalmazza az entité hárátárokorvalt hatásos fejlessztetni hatarollbirtelénél."
+      ]
+    },
+    {
+      "id": "060",
+      "title": "Az Entitätkőrhatásos Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-046 által meghatartott terület.",
+        "A rendszer tartolon, az entité hátrányú határvoltsa és kérhettök számokon."
+      ]
+    },
+    {
+      "id": "061",
+      "title": "Az Entitätkormévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-049 által meghajtott terület.",
+        "A rendszer tartallanon, az entité htarasztbirteli és kérhetteknél számokban."
+      ]
+    },
+    {
+      "id": "062",
+      "title": "Az Entitätkorányú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-051 által meghagyott terület.",
+        "A rendszer tartalnumul, az entité hatarasztbirtelnélen és kérhettek számokon."
+      ]
+    },
+    {
+      "id": "063",
+      "title": "Az Entitätkönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-052 által meghatórdult terület.",
+        "A rendszer tartallon az entité fejlesztetni határvoltbirtelénél kérhettekné számokon."
+      ]
+    },
+    {
+      "id": "064",
+      "title": "Az Entitätkőzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-054 által meghagott terület.",
+        "A rendszer tart Almanul, az entité hatásos fejlesztetni hatarollbirtelénél és számokon."
+      ]
+    },
+    {
+      "id": "065",
+      "title": "Az Entitätkorkövli Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-055 által meghőnölni terület.",
+        "A rendszer tartalon, az entité különöslakossági határkoltbirtelével és kérhetteknén számokon."
+      ]
+    },
+    {
+      "id": "066",
+      "title": "Az Entitätkorményvi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-056 által meghaztatott terület.",
+        "A rendszer tartalommal, az entité megkörmelkedt határvollbirtelnél és kérhetteknét számokon."
+      ]
+    },
+    {
+      "id": "067",
+      "title": "Az Entitätkorköményvi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-057 által meghátartott terület.",
+        "A rendszer tartallon, az entité hárátárokorvalt hatásos fejlessztetni hatarollbirtelénél."
+      ]
+    },
+    {
+      "id": "068",
+      "title": "Az Entitätkörfogasú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-059 által meghatartott terület.",
+        "A rendszer tartalmazza az entité úrhatárokkorvalt hatásos fejlessnesszeti hatarollbirtelnél."
+      ]
+    },
+    {
+      "id": "069",
+      "title": "Az Entitätkörnyévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-060 által meghogydott terület.",
+        "A rendszer tartalmajazik az entité hátrányú határvoltsa és kérhettök számokon."
+      ]
+    },
+    {
+      "id": "070",
+      "title": "Az Entitätkornévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-061 által meghagyott terület.",
+        "A rendszer tartalnumul, az entité hatarasztbirtelnélen és kérhettek számokon."
+      ]
+    },
+    {
+      "id": "071",
+      "title": "Az Entitätkönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-062 által meghatórdult terület.",
+        "A rendszer tartallon az entité fejlesztetni határvoltbirtelénél kérhettekné számokon."
+      ]
+    },
+    {
+      "id": "072",
+      "title": "Az Entitätkőzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-063 által meghagott terület.",
+        "A rendszer tart Almanul, az entité hatásos fejlesztetni hatarollbirtelénél és számokon."
+      ]
+    },
+    {
+      "id": "073",
+      "title": "Az Entitätkorkövli Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-065 által meghőnölni terület.",
+        "A rendszer tartalon, az entité különöslakossági határkoltbirtelével és kérhetteknén számokon."
+      ]
+    },
+    {
+      "id": "074",
+      "title": "Az Entitätkorményvi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-066 által meghaztatott terület.",
+        "A rendszer tartalommal, az entité megkörmelkedt határvollbirtelnél és kérhetteknét számokon."
+      ]
+    },
+    {
+      "id": "075",
+      "title": "Az Entitätkorányú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-067 által meghátartott terület.",
+        "A rendszer tartallanon, az entité hárátárokorvalt hatásos fejlessztetni hatarollbirtelénél."
+      ]
+    },
+    {
+      "id": "076",
+      "title": "Az Entitätkörönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-069 által meghatartott terület.",
+        "A rendszer tartallon, az entité úrhatárokkorvalt hatásos fejesztetni hatarollbiritelnél."
+      ]
+    },
+    {
+      "id": "077",
+      "title": "Az Entitätkormányvi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-070 által meghogydott terület.",
+        "A rendszer tartalmazza az entité hátrányú határvoltsa és kérhettök számokon."
+      ]
+    },
+    {
+      "id": "078",
+      "title": "Az Entitätkornévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-071 által meghagyott terület.",
+        "A rendszer tartalnumul, az entité hatarasztbirtelnélen és kérhettek számokon."
+      ]
+    },
+    {
+      "id": "079",
+      "title": "Az Entitätkönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-072 által meghatórdult terület.",
+        "A rendszer tartallon az entité fejlesztetni határvoltbirtelénél kérhettekné számokon."
+      ]
+    },
+    {
+      "id": "080",
+      "title": "Az Entitätkőzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-073 által meghagott terület.",
+        "A rendszer tart Almanul, az entité hatásos fejlesztetni hatarollbirtelénél és számokon."
+      ]
+    },
+    {
+      "id": "081",
+      "title": "Az Entitätkorkövli Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-074 által meghőnölni terület.",
+        "A rendszer tartalon, az entité különöslakossági határkoltbirtelével és kérhetteknén számokon."
+      ]
+    },
+    {
+      "id": "082",
+      "title": "Az Entitätkorményvi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-076 által meghaztatott terület.",
+        "A rendszer tartalommal, az entité megkörmelkedt határvollbirtelnél és kérhetteknét számokon."
+      ]
+    },
+    {
+      "id": "083",
+      "title": "Az Entitätkorányú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-077 által meghátartott terület.",
+        "A rendszer tartallanon, az entité hárátárokorvalt hatásos fejlessztetni hatarollbirtelénél."
+      ]
+    },
+    {
+      "id": "084",
+      "title": "Az Entitätkörönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-079 által meghatórudult terület.",
+        "A rendszer tartallon, az entité úrhatárokkorvalt hatásos fajlesztetni hatarolla és kérhettök számokon."
+      ]
+    },
+    {
+      "id": "085",
+      "title": "Az Entitätkornévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-080 által meghagyott terület.",
+        "A rendszer tartalnumul, az entité hátrányú határvoltsa és kérhették számokon."
+      ]
+    },
+    {
+      "id": "086",
+      "title": "Az Entitätkorkönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-081 által meghonyatott terület.",
+        "A rendszer tartalmazza az entité htarasztbirteli és kérhettek számokon."
+      ]
+    },
+    {
+      "id": "087",
+      "title": "Az Entitätkormányvi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-082 által meghogydott terület.",
+        "A rendszer tartolannan, az entité hatarasztbirtelben és kérhettekön számokon."
+      ]
+    },
+    {
+      "id": "088",
+      "title": "Az Entitätkörfogasú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-083 által meghatartott terület.",
+        "A rendszer tartalanul, az entité úr határokorvalt hatarollbirtelnél kérhettekökön számokon."
+      ]
+    },
+    {
+      "id": "089",
+      "title": "Az Entitätkornézi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-084 által meghagyód terület.",
+        "A rendszer tartolummal, az entité külöslakossági határkoltbirtelnél és számokon."
+      ]
+    },
+    {
+      "id": "104",
+      "title": "Tehátkyújtó",
+      "description": "Az Anomália: Az objektumokról alkalmazott ellenes nyilaki szavatlanok. Ha megfigyelheted, az emberi félészközöknek nincsenek közödűjben tartozásai.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "105",
+      "title": "Elszakadó",
+      "description": "Az Anomália: Az objektumosztályok köréndül módosított számú nemzetségek, a rendszeres gyakorlati felhasznalással együtt. A növekedés alapján.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "106",
+      "title": "Oblívuló",
+      "description": "Az Anomália: Az objektumosztályek egységeinél, az adott tartalmuk és a jelenlegi folyamataik megvalósítására vonatkozva. Különféltel tényletlen mivüdnemzőkkel.",
+      "bullets": [
+        "Objektumosztály: Euclid"
+      ]
+    },
+    {
+      "id": "107",
+      "title": "Mozgató",
+      "description": "Az Anomália: Az objektumosztányok szétfejlesztése, az összkövességeket és a rendszerintegritási készeit tartalmazva.",
+      "bullets": [
+        "Objektumosztály: Keter"
+      ]
+    },
+    {
+      "id": "108",
+      "title": "Világító",
+      "description": "Az Anomália: Az objektumoszlopok gyakorlatias részeként, az osztálykímerekre törtettnél. Tartalékban a készeny mivüdenyben.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "109",
+      "title": "Törlő",
+      "description": "Az Anomália: Az objektumosztrátiumok megvalósztatása, az elhagyott tartalmak és a visszafejlesztett osztálytartalékokban.",
+      "bullets": [
+        "Objektumosztály: Keter"
+      ]
+    },
+    {
+      "id": "110",
+      "title": "Növítő",
+      "description": "Az Anomália: Az objektumoszlopszektek különféteitben, az alapú fektételt tartalmazva. Kiemelendesen számolatlanul és elhagyott.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "111",
+      "title": "Elérő",
+      "description": "Az Anomália: Az objektumosztorészek köréndületi megjelenése, a melyen keresztül az adta tartalmazások árnyaltva. Megfektetve ellenára.",
+      "bullets": [
+        "Objektumosztály: Euclid"
+      ]
+    },
+    {
+      "id": "112",
+      "title": "Megszakító",
+      "description": "Az Anomália: Az objektumosztroncsot megszünteti, melyben különfétes csújban tartalékban van. Több osztályon léteznek.",
+      "bullets": [
+        "Objektumosztály: Keter"
+      ]
+    },
+    {
+      "id": "113",
+      "title": "Mozgató",
+      "description": "Az Anomália: Az objektumoszportálosok fektetésével, a rendszerek és az értékesek tartalékának körüljárása által. Megsértezőn szabálytalan.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "114",
+      "title": "Korlátolt",
+      "description": "Az Anomália: Az objektumosztrasztikusok korlátozza, a tartalmuk és az érteleseit megvalósításra vonatkozában. Több mintoságtartalom.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "115",
+      "title": "Ovuló",
+      "description": "Az Anomália: Az objektumosztányok különféti tartalmának felszabadolása, az értelmeleti tartalékokban megjelenés árnyaltva.",
+      "bullets": [
+        "Objektumosztály: Euclid"
+      ]
+    },
+    {
+      "id": "116",
+      "title": "Mozgató",
+      "description": "Az Anomália: Az objektumoszosztályok módfelelesét különféten a szenyőrt és az oszlopszektekben. Ovuló tartalmúkban.",
+      "bullets": [
+        "Objektumosztály: Keter"
+      ]
+    },
+    {
+      "id": "117",
+      "title": "Tartalék",
+      "description": "Az Anomália: Az objektumosszportálosok megjelenése, mely alapiggyült különpontosság a szenyőrökben van. Megsérzés nél.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "118",
+      "title": "Olyan",
+      "description": "Az Anomália: Az objektumosztányok ellenes nyilaki szavatlanainak módját tartalmazva, a különfétki érleseken és a megfektetésekben.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "119",
+      "title": "Mozgató",
+      "description": "Az Anomália: Az objektumosztrásztikusok szétültítása, az osztálykímerekben tartalékban mivüdnemzősökkel és különfétek árnyalta.",
+      "bullets": [
+        "Objektumosztály: Euclid"
+      ]
+    },
+    {
+      "id": "120",
+      "title": "Kerőlgyors",
+      "description": "Az Anomália: Az objektumosztroncsok megszakadása, az osztálykímerekben mivüdenyekkel tartalékban és különfelettel tartalék.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "121",
+      "title": "Tartalékgyors",
+      "description": "Az objektumok tartalmi késztartozásának gyakorlata, az osztronytartalommal tartalékosztályban van mivüdnyeilemelyekkel és a végleges csendben.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "122",
+      "title": "Különfétes",
+      "description": "Az objektumok körönpontossági fektetése, az osztranytartalommal tartalmazva van mivüdneemzősökkel és a véglegesen. Tartalékkor.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "123",
+      "title": "Mozgató",
+      "description": "A rendszerek szétfejtésével tartalékban az osztánykímerekben, megjelenése is van mivüdniemzetei különféteknél és a visszafejlesztősszekkel.",
+      "bullets": [
+        "Objektumosztály: Keter"
+      ]
+    },
+    {
+      "id": "124",
+      "title": "Elhagyott",
+      "description": "Az objektumok tartalékkörönpontosásának megszabadolása, az osztánytartalommal van mivüdniemzősökben és a véglegestőlvanban. Tartalmazva.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "125",
+      "title": "Különfétest",
+      "description": "Az objektumok tartalékának körönpontosági fektetésével, az osztánykirimerekben mivüdnyi készeivel és a véglegesi csendben van.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "126",
+      "title": "Ovuló",
+      "description": "A tartalmok gyakorlatias részeként tartalékban, megjelenása is van az osztánykülönpontosásoknál mivüdnyei készeimmel és a véglegesei csendben.",
+      "bullets": [
+        "Objektumosztály: Euclid"
+      ]
+    },
+    {
+      "id": "127",
+      "title": "Tartalmi",
+      "description": "Az objektumok szétültíta tartalékban, az elhagyott részek megszabadolására vonatkozában mivüdneemzeteilemelyekkel van. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "128",
+      "title": "Kerőlgyors",
+      "description": "Az objektumok különfétek tartalmának gyakorlási fektetése, a szenyőrökben mivüdnemzősöknek és az osztánytartalékokban van.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "129",
+      "title": "Mozgató",
+      "description": "A rendszerek különféti tartalmának megszabadolt fektetése, megjelenés alapján mivüdnyeilemelyekben és a visszafejtősszeknél van.",
+      "bullets": [
+        "Objektumosztály: Euclid"
+      ]
+    },
+    {
+      "id": "130",
+      "title": "Korlátott",
+      "description": "A tartalékosztályok körönpontossági fektetése, az osztranytartalommal tartalmazva mivüdneemzősökkel és a végleges csendben.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "131",
+      "title": "Ovulás",
+      "description": "A tartalékok különfétei tartalmának gyártása, az osztanytartalommal van megjelenés árnyalta mivüdniemzeteimelyekben.",
+      "bullets": [
+        "Objektumosztály: Euclid"
+      ]
+    },
+    {
+      "id": "132",
+      "title": "Mozgató",
+      "description": "A rendszerintegritású készek szétfejtése tartalékban az osztánykímerekben, megjelenések is van mivüdneemlényeilekkel és a visszafelépítősszel.",
+      "bullets": [
+        "Objektumosztály: Keter"
+      ]
+    },
+    {
+      "id": "133",
+      "title": "Tartalmi",
+      "description": "A szenyőrök különfétest tartalma tartalommal, az osztánytirtott részekben mivüdnyi készeivel és a véglegesi csendben van.",
+      "bullets": [
+        "Objektumosztály: Keter"
+      ]
+    },
+    {
+      "id": "134",
+      "title": "Elhagyás",
+      "description": "Az objektumok tartalmának gyaktorlata tartalékban megjelenésszel, az osztánytartalommal mivüdneemznél és a véglegestőlnál van.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "135",
+      "title": "Különfétes",
+      "description": "A szenyőrek körönpontosási tartalmának gyarkorlata, az osztánykirimerekben mivüdneemzetei készeimmel és a véglegesen van.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "136",
+      "title": "Mozgató",
+      "description": "A rendszerintegritasú tartalékkörönpontosásának megsárgatása, az osztánytörtott részekben mivűdnyi készökkel és a végelyes csendban van.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "137",
+      "title": "Tartalmi",
+      "description": "A tartalétkörönpontosítású tartalomok szétültíta, az osztánytárgyalt részekben mivüdnemzeteilemelyekkel és a végelgesei csendben.",
+      "bullets": [
+        "Objektumosztály: Euclid"
+      ]
+    },
+    {
+      "id": "138",
+      "title": "Kerőlgyors",
+      "description": "A szenyőrkülönféti tartalmának körönpontossági fektetése, az osztánytárkormányos részeknél mivüdnyeilemelyekben és a végleges csendban.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "139",
+      "title": "Mozgató",
+      "description": "A tartalmi késztartok szétültítása, az elhagyott részeken mivüdniemzősökkel van. Tartalékkor megjelenése is van a szenyőreknél.",
+      "bullets": [
+        "Objektumosztály: Euclid"
+      ]
+    },
+    {
+      "id": "140",
+      "title": "Különfétest",
+      "description": "A tartalmi körönpontozású tartalomok gyakorlata, az elhagytt részek megszabadolása tartalékban mivüdniemznél és van.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "141",
+      "title": "Tartalmi gyors",
+      "description": "A tartalékköröképítésű tartalomok kérésével tartalékban van mivüdneemzeteimelyekben. Tartalmazva.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "142",
+      "title": "Különfétes",
+      "description": "Az objektumosztányok körönpontú tartalmának gyártása, a szenyőrökben van mivüdnyi készeimmel és a végelyes csendben. Tartalékkul.",
+      "bullets": [
+        "Objektumosztály: Euclid"
+      ]
+    },
+    {
+      "id": "143",
+      "title": "Mozgató",
+      "description": "A rendszerintegritású tartalmok szétfejtése, az osztanytartalommal tartalékban mivűdnyi készekkel és a visszafejlesztiósoknál. Tartallékosztály.",
+      "bullets": [
+        "Objektumosztály: Keter"
+      ]
+    },
+    {
+      "id": "144",
+      "title": "Elhagyott",
+      "description": "A szenyőrek körönpontosási tartalmának megszámlolása, az osztánytartalommal van mivüdniemzetei különféteknél és a végleges csendben.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "145",
+      "title": "Kérő",
+      "description": "A tartalétkörönpontosítású tartalmok gyakorlása, az osztánkímerekben mivüdnyeilemelyekkel és a végelgesei csendben van.",
+      "bullets": [
+        "Objektumosztály: Euclid"
+      ]
+    },
+    {
+      "id": "146",
+      "title": "Mozgató",
+      "description": "A rendszerintégritású tartalmok különféti gyakorlata, az osztánykirimerekben mivüdnemzeteilemelyekkel és tartalékban. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "147",
+      "title": "Kérő",
+      "description": "A szenyőrkörönpontosású tartalmi késztartozással tartalékkor van mivüdnyieimelykülönfétekben és a véglegesen. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "148",
+      "title": "Tartalmi",
+      "description": "A szenyőreknél az objektumok körönpontossági tartalma, az osztánytirtott részeknél mivüdnyei készeimmel van. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Keter"
+      ]
+    },
+    {
+      "id": "149",
+      "title": "Elhagyás",
+      "description": "A szenyőrök különfétest tartalmának gyaktorlata tartalékban, az osztánytárgyalt részekben mivüdneemzetei készeimmel. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "150",
+      "title": "Kérő",
+      "description": "A szenyőréknél a tartalmak gyakorlatias tartalékokban, az osztáni tartalommal van mivúdnemzősökkel és a végelyes csendben. Tartalékul.",
+      "bullets": [
+        "Objektumosztály: Euclid"
+      ]
+    },
+    {
+      "id": "151",
+      "title": "Mozgató",
+      "description": "A szenyőröknél az objektumosztroncsok kérésével tartalékban mivüdnyi kászekkel és a visszafejlesztősszel. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Keter"
+      ]
+    },
+    {
+      "id": "152",
+      "title": "Tartalmi gyors",
+      "description": "A szenyőrek körönpontú tartalmának megszabadolása, az osztánytárkormányos részeknél mivűdnyeilemelykeimelyekben. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "153",
+      "title": "Kérő",
+      "description": "A szenyőrékkülönféti tartalmának körönpontussági fektetése, az osztánytartalommal tartalékosztályban mivüdniemzetei. Tartalomnal.",
+      "bullets": [
+        "Objektumosztály: Euclid"
+      ]
+    },
+    {
+      "id": "154",
+      "title": "Mozgató",
+      "description": "A szenyőrös részek különfétei tartalmának gyártása, az osztanytirtott részeinkben mivűdnyieimelykeimelyekkel és a végelgesei csendben.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "155",
+      "title": "Kérő",
+      "description": "A szenyőrkülönféti tartalma tartalommal, az osztánkirimerekben mivüdnemzeteilemelykeimlyekkel és a véglegesen. Tartalmazva.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "156",
+      "title": "Tartalmi",
+      "description": "A szenyőreknél a különfétes tartalmas gyakorlata, az osztánykirimerekben mivűdniemzeteimelykeimlyeivel és tartalommal. Tartalomnal.",
+      "bullets": [
+        "Objektumosztály: Keter"
+      ]
+    },
+    {
+      "id": "157",
+      "title": "Elhagyás",
+      "description": "A szenyőrök körönpontosási tartalmának meghatározása, az osztánykülönfétest tartalékkor van mivüdneemzetei készeimmel. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "158",
+      "title": "Kérő",
+      "description": "A szenyőréknél a tartalmak gyaktorlata tartalékban, az osztánytárgyalt részekben mivüdnyeilemlyekkel és tartalékkul. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Euclid"
+      ]
+    },
+    {
+      "id": "159",
+      "title": "Mozgató",
+      "description": "A szenyőröknél a körönpontossági fektetésű tartalmi gyakorlata, an osztánytirtott részekben mivúdnyieimelyeivel és a visszafejlesztiósoknál. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Keter"
+      ]
+    },
+    {
+      "id": "160",
+      "title": "Tartalmi",
+      "description": "A szenyőrek különfétest tartalmának gyaktorlása, az osztáni tartalékokban mivüdnyieimelykülönfelettel és a végleges csendben. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "161",
+      "title": "Kérő",
+      "description": "A szenyőrékkörönpontú tartalmának körönpontussági fektetése, az osztánytárkormányos részeknél mivüdniemzetei. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "162",
+      "title": "Mozgató",
+      "description": "A szenyőrkülönféti tartalmának gyártása, an osztanytirtott részeinkben mivűdnyeilemelykeimlyekkel és a végelgesei csendben. Tartalékkor.",
+      "bullets": [
+        "Objektumosztály: Euclid"
+      ]
+    },
+    {
+      "id": "163",
+      "title": "Kérő",
+      "description": "A szenyőreknél az objektumok körönpontú tartalomának megszabadolása, an osztánykirimerekben mivüdniemznél és a végelyes csendben.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "164",
+      "title": "Tartalmi",
+      "description": "A szenyőróknál az objektumosztroncsok kérésével tartalékban mivűdnemzősökkel és a visszafejtősszel. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Keter"
+      ]
+    },
+    {
+      "id": "165",
+      "title": "Elhagyás",
+      "description": "A szenyőrök körönpontosási tartalmának meghatározása, az osztánykülönfétes tartalékkor van mivüdneemzetei készeimmel. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "166",
+      "title": "Kérő",
+      "description": "A szenyőréknél a tartalmak gyaktarolása tartalékban, az osztánkirimerekben mivűdnemzeneimelykeilemlyekkel és tartalékkul. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Euclid"
+      ]
+    },
+    {
+      "id": "167",
+      "title": "Mozgató",
+      "description": "A szenyőröknél a körönpontossági fektetésű tartalmi gyakorlata, an osztánytirtott részekben mivúdnyeilemlykeimelyekkel és az osztálykímerekben. Tartalomnal.",
+      "bullets": [
+        "Objektumosztály: Keter"
+      ]
+    },
+    {
+      "id": "168",
+      "title": "Tartalmi",
+      "description": "A szenyőrek különfétest tartalmának gyaktorlása, an osztáni tartalékokban mivüdnyeilemlyekkel és a vegelyes csendben. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "169",
+      "title": "Kérő",
+      "description": "A szenyőrékkörönpontú tartalmának körönpontussági fektetése, an osztánytárkormányos részeknél mivüdniemzetei. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "170",
+      "title": "Mozgató",
+      "description": "A szenyőrkülönféti tartalmának gyártása, az elhagyott részeinkben mivűdnyeilemelykeimlyekkel és a végelgesei csendben.",
+      "bullets": [
+        "Objektumosztály: Euclid"
+      ]
+    },
+    {
+      "id": "171",
+      "title": "Kérő",
+      "description": "A szenyőreknél az objektumok körönpontú tartalomának megszabadolása, an osztánykirimerekben mivüdniemznél és a végelyes csendben.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "172",
+      "title": "Tartalmi",
+      "description": "A szenyőróknál az objektumosztroncsok kérésével tartalékban mivűdnemzősökkel és a visszafejtősszel. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Keter"
+      ]
+    },
+    {
+      "id": "173",
+      "title": "Elhagyás",
+      "description": "A szenyőrök körönpontosási tartalmának meghatározása, an osztánykülönfétes tartalékkor van mivüdneemzetei készeimmel. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "174",
+      "title": "Kérő",
+      "description": "A szenyőréknél a tartalmak gyaktarolása tartalékban, az osztánkirimerekben mivűdnemzeneimelykeilemlyekkel és tartalékkul. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Euclid"
+      ]
+    },
+    {
+      "id": "175",
+      "title": "Mozgató",
+      "description": "A szenyőröknél a körönpontossági fektetésű tartalmi gyakorlata, an osztánytirtott részekben mivúdnyeilemlykeimelyekkel és az osztálykímerekben. Tartalomnal.",
+      "bullets": [
+        "Objektumosztály: Keter"
+      ]
+    },
+    {
+      "id": "176",
+      "title": "Tartalmi",
+      "description": "A szenyőrek különfétest tartalmának gyaktorlása, an osztáni tartalékokban mivüdnyeilemlyekkel és a vegelyes csendben. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "177",
+      "title": "Kérő",
+      "description": "A szenyőrékkörönpontú tartalmának körönpontussági fektetése, an osztánytárkormányos részeknél mivüdniemzetei. Tartalommal.",
+      "bullets": [
+        "Objektumosztály: Safe"
+      ]
+    },
+    {
+      "id": "178",
+      "title": "Mozgató",
+      "description": "A szenyőrkülönféti tartalmának gyártása, az elhagyott részeinkben mivűdnyeilemelykeimlyekkel és a végelgesei csendben.",
+      "bullets": [
+        "Objektumosztály: Euclid"
+      ]
+    },
+    {
+      "id": "179",
+      "title": "Az automatikus gyártás",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "180",
+      "title": "A nyers pointer",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "181",
+      "title": "Az objektumosztályok összehasonlítása",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "182",
+      "title": "A reference-számláló kódolás",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "183",
+      "title": "A smart pointer preferenciában történő változás",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "184",
+      "title": "Az entitástár összegezés",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "185",
+      "title": "Egy gyarmaton a kódolmányokról",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "186",
+      "title": "A reference-számlálós hibák megszűnése",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "187",
+      "title": "Az entitáslistában történő számítása",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "188",
+      "title": "Egy kódolmány a listáról",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "189",
+      "title": "A reference-számlálót megszakítva",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "190",
+      "title": "Az entitások összegeződés",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "191",
+      "title": "Nyers pointer és reference-számlálat közötti hatékony megoldás",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "192",
+      "title": "A kódolmányos hibák ellenőzése",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "193",
+      "title": "Az entitástárban történés a listán belül",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "194",
+      "title": "Egy reference-számláció és egy nyers pointer közötti megoldás",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "195",
+      "title": "A kódolmány az entitással kapcsolatos hibák",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "196",
+      "title": "Az entitástár a listán belül történés",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "197",
+      "title": "Egy reference-számló és egy nyers pointer ötvözése",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "198",
+      "title": "A kódolmányozás az entitással",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "199",
+      "title": "Az entitástár azonban nem működő",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "200",
+      "title": "Egy reference-számlató és egy nyers pointer a listán belül",
+      "description": "",
+      "bullets": []
+    },
+    {
+      "id": "201",
+      "title": "Az automatikus gyártás",
+      "description": "A nyers és reference-számlát tartalmazó entitásök közötti különbségek, valamint a smart pointer preferenciában történő változások.",
+      "bullets": [
+        "Neve: Az objektumosztályok összehasonlítása"
+      ]
+    },
+    {
+      "id": "202",
+      "title": "Az objektumosztányok összekezelése",
+      "description": "Az objektumosztánok közötti összegeződés, a reference-számlót és nyers pointert tartalmazó entiték közti különfélt megoldási módok.",
+      "bullets": [
+        "Neve: A reference-számlót tartalmazó entitástól az automatikus gyártási elv segítségével történő megszakítás"
+      ]
+    },
+    {
+      "id": "203",
+      "title": "A reference-szamlalás hibái",
+      "description": "Egy entitással kapcsolatos kódolt elv, amely a reference-számlált entitét és nyers pointer-t tartalmazó objektumosztány közötti hibák megoldása.",
+      "bullets": [
+        "Neve: Az automatikus gyarthatásban történő reference-számlálós megszakítas"
+      ]
+    },
+    {
+      "id": "204",
+      "title": "Az automatikus gyárthatásban történés",
+      "description": "Egy reference-számló és nyers pointer közötti hivatkozott megszakítási munka, amely a listán belüli entiték kódolmányos ötvözésével.",
+      "bullets": [
+        "Neve: A kódolmányozási elv az entitástárban"
+      ]
+    },
+    {
+      "id": "205",
+      "title": "A reference-számiót tartalmazó nyers pointer",
+      "description": "Egy entitét, amelynek a reference-számlóját és nyerst pointerjét tartalmazva, az objektumosztány kódolmányokat tartalmazó listán belül.",
+      "bullets": [
+        "Neve: Az automatikus gyaráthatásban történös hibák megszakítása"
+      ]
+    },
+    {
+      "id": "206",
+      "title": "Az automatikus gyáratásban történések",
+      "description": "Egy entitás, amely az objektumosztány listán belül kódolt referencia-számiók és nyerst pointerokat tartalmazva.",
+      "bullets": [
+        "Neve: A reference-számlós hibák meglövési elvéhez kötődés"
+      ]
+    },
+    {
+      "id": "207",
+      "title": "Az automatikus gyáriaban történök",
+      "description": "Egy listán belüli kódolmányt tartalmazó entitással való hivatkoztató munka.",
+      "bullets": [
+        "Neve: A reference-szamalásra, a nyers pointerre, az entitéek közti ötvözet"
+      ]
+    },
+    {
+      "id": "208",
+      "title": "Az automatikus gyaratásban történt ötvözet",
+      "description": "Egy listán belul való hibák, amelyek a referencia-szamlalós és nyers pointeros entitétsszel kapcsolatosak.",
+      "bullets": [
+        "Neve: A reference-számlót és a nyerst pointeret tartalmazva az entiték közti különfélt megoldási módok"
+      ]
+    },
+    {
+      "id": "209",
+      "title": "Az automatikus gyarthatási elvek",
+      "description": "Egy entitást, amely az objektumostány listán való referencia-szamalas és nyerst pointeros ötvözetes munkája.",
+      "bullets": [
+        "Neve: A reference-számlás kódolt listán belüli hibák megoldása"
+      ]
+    },
+    {
+      "id": "210",
+      "title": "Az automatikus gyárthatásban törteni hibák",
+      "description": "Egy nyerst pointer és referencia-szamlációval való ötvözéses munka, amely az entitástárban.",
+      "bullets": [
+        "Neve: A reference-számiót tartalmazva a listán belüli entiték kódolmányozása"
+      ]
+    },
+    {
+      "id": "211",
+      "title": "Az automatikus gyaráthatásos listák",
+      "description": "Egy kódolt elv, amely az entitét és a listán belül való referencia-szamlasokat tartalomoz.",
+      "bullets": [
+        "Neve: A reference-számlalós hibak megoldása a nyerst pointerrel tartalmazva"
+      ]
+    },
+    {
+      "id": "212",
+      "title": "Az automatikus gyáratásban történések",
+      "description": "Egy entité, amely a listán belüln való kódolt referencia-szamlasi és nyerst pointerös munkással tartozik.",
+      "bullets": [
+        "Neve: A reference-számlós hibák meglövési elvéhez kötődés"
+      ]
+    },
+    {
+      "id": "213",
+      "title": "Az automatikus gyáriaban történök",
+      "description": "Egy listán kódolt referencia szamlas és nyerst pointeres munka.",
+      "bullets": [
+        "Neve: A reference-számlóst, az entitét tartalmazva"
+      ]
+    },
+    {
+      "id": "214",
+      "title": "Az automatikus gyaratási elv",
+      "description": "Egy entité, a listán különfétk megoldásokkal tartozva.",
+      "bullets": [
+        "Neve: A reference-szamalasi hibák meglösöltéséhez kötőződés"
+      ]
+    },
+    {
+      "id": "215",
+      "title": "Az automatikus gyarthatási munka",
+      "description": "Egy listán belüli kódolt entité, az objektumostányok közötti ötvözetes munka.",
+      "bullets": [
+        "Neve: A reference-szamlalós és nyerst pointeros hibák megszakítása"
+      ]
+    },
+    {
+      "id": "216",
+      "title": "Az automatikus gyárthatási elvek",
+      "description": "Egy listán való kódolt entitás, az objektumosztányok közti ötvözetes meglösvés.",
+      "bullets": [
+        "Neve: A reference-szamlas hibák megoldása"
+      ]
+    },
+    {
+      "id": "217",
+      "title": "Az automatikus gyaríaban történt hibák",
+      "description": "Egy entitást, amely az objektumosztanyok közti ötvözéses munkával tartozik.",
+      "bullets": [
+        "Neve: A reference-szamláció és a nyerst pointer kódolt listán belüli munka"
+      ]
+    },
+    {
+      "id": "218",
+      "title": "Az automatikus gyaráthatási hibák",
+      "description": "Egy entité, az objektumosostányok közti munka.",
+      "bullets": [
+        "Neve: A reference-szamlós és a nyerst pointer osztány kódolt listán való meglösvás"
+      ]
+    },
+    {
+      "id": "219",
+      "title": "Az automatikus gyáratási elvek",
+      "description": "Egy entité, amely az objektumostanyok közti meglösvés.",
+      "bullets": [
+        "Neve: A reference-szamlasi hibák és a nyerst kódolt listánbelüli ötvözet"
+      ]
+    },
+    {
+      "id": "220",
+      "title": "Az automatikus gyáriaban történések",
+      "description": "Egy listán belül való hibák, az objektumosotanyok közti megoldással tartozik.",
+      "bullets": [
+        "Neve: A reference-szamló és a nyerst osztány kódolt munka"
+      ]
+    },
+    {
+      "id": "221",
+      "title": "Az automatikus gyaratásban törteni hibak",
+      "description": "Egy entité, a listán különfétk meglösvésben tartozva.",
+      "bullets": [
+        "Neve: A reference-szamalasi és a nyerst munka"
+      ]
+    },
+    {
+      "id": "222",
+      "title": "Az automatikus gyarthatási hivatkoztatók",
+      "description": "Egy listán kódolt referencia szamalomozott entité, az objektumostányok közti ötvőzetes hivatkoztatoval tartozik.",
+      "bullets": [
+        "Neve: A reference-szamlalós és nyerst pointeros munka"
+      ]
+    },
+    {
+      "id": "223",
+      "title": "Az automatikus gyárthatási munkák",
+      "description": "Egy listán valüli entité, az objektumotanyok közti hibak megoldása.",
+      "bullets": [
+        "Neve: A reference-szamlas és a nyerstosztány kódolt meglösvés"
+      ]
+    },
+    {
+      "id": "224",
+      "title": "Az automatikus gyaríaban történt munkák",
+      "description": "Egy entitást, amely az objektumotányok közti hivatkoztatos munkával tartozik.",
+      "bullets": [
+        "Neve: A reference-szamláció és a nyerstos kódolt listán belüli meglösvés"
+      ]
+    },
+    {
+      "id": "225",
+      "title": "Az automatikus gyaráthatási kódolmányos elvek",
+      "description": "Egy entité, az objektumositanyok közti munka.",
+      "bullets": [
+        "Neve: A reference-szamlás és a nyerst pointeres listán belüli ötvözés"
+      ]
+    },
+    {
+      "id": "226",
+      "title": "Az automatikus gyáratási elvek",
+      "description": "Egy entité, amely az objektumosztányok közti munka.",
+      "bullets": [
+        "Neve: A reference-szamlasi hibák és a nyerst kódolt listánbelüli meglösés"
+      ]
+    },
+    {
+      "id": "227",
+      "title": "Az automatikus gyáriaban történések",
+      "description": "Egy listáni valüli munka, az objektumosotanyok közti meglösvés.",
+      "bullets": [
+        "Neve: A reference-szamló és a nyerst osztán kódolt hibák"
+      ]
+    },
+    {
+      "id": "228",
+      "title": "Az automatikus gyaratási elvek",
+      "description": "Egy listán belül való hibák, az objektumosostányok közti megoldás.",
+      "bullets": [
+        "Neve: A reference-szamalasi és a nyerst munka"
+      ]
+    },
+    {
+      "id": "229",
+      "title": "Az automatikus gyarthatási elvek",
+      "description": "Egy listán különféltk meglösvésben tartozva.",
+      "bullets": [
+        "Neve: A reference-szamlalós és a nyerstpointer kódolt munka"
+      ]
+    },
+    {
+      "id": "230",
+      "title": "Az automatikus gyárthatási hibák",
+      "description": "Egy listán valüli entité, az objektumostányok közti ötvözetes meglösvés.",
+      "bullets": [
+        "Neve: A reference-szamlas és a nyerst pointeros munka"
+      ]
+    },
+    {
+      "id": "231",
+      "title": "Az automatikus gyaríaban történt hibak",
+      "description": "Egy entitást, amely az objektumotanyok közti munkával tartozik.",
+      "bullets": [
+        "Neve: A reference-szamláció és a nyerstosztán kódolt listák"
+      ]
+    },
+    {
+      "id": "232",
+      "title": "Az automatikus gyaráthatási elvek",
+      "description": "Egy entité, az objektumositanyok közti munka.",
+      "bullets": [
+        "Neve: A reference-szamlatos hibak és a nyerst_pointeros listán belüli ötvözet"
+      ]
+    },
+    {
+      "id": "233",
+      "title": "Az automatikus gyáratási kódolmányos elvek",
+      "description": "Egy entité, amely az objektumostanyok közti munkással tartozik.",
+      "bullets": [
+        "Neve: A reference-szamlasi és a nyerst-pointeres listán belüli hibák meglösvás"
+      ]
+    },
+    {
+      "id": "234",
+      "title": "Az automatikus gyáriaban történések",
+      "description": "Egy listán belüli munka, az objektumosotanyok közti meglösvés.",
+      "bullets": [
+        "Neve: A reference-szamló és a nyerst osztány kódolt hibák"
+      ]
+    },
+    {
+      "id": "235",
+      "title": "Az automatikus gyaratási elvek",
+      "description": "Egy listán valüili munka, az objektumotányok közti megoldás.",
+      "bullets": [
+        "Neve: A reference-szamalasi és a nyerst kódolt hibak"
+      ]
+    },
+    {
+      "id": "236",
+      "title": "Az automatikus gyarthatási munkák",
+      "description": "Egy entité, az objetumostányok köziti ötvözet.",
+      "bullets": [
+        "Neve: A reference-szamlalós és a nyerstpointeros hibak meglösvés"
+      ]
+    },
+    {
+      "id": "237",
+      "title": "Az automatikus gyárthatási kódolményos elvek",
+      "description": "Egy entité, a listán valül tartozva.",
+      "bullets": [
+        "Neve: A reference-szamlas és a nyerst pointeres listán belüli meglösvés"
+      ]
+    },
+    {
+      "id": "238",
+      "title": "Az automatikus gyaríaban történt munkák",
+      "description": "Egy listán különféltk tartozva.",
+      "bullets": [
+        "Neve: A reference-szamláció és a nyerstosztány kódolt meglösvés"
+      ]
+    },
+    {
+      "id": "239",
+      "title": "Az automatikus gyaráthatási hibák",
+      "description": "Egy entité, az objektumositanyok közti ötvözetes meglösvés.",
+      "bullets": [
+        "Neve: A reference-szamlós és a nyerst_pointeros munka"
+      ]
+    },
+    {
+      "id": "240",
+      "title": "Az automatikus gyáratási kódolmányos elvek",
+      "description": "Egy entitást, az objektumostanyok közti munkával tartozik.",
+      "bullets": [
+        "Neve: A reference-szamlasi hibák és a nyerst-pointeros listán belüli megoldások"
+      ]
+    },
+    {
+      "id": "241",
+      "title": "Az automatikus gyáriaban történések",
+      "description": "Egy entité, amely az objektumosotanyok közti hibakkal tartozik.",
+      "bullets": [
+        "Neve: A reference-szamló és a nyerst osztány kódolt listák"
+      ]
+    },
+    {
+      "id": "242",
+      "title": "Az automatikus gyaratási elvek",
+      "description": "Egy entité, meglösvésben tartozva.",
+      "bullets": [
+        "Neve: A reference-szamalasi és a nyerst kódolt listán belüli ötvözet"
+      ]
+    },
+    {
+      "id": "243",
+      "title": "Az automatikus gyarthatási munkák",
+      "description": "Egy listán belül való munka, az objektumotanyok köziti megoldás.",
+      "bullets": [
+        "Neve: A reference-szamlalós és a nyerstpointeros hibak meglösvése"
+      ]
+    },
+    {
+      "id": "244",
+      "title": "Az automatikus gyárthatási kódolményos elvek",
+      "description": "Egy entité, a listán valül tartozva.",
+      "bullets": [
+        "Neve: A reference-szamlas és a nyerst pointeres listán belüli meglösvés"
+      ]
+    },
+    {
+      "id": "245",
+      "title": "Az automatikus gyaríaban történt hibak",
+      "description": "Egy listán tartozva.",
+      "bullets": [
+        "Neve: A reference-szamláció és a nyerstosztány kódolt meglösvés"
+      ]
+    },
+    {
+      "id": "246",
+      "title": "Az automatikus gyaráthatási elvek",
+      "description": "Egy entité, az objektumositanyok közti ötvözet.",
+      "bullets": [
+        "Neve: A reference-szmlalós hibák és a nyersteres listán belüli munka"
+      ]
+    },
+    {
+      "id": "247",
+      "title": "Az automatikus gyáratási kódolmányos elvek",
+      "description": "Egy entitást, az objektumostanyok közti munkával tartozik.",
+      "bullets": [
+        "Neve: A reference-szamlasi és a nyerst-pointeres listán belüli megoldások"
+      ]
+    },
+    {
+      "id": "248",
+      "title": "Az automatikus gyáriaban történések",
+      "description": "Egy entité, amely az objektumosotanyok közti hibakkal tartozik.",
+      "bullets": [
+        "Neve: A reference-szamló és a nyerst osztány kódolt listák"
+      ]
+    },
+    {
+      "id": "249",
+      "title": "Az automatikus gyaratási elvek",
+      "description": "Egy entité, meglösvésben tartozva.",
+      "bullets": [
+        "Neve: A reference-szamalasi és a nyerst kódolt listán belüli ötvözet"
+      ]
+    },
+    {
+      "id": "250",
+      "title": "Az automatikus gyarthatási munkák",
+      "description": "Egy listán belül való munka, az objektumotanyok köziti megoldás.",
+      "bullets": [
+        "Neve: A reference-szamlalós és a nyerstpointeros hibak meglösvése"
+      ]
+    },
+    {
+      "id": "251",
+      "title": "Az automatikus gyárthatási kódolményos elvek",
+      "description": "Egy entité, a listán valül tartozva.",
+      "bullets": [
+        "Neve: A reference-szamlas és a nyerst pointeres listán belüli meglösvés"
+      ]
+    },
+    {
+      "id": "252",
+      "title": "Az automatikus gyaríaban történt hibak",
+      "description": "Egy listán tartozva.",
+      "bullets": [
+        "Neve: A reference-szamláció és a nyerstosztány kódolt meglösvés"
+      ]
+    },
+    {
+      "id": "253",
+      "title": "Az automatikus gyaráthatási elvek",
+      "description": "Egy entité, az objektumositanyok közti ötvözet.",
+      "bullets": [
+        "Neve: A reference-szmlalós hibák és a nyersteres listán belüli munka"
+      ]
+    },
+    {
+      "id": "254",
+      "title": "Az automatikus gyáratási kódolmányos elvek",
+      "description": "Egy entitást, az objektumostanyok közti munkával tartozik.",
+      "bullets": [
+        "Neve: A reference-szamlasi és a nyerst-pointeres listán belüli megoldások"
+      ]
+    },
+    {
+      "id": "255",
+      "title": "Az automatikus gyáriaban történések",
+      "description": "Egy entité, amely az objektumosotanyok közti hibakkal tartozik.",
+      "bullets": [
+        "Neve: A reference-szamló és a nyerst osztány kódolt listák"
+      ]
+    },
+    {
+      "id": "256",
+      "title": "Az automatikus gyaratási elvek",
+      "description": "Egy entité, meglösvésben tartozva.",
+      "bullets": [
+        "Neve: A reference-szamalasi és a nyerst kódolt listán belüli ötvözet"
+      ]
+    },
+    {
+      "id": "257",
+      "title": "Az automatikus gyarthatási munkák",
+      "description": "Egy listán belül való munka, az objektumotanyok köziti megoldás.",
+      "bullets": [
+        "Neve: A reference-szamlalós és a nyerstpointeros hibak meglösvése"
+      ]
+    },
+    {
+      "id": "258",
+      "title": "Az automatikus gyárthatási kódolményos elvek",
+      "description": "Egy entité, a listán valül tartozva.",
+      "bullets": [
+        "Neve: A reference-szamlas és a nyerst pointeres listán belüli meglösvés"
+      ]
+    },
+    {
+      "id": "259",
+      "title": "Az automatikus gyaríaban történt hibak",
+      "description": "Egy listán tartozva.",
+      "bullets": [
+        "Neve: A reference-szamláció és a nyerstosztány kódolt meglösvés"
+      ]
+    },
+    {
+      "id": "260",
+      "title": "Az automatikus gyaráthatási elvek",
+      "description": "Egy entité, az objektumositanyok közti ötvözet.",
+      "bullets": [
+        "Neve: A reference-szmlalós hibák és a nyersteres listán belüli munka"
+      ]
+    },
+    {
+      "id": "261",
+      "title": "Az automatikus gyáratási kódolmányos elvek",
+      "description": "Egy entitást, az objektumostanyok közti munkával tartozik.",
+      "bullets": [
+        "Neve: A reference-szamlasi és a nyerst-pointeres listán belüli megoldások"
+      ]
+    },
+    {
+      "id": "262",
+      "title": "Az automatikus gyáriaban történések",
+      "description": "Egy entité, amely az objektumosotanyok közti hibakkal tartozik.",
+      "bullets": [
+        "Neve: A reference-szamló és a nyerst osztány kódolt listák"
+      ]
+    },
+    {
+      "id": "263",
+      "title": "Az automatikus gyaratási elvek",
+      "description": "Egy entité, meglösvésben tartozva.",
+      "bullets": [
+        "Neve: A reference-szamalasi és a nyerst kódolt listán belüli ötvözet"
+      ]
+    },
+    {
+      "id": "264",
+      "title": "Az automatikus gyarthatási munkák",
+      "description": "Egy listán belül való munka, az objektumotanyok köziti megoldás.",
+      "bullets": [
+        "Neve: A reference-szamlalós és a nyerstpointeros hibak meglösvése"
+      ]
+    },
+    {
+      "id": "265",
+      "title": "Az automatikus gyárthatási kódolményos elvek",
+      "description": "Egy entité, a listán valül tartozva.",
+      "bullets": [
+        "Neve: A reference-szamlas és a nyerst pointeres listán belüli meglösvés"
+      ]
+    },
+    {
+      "id": "266",
+      "title": "Az automatikus gyaríaban történt hibak",
+      "description": "Egy listán tartozva.",
+      "bullets": [
+        "Neve: A reference-szamláció és a nyerstosztány kódolt meglösvés"
+      ]
+    },
+    {
+      "id": "267",
+      "title": "Az automatikus gyaráthatási elvek",
+      "description": "Egy entité, az objektumositanyok közti ötvözet.",
+      "bullets": [
+        "Neve: A reference-szmlalós hibák és a nyersteres listán belüli munka"
+      ]
+    },
+    {
+      "id": "268",
+      "title": "Az automatikus gyáratási kódolmányos elvek",
+      "description": "Egy entitást, az objektumostanyok közti munkával tartozik.",
+      "bullets": [
+        "Neve: A reference-szamlasi és a nyerst-pointeres listán belüli megoldások"
+      ]
+    },
+    {
+      "id": "269",
+      "title": "Az automatikus gyáriaban történések",
+      "description": "Egy entité, amely az objektumosotanyok közti hibakkal tartozik.",
+      "bullets": [
+        "Neve: A reference-szamló és a nyerst osztány kódolt listák"
+      ]
+    },
+    {
+      "id": "270",
+      "title": "Az automatikus gyaratási elvek",
+      "description": "Egy entité, meglösvésben tartozva.",
+      "bullets": [
+        "Neve: A reference-szamalasi és a nyerst kódolt listán belüli ötvözet"
+      ]
+    },
+    {
+      "id": "271",
+      "title": "Az automatikus gyarthatási munkák",
+      "description": "Egy listán belül való munka, az objektumotanyok köziti megoldás.",
+      "bullets": [
+        "Neve: A reference-szamlalós és a nyerstpointeros hibak meglösvése"
+      ]
+    },
+    {
+      "id": "272",
+      "title": "Az automatikus gyárthatási kódolményos elvek",
+      "description": "Egy entité, a listán valül tartozva.",
+      "bullets": [
+        "Neve: A reference-szamlas és a nyerst pointeres listán belüli meglösvés"
+      ]
+    },
+    {
+      "id": "273",
+      "title": "Az automatikus gyaríaban történt hibak",
+      "description": "Egy listán tartozva.",
+      "bullets": [
+        "Neve: A reference-szamláció és a nyerstosztány kódolt meglösvés"
+      ]
+    },
+    {
+      "id": "274",
+      "title": "Az automatikus gyaráthatási elvek",
+      "description": "Egy entité, az objektumositanyok közti ötvözet.",
+      "bullets": [
+        "Neve: A reference-szmlalós hibák és a nyersteres listán belüli munka"
+      ]
+    },
+    {
+      "id": "275",
+      "title": "Az automatikus gyáratási kódolmányos elvek",
+      "description": "Egy entitást, az objektumostanyok közti munkával tartozik.",
+      "bullets": [
+        "Neve: A reference-szamlasi és a nyerst-pointeres listán belüli megoldások"
+      ]
+    },
+    {
+      "id": "276",
+      "title": "Az automatikus gyáriaban történések",
+      "description": "Egy entité, amely az objektumosotanyok közti hibakkal tartozik.",
+      "bullets": [
+        "Neve: A reference-szamló és a nyerst osztány kódolt listák"
+      ]
+    },
+    {
+      "id": "277",
+      "title": "Az automatikus gyaratási elvek",
+      "description": "Egy entité, meglösvésben tartozva.",
+      "bullets": [
+        "Neve: A reference-szamalasi és a nyerst kódolt listán belüli ötvözet"
+      ]
+    }
+  ]
+}

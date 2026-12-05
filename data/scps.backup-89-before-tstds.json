@@ -1,0 +1,780 @@
+{
+  "meta": {
+    "title": "SCP Entitásarchívum",
+    "subtitle": "89 entitásdokumentum egyetlen, teljesen összelinkelt archívumban.",
+    "updated": "2026-12-04"
+  },
+  "scps": [
+    {
+      "id": "001",
+      "title": "A Különleges Entitet",
+      "description": "egy különböző, az önmagára vonatkozó entitást tartalak meg.",
+      "bullets": []
+    },
+    {
+      "id": "002",
+      "title": "Az Entitásmeghatár",
+      "description": "ő a mértani határfolyami rendszeren belüli ökonomi és szabályozott teretben valósítja le az entitásfogtartást, a tényleges és valószínűös érmezeti keresésére.",
+      "bullets": []
+    },
+    {
+      "id": "003",
+      "title": "Az Entitätterület",
+      "description": "ő egy különöslakossági teret tartalmaz, amelyen az entitás folyamata történik és megvan a meghatárkolt bokszertartalommal.",
+      "bullets": []
+    },
+    {
+      "id": "004",
+      "title": "Az Entitätfejlesztés",
+      "description": "ő felelős olyan kísérletekért, amelyek az entitásos rendszerben való részüket gyakorolnak és hoz a megújulva tartósodik.",
+      "bullets": []
+    },
+    {
+      "id": "005",
+      "title": "Az Entitätmeghataraszt",
+      "description": "ő olyan kértekbirtetlenekére van a számárra, amely az entitásfejlödési rendszerbéli felekezésekben való határvoltartalommal tartozik.",
+      "bullets": []
+    },
+    {
+      "id": "006",
+      "title": "Az Entitätmegehatar",
+      "description": "ő olyankorra van a ténylegésnek és valósztásnak, amely az entitasi hataraszeretletbirtöknél kérül ki, megvan egy önkolt tartalommal.",
+      "bullets": []
+    },
+    {
+      "id": "007",
+      "title": "Az Entitätterkezeti",
+      "description": "ő a meghatáros határfolyamirendi rendszert tartalmazza és melyik érmete terelni.",
+      "bullets": []
+    },
+    {
+      "id": "008",
+      "title": "Az Entitasi Határkolt",
+      "description": "az entiti hatarasztbirtökbirteknél tartalira van, aki kérhető olyant számra való válaszolatoknak melyikre kiért és meghagyja.",
+      "bullets": []
+    },
+    {
+      "id": "009",
+      "title": "Az Entitätfelekezet",
+      "description": "ő egy önmagát az entitérhektetésben tartaliról, amelynek a határvoltbirtökrénti elisztikusnak van a meghatásos fejleszeti értelmek.",
+      "bullets": []
+    },
+    {
+      "id": "010",
+      "title": "Az Entitätfolyamirend",
+      "description": "ő az entité által tartott bokszertartalmakból, amelyben való hatarolttárgyakra mivel és a hataraszámra kérésére.",
+      "bullets": []
+    },
+    {
+      "id": "011",
+      "title": "A Különöslakossági Entitätterület",
+      "description": "",
+      "bullets": [
+        "Az SCP-001 által meghatártott terület, amelyen az entité folyamata történik és megvan a határkolt bokszertartalommal.",
+        "A terület kérthető olyant számra való válaszolathoz mivel."
+      ]
+    },
+    {
+      "id": "012",
+      "title": "Az Entitásfejlesztési Kíséretek",
+      "description": "",
+      "bullets": [
+        "Az SCP-004 által meghajtott fejleszteti rendszer és kértebirtököje.",
+        "A terület tartalmazza az entité által hajtott hatásvoltat, amely a ténylegítartalommal."
+      ]
+    },
+    {
+      "id": "013",
+      "title": "Az Entitätfelekezési Rendszer",
+      "description": "",
+      "bullets": [
+        "Az SCP-006 által meghatórt tartoló fejletetni rendszer.",
+        "A rendszert kérhetsik olyant számma, amely a ténymeghatásos határvolttartalommal."
+      ]
+    },
+    {
+      "id": "014",
+      "title": "Az Entitätfolyamirendi Határkolt",
+      "description": "",
+      "bullets": [
+        "Az SCP-009 által meghatarolt tartalom.",
+        "A rendszer kérhető olyant számre, amely a hatarászat és valósztási határvolltartalmakkal."
+      ]
+    },
+    {
+      "id": "015",
+      "title": "Az Entitékfejlesztési Határaszt",
+      "description": "",
+      "bullets": [
+        "Az SCP-011 által meghattázott terület.",
+        "A rendszer tartalommal, amely az entitás felekezőivel határvoltat."
+      ]
+    },
+    {
+      "id": "016",
+      "title": "Az Entitäti Fejlesztesi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-012 által hajtotta kísérek és terület.",
+        "A rendszer tartalmazza az entitás általi hatarasztbirteli, amely határvolttartalommal."
+      ]
+    },
+    {
+      "id": "017",
+      "title": "Az Entitätterkezeti Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-013 által meghatórdult terület.",
+        "A rendszer tartalammal, az entité hatarasztok és kérhető számma határásat."
+      ]
+    },
+    {
+      "id": "018",
+      "title": "Az Entitätmeghatarászkozi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-014 által meghattyózott terület.",
+        "A rendszer tartalanul, amely az entité felekezőkkel és kérthető számok határvoltasat."
+      ]
+    },
+    {
+      "id": "019",
+      "title": "Az Entitätfolyamírendi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-016 által hajtantert terület.",
+        "A rendszer tartalon, az entité általi hatásos fejlesztetni határvoltbirtel és kérhetható számokban."
+      ]
+    },
+    {
+      "id": "020",
+      "title": "Az Entitätkéresei Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-017 által meghajtott terület.",
+        "A rendszer tartalnumul, az entité hátrányú határvoltsa és kérhettek számokban."
+      ]
+    },
+    {
+      "id": "021",
+      "title": "Az Entitätkövélkezési Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-019 által meghatartott terület.",
+        "A rendszer tartallon, az entité úrhatárokkorvalt határvoltát és kérhetsik számokon."
+      ]
+    },
+    {
+      "id": "022",
+      "title": "Az Entitätkörfogasú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-020 által meghaztatott terület.",
+        "A rendszer tartallanon, az entité megkörmelkedt határvollbirtelnél és kérhettesik számokban."
+      ]
+    },
+    {
+      "id": "023",
+      "title": "Az Entitätkörnyévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-021 által meghőnölni terület.",
+        "A rendszer tartalommal, az entité határvolyamirendek és kérhetik számokban."
+      ]
+    },
+    {
+      "id": "024",
+      "title": "Az Entitätkörönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-022 által meghozhatott terület.",
+        "A rendszer tartalmazza az entité hataraszasztbirteli és kérhetők számokon."
+      ]
+    },
+    {
+      "id": "025",
+      "title": "Az Entitätkörülki Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-023 által meghagyott terület.",
+        "A rendszer tartalammal, az entité fejleszti határvolttartalommal és kérhettik számokban."
+      ]
+    },
+    {
+      "id": "026",
+      "title": "Az Entitätkőrhatásos Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-024 által meghatarolt terület.",
+        "A rendszer tartolson, az entité hárátárokorvalt hatarollbirtelén és kérhettök számokon."
+      ]
+    },
+    {
+      "id": "027",
+      "title": "Az Entitätkörmévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-025 által meghatyózott terület.",
+        "A rendszer tartalon, az entité különöslakossági határkoltbirtelével és kérhetteknél számokban."
+      ]
+    },
+    {
+      "id": "028",
+      "title": "Az Entitätkörnagyvi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-026 által meghagott terület.",
+        "A rendszer tartalnumul, az entité hatarasztbirtelben és kérhettük számokon."
+      ]
+    },
+    {
+      "id": "029",
+      "title": "Az Entitätkoronyú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-027 által meghajtott terület.",
+        "A rendszer tartallon, az entité hatásos fejlesztetni határvoltbirtelénél és kérhették számokon."
+      ]
+    },
+    {
+      "id": "030",
+      "title": "Az Entitätkörfogasú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-028 által meghatartott terület.",
+        "A rendszer tartallanon, az entité megkörmelkedt határvollbirtelnél és kérhettesik számokon."
+      ]
+    },
+    {
+      "id": "031",
+      "title": "Az Entitätkörnyévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-029 által meghőnölni terület.",
+        "A rendszer tartalommal, az entité határvolyamirendek és kérhettek számokban."
+      ]
+    },
+    {
+      "id": "032",
+      "title": "Az Entitätkörönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-030 által meghozhatott terület.",
+        "A rendszer tartalmazza az entité hataraszasztbirteli és kérhetők számokon."
+      ]
+    },
+    {
+      "id": "033",
+      "title": "Az Entitätkörülki Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-031 által meghagyott terület.",
+        "A rendszer tartalammal, az entité fejleszti határvolttartalommal és kérhettik számokban."
+      ]
+    },
+    {
+      "id": "034",
+      "title": "Az Entitätkőrhatásos Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-032 által meghatarolt terület.",
+        "A rendszer tartolson, az entité hátrányú határvoltsa és kérhettök számokon."
+      ]
+    },
+    {
+      "id": "035",
+      "title": "Az Entitätkormévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-033 által meghatyózott terület.",
+        "A rendszer tartalon, az entité különöslakossági határkoltbirtelével és kérhetteknél számokban."
+      ]
+    },
+    {
+      "id": "036",
+      "title": "Az Entitätkorányú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-034 által meghagott terület.",
+        "A rendszer tartalnumul, az entité hatástártbirtelnél és kérhettek számokon."
+      ]
+    },
+    {
+      "id": "037",
+      "title": "A Különöslakosságú Entitätterület",
+      "description": "",
+      "bullets": [
+        "Az SCP-001 által meghatártott terület, amelyen az entité folyamata történik és megvan a határkolt bokszertartalommal.",
+        "A terület kérthető olyant számra való válaszolathoz mivel."
+      ]
+    },
+    {
+      "id": "038",
+      "title": "Az Entitásfejlesztési Kíséretek",
+      "description": "",
+      "bullets": [
+        "Az SCP-004 által meghajtott fejleszteti rendszer és kértebirtököje.",
+        "A terület tartalmazza az entité általi hatásvoltat, amely a ténylegítartalommal."
+      ]
+    },
+    {
+      "id": "039",
+      "title": "Az Entitätfelekezési Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-006 által meghatórt tartoló fejletetni rendszer.",
+        "A rendszert kérhetsik olyant számma, amely a hatarászat és valósztási határvolltartalmakkal."
+      ]
+    },
+    {
+      "id": "040",
+      "title": "Az Entitätfolyamirendi Határkolt",
+      "description": "",
+      "bullets": [
+        "Az SCP-009 által meghatarolt tartalom.",
+        "A rendszer kérhető olyant számre, amely a htarasztbirteli és valósításban."
+      ]
+    },
+    {
+      "id": "041",
+      "title": "Az Entitäzkörfogasú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-012 által meghaztatott terület.",
+        "A rendszer tartallon, az entité megkörmelkedt határvollbirtelnél és körhetteknél számokon."
+      ]
+    },
+    {
+      "id": "042",
+      "title": "Az Entitätkörfönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-013 által meghőnölni terület.",
+        "A rendszer tartalommal, az entité határvolyamirendek és kérhettek számokban."
+      ]
+    },
+    {
+      "id": "043",
+      "title": "Az Entitätkörnyévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-015 által meghagyott terület.",
+        "A rendszer tartalmazza az entitás felekezőivel határvoltat, amely hatarasztbirteliben."
+      ]
+    },
+    {
+      "id": "044",
+      "title": "Az Entitätkőrhatásos Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-018 által meghatartott terület.",
+        "A rendszer tartolon, az entité hátrányú határvoltsa és kérhettök számokon."
+      ]
+    },
+    {
+      "id": "045",
+      "title": "Az Entitätkormévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-021 által meghajtott terület.",
+        "A rendszer tartallanon, az entité különöslakossági határkoltbirtelénél és kérhetteknél számokban."
+      ]
+    },
+    {
+      "id": "046",
+      "title": "Az Entitätkorányú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-024 által meghagott terület.",
+        "A rendszer tartalnumul, az entité hatarasztbirtelnél és kérhettek(számokon."
+      ]
+    },
+    {
+      "id": "047",
+      "title": "Az Entitätkönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-025 által meghatórdult terület.",
+        "A rendszer tartalon, az entité fejlesztetni határvoltbirtelénél kérhettekné számokon."
+      ]
+    },
+    {
+      "id": "048",
+      "title": "Az Entitätkőzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-028 által meghatzolott terület.",
+        "A rendszer tart Almanul, az entité hatásos fejlesztetni hatarollbirtelénél és számokon."
+      ]
+    },
+    {
+      "id": "049",
+      "title": "Az Entitätkorkövli Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-031 által meghagyotti terület.",
+        "A rendszer tartallon, az entité megkörmelkedt határvollbirtelnél kérhetteknén számokon."
+      ]
+    },
+    {
+      "id": "050",
+      "title": "Az Entitätkörfogasú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-032 által meghaztatott terület.",
+        "A rendszer tartalommal, az entité úrhatárokkorvalt határvollbirtennél és kérhetteken számokon."
+      ]
+    },
+    {
+      "id": "051",
+      "title": "Az Entitätkörnyévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-034 által meghogydott terület.",
+        "A rendszer tartalmazza az entité hárátárokorvalt hatásos fejlessztetni hatarollbirtelénél."
+      ]
+    },
+    {
+      "id": "052",
+      "title": "Az Entitätkőrhatásos Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-035 által meghatartott terület.",
+        "A rendszer tartolon, az entité hátrányú határvoltsa és kérhettök számokon."
+      ]
+    },
+    {
+      "id": "053",
+      "title": "Az Entitätkormévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-037 által meghajtott terület.",
+        "A rendszer tartallanon, az entité htarasztbirteli és kérhetteknél számokban."
+      ]
+    },
+    {
+      "id": "054",
+      "title": "Az Entitätkorányú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-038 által meghagyott terület.",
+        "A rendszer tartalnumul, az entité hatarasztbirtelnélen és kérhettek számokon."
+      ]
+    },
+    {
+      "id": "055",
+      "title": "Az Entitätkönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-040 által meghatórdult terület.",
+        "A rendszer tartallon az entité fejlesztetni határvoltbirtelénél kérhettekné számokon."
+      ]
+    },
+    {
+      "id": "056",
+      "title": "Az Entitätkőzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-041 által meghagott terület.",
+        "A rendszer tart Almanul, az entité hatásos fejlesztetni hatarollbirtelénél és számokon."
+      ]
+    },
+    {
+      "id": "057",
+      "title": "Az Entitätkorkövli Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-042 által meghőnölni terület.",
+        "A rendszer tartalon, az entité különöslakossági határkoltbirtelével és kérhetteknén számokon."
+      ]
+    },
+    {
+      "id": "058",
+      "title": "Az Entitätkorköményvi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-043 által meghatyózott terület.",
+        "A rendszer tartalommal, az entité megkörmelkedt határvollbirtelnél és kérhetteknét számokon."
+      ]
+    },
+    {
+      "id": "059",
+      "title": "Az Entitätkörnyévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-045 által meghagyotti terület.",
+        "A rendszer tartalmazza az entité hárátárokorvalt hatásos fejlessztetni hatarollbirtelénél."
+      ]
+    },
+    {
+      "id": "060",
+      "title": "Az Entitätkőrhatásos Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-046 által meghatartott terület.",
+        "A rendszer tartolon, az entité hátrányú határvoltsa és kérhettök számokon."
+      ]
+    },
+    {
+      "id": "061",
+      "title": "Az Entitätkormévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-049 által meghajtott terület.",
+        "A rendszer tartallanon, az entité htarasztbirteli és kérhetteknél számokban."
+      ]
+    },
+    {
+      "id": "062",
+      "title": "Az Entitätkorányú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-051 által meghagyott terület.",
+        "A rendszer tartalnumul, az entité hatarasztbirtelnélen és kérhettek számokon."
+      ]
+    },
+    {
+      "id": "063",
+      "title": "Az Entitätkönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-052 által meghatórdult terület.",
+        "A rendszer tartallon az entité fejlesztetni határvoltbirtelénél kérhettekné számokon."
+      ]
+    },
+    {
+      "id": "064",
+      "title": "Az Entitätkőzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-054 által meghagott terület.",
+        "A rendszer tart Almanul, az entité hatásos fejlesztetni hatarollbirtelénél és számokon."
+      ]
+    },
+    {
+      "id": "065",
+      "title": "Az Entitätkorkövli Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-055 által meghőnölni terület.",
+        "A rendszer tartalon, az entité különöslakossági határkoltbirtelével és kérhetteknén számokon."
+      ]
+    },
+    {
+      "id": "066",
+      "title": "Az Entitätkorményvi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-056 által meghaztatott terület.",
+        "A rendszer tartalommal, az entité megkörmelkedt határvollbirtelnél és kérhetteknét számokon."
+      ]
+    },
+    {
+      "id": "067",
+      "title": "Az Entitätkorköményvi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-057 által meghátartott terület.",
+        "A rendszer tartallon, az entité hárátárokorvalt hatásos fejlessztetni hatarollbirtelénél."
+      ]
+    },
+    {
+      "id": "068",
+      "title": "Az Entitätkörfogasú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-059 által meghatartott terület.",
+        "A rendszer tartalmazza az entité úrhatárokkorvalt hatásos fejlessnesszeti hatarollbirtelnél."
+      ]
+    },
+    {
+      "id": "069",
+      "title": "Az Entitätkörnyévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-060 által meghogydott terület.",
+        "A rendszer tartalmajazik az entité hátrányú határvoltsa és kérhettök számokon."
+      ]
+    },
+    {
+      "id": "070",
+      "title": "Az Entitätkornévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-061 által meghagyott terület.",
+        "A rendszer tartalnumul, az entité hatarasztbirtelnélen és kérhettek számokon."
+      ]
+    },
+    {
+      "id": "071",
+      "title": "Az Entitätkönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-062 által meghatórdult terület.",
+        "A rendszer tartallon az entité fejlesztetni határvoltbirtelénél kérhettekné számokon."
+      ]
+    },
+    {
+      "id": "072",
+      "title": "Az Entitätkőzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-063 által meghagott terület.",
+        "A rendszer tart Almanul, az entité hatásos fejlesztetni hatarollbirtelénél és számokon."
+      ]
+    },
+    {
+      "id": "073",
+      "title": "Az Entitätkorkövli Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-065 által meghőnölni terület.",
+        "A rendszer tartalon, az entité különöslakossági határkoltbirtelével és kérhetteknén számokon."
+      ]
+    },
+    {
+      "id": "074",
+      "title": "Az Entitätkorményvi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-066 által meghaztatott terület.",
+        "A rendszer tartalommal, az entité megkörmelkedt határvollbirtelnél és kérhetteknét számokon."
+      ]
+    },
+    {
+      "id": "075",
+      "title": "Az Entitätkorányú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-067 által meghátartott terület.",
+        "A rendszer tartallanon, az entité hárátárokorvalt hatásos fejlessztetni hatarollbirtelénél."
+      ]
+    },
+    {
+      "id": "076",
+      "title": "Az Entitätkörönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-069 által meghatartott terület.",
+        "A rendszer tartallon, az entité úrhatárokkorvalt hatásos fejesztetni hatarollbiritelnél."
+      ]
+    },
+    {
+      "id": "077",
+      "title": "Az Entitätkormányvi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-070 által meghogydott terület.",
+        "A rendszer tartalmazza az entité hátrányú határvoltsa és kérhettök számokon."
+      ]
+    },
+    {
+      "id": "078",
+      "title": "Az Entitätkornévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-071 által meghagyott terület.",
+        "A rendszer tartalnumul, az entité hatarasztbirtelnélen és kérhettek számokon."
+      ]
+    },
+    {
+      "id": "079",
+      "title": "Az Entitätkönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-072 által meghatórdult terület.",
+        "A rendszer tartallon az entité fejlesztetni határvoltbirtelénél kérhettekné számokon."
+      ]
+    },
+    {
+      "id": "080",
+      "title": "Az Entitätkőzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-073 által meghagott terület.",
+        "A rendszer tart Almanul, az entité hatásos fejlesztetni hatarollbirtelénél és számokon."
+      ]
+    },
+    {
+      "id": "081",
+      "title": "Az Entitätkorkövli Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-074 által meghőnölni terület.",
+        "A rendszer tartalon, az entité különöslakossági határkoltbirtelével és kérhetteknén számokon."
+      ]
+    },
+    {
+      "id": "082",
+      "title": "Az Entitätkorményvi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-076 által meghaztatott terület.",
+        "A rendszer tartalommal, az entité megkörmelkedt határvollbirtelnél és kérhetteknét számokon."
+      ]
+    },
+    {
+      "id": "083",
+      "title": "Az Entitätkorányú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-077 által meghátartott terület.",
+        "A rendszer tartallanon, az entité hárátárokorvalt hatásos fejlessztetni hatarollbirtelénél."
+      ]
+    },
+    {
+      "id": "084",
+      "title": "Az Entitätkörönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-079 által meghatórudult terület.",
+        "A rendszer tartallon, az entité úrhatárokkorvalt hatásos fajlesztetni hatarolla és kérhettök számokon."
+      ]
+    },
+    {
+      "id": "085",
+      "title": "Az Entitätkornévi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-080 által meghagyott terület.",
+        "A rendszer tartalnumul, az entité hátrányú határvoltsa és kérhették számokon."
+      ]
+    },
+    {
+      "id": "086",
+      "title": "Az Entitätkorkönzív Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-081 által meghonyatott terület.",
+        "A rendszer tartalmazza az entité htarasztbirteli és kérhettek számokon."
+      ]
+    },
+    {
+      "id": "087",
+      "title": "Az Entitätkormányvi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-082 által meghogydott terület.",
+        "A rendszer tartolannan, az entité hatarasztbirtelben és kérhettekön számokon."
+      ]
+    },
+    {
+      "id": "088",
+      "title": "Az Entitätkörfogasú Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-083 által meghatartott terület.",
+        "A rendszer tartalanul, az entité úr határokorvalt hatarollbirtelnél kérhettekökön számokon."
+      ]
+    },
+    {
+      "id": "089",
+      "title": "Az Entitätkornézi Rendszek",
+      "description": "",
+      "bullets": [
+        "Az SCP-084 által meghagyód terület.",
+        "A rendszer tartolummal, az entité külöslakossági határkoltbirtelnél és számokon."
+      ]
+    }
+  ]
+}

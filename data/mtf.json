@@ -1,0 +1,3591 @@
+{
+  "meta": {
+    "title": "SCP MTF-archívum",
+    "subtitle": "100 mobilis feladatcsoport 20 szakterületen.",
+    "updated": "2026-12-05"
+  },
+  "categories": [
+    {
+      "key": "language",
+      "label": "Nyelv, írás és memetika"
+    },
+    {
+      "key": "plants",
+      "label": "Növényzet, erdők és ökológia"
+    },
+    {
+      "key": "food",
+      "label": "Élelmiszer, éhség és gasztronómia"
+    },
+    {
+      "key": "luck",
+      "label": "Szerencse, valószínűség és játék"
+    },
+    {
+      "key": "money",
+      "label": "Pénz, kereskedelem és gazdaság"
+    },
+    {
+      "key": "music",
+      "label": "Zene, hang és csend"
+    },
+    {
+      "key": "mirrors",
+      "label": "Tükrök, fény és optika"
+    },
+    {
+      "key": "shadow",
+      "label": "Árnyék, sötétség és fényhiány"
+    },
+    {
+      "key": "decay",
+      "label": "Por, rozsda és pusztulás"
+    },
+    {
+      "key": "medicine",
+      "label": "Sebek, vér és orvostudomány"
+    },
+    {
+      "key": "dreams",
+      "label": "Álom, alvás és rémálom"
+    },
+    {
+      "key": "memory",
+      "label": "Emlékek, identitás és személyiség"
+    },
+    {
+      "key": "childhood",
+      "label": "Gyermekkor, babák és játékok"
+    },
+    {
+      "key": "games",
+      "label": "Társasjáték, verseny és stratégia"
+    },
+    {
+      "key": "architecture",
+      "label": "Építészet, labirintus és város"
+    },
+    {
+      "key": "transit",
+      "label": "Közlekedés, utak és utazás"
+    },
+    {
+      "key": "weather",
+      "label": "Időjárás, éghajlat és katasztrófa"
+    },
+    {
+      "key": "earth",
+      "label": "Talaj, ásvány és földmély"
+    },
+    {
+      "key": "fragile",
+      "label": "Üveg, kerámia és törékeny tárgyak"
+    },
+    {
+      "key": "serpents",
+      "label": "Kígyók, mérgek és rajok"
+    }
+  ],
+  "mtfs": [
+    {
+      "code": "Lexicon-1",
+      "slug": "lexicon-1",
+      "order": 0,
+      "name": "Holt Nyelvek",
+      "category": "Nyelv, írás és memetika",
+      "category_key": "language",
+      "role": "A Lexicon-1 („Holt Nyelvek”) mobilis feladatcsoport. Működési területe: Nyelv, írás és memetika. Fő feladata eltűnt nyelvek és kihalt írások begyűjtése.",
+      "motto": "Aki kimondja, eltűnik.",
+      "description": [
+        "A Lexicon-1 („Holt Nyelvek”) mobilis feladatcsoport. Működési területe: Nyelv, írás és memetika. Fő feladata eltűnt nyelvek és kihalt írások begyűjtése.",
+        "A csoportot nyelvi és memetikus fertőzések kezelésére képezték ki. Bevetései során hordozható nyelvi izolátor, memetikus szűrő és fordítógép használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Lexicon-1 1972 óta működik. Jelenlegi létszáma 8 fő, ismert vesztesége 0 fő. Státusza: Átszervezés alatt. Minden bevetés előtt a teljes állománynak memetikus szűrőn kell átesnie."
+      ],
+      "equipment": [
+        "hordozható nyelvi izolátor",
+        "memetikus szűrő",
+        "fordítógép",
+        "zárt irattár"
+      ],
+      "operations": [
+        {
+          "title": "Egy elhagyott könyvtárban – bevetési jelentés",
+          "text": "A Lexicon-1 egy elhagyott könyvtárban végzett bevetést, ahol nyelvi és memetikus fertőzések jelentkeztek. Az egység hordozható nyelvi izolátor és memetikus szűrő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy néma kolostorban – bevetési jelentés",
+          "text": "A Lexicon-1 egy néma kolostorban végzett bevetést, ahol nyelvi és memetikus fertőzések jelentkeztek. Az egység hordozható nyelvi izolátor és memetikus szűrő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1972",
+      "strength": "8 fő",
+      "losses": "0 fő",
+      "status": "Átszervezés alatt"
+    },
+    {
+      "code": "Lexicon-2",
+      "slug": "lexicon-2",
+      "order": 1,
+      "name": "Tintafoltok",
+      "category": "Nyelv, írás és memetika",
+      "category_key": "language",
+      "role": "A Lexicon-2 („Tintafoltok”) mobilis feladatcsoport. Működési területe: Nyelv, írás és memetika. Fő feladata önmagukat író szövegek és tintaanomáliák izolálása.",
+      "motto": "A tinta nem felejt.",
+      "description": [
+        "A Lexicon-2 („Tintafoltok”) mobilis feladatcsoport. Működési területe: Nyelv, írás és memetika. Fő feladata önmagukat író szövegek és tintaanomáliák izolálása.",
+        "A csoportot nyelvi és memetikus fertőzések kezelésére képezték ki. Bevetései során fordítógép, zárt irattár és tintaminta-konténer használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Lexicon-2 1973 óta működik. Jelenlegi létszáma 13 fő, ismert vesztesége 1 fő. Státusza: Aktív. Minden bevetés előtt a teljes állománynak memetikus szűrőn kell átesnie."
+      ],
+      "equipment": [
+        "fordítógép",
+        "zárt irattár",
+        "tintaminta-konténer",
+        "beszédgátló sisak"
+      ],
+      "operations": [
+        {
+          "title": "Egy önmagát író kódexnél – bevetési jelentés",
+          "text": "A Lexicon-2 egy önmagát író kódexnél végzett bevetést, ahol nyelvi és memetikus fertőzések jelentkeztek. Az egység fordítógép és zárt irattár segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy bőrkötéses archívumban – bevetési jelentés",
+          "text": "A Lexicon-2 egy bőrkötéses archívumban végzett bevetést, ahol nyelvi és memetikus fertőzések jelentkeztek. Az egység fordítógép és zárt irattár segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1973",
+      "strength": "13 fő",
+      "losses": "1 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Lexicon-3",
+      "slug": "lexicon-3",
+      "order": 2,
+      "name": "Néma Írnokok",
+      "category": "Nyelv, írás és memetika",
+      "category_key": "language",
+      "role": "A Lexicon-3 („Néma Írnokok”) mobilis feladatcsoport. Működési területe: Nyelv, írás és memetika. Fő feladata néma vagy beszédképtelen szerzők tollainak elemzése.",
+      "motto": "A csend is mond valamit.",
+      "description": [
+        "A Lexicon-3 („Néma Írnokok”) mobilis feladatcsoport. Működési területe: Nyelv, írás és memetika. Fő feladata néma vagy beszédképtelen szerzők tollainak elemzése.",
+        "A csoportot nyelvi és memetikus fertőzések kezelésére képezték ki. Bevetései során tintaminta-konténer, beszédgátló sisak és ultraviola olvasólámpa használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Lexicon-3 1974 óta működik. Jelenlegi létszáma 18 fő, ismert vesztesége 2 fő. Státusza: Aktív. Minden bevetés előtt a teljes állománynak memetikus szűrőn kell átesnie."
+      ],
+      "equipment": [
+        "tintaminta-konténer",
+        "beszédgátló sisak",
+        "ultraviola olvasólámpa",
+        "égethető másolatok"
+      ],
+      "operations": [
+        {
+          "title": "Egy néma kolostorban – bevetési jelentés",
+          "text": "A Lexicon-3 egy néma kolostorban végzett bevetést, ahol nyelvi és memetikus fertőzések jelentkeztek. Az egység tintaminta-konténer és beszédgátló sisak segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy tükrös olvasóteremben – bevetési jelentés",
+          "text": "A Lexicon-3 egy tükrös olvasóteremben végzett bevetést, ahol nyelvi és memetikus fertőzések jelentkeztek. Az egység tintaminta-konténer és beszédgátló sisak segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1974",
+      "strength": "18 fő",
+      "losses": "2 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Lexicon-4",
+      "slug": "lexicon-4",
+      "order": 3,
+      "name": "Bőrkönyvek",
+      "category": "Nyelv, írás és memetika",
+      "category_key": "language",
+      "role": "A Lexicon-4 („Bőrkönyvek”) mobilis feladatcsoport. Működési területe: Nyelv, írás és memetika. Fő feladata emberi bőrre írt kódexek és átkok semlegesítése.",
+      "motto": "Minden bőr alatt van egy történet.",
+      "description": [
+        "A Lexicon-4 („Bőrkönyvek”) mobilis feladatcsoport. Működési területe: Nyelv, írás és memetika. Fő feladata emberi bőrre írt kódexek és átkok semlegesítése.",
+        "A csoportot nyelvi és memetikus fertőzések kezelésére képezték ki. Bevetései során ultraviola olvasólámpa, égethető másolatok és hordozható nyelvi izolátor használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Lexicon-4 1975 óta működik. Jelenlegi létszáma 23 fő, ismert vesztesége 3 fő. Státusza: Aktív. Minden bevetés előtt a teljes állománynak memetikus szűrőn kell átesnie."
+      ],
+      "equipment": [
+        "ultraviola olvasólámpa",
+        "égethető másolatok",
+        "hordozható nyelvi izolátor",
+        "memetikus szűrő"
+      ],
+      "operations": [
+        {
+          "title": "Egy bőrkötéses archívumban – bevetési jelentés",
+          "text": "A Lexicon-4 egy bőrkötéses archívumban végzett bevetést, ahol nyelvi és memetikus fertőzések jelentkeztek. Az egység ultraviola olvasólámpa és égethető másolatok segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy elhagyott könyvtárban – bevetési jelentés",
+          "text": "A Lexicon-4 egy elhagyott könyvtárban végzett bevetést, ahol nyelvi és memetikus fertőzések jelentkeztek. Az egység ultraviola olvasólámpa és égethető másolatok segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1975",
+      "strength": "23 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Lexicon-5",
+      "slug": "lexicon-5",
+      "order": 4,
+      "name": "Tükröző Betűk",
+      "category": "Nyelv, írás és memetika",
+      "category_key": "language",
+      "role": "A Lexicon-5 („Tükröző Betűk”) mobilis feladatcsoport. Működési területe: Nyelv, írás és memetika. Fő feladata tükrözött betűkkel terjedő memetikus fertőzések felszámolása.",
+      "motto": "A tükör visszaírja, amit lát.",
+      "description": [
+        "A Lexicon-5 („Tükröző Betűk”) mobilis feladatcsoport. Működési területe: Nyelv, írás és memetika. Fő feladata tükrözött betűkkel terjedő memetikus fertőzések felszámolása.",
+        "A csoportot nyelvi és memetikus fertőzések kezelésére képezték ki. Bevetései során hordozható nyelvi izolátor, memetikus szűrő és fordítógép használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Lexicon-5 1976 óta működik. Jelenlegi létszáma 8 fő, ismert vesztesége 0 fő. Státusza: Feltöltés alatt. Minden bevetés előtt a teljes állománynak memetikus szűrőn kell átesnie."
+      ],
+      "equipment": [
+        "hordozható nyelvi izolátor",
+        "memetikus szűrő",
+        "fordítógép",
+        "zárt irattár"
+      ],
+      "operations": [
+        {
+          "title": "Egy tükrös olvasóteremben – bevetési jelentés",
+          "text": "A Lexicon-5 egy tükrös olvasóteremben végzett bevetést, ahol nyelvi és memetikus fertőzések jelentkeztek. Az egység hordozható nyelvi izolátor és memetikus szűrő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy önmagát író kódexnél – bevetési jelentés",
+          "text": "A Lexicon-5 egy önmagát író kódexnél végzett bevetést, ahol nyelvi és memetikus fertőzések jelentkeztek. Az egység hordozható nyelvi izolátor és memetikus szűrő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1976",
+      "strength": "8 fő",
+      "losses": "0 fő",
+      "status": "Feltöltés alatt"
+    },
+    {
+      "code": "Verdant-1",
+      "slug": "verdant-1",
+      "order": 5,
+      "name": "Gyökérharapók",
+      "category": "Növényzet, erdők és ökológia",
+      "category_key": "plants",
+      "role": "A Verdant-1 („Gyökérharapók”) mobilis feladatcsoport. Működési területe: Növényzet, erdők és ökológia. Fő feladata húsevő növények és invazív gyökérhálózatok visszaszorítása.",
+      "motto": "A gyökér mindent megtal.",
+      "description": [
+        "A Verdant-1 („Gyökérharapók”) mobilis feladatcsoport. Működési területe: Növényzet, erdők és ökológia. Fő feladata húsevő növények és invazív gyökérhálózatok visszaszorítása.",
+        "A csoportot növényi és spórafertőzések kezelésére képezték ki. Bevetései során lángvágó, herbicid-adagoló és zárt ökoszisztéma-konténer használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Verdant-1 1977 óta működik. Jelenlegi létszáma 15 fő, ismert vesztesége 1 fő. Státusza: Aktív. A bevetési területet a visszavonulás előtt teljesen sterilezni kell."
+      ],
+      "equipment": [
+        "lángvágó",
+        "herbicid-adagoló",
+        "zárt ökoszisztéma-konténer",
+        "légzésvédő"
+      ],
+      "operations": [
+        {
+          "title": "Egy elhagyott üvegházban – bevetési jelentés",
+          "text": "A Verdant-1 egy elhagyott üvegházban végzett bevetést, ahol növényi és spórafertőzések jelentkeztek. Az egység lángvágó és herbicid-adagoló segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy élő temetőben – bevetési jelentés",
+          "text": "A Verdant-1 egy élő temetőben végzett bevetést, ahol növényi és spórafertőzések jelentkeztek. Az egység lángvágó és herbicid-adagoló segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1977",
+      "strength": "15 fő",
+      "losses": "1 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Verdant-2",
+      "slug": "verdant-2",
+      "order": 6,
+      "name": "Fullánkos Virágok",
+      "category": "Növényzet, erdők és ökológia",
+      "category_key": "plants",
+      "role": "A Verdant-2 („Fullánkos Virágok”) mobilis feladatcsoport. Működési területe: Növényzet, erdők és ökológia. Fő feladata fullánkos virágok és mérgező pollen begyűjtése.",
+      "motto": "A virág nem kér engedelmet.",
+      "description": [
+        "A Verdant-2 („Fullánkos Virágok”) mobilis feladatcsoport. Működési területe: Növényzet, erdők és ökológia. Fő feladata fullánkos virágok és mérgező pollen begyűjtése.",
+        "A csoportot növényi és spórafertőzések kezelésére képezték ki. Bevetései során zárt ökoszisztéma-konténer, légzésvédő és talajszkanner használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Verdant-2 1978 óta működik. Jelenlegi létszáma 20 fő, ismert vesztesége 2 fő. Státusza: Aktív. A bevetési területet a visszavonulás előtt teljesen sterilezni kell."
+      ],
+      "equipment": [
+        "zárt ökoszisztéma-konténer",
+        "légzésvédő",
+        "talajszkanner",
+        "metszőolló"
+      ],
+      "operations": [
+        {
+          "title": "Egy túlnőtt erdőben – bevetési jelentés",
+          "text": "A Verdant-2 egy túlnőtt erdőben végzett bevetést, ahol növényi és spórafertőzések jelentkeztek. Az egység zárt ökoszisztéma-konténer és légzésvédő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy laboratóriumi kertben – bevetési jelentés",
+          "text": "A Verdant-2 egy laboratóriumi kertben végzett bevetést, ahol növényi és spórafertőzések jelentkeztek. Az egység zárt ökoszisztéma-konténer és légzésvédő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1978",
+      "strength": "20 fő",
+      "losses": "2 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Verdant-3",
+      "slug": "verdant-3",
+      "order": 7,
+      "name": "Mohakripta",
+      "category": "Növényzet, erdők és ökológia",
+      "category_key": "plants",
+      "role": "A Verdant-3 („Mohakripta”) mobilis feladatcsoport. Működési területe: Növényzet, erdők és ökológia. Fő feladata mohával borított kripták és élő temetők feltárása.",
+      "motto": "A moha emlékezik.",
+      "description": [
+        "A Verdant-3 („Mohakripta”) mobilis feladatcsoport. Működési területe: Növényzet, erdők és ökológia. Fő feladata mohával borított kripták és élő temetők feltárása.",
+        "A csoportot növényi és spórafertőzések kezelésére képezték ki. Bevetései során talajszkanner, metszőolló és napfény-lámpa használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Verdant-3 1979 óta működik. Jelenlegi létszáma 25 fő, ismert vesztesége 3 fő. Státusza: Aktív. A bevetési területet a visszavonulás előtt teljesen sterilezni kell."
+      ],
+      "equipment": [
+        "talajszkanner",
+        "metszőolló",
+        "napfény-lámpa",
+        "sterilizáló permetező"
+      ],
+      "operations": [
+        {
+          "title": "Egy élő temetőben – bevetési jelentés",
+          "text": "A Verdant-3 egy élő temetőben végzett bevetést, ahol növényi és spórafertőzések jelentkeztek. Az egység talajszkanner és metszőolló segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy mocsári ökoszisztémában – bevetési jelentés",
+          "text": "A Verdant-3 egy mocsári ökoszisztémában végzett bevetést, ahol növényi és spórafertőzések jelentkeztek. Az egység talajszkanner és metszőolló segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1979",
+      "strength": "25 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Verdant-4",
+      "slug": "verdant-4",
+      "order": 8,
+      "name": "Élő Sövény",
+      "category": "Növényzet, erdők és ökológia",
+      "category_key": "plants",
+      "role": "A Verdant-4 („Élő Sövény”) mobilis feladatcsoport. Működési területe: Növényzet, erdők és ökológia. Fő feladata öntudatra ébredt sövények és növényfalak átvágása.",
+      "motto": "A sövény mögött nincs másik oldal.",
+      "description": [
+        "A Verdant-4 („Élő Sövény”) mobilis feladatcsoport. Működési területe: Növényzet, erdők és ökológia. Fő feladata öntudatra ébredt sövények és növényfalak átvágása.",
+        "A csoportot növényi és spórafertőzések kezelésére képezték ki. Bevetései során napfény-lámpa, sterilizáló permetező és lángvágó használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Verdant-4 1980 óta működik. Jelenlegi létszáma 10 fő, ismert vesztesége 0 fő. Státusza: Feltöltés alatt. A bevetési területet a visszavonulás előtt teljesen sterilezni kell."
+      ],
+      "equipment": [
+        "napfény-lámpa",
+        "sterilizáló permetező",
+        "lángvágó",
+        "herbicid-adagoló"
+      ],
+      "operations": [
+        {
+          "title": "Egy laboratóriumi kertben – bevetési jelentés",
+          "text": "A Verdant-4 egy laboratóriumi kertben végzett bevetést, ahol növényi és spórafertőzések jelentkeztek. Az egység napfény-lámpa és sterilizáló permetező segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy elhagyott üvegházban – bevetési jelentés",
+          "text": "A Verdant-4 egy elhagyott üvegházban végzett bevetést, ahol növényi és spórafertőzések jelentkeztek. Az egység napfény-lámpa és sterilizáló permetező segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1980",
+      "strength": "10 fő",
+      "losses": "0 fő",
+      "status": "Feltöltés alatt"
+    },
+    {
+      "code": "Verdant-5",
+      "slug": "verdant-5",
+      "order": 9,
+      "name": "Spórafutárok",
+      "category": "Növényzet, erdők és ökológia",
+      "category_key": "plants",
+      "role": "A Verdant-5 („Spórafutárok”) mobilis feladatcsoport. Működési területe: Növényzet, erdők és ökológia. Fő feladata spórákkal terjedő ökoszisztémák izolálása.",
+      "motto": "A spóra mindenhol ott van.",
+      "description": [
+        "A Verdant-5 („Spórafutárok”) mobilis feladatcsoport. Működési területe: Növényzet, erdők és ökológia. Fő feladata spórákkal terjedő ökoszisztémák izolálása.",
+        "A csoportot növényi és spórafertőzések kezelésére képezték ki. Bevetései során lángvágó, herbicid-adagoló és zárt ökoszisztéma-konténer használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Verdant-5 1981 óta működik. Jelenlegi létszáma 15 fő, ismert vesztesége 1 fő. Státusza: Aktív. A bevetési területet a visszavonulás előtt teljesen sterilezni kell."
+      ],
+      "equipment": [
+        "lángvágó",
+        "herbicid-adagoló",
+        "zárt ökoszisztéma-konténer",
+        "légzésvédő"
+      ],
+      "operations": [
+        {
+          "title": "Egy mocsári ökoszisztémában – bevetési jelentés",
+          "text": "A Verdant-5 egy mocsári ökoszisztémában végzett bevetést, ahol növényi és spórafertőzések jelentkeztek. Az egység lángvágó és herbicid-adagoló segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy túlnőtt erdőben – bevetési jelentés",
+          "text": "A Verdant-5 egy túlnőtt erdőben végzett bevetést, ahol növényi és spórafertőzések jelentkeztek. Az egység lángvágó és herbicid-adagoló segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1981",
+      "strength": "15 fő",
+      "losses": "1 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Famine-1",
+      "slug": "famine-1",
+      "order": 10,
+      "name": "Üres Gyomrok",
+      "category": "Élelmiszer, éhség és gasztronómia",
+      "category_key": "food",
+      "role": "A Famine-1 („Üres Gyomrok”) mobilis feladatcsoport. Működési területe: Élelmiszer, éhség és gasztronómia. Fő feladata csillapíthatatlan éhséget okozó entitások izolálása.",
+      "motto": "Az éhség nem vár.",
+      "description": [
+        "A Famine-1 („Üres Gyomrok”) mobilis feladatcsoport. Működési területe: Élelmiszer, éhség és gasztronómia. Fő feladata csillapíthatatlan éhséget okozó entitások izolálása.",
+        "A csoportot élelmiszer- és éhséganomáliák kezelésére képezték ki. Bevetései során élelmiszer-szkanner, zárt hűtőkonténer és hánytató adagoló használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Famine-1 1982 óta működik. Jelenlegi létszáma 22 fő, ismert vesztesége 2 fő. Státusza: Aktív. A bevetés után minden élelmiszermintát külön konténerben kell megsemmisíteni."
+      ],
+      "equipment": [
+        "élelmiszer-szkanner",
+        "zárt hűtőkonténer",
+        "hánytató adagoló",
+        "mérgezésellenes készlet"
+      ],
+      "operations": [
+        {
+          "title": "Egy elhagyott étkezdében – bevetési jelentés",
+          "text": "A Famine-1 egy elhagyott étkezdében végzett bevetést, ahol élelmiszer- és éhséganomáliák jelentkeztek. Az egység élelmiszer-szkanner és zárt hűtőkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy kenyérgyárban – bevetési jelentés",
+          "text": "A Famine-1 egy kenyérgyárban végzett bevetést, ahol élelmiszer- és éhséganomáliák jelentkeztek. Az egység élelmiszer-szkanner és zárt hűtőkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1982",
+      "strength": "22 fő",
+      "losses": "2 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Famine-2",
+      "slug": "famine-2",
+      "order": 11,
+      "name": "Ezüsttálak",
+      "category": "Élelmiszer, éhség és gasztronómia",
+      "category_key": "food",
+      "role": "A Famine-2 („Ezüsttálak”) mobilis feladatcsoport. Működési területe: Élelmiszer, éhség és gasztronómia. Fő feladata önmagát tálaló ételek begyűjtése.",
+      "motto": "A tál mindig tele van.",
+      "description": [
+        "A Famine-2 („Ezüsttálak”) mobilis feladatcsoport. Működési területe: Élelmiszer, éhség és gasztronómia. Fő feladata önmagát tálaló ételek begyűjtése.",
+        "A csoportot élelmiszer- és éhséganomáliák kezelésére képezték ki. Bevetései során hánytató adagoló, mérgezésellenes készlet és mintavételi készlet használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Famine-2 1983 óta működik. Jelenlegi létszáma 27 fő, ismert vesztesége 3 fő. Státusza: Aktív. A bevetés után minden élelmiszermintát külön konténerben kell megsemmisíteni."
+      ],
+      "equipment": [
+        "hánytató adagoló",
+        "mérgezésellenes készlet",
+        "mintavételi készlet",
+        "hőkamra"
+      ],
+      "operations": [
+        {
+          "title": "Egy önmagát tálaló vendégházban – bevetési jelentés",
+          "text": "A Famine-2 egy önmagát tálaló vendégházban végzett bevetést, ahol élelmiszer- és éhséganomáliák jelentkeztek. Az egység hánytató adagoló és mérgezésellenes készlet segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy mérgezett banketten – bevetési jelentés",
+          "text": "A Famine-2 egy mérgezett banketten végzett bevetést, ahol élelmiszer- és éhséganomáliák jelentkeztek. Az egység hánytató adagoló és mérgezésellenes készlet segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1983",
+      "strength": "27 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Famine-3",
+      "slug": "famine-3",
+      "order": 12,
+      "name": "Kenyértörők",
+      "category": "Élelmiszer, éhség és gasztronómia",
+      "category_key": "food",
+      "role": "A Famine-3 („Kenyértörők”) mobilis feladatcsoport. Működési területe: Élelmiszer, éhség és gasztronómia. Fő feladata kenyérből és lisztből épült anomáliák felszámolása.",
+      "motto": "Aki eszik, tartozik.",
+      "description": [
+        "A Famine-3 („Kenyértörők”) mobilis feladatcsoport. Működési területe: Élelmiszer, éhség és gasztronómia. Fő feladata kenyérből és lisztből épült anomáliák felszámolása.",
+        "A csoportot élelmiszer- és éhséganomáliák kezelésére képezték ki. Bevetései során mintavételi készlet, hőkamra és fertőtlenítő permetező használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Famine-3 1984 óta működik. Jelenlegi létszáma 12 fő, ismert vesztesége 0 fő. Státusza: Feltöltés alatt. A bevetés után minden élelmiszermintát külön konténerben kell megsemmisíteni."
+      ],
+      "equipment": [
+        "mintavételi készlet",
+        "hőkamra",
+        "fertőtlenítő permetező",
+        "vészadag"
+      ],
+      "operations": [
+        {
+          "title": "Egy kenyérgyárban – bevetési jelentés",
+          "text": "A Famine-3 egy kenyérgyárban végzett bevetést, ahol élelmiszer- és éhséganomáliák jelentkeztek. Az egység mintavételi készlet és hőkamra segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy romlott kórházi konyhán – bevetési jelentés",
+          "text": "A Famine-3 egy romlott kórházi konyhán végzett bevetést, ahol élelmiszer- és éhséganomáliák jelentkeztek. Az egység mintavételi készlet és hőkamra segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1984",
+      "strength": "12 fő",
+      "losses": "0 fő",
+      "status": "Feltöltés alatt"
+    },
+    {
+      "code": "Famine-4",
+      "slug": "famine-4",
+      "order": 13,
+      "name": "Éhes Asztaltársak",
+      "category": "Élelmiszer, éhség és gasztronómia",
+      "category_key": "food",
+      "role": "A Famine-4 („Éhes Asztaltársak”) mobilis feladatcsoport. Működési területe: Élelmiszer, éhség és gasztronómia. Fő feladata emberi alakot öltő vendégek elkülönítése.",
+      "motto": "Az asztalnál mindenki vendég.",
+      "description": [
+        "A Famine-4 („Éhes Asztaltársak”) mobilis feladatcsoport. Működési területe: Élelmiszer, éhség és gasztronómia. Fő feladata emberi alakot öltő vendégek elkülönítése.",
+        "A csoportot élelmiszer- és éhséganomáliák kezelésére képezték ki. Bevetései során fertőtlenítő permetező, vészadag és élelmiszer-szkanner használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Famine-4 1985 óta működik. Jelenlegi létszáma 17 fő, ismert vesztesége 1 fő. Státusza: Aktív. A bevetés után minden élelmiszermintát külön konténerben kell megsemmisíteni."
+      ],
+      "equipment": [
+        "fertőtlenítő permetező",
+        "vészadag",
+        "élelmiszer-szkanner",
+        "zárt hűtőkonténer"
+      ],
+      "operations": [
+        {
+          "title": "Egy mérgezett banketten – bevetési jelentés",
+          "text": "A Famine-4 egy mérgezett banketten végzett bevetést, ahol élelmiszer- és éhséganomáliák jelentkeztek. Az egység fertőtlenítő permetező és vészadag segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy elhagyott étkezdében – bevetési jelentés",
+          "text": "A Famine-4 egy elhagyott étkezdében végzett bevetést, ahol élelmiszer- és éhséganomáliák jelentkeztek. Az egység fertőtlenítő permetező és vészadag segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1985",
+      "strength": "17 fő",
+      "losses": "1 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Famine-5",
+      "slug": "famine-5",
+      "order": 14,
+      "name": "Romlás Konyhája",
+      "category": "Élelmiszer, éhség és gasztronómia",
+      "category_key": "food",
+      "role": "A Famine-5 („Romlás Konyhája”) mobilis feladatcsoport. Működési területe: Élelmiszer, éhség és gasztronómia. Fő feladata romlást és mérgezést terjesztő konyhák fertőtlenítése.",
+      "motto": "A romlás is táplál.",
+      "description": [
+        "A Famine-5 („Romlás Konyhája”) mobilis feladatcsoport. Működési területe: Élelmiszer, éhség és gasztronómia. Fő feladata romlást és mérgezést terjesztő konyhák fertőtlenítése.",
+        "A csoportot élelmiszer- és éhséganomáliák kezelésére képezték ki. Bevetései során élelmiszer-szkanner, zárt hűtőkonténer és hánytató adagoló használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Famine-5 1986 óta működik. Jelenlegi létszáma 22 fő, ismert vesztesége 2 fő. Státusza: Aktív. A bevetés után minden élelmiszermintát külön konténerben kell megsemmisíteni."
+      ],
+      "equipment": [
+        "élelmiszer-szkanner",
+        "zárt hűtőkonténer",
+        "hánytató adagoló",
+        "mérgezésellenes készlet"
+      ],
+      "operations": [
+        {
+          "title": "Egy romlott kórházi konyhán – bevetési jelentés",
+          "text": "A Famine-5 egy romlott kórházi konyhán végzett bevetést, ahol élelmiszer- és éhséganomáliák jelentkeztek. Az egység élelmiszer-szkanner és zárt hűtőkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy önmagát tálaló vendégházban – bevetési jelentés",
+          "text": "A Famine-5 egy önmagát tálaló vendégházban végzett bevetést, ahol élelmiszer- és éhséganomáliák jelentkeztek. Az egység élelmiszer-szkanner és zárt hűtőkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1986",
+      "strength": "22 fő",
+      "losses": "2 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Dice-1",
+      "slug": "dice-1",
+      "order": 15,
+      "name": "Fekete Kockák",
+      "category": "Szerencse, valószínűség és játék",
+      "category_key": "luck",
+      "role": "A Dice-1 („Fekete Kockák”) mobilis feladatcsoport. Működési területe: Szerencse, valószínűség és játék. Fő feladata valószínűségi torzulásokat okozó tárgyak begyűjtése.",
+      "motto": "A ház mindig nyer.",
+      "description": [
+        "A Dice-1 („Fekete Kockák”) mobilis feladatcsoport. Működési területe: Szerencse, valószínűség és játék. Fő feladata valószínűségi torzulásokat okozó tárgyak begyűjtése.",
+        "A csoportot valószínűségi és szerencseanomáliák kezelésére képezték ki. Bevetései során valószínűség-mérő, ólomkocka és szerencse-semlegesítő szer használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Dice-1 1987 óta működik. Jelenlegi létszáma 9 fő, ismert vesztesége 3 fő. Státusza: Aktív. A döntéseket minden esetben legalább két, egymástól független ügynöknek kell hitelesítenie."
+      ],
+      "equipment": [
+        "valószínűség-mérő",
+        "ólomkocka",
+        "szerencse-semlegesítő szer",
+        "kártyajelölő"
+      ],
+      "operations": [
+        {
+          "title": "Egy elhagyott kaszinóban – bevetési jelentés",
+          "text": "A Dice-1 egy elhagyott kaszinóban végzett bevetést, ahol valószínűségi és szerencseanomáliák jelentkeztek. Az egység valószínűség-mérő és ólomkocka segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy kártyabarlangban – bevetési jelentés",
+          "text": "A Dice-1 egy kártyabarlangban végzett bevetést, ahol valószínűségi és szerencseanomáliák jelentkeztek. Az egység valószínűség-mérő és ólomkocka segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1987",
+      "strength": "9 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Dice-2",
+      "slug": "dice-2",
+      "order": 16,
+      "name": "Nulla Esély",
+      "category": "Szerencse, valószínűség és játék",
+      "category_key": "luck",
+      "role": "A Dice-2 („Nulla Esély”) mobilis feladatcsoport. Működési területe: Szerencse, valószínűség és játék. Fő feladata nulla esélyű túlélési forgatókönyvek kezelése.",
+      "motto": "A nulla is egy esély.",
+      "description": [
+        "A Dice-2 („Nulla Esély”) mobilis feladatcsoport. Működési területe: Szerencse, valószínűség és játék. Fő feladata nulla esélyű túlélési forgatókönyvek kezelése.",
+        "A csoportot valószínűségi és szerencseanomáliák kezelésére képezték ki. Bevetései során szerencse-semlegesítő szer, kártyajelölő és statisztikai elemző használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Dice-2 1988 óta működik. Jelenlegi létszáma 14 fő, ismert vesztesége 0 fő. Státusza: Feltöltés alatt. A döntéseket minden esetben legalább két, egymástól független ügynöknek kell hitelesítenie."
+      ],
+      "equipment": [
+        "szerencse-semlegesítő szer",
+        "kártyajelölő",
+        "statisztikai elemző",
+        "zárt játékkonténer"
+      ],
+      "operations": [
+        {
+          "title": "Egy ördögi rulettteremben – bevetési jelentés",
+          "text": "A Dice-2 egy ördögi rulettteremben végzett bevetést, ahol valószínűségi és szerencseanomáliák jelentkeztek. Az egység szerencse-semlegesítő szer és kártyajelölő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy szerencsejáték-farmon – bevetési jelentés",
+          "text": "A Dice-2 egy szerencsejáték-farmon végzett bevetést, ahol valószínűségi és szerencseanomáliák jelentkeztek. Az egység szerencse-semlegesítő szer és kártyajelölő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1988",
+      "strength": "14 fő",
+      "losses": "0 fő",
+      "status": "Feltöltés alatt"
+    },
+    {
+      "code": "Dice-3",
+      "slug": "dice-3",
+      "order": 17,
+      "name": "Szerencsehozók",
+      "category": "Szerencse, valószínűség és játék",
+      "category_key": "luck",
+      "role": "A Dice-3 („Szerencsehozók”) mobilis feladatcsoport. Működési területe: Szerencse, valószínűség és játék. Fő feladata szerencsehozó és -elnyelő entitások izolálása.",
+      "motto": "A szerencse nem ajándék.",
+      "description": [
+        "A Dice-3 („Szerencsehozók”) mobilis feladatcsoport. Működési területe: Szerencse, valószínűség és játék. Fő feladata szerencsehozó és -elnyelő entitások izolálása.",
+        "A csoportot valószínűségi és szerencseanomáliák kezelésére képezték ki. Bevetései során statisztikai elemző, zárt játékkonténer és döntésnapló használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Dice-3 1989 óta működik. Jelenlegi létszáma 19 fő, ismert vesztesége 1 fő. Státusza: Aktív. A döntéseket minden esetben legalább két, egymástól független ügynöknek kell hitelesítenie."
+      ],
+      "equipment": [
+        "statisztikai elemző",
+        "zárt játékkonténer",
+        "döntésnapló",
+        "vészérme"
+      ],
+      "operations": [
+        {
+          "title": "Egy kártyabarlangban – bevetési jelentés",
+          "text": "A Dice-3 egy kártyabarlangban végzett bevetést, ahol valószínűségi és szerencseanomáliák jelentkeztek. Az egység statisztikai elemző és zárt játékkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy valószínűségi laborban – bevetési jelentés",
+          "text": "A Dice-3 egy valószínűségi laborban végzett bevetést, ahol valószínűségi és szerencseanomáliák jelentkeztek. Az egység statisztikai elemző és zárt játékkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1989",
+      "strength": "19 fő",
+      "losses": "1 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Dice-4",
+      "slug": "dice-4",
+      "order": 18,
+      "name": "Kártyacsapda",
+      "category": "Szerencse, valószínűség és játék",
+      "category_key": "luck",
+      "role": "A Dice-4 („Kártyacsapda”) mobilis feladatcsoport. Működési területe: Szerencse, valószínűség és játék. Fő feladata kártya- és kaszinóanomáliák felszámolása.",
+      "motto": "A kártya mindent lát.",
+      "description": [
+        "A Dice-4 („Kártyacsapda”) mobilis feladatcsoport. Működési területe: Szerencse, valószínűség és játék. Fő feladata kártya- és kaszinóanomáliák felszámolása.",
+        "A csoportot valószínűségi és szerencseanomáliák kezelésére képezték ki. Bevetései során döntésnapló, vészérme és valószínűség-mérő használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Dice-4 1990 óta működik. Jelenlegi létszáma 24 fő, ismert vesztesége 2 fő. Státusza: Aktív. A döntéseket minden esetben legalább két, egymástól független ügynöknek kell hitelesítenie."
+      ],
+      "equipment": [
+        "döntésnapló",
+        "vészérme",
+        "valószínűség-mérő",
+        "ólomkocka"
+      ],
+      "operations": [
+        {
+          "title": "Egy szerencsejáték-farmon – bevetési jelentés",
+          "text": "A Dice-4 egy szerencsejáték-farmon végzett bevetést, ahol valószínűségi és szerencseanomáliák jelentkeztek. Az egység döntésnapló és vészérme segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy elhagyott kaszinóban – bevetési jelentés",
+          "text": "A Dice-4 egy elhagyott kaszinóban végzett bevetést, ahol valószínűségi és szerencseanomáliák jelentkeztek. Az egység döntésnapló és vészérme segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1990",
+      "strength": "24 fő",
+      "losses": "2 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Dice-5",
+      "slug": "dice-5",
+      "order": 19,
+      "name": "Véletlen Kapuja",
+      "category": "Szerencse, valószínűség és játék",
+      "category_key": "luck",
+      "role": "A Dice-5 („Véletlen Kapuja”) mobilis feladatcsoport. Működési területe: Szerencse, valószínűség és játék. Fő feladata véletlen kapukat nyitó jelenségek lezárása.",
+      "motto": "A véletlennek is van kapuja.",
+      "description": [
+        "A Dice-5 („Véletlen Kapuja”) mobilis feladatcsoport. Működési területe: Szerencse, valószínűség és játék. Fő feladata véletlen kapukat nyitó jelenségek lezárása.",
+        "A csoportot valószínűségi és szerencseanomáliák kezelésére képezték ki. Bevetései során valószínűség-mérő, ólomkocka és szerencse-semlegesítő szer használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Dice-5 1991 óta működik. Jelenlegi létszáma 9 fő, ismert vesztesége 3 fő. Státusza: Aktív. A döntéseket minden esetben legalább két, egymástól független ügynöknek kell hitelesítenie."
+      ],
+      "equipment": [
+        "valószínűség-mérő",
+        "ólomkocka",
+        "szerencse-semlegesítő szer",
+        "kártyajelölő"
+      ],
+      "operations": [
+        {
+          "title": "Egy valószínűségi laborban – bevetési jelentés",
+          "text": "A Dice-5 egy valószínűségi laborban végzett bevetést, ahol valószínűségi és szerencseanomáliák jelentkeztek. Az egység valószínűség-mérő és ólomkocka segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy ördögi rulettteremben – bevetési jelentés",
+          "text": "A Dice-5 egy ördögi rulettteremben végzett bevetést, ahol valószínűségi és szerencseanomáliák jelentkeztek. Az egység valószínűség-mérő és ólomkocka segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1991",
+      "strength": "9 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Coin-1",
+      "slug": "coin-1",
+      "order": 20,
+      "name": "Hamis Aranyak",
+      "category": "Pénz, kereskedelem és gazdaság",
+      "category_key": "money",
+      "role": "A Coin-1 („Hamis Aranyak”) mobilis feladatcsoport. Működési területe: Pénz, kereskedelem és gazdaság. Fő feladata hamis aranyakból születő entitások begyűjtése.",
+      "motto": "Minden adósságot meg kell fizetni.",
+      "description": [
+        "A Coin-1 („Hamis Aranyak”) mobilis feladatcsoport. Működési területe: Pénz, kereskedelem és gazdaság. Fő feladata hamis aranyakból születő entitások begyűjtése.",
+        "A csoportot pénzügyi és adósságanomáliák kezelésére képezték ki. Bevetései során érmeszkanner, zárt trezorkonténer és hamisító-készlet használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Coin-1 1992 óta működik. Jelenlegi létszáma 16 fő, ismert vesztesége 0 fő. Státusza: Feltöltés alatt. A lefoglalt érméket csak kétpéldányos nyilvántartás mellett szabad mozgatni."
+      ],
+      "equipment": [
+        "érmeszkanner",
+        "zárt trezorkonténer",
+        "hamisító-készlet",
+        "könyvelési napló"
+      ],
+      "operations": [
+        {
+          "title": "Egy elhagyott bankban – bevetési jelentés",
+          "text": "A Coin-1 egy elhagyott bankban végzett bevetést, ahol pénzügyi és adósságanomáliák jelentkeztek. Az egység érmeszkanner és zárt trezorkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy adóssági zálogházban – bevetési jelentés",
+          "text": "A Coin-1 egy adóssági zálogházban végzett bevetést, ahol pénzügyi és adósságanomáliák jelentkeztek. Az egység érmeszkanner és zárt trezorkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1992",
+      "strength": "16 fő",
+      "losses": "0 fő",
+      "status": "Feltöltés alatt"
+    },
+    {
+      "code": "Coin-2",
+      "slug": "coin-2",
+      "order": 21,
+      "name": "Fekete Könyv",
+      "category": "Pénz, kereskedelem és gazdaság",
+      "category_key": "money",
+      "role": "A Coin-2 („Fekete Könyv”) mobilis feladatcsoport. Működési területe: Pénz, kereskedelem és gazdaság. Fő feladata fekete könyvelést folytató anomáliák felszámolása.",
+      "motto": "A könyv nem hazudik.",
+      "description": [
+        "A Coin-2 („Fekete Könyv”) mobilis feladatcsoport. Működési területe: Pénz, kereskedelem és gazdaság. Fő feladata fekete könyvelést folytató anomáliák felszámolása.",
+        "A csoportot pénzügyi és adósságanomáliák kezelésére képezték ki. Bevetései során hamisító-készlet, könyvelési napló és adósságmérő használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Coin-2 1993 óta működik. Jelenlegi létszáma 21 fő, ismert vesztesége 1 fő. Státusza: Aktív. A lefoglalt érméket csak kétpéldányos nyilvántartás mellett szabad mozgatni."
+      ],
+      "equipment": [
+        "hamisító-készlet",
+        "könyvelési napló",
+        "adósságmérő",
+        "aranydetektor"
+      ],
+      "operations": [
+        {
+          "title": "Egy hamis pénzverdében – bevetési jelentés",
+          "text": "A Coin-2 egy hamis pénzverdében végzett bevetést, ahol pénzügyi és adósságanomáliák jelentkeztek. Az egység hamisító-készlet és könyvelési napló segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy aranybányában – bevetési jelentés",
+          "text": "A Coin-2 egy aranybányában végzett bevetést, ahol pénzügyi és adósságanomáliák jelentkeztek. Az egység hamisító-készlet és könyvelési napló segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1993",
+      "strength": "21 fő",
+      "losses": "1 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Coin-3",
+      "slug": "coin-3",
+      "order": 22,
+      "name": "Adósságbehajtók",
+      "category": "Pénz, kereskedelem és gazdaság",
+      "category_key": "money",
+      "role": "A Coin-3 („Adósságbehajtók”) mobilis feladatcsoport. Működési területe: Pénz, kereskedelem és gazdaság. Fő feladata adósságot anyagi formában megtestesítő entitások kezelése.",
+      "motto": "Az érme mindig visszajön.",
+      "description": [
+        "A Coin-3 („Adósságbehajtók”) mobilis feladatcsoport. Működési területe: Pénz, kereskedelem és gazdaság. Fő feladata adósságot anyagi formában megtestesítő entitások kezelése.",
+        "A csoportot pénzügyi és adósságanomáliák kezelésére képezték ki. Bevetései során adósságmérő, aranydetektor és vészkód használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Coin-3 1994 óta működik. Jelenlegi létszáma 26 fő, ismert vesztesége 2 fő. Státusza: Aktív. A lefoglalt érméket csak kétpéldányos nyilvántartás mellett szabad mozgatni."
+      ],
+      "equipment": [
+        "adósságmérő",
+        "aranydetektor",
+        "vészkód",
+        "fedőszemélyzet"
+      ],
+      "operations": [
+        {
+          "title": "Egy adóssági zálogházban – bevetési jelentés",
+          "text": "A Coin-3 egy adóssági zálogházban végzett bevetést, ahol pénzügyi és adósságanomáliák jelentkeztek. Az egység adósságmérő és aranydetektor segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy fekete tőzsdei pulton – bevetési jelentés",
+          "text": "A Coin-3 egy fekete tőzsdei pulton végzett bevetést, ahol pénzügyi és adósságanomáliák jelentkeztek. Az egység adósságmérő és aranydetektor segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1994",
+      "strength": "26 fő",
+      "losses": "2 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Coin-4",
+      "slug": "coin-4",
+      "order": 23,
+      "name": "Érmeharapók",
+      "category": "Pénz, kereskedelem és gazdaság",
+      "category_key": "money",
+      "role": "A Coin-4 („Érmeharapók”) mobilis feladatcsoport. Működési területe: Pénz, kereskedelem és gazdaság. Fő feladata emberi életet fogyasztó érmék izolálása.",
+      "motto": "Az arany nem véd meg.",
+      "description": [
+        "A Coin-4 („Érmeharapók”) mobilis feladatcsoport. Működési területe: Pénz, kereskedelem és gazdaság. Fő feladata emberi életet fogyasztó érmék izolálása.",
+        "A csoportot pénzügyi és adósságanomáliák kezelésére képezték ki. Bevetései során vészkód, fedőszemélyzet és érmeszkanner használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Coin-4 1995 óta működik. Jelenlegi létszáma 11 fő, ismert vesztesége 3 fő. Státusza: Aktív. A lefoglalt érméket csak kétpéldányos nyilvántartás mellett szabad mozgatni."
+      ],
+      "equipment": [
+        "vészkód",
+        "fedőszemélyzet",
+        "érmeszkanner",
+        "zárt trezorkonténer"
+      ],
+      "operations": [
+        {
+          "title": "Egy aranybányában – bevetési jelentés",
+          "text": "A Coin-4 egy aranybányában végzett bevetést, ahol pénzügyi és adósságanomáliák jelentkeztek. Az egység vészkód és fedőszemélyzet segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy elhagyott bankban – bevetési jelentés",
+          "text": "A Coin-4 egy elhagyott bankban végzett bevetést, ahol pénzügyi és adósságanomáliák jelentkeztek. Az egység vészkód és fedőszemélyzet segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1995",
+      "strength": "11 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Coin-5",
+      "slug": "coin-5",
+      "order": 24,
+      "name": "Aranyketrec",
+      "category": "Pénz, kereskedelem és gazdaság",
+      "category_key": "money",
+      "role": "A Coin-5 („Aranyketrec”) mobilis feladatcsoport. Működési területe: Pénz, kereskedelem és gazdaság. Fő feladata aranyból épült csapdák feltárása.",
+      "motto": "Aki számol, veszít.",
+      "description": [
+        "A Coin-5 („Aranyketrec”) mobilis feladatcsoport. Működési területe: Pénz, kereskedelem és gazdaság. Fő feladata aranyból épült csapdák feltárása.",
+        "A csoportot pénzügyi és adósságanomáliák kezelésére képezték ki. Bevetései során érmeszkanner, zárt trezorkonténer és hamisító-készlet használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Coin-5 1996 óta működik. Jelenlegi létszáma 16 fő, ismert vesztesége 0 fő. Státusza: Aktív. A lefoglalt érméket csak kétpéldányos nyilvántartás mellett szabad mozgatni."
+      ],
+      "equipment": [
+        "érmeszkanner",
+        "zárt trezorkonténer",
+        "hamisító-készlet",
+        "könyvelési napló"
+      ],
+      "operations": [
+        {
+          "title": "Egy fekete tőzsdei pulton – bevetési jelentés",
+          "text": "A Coin-5 egy fekete tőzsdei pulton végzett bevetést, ahol pénzügyi és adósságanomáliák jelentkeztek. Az egység érmeszkanner és zárt trezorkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy hamis pénzverdében – bevetési jelentés",
+          "text": "A Coin-5 egy hamis pénzverdében végzett bevetést, ahol pénzügyi és adósságanomáliák jelentkeztek. Az egység érmeszkanner és zárt trezorkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1996",
+      "strength": "16 fő",
+      "losses": "0 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Choir-1",
+      "slug": "choir-1",
+      "order": 25,
+      "name": "Néma Kórus",
+      "category": "Zene, hang és csend",
+      "category_key": "music",
+      "role": "A Choir-1 („Néma Kórus”) mobilis feladatcsoport. Működési területe: Zene, hang és csend. Fő feladata hangalapú memetikus fertőzések izolálása.",
+      "motto": "A csend is dallam.",
+      "description": [
+        "A Choir-1 („Néma Kórus”) mobilis feladatcsoport. Működési területe: Zene, hang és csend. Fő feladata hangalapú memetikus fertőzések izolálása.",
+        "A csoportot hang- és memetikus anomáliák kezelésére képezték ki. Bevetései során hangszigetelő sisak, frekvenciazavaró és memetikus szűrő használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Choir-1 1997 óta működik. Jelenlegi létszáma 23 fő, ismert vesztesége 1 fő. Státusza: Aktív. A bevetési területen a kommunikáció csak írásban engedélyezett."
+      ],
+      "equipment": [
+        "hangszigetelő sisak",
+        "frekvenciazavaró",
+        "memetikus szűrő",
+        "hordozható hangstúdió"
+      ],
+      "operations": [
+        {
+          "title": "Egy elhagyott operaházban – bevetési jelentés",
+          "text": "A Choir-1 egy elhagyott operaházban végzett bevetést, ahol hang- és memetikus anomáliák jelentkeztek. Az egység hangszigetelő sisak és frekvenciazavaró segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy hangszigetelt kórházban – bevetési jelentés",
+          "text": "A Choir-1 egy hangszigetelt kórházban végzett bevetést, ahol hang- és memetikus anomáliák jelentkeztek. Az egység hangszigetelő sisak és frekvenciazavaró segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1997",
+      "strength": "23 fő",
+      "losses": "1 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Choir-2",
+      "slug": "choir-2",
+      "order": 26,
+      "name": "Frekvenciavadászok",
+      "category": "Zene, hang és csend",
+      "category_key": "music",
+      "role": "A Choir-2 („Frekvenciavadászok”) mobilis feladatcsoport. Működési területe: Zene, hang és csend. Fő feladata frekvenciaanomáliákat kibocsátó entitások begyűjtése.",
+      "motto": "Aki hallja, nem felejti.",
+      "description": [
+        "A Choir-2 („Frekvenciavadászok”) mobilis feladatcsoport. Működési területe: Zene, hang és csend. Fő feladata frekvenciaanomáliákat kibocsátó entitások begyűjtése.",
+        "A csoportot hang- és memetikus anomáliák kezelésére képezték ki. Bevetései során memetikus szűrő, hordozható hangstúdió és rezgésmérő használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Choir-2 1998 óta működik. Jelenlegi létszáma 8 fő, ismert vesztesége 2 fő. Státusza: Aktív. A bevetési területen a kommunikáció csak írásban engedélyezett."
+      ],
+      "equipment": [
+        "memetikus szűrő",
+        "hordozható hangstúdió",
+        "rezgésmérő",
+        "zárt akusztikai kamra"
+      ],
+      "operations": [
+        {
+          "title": "Egy néma rádióadóban – bevetési jelentés",
+          "text": "A Choir-2 egy néma rádióadóban végzett bevetést, ahol hang- és memetikus anomáliák jelentkeztek. Az egység memetikus szűrő és hordozható hangstúdió segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy zeneterápiás intézetben – bevetési jelentés",
+          "text": "A Choir-2 egy zeneterápiás intézetben végzett bevetést, ahol hang- és memetikus anomáliák jelentkeztek. Az egység memetikus szűrő és hordozható hangstúdió segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1998",
+      "strength": "8 fő",
+      "losses": "2 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Choir-3",
+      "slug": "choir-3",
+      "order": 27,
+      "name": "Elfojtott Dallamok",
+      "category": "Zene, hang és csend",
+      "category_key": "music",
+      "role": "A Choir-3 („Elfojtott Dallamok”) mobilis feladatcsoport. Működési területe: Zene, hang és csend. Fő feladata elfojtott dallamok és zeneművek semlegesítése.",
+      "motto": "A frekvencia nem hazudik.",
+      "description": [
+        "A Choir-3 („Elfojtott Dallamok”) mobilis feladatcsoport. Működési területe: Zene, hang és csend. Fő feladata elfojtott dallamok és zeneművek semlegesítése.",
+        "A csoportot hang- és memetikus anomáliák kezelésére képezték ki. Bevetései során rezgésmérő, zárt akusztikai kamra és csendgránát használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Choir-3 1999 óta működik. Jelenlegi létszáma 13 fő, ismert vesztesége 3 fő. Státusza: Aktív. A bevetési területen a kommunikáció csak írásban engedélyezett."
+      ],
+      "equipment": [
+        "rezgésmérő",
+        "zárt akusztikai kamra",
+        "csendgránát",
+        "hangminta-konténer"
+      ],
+      "operations": [
+        {
+          "title": "Egy hangszigetelt kórházban – bevetési jelentés",
+          "text": "A Choir-3 egy hangszigetelt kórházban végzett bevetést, ahol hang- és memetikus anomáliák jelentkeztek. Az egység rezgésmérő és zárt akusztikai kamra segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy földalatti koncertteremben – bevetési jelentés",
+          "text": "A Choir-3 egy földalatti koncertteremben végzett bevetést, ahol hang- és memetikus anomáliák jelentkeztek. Az egység rezgésmérő és zárt akusztikai kamra segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1999",
+      "strength": "13 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Choir-4",
+      "slug": "choir-4",
+      "order": 28,
+      "name": "Hangszigetelők",
+      "category": "Zene, hang és csend",
+      "category_key": "music",
+      "role": "A Choir-4 („Hangszigetelők”) mobilis feladatcsoport. Működési területe: Zene, hang és csend. Fő feladata hangszigetelő anyagokkal terjedő jelenségek felszámolása.",
+      "motto": "A fal is énekel.",
+      "description": [
+        "A Choir-4 („Hangszigetelők”) mobilis feladatcsoport. Működési területe: Zene, hang és csend. Fő feladata hangszigetelő anyagokkal terjedő jelenségek felszámolása.",
+        "A csoportot hang- és memetikus anomáliák kezelésére képezték ki. Bevetései során csendgránát, hangminta-konténer és hangszigetelő sisak használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Choir-4 2000 óta működik. Jelenlegi létszáma 18 fő, ismert vesztesége 0 fő. Státusza: Aktív. A bevetési területen a kommunikáció csak írásban engedélyezett."
+      ],
+      "equipment": [
+        "csendgránát",
+        "hangminta-konténer",
+        "hangszigetelő sisak",
+        "frekvenciazavaró"
+      ],
+      "operations": [
+        {
+          "title": "Egy zeneterápiás intézetben – bevetési jelentés",
+          "text": "A Choir-4 egy zeneterápiás intézetben végzett bevetést, ahol hang- és memetikus anomáliák jelentkeztek. Az egység csendgránát és hangminta-konténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy elhagyott operaházban – bevetési jelentés",
+          "text": "A Choir-4 egy elhagyott operaházban végzett bevetést, ahol hang- és memetikus anomáliák jelentkeztek. Az egység csendgránát és hangminta-konténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2000",
+      "strength": "18 fő",
+      "losses": "0 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Choir-5",
+      "slug": "choir-5",
+      "order": 29,
+      "name": "Búgó Csend",
+      "category": "Zene, hang és csend",
+      "category_key": "music",
+      "role": "A Choir-5 („Búgó Csend”) mobilis feladatcsoport. Működési területe: Zene, hang és csend. Fő feladata csendből épülő anomáliák feltárása.",
+      "motto": "A csend mögött mindig van hang.",
+      "description": [
+        "A Choir-5 („Búgó Csend”) mobilis feladatcsoport. Működési területe: Zene, hang és csend. Fő feladata csendből épülő anomáliák feltárása.",
+        "A csoportot hang- és memetikus anomáliák kezelésére képezték ki. Bevetései során hangszigetelő sisak, frekvenciazavaró és memetikus szűrő használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Choir-5 2001 óta működik. Jelenlegi létszáma 23 fő, ismert vesztesége 1 fő. Státusza: Átszervezés alatt. A bevetési területen a kommunikáció csak írásban engedélyezett."
+      ],
+      "equipment": [
+        "hangszigetelő sisak",
+        "frekvenciazavaró",
+        "memetikus szűrő",
+        "hordozható hangstúdió"
+      ],
+      "operations": [
+        {
+          "title": "Egy földalatti koncertteremben – bevetési jelentés",
+          "text": "A Choir-5 egy földalatti koncertteremben végzett bevetést, ahol hang- és memetikus anomáliák jelentkeztek. Az egység hangszigetelő sisak és frekvenciazavaró segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy néma rádióadóban – bevetési jelentés",
+          "text": "A Choir-5 egy néma rádióadóban végzett bevetést, ahol hang- és memetikus anomáliák jelentkeztek. Az egység hangszigetelő sisak és frekvenciazavaró segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2001",
+      "strength": "23 fő",
+      "losses": "1 fő",
+      "status": "Átszervezés alatt"
+    },
+    {
+      "code": "Glass-1",
+      "slug": "glass-1",
+      "order": 30,
+      "name": "Hét Tükrök",
+      "category": "Tükrök, fény és optika",
+      "category_key": "mirrors",
+      "role": "A Glass-1 („Hét Tükrök”) mobilis feladatcsoport. Működési területe: Tükrök, fény és optika. Fő feladata tükrön át támadó entitások izolálása.",
+      "motto": "A tükör nem hazudik, csak mást mutat.",
+      "description": [
+        "A Glass-1 („Hét Tükrök”) mobilis feladatcsoport. Működési területe: Tükrök, fény és optika. Fő feladata tükrön át támadó entitások izolálása.",
+        "A csoportot optikai és tükör-anomáliák kezelésére képezték ki. Bevetései során polarizált védőszemüveg, tükörfólia és fényelnyelő konténer használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Glass-1 2002 óta működik. Jelenlegi létszáma 10 fő, ismert vesztesége 2 fő. Státusza: Aktív. A tükröket a bevetés végén össze kell törni, a szilánkokat külön kell tárolni."
+      ],
+      "equipment": [
+        "polarizált védőszemüveg",
+        "tükörfólia",
+        "fényelnyelő konténer",
+        "optikai szkenner"
+      ],
+      "operations": [
+        {
+          "title": "Egy tükörlabirintusban – bevetési jelentés",
+          "text": "A Glass-1 egy tükörlabirintusban végzett bevetést, ahol optikai és tükör-anomáliák jelentkeztek. Az egység polarizált védőszemüveg és tükörfólia segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy üvegtemplomban – bevetési jelentés",
+          "text": "A Glass-1 egy üvegtemplomban végzett bevetést, ahol optikai és tükör-anomáliák jelentkeztek. Az egység polarizált védőszemüveg és tükörfólia segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2002",
+      "strength": "10 fő",
+      "losses": "2 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Glass-2",
+      "slug": "glass-2",
+      "order": 31,
+      "name": "Fényevők",
+      "category": "Tükrök, fény és optika",
+      "category_key": "mirrors",
+      "role": "A Glass-2 („Fényevők”) mobilis feladatcsoport. Működési területe: Tükrök, fény és optika. Fő feladata fényt elnyelő vagy eltorzító anomáliák begyűjtése.",
+      "motto": "A fény mindent elárul.",
+      "description": [
+        "A Glass-2 („Fényevők”) mobilis feladatcsoport. Működési területe: Tükrök, fény és optika. Fő feladata fényt elnyelő vagy eltorzító anomáliák begyűjtése.",
+        "A csoportot optikai és tükör-anomáliák kezelésére képezték ki. Bevetései során fényelnyelő konténer, optikai szkenner és sötétkamra használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Glass-2 2003 óta működik. Jelenlegi létszáma 15 fő, ismert vesztesége 3 fő. Státusza: Aktív. A tükröket a bevetés végén össze kell törni, a szilánkokat külön kell tárolni."
+      ],
+      "equipment": [
+        "fényelnyelő konténer",
+        "optikai szkenner",
+        "sötétkamra",
+        "ezüstözött zárak"
+      ],
+      "operations": [
+        {
+          "title": "Egy elhagyott optikai laborban – bevetési jelentés",
+          "text": "A Glass-2 egy elhagyott optikai laborban végzett bevetést, ahol optikai és tükör-anomáliák jelentkeztek. Az egység fényelnyelő konténer és optikai szkenner segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy fényházban – bevetési jelentés",
+          "text": "A Glass-2 egy fényházban végzett bevetést, ahol optikai és tükör-anomáliák jelentkeztek. Az egység fényelnyelő konténer és optikai szkenner segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2003",
+      "strength": "15 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Glass-3",
+      "slug": "glass-3",
+      "order": 32,
+      "name": "Szivárványrepedés",
+      "category": "Tükrök, fény és optika",
+      "category_key": "mirrors",
+      "role": "A Glass-3 („Szivárványrepedés”) mobilis feladatcsoport. Működési területe: Tükrök, fény és optika. Fő feladata szivárványrepedéseken át szivárgó jelenségek lezárása.",
+      "motto": "A repedésen át jön a másik.",
+      "description": [
+        "A Glass-3 („Szivárványrepedés”) mobilis feladatcsoport. Működési területe: Tükrök, fény és optika. Fő feladata szivárványrepedéseken át szivárgó jelenségek lezárása.",
+        "A csoportot optikai és tükör-anomáliák kezelésére képezték ki. Bevetései során sötétkamra, ezüstözött zárak és lézeres jelölő használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Glass-3 2004 óta működik. Jelenlegi létszáma 20 fő, ismert vesztesége 0 fő. Státusza: Aktív. A tükröket a bevetés végén össze kell törni, a szilánkokat külön kell tárolni."
+      ],
+      "equipment": [
+        "sötétkamra",
+        "ezüstözött zárak",
+        "lézeres jelölő",
+        "vakítógránát"
+      ],
+      "operations": [
+        {
+          "title": "Egy üvegtemplomban – bevetési jelentés",
+          "text": "A Glass-3 egy üvegtemplomban végzett bevetést, ahol optikai és tükör-anomáliák jelentkeztek. Az egység sötétkamra és ezüstözött zárak segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy tükrös kórteremben – bevetési jelentés",
+          "text": "A Glass-3 egy tükrös kórteremben végzett bevetést, ahol optikai és tükör-anomáliák jelentkeztek. Az egység sötétkamra és ezüstözött zárak segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2004",
+      "strength": "20 fő",
+      "losses": "0 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Glass-4",
+      "slug": "glass-4",
+      "order": 33,
+      "name": "Vakító Pont",
+      "category": "Tükrök, fény és optika",
+      "category_key": "mirrors",
+      "role": "A Glass-4 („Vakító Pont”) mobilis feladatcsoport. Működési területe: Tükrök, fény és optika. Fő feladata vakító fénypontok és optikai csapdák hatástalanítása.",
+      "motto": "Aki belenéz, már nem ugyanaz.",
+      "description": [
+        "A Glass-4 („Vakító Pont”) mobilis feladatcsoport. Működési területe: Tükrök, fény és optika. Fő feladata vakító fénypontok és optikai csapdák hatástalanítása.",
+        "A csoportot optikai és tükör-anomáliák kezelésére képezték ki. Bevetései során lézeres jelölő, vakítógránát és polarizált védőszemüveg használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Glass-4 2005 óta működik. Jelenlegi létszáma 25 fő, ismert vesztesége 1 fő. Státusza: Átszervezés alatt. A tükröket a bevetés végén össze kell törni, a szilánkokat külön kell tárolni."
+      ],
+      "equipment": [
+        "lézeres jelölő",
+        "vakítógránát",
+        "polarizált védőszemüveg",
+        "tükörfólia"
+      ],
+      "operations": [
+        {
+          "title": "Egy fényházban – bevetési jelentés",
+          "text": "A Glass-4 egy fényházban végzett bevetést, ahol optikai és tükör-anomáliák jelentkeztek. Az egység lézeres jelölő és vakítógránát segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy tükörlabirintusban – bevetési jelentés",
+          "text": "A Glass-4 egy tükörlabirintusban végzett bevetést, ahol optikai és tükör-anomáliák jelentkeztek. Az egység lézeres jelölő és vakítógránát segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2005",
+      "strength": "25 fő",
+      "losses": "1 fő",
+      "status": "Átszervezés alatt"
+    },
+    {
+      "code": "Glass-5",
+      "slug": "glass-5",
+      "order": 34,
+      "name": "Tükröző Arcok",
+      "category": "Tükrök, fény és optika",
+      "category_key": "mirrors",
+      "role": "A Glass-5 („Tükröző Arcok”) mobilis feladatcsoport. Működési területe: Tükrök, fény és optika. Fő feladata tükröző arcokat utánzó entitások elkülönítése.",
+      "motto": "Az arc mögött nincs semmi.",
+      "description": [
+        "A Glass-5 („Tükröző Arcok”) mobilis feladatcsoport. Működési területe: Tükrök, fény és optika. Fő feladata tükröző arcokat utánzó entitások elkülönítése.",
+        "A csoportot optikai és tükör-anomáliák kezelésére képezték ki. Bevetései során polarizált védőszemüveg, tükörfólia és fényelnyelő konténer használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Glass-5 2006 óta működik. Jelenlegi létszáma 10 fő, ismert vesztesége 2 fő. Státusza: Aktív. A tükröket a bevetés végén össze kell törni, a szilánkokat külön kell tárolni."
+      ],
+      "equipment": [
+        "polarizált védőszemüveg",
+        "tükörfólia",
+        "fényelnyelő konténer",
+        "optikai szkenner"
+      ],
+      "operations": [
+        {
+          "title": "Egy tükrös kórteremben – bevetési jelentés",
+          "text": "A Glass-5 egy tükrös kórteremben végzett bevetést, ahol optikai és tükör-anomáliák jelentkeztek. Az egység polarizált védőszemüveg és tükörfólia segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy elhagyott optikai laborban – bevetési jelentés",
+          "text": "A Glass-5 egy elhagyott optikai laborban végzett bevetést, ahol optikai és tükör-anomáliák jelentkeztek. Az egység polarizált védőszemüveg és tükörfólia segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2006",
+      "strength": "10 fő",
+      "losses": "2 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Umbra-1",
+      "slug": "umbra-1",
+      "order": 35,
+      "name": "Árnyékösvény",
+      "category": "Árnyék, sötétség és fényhiány",
+      "category_key": "shadow",
+      "role": "Az Umbra-1 („Árnyékösvény”) mobilis feladatcsoport. Működési területe: Árnyék, sötétség és fényhiány. Fő feladata árnyékból kilépő entitások elfogása.",
+      "motto": "A sötét nem üres.",
+      "description": [
+        "Az Umbra-1 („Árnyékösvény”) mobilis feladatcsoport. Működési területe: Árnyék, sötétség és fényhiány. Fő feladata árnyékból kilépő entitások elfogása.",
+        "A csoportot sötétség- és árnyékanomáliák kezelésére képezték ki. Bevetései során éjszakai optika, fénygránát és árnyékjelölő használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "Az Umbra-1 2007 óta működik. Jelenlegi létszáma 17 fő, ismert vesztesége 3 fő. Státusza: Aktív. Az egység soha nem lép be fényforrás nélkül, és a visszavonulási útvonalat előre ki kell jelölni."
+      ],
+      "equipment": [
+        "éjszakai optika",
+        "fénygránát",
+        "árnyékjelölő",
+        "hordozható fénytorony"
+      ],
+      "operations": [
+        {
+          "title": "Egy fény nélküli alagsorban – bevetési jelentés",
+          "text": "Az Umbra-1 egy fény nélküli alagsorban végzett bevetést, ahol sötétség- és árnyékanomáliák jelentkeztek. Az egység éjszakai optika és fénygránát segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy árnyékos temetőben – bevetési jelentés",
+          "text": "Az Umbra-1 egy árnyékos temetőben végzett bevetést, ahol sötétség- és árnyékanomáliák jelentkeztek. Az egység éjszakai optika és fénygránát segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2007",
+      "strength": "17 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Umbra-2",
+      "slug": "umbra-2",
+      "order": 36,
+      "name": "Fénytelen Zóna",
+      "category": "Árnyék, sötétség és fényhiány",
+      "category_key": "shadow",
+      "role": "Az Umbra-2 („Fénytelen Zóna”) mobilis feladatcsoport. Működési területe: Árnyék, sötétség és fényhiány. Fő feladata fény nélküli zónák feltérképezése.",
+      "motto": "Ahol nincs fény, ott mindig van valami.",
+      "description": [
+        "Az Umbra-2 („Fénytelen Zóna”) mobilis feladatcsoport. Működési területe: Árnyék, sötétség és fényhiány. Fő feladata fény nélküli zónák feltérképezése.",
+        "A csoportot sötétség- és árnyékanomáliák kezelésére képezték ki. Bevetései során árnyékjelölő, hordozható fénytorony és sötétzóna-szkenner használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "Az Umbra-2 2008 óta működik. Jelenlegi létszáma 22 fő, ismert vesztesége 0 fő. Státusza: Aktív. Az egység soha nem lép be fényforrás nélkül, és a visszavonulási útvonalat előre ki kell jelölni."
+      ],
+      "equipment": [
+        "árnyékjelölő",
+        "hordozható fénytorony",
+        "sötétzóna-szkenner",
+        "hőérzékelő"
+      ],
+      "operations": [
+        {
+          "title": "Egy elhagyott moziban – bevetési jelentés",
+          "text": "Az Umbra-2 egy elhagyott moziban végzett bevetést, ahol sötétség- és árnyékanomáliák jelentkeztek. Az egység árnyékjelölő és hordozható fénytorony segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy sötét alagútban – bevetési jelentés",
+          "text": "Az Umbra-2 egy sötét alagútban végzett bevetést, ahol sötétség- és árnyékanomáliák jelentkeztek. Az egység árnyékjelölő és hordozható fénytorony segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2008",
+      "strength": "22 fő",
+      "losses": "0 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Umbra-3",
+      "slug": "umbra-3",
+      "order": 37,
+      "name": "Sötét Perem",
+      "category": "Árnyék, sötétség és fényhiány",
+      "category_key": "shadow",
+      "role": "Az Umbra-3 („Sötét Perem”) mobilis feladatcsoport. Működési területe: Árnyék, sötétség és fényhiány. Fő feladata sötét peremen át terjedő jelenségek lezárása.",
+      "motto": "Az árnyék követ.",
+      "description": [
+        "Az Umbra-3 („Sötét Perem”) mobilis feladatcsoport. Működési területe: Árnyék, sötétség és fényhiány. Fő feladata sötét peremen át terjedő jelenségek lezárása.",
+        "A csoportot sötétség- és árnyékanomáliák kezelésére képezték ki. Bevetései során sötétzóna-szkenner, hőérzékelő és vészjelző használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "Az Umbra-3 2009 óta működik. Jelenlegi létszáma 27 fő, ismert vesztesége 1 fő. Státusza: Átszervezés alatt. Az egység soha nem lép be fényforrás nélkül, és a visszavonulási útvonalat előre ki kell jelölni."
+      ],
+      "equipment": [
+        "sötétzóna-szkenner",
+        "hőérzékelő",
+        "vészjelző",
+        "fényvisszaverő festék"
+      ],
+      "operations": [
+        {
+          "title": "Egy árnyékos temetőben – bevetési jelentés",
+          "text": "Az Umbra-3 egy árnyékos temetőben végzett bevetést, ahol sötétség- és árnyékanomáliák jelentkeztek. Az egység sötétzóna-szkenner és hőérzékelő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy fénytelen kórházszárnyban – bevetési jelentés",
+          "text": "Az Umbra-3 egy fénytelen kórházszárnyban végzett bevetést, ahol sötétség- és árnyékanomáliák jelentkeztek. Az egység sötétzóna-szkenner és hőérzékelő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2009",
+      "strength": "27 fő",
+      "losses": "1 fő",
+      "status": "Átszervezés alatt"
+    },
+    {
+      "code": "Umbra-4",
+      "slug": "umbra-4",
+      "order": 38,
+      "name": "Vakfoltok",
+      "category": "Árnyék, sötétség és fényhiány",
+      "category_key": "shadow",
+      "role": "Az Umbra-4 („Vakfoltok”) mobilis feladatcsoport. Működési területe: Árnyék, sötétség és fényhiány. Fő feladata vakfoltokat okozó memetikus anomáliák izolálása.",
+      "motto": "A peremen túl nincs visszaút.",
+      "description": [
+        "Az Umbra-4 („Vakfoltok”) mobilis feladatcsoport. Működési területe: Árnyék, sötétség és fényhiány. Fő feladata vakfoltokat okozó memetikus anomáliák izolálása.",
+        "A csoportot sötétség- és árnyékanomáliák kezelésére képezték ki. Bevetései során vészjelző, fényvisszaverő festék és éjszakai optika használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "Az Umbra-4 2010 óta működik. Jelenlegi létszáma 12 fő, ismert vesztesége 2 fő. Státusza: Aktív. Az egység soha nem lép be fényforrás nélkül, és a visszavonulási útvonalat előre ki kell jelölni."
+      ],
+      "equipment": [
+        "vészjelző",
+        "fényvisszaverő festék",
+        "éjszakai optika",
+        "fénygránát"
+      ],
+      "operations": [
+        {
+          "title": "Egy sötét alagútban – bevetési jelentés",
+          "text": "Az Umbra-4 egy sötét alagútban végzett bevetést, ahol sötétség- és árnyékanomáliák jelentkeztek. Az egység vészjelző és fényvisszaverő festék segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy fény nélküli alagsorban – bevetési jelentés",
+          "text": "Az Umbra-4 egy fény nélküli alagsorban végzett bevetést, ahol sötétség- és árnyékanomáliák jelentkeztek. Az egység vészjelző és fényvisszaverő festék segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2010",
+      "strength": "12 fő",
+      "losses": "2 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Umbra-5",
+      "slug": "umbra-5",
+      "order": 39,
+      "name": "Éjszaka Ujjai",
+      "category": "Árnyék, sötétség és fényhiány",
+      "category_key": "shadow",
+      "role": "Az Umbra-5 („Éjszaka Ujjai”) mobilis feladatcsoport. Működési területe: Árnyék, sötétség és fényhiány. Fő feladata éjszakai támadásokat indító entitások visszaszorítása.",
+      "motto": "Az éjszaka nem alszik.",
+      "description": [
+        "Az Umbra-5 („Éjszaka Ujjai”) mobilis feladatcsoport. Működési területe: Árnyék, sötétség és fényhiány. Fő feladata éjszakai támadásokat indító entitások visszaszorítása.",
+        "A csoportot sötétség- és árnyékanomáliák kezelésére képezték ki. Bevetései során éjszakai optika, fénygránát és árnyékjelölő használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "Az Umbra-5 2011 óta működik. Jelenlegi létszáma 17 fő, ismert vesztesége 3 fő. Státusza: Aktív. Az egység soha nem lép be fényforrás nélkül, és a visszavonulási útvonalat előre ki kell jelölni."
+      ],
+      "equipment": [
+        "éjszakai optika",
+        "fénygránát",
+        "árnyékjelölő",
+        "hordozható fénytorony"
+      ],
+      "operations": [
+        {
+          "title": "Egy fénytelen kórházszárnyban – bevetési jelentés",
+          "text": "Az Umbra-5 egy fénytelen kórházszárnyban végzett bevetést, ahol sötétség- és árnyékanomáliák jelentkeztek. Az egység éjszakai optika és fénygránát segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy elhagyott moziban – bevetési jelentés",
+          "text": "Az Umbra-5 egy elhagyott moziban végzett bevetést, ahol sötétség- és árnyékanomáliák jelentkeztek. Az egység éjszakai optika és fénygránát segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2011",
+      "strength": "17 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Rust-1",
+      "slug": "rust-1",
+      "order": 40,
+      "name": "Rozsdaetetők",
+      "category": "Por, rozsda és pusztulás",
+      "category_key": "decay",
+      "role": "A Rust-1 („Rozsdaetetők”) mobilis feladatcsoport. Működési területe: Por, rozsda és pusztulás. Fő feladata fémet és gépezetet felemésztő rozsdaanomáliák izolálása.",
+      "motto": "A rozsda türelmes.",
+      "description": [
+        "A Rust-1 („Rozsdaetetők”) mobilis feladatcsoport. Működési területe: Por, rozsda és pusztulás. Fő feladata fémet és gépezetet felemésztő rozsdaanomáliák izolálása.",
+        "A csoportot rozsda- és pusztulási anomáliák kezelésére képezték ki. Bevetései során rozsdaoldó, zárt hulladékkonténer és szerkezeti szkenner használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Rust-1 2012 óta működik. Jelenlegi létszáma 24 fő, ismert vesztesége 0 fő. Státusza: Aktív. A bevetés után minden felszerelést rozsdaellenőrzésnek kell alávetni."
+      ],
+      "equipment": [
+        "rozsdaoldó",
+        "zárt hulladékkonténer",
+        "szerkezeti szkenner",
+        "porvédő maszk"
+      ],
+      "operations": [
+        {
+          "title": "Egy elhagyott gyárban – bevetési jelentés",
+          "text": "A Rust-1 egy elhagyott gyárban végzett bevetést, ahol rozsda- és pusztulási anomáliák jelentkeztek. Az egység rozsdaoldó és zárt hulladékkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy összeomlott toronyházban – bevetési jelentés",
+          "text": "A Rust-1 egy összeomlott toronyházban végzett bevetést, ahol rozsda- és pusztulási anomáliák jelentkeztek. Az egység rozsdaoldó és zárt hulladékkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2012",
+      "strength": "24 fő",
+      "losses": "0 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Rust-2",
+      "slug": "rust-2",
+      "order": 41,
+      "name": "Porladók",
+      "category": "Por, rozsda és pusztulás",
+      "category_key": "decay",
+      "role": "A Rust-2 („Porladók”) mobilis feladatcsoport. Működési területe: Por, rozsda és pusztulás. Fő feladata porladó épületek és tárgyak begyűjtése.",
+      "motto": "A por mindent megőriz.",
+      "description": [
+        "A Rust-2 („Porladók”) mobilis feladatcsoport. Működési területe: Por, rozsda és pusztulás. Fő feladata porladó épületek és tárgyak begyűjtése.",
+        "A csoportot rozsda- és pusztulási anomáliák kezelésére képezték ki. Bevetései során szerkezeti szkenner, porvédő maszk és fémminta-készlet használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Rust-2 2013 óta működik. Jelenlegi létszáma 9 fő, ismert vesztesége 1 fő. Státusza: Átszervezés alatt. A bevetés után minden felszerelést rozsdaellenőrzésnek kell alávetni."
+      ],
+      "equipment": [
+        "szerkezeti szkenner",
+        "porvédő maszk",
+        "fémminta-készlet",
+        "omlásjelző"
+      ],
+      "operations": [
+        {
+          "title": "Egy rozsdás kikötőben – bevetési jelentés",
+          "text": "A Rust-2 egy rozsdás kikötőben végzett bevetést, ahol rozsda- és pusztulási anomáliák jelentkeztek. Az egység szerkezeti szkenner és porvédő maszk segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy vaspenészes alagútban – bevetési jelentés",
+          "text": "A Rust-2 egy vaspenészes alagútban végzett bevetést, ahol rozsda- és pusztulási anomáliák jelentkeztek. Az egység szerkezeti szkenner és porvédő maszk segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2013",
+      "strength": "9 fő",
+      "losses": "1 fő",
+      "status": "Átszervezés alatt"
+    },
+    {
+      "code": "Rust-3",
+      "slug": "rust-3",
+      "order": 42,
+      "name": "Vaspenész",
+      "category": "Por, rozsda és pusztulás",
+      "category_key": "decay",
+      "role": "A Rust-3 („Vaspenész”) mobilis feladatcsoport. Működési területe: Por, rozsda és pusztulás. Fő feladata vaspenészt terjesztő entitások fertőtlenítése.",
+      "motto": "A vas is megrohad.",
+      "description": [
+        "A Rust-3 („Vaspenész”) mobilis feladatcsoport. Működési területe: Por, rozsda és pusztulás. Fő feladata vaspenészt terjesztő entitások fertőtlenítése.",
+        "A csoportot rozsda- és pusztulási anomáliák kezelésére képezték ki. Bevetései során fémminta-készlet, omlásjelző és fertőtlenítő permetező használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Rust-3 2014 óta működik. Jelenlegi létszáma 14 fő, ismert vesztesége 2 fő. Státusza: Aktív. A bevetés után minden felszerelést rozsdaellenőrzésnek kell alávetni."
+      ],
+      "equipment": [
+        "fémminta-készlet",
+        "omlásjelző",
+        "fertőtlenítő permetező",
+        "rögzítőheveder"
+      ],
+      "operations": [
+        {
+          "title": "Egy összeomlott toronyházban – bevetési jelentés",
+          "text": "A Rust-3 egy összeomlott toronyházban végzett bevetést, ahol rozsda- és pusztulási anomáliák jelentkeztek. Az egység fémminta-készlet és omlásjelző segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy porladó színházban – bevetési jelentés",
+          "text": "A Rust-3 egy porladó színházban végzett bevetést, ahol rozsda- és pusztulási anomáliák jelentkeztek. Az egység fémminta-készlet és omlásjelző segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2014",
+      "strength": "14 fő",
+      "losses": "2 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Rust-4",
+      "slug": "rust-4",
+      "order": 43,
+      "name": "Omladékjárók",
+      "category": "Por, rozsda és pusztulás",
+      "category_key": "decay",
+      "role": "A Rust-4 („Omladékjárók”) mobilis feladatcsoport. Működési területe: Por, rozsda és pusztulás. Fő feladata omladékból épült labirintusok feltárása.",
+      "motto": "Ami áll, az már dől.",
+      "description": [
+        "A Rust-4 („Omladékjárók”) mobilis feladatcsoport. Működési területe: Por, rozsda és pusztulás. Fő feladata omladékból épült labirintusok feltárása.",
+        "A csoportot rozsda- és pusztulási anomáliák kezelésére képezték ki. Bevetései során fertőtlenítő permetező, rögzítőheveder és rozsdaoldó használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Rust-4 2015 óta működik. Jelenlegi létszáma 19 fő, ismert vesztesége 3 fő. Státusza: Aktív. A bevetés után minden felszerelést rozsdaellenőrzésnek kell alávetni."
+      ],
+      "equipment": [
+        "fertőtlenítő permetező",
+        "rögzítőheveder",
+        "rozsdaoldó",
+        "zárt hulladékkonténer"
+      ],
+      "operations": [
+        {
+          "title": "Egy vaspenészes alagútban – bevetési jelentés",
+          "text": "A Rust-4 egy vaspenészes alagútban végzett bevetést, ahol rozsda- és pusztulási anomáliák jelentkeztek. Az egység fertőtlenítő permetező és rögzítőheveder segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy elhagyott gyárban – bevetési jelentés",
+          "text": "A Rust-4 egy elhagyott gyárban végzett bevetést, ahol rozsda- és pusztulási anomáliák jelentkeztek. Az egység fertőtlenítő permetező és rögzítőheveder segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2015",
+      "strength": "19 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Rust-5",
+      "slug": "rust-5",
+      "order": 44,
+      "name": "Idő Koptatta",
+      "category": "Por, rozsda és pusztulás",
+      "category_key": "decay",
+      "role": "A Rust-5 („Idő Koptatta”) mobilis feladatcsoport. Működési területe: Por, rozsda és pusztulás. Fő feladata idő előtti elhasználódást okozó jelenségek lezárása.",
+      "motto": "Az idő nem gyógyít.",
+      "description": [
+        "A Rust-5 („Idő Koptatta”) mobilis feladatcsoport. Működési területe: Por, rozsda és pusztulás. Fő feladata idő előtti elhasználódást okozó jelenségek lezárása.",
+        "A csoportot rozsda- és pusztulási anomáliák kezelésére képezték ki. Bevetései során rozsdaoldó, zárt hulladékkonténer és szerkezeti szkenner használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Rust-5 1972 óta működik. Jelenlegi létszáma 24 fő, ismert vesztesége 0 fő. Státusza: Aktív. A bevetés után minden felszerelést rozsdaellenőrzésnek kell alávetni."
+      ],
+      "equipment": [
+        "rozsdaoldó",
+        "zárt hulladékkonténer",
+        "szerkezeti szkenner",
+        "porvédő maszk"
+      ],
+      "operations": [
+        {
+          "title": "Egy porladó színházban – bevetési jelentés",
+          "text": "A Rust-5 egy porladó színházban végzett bevetést, ahol rozsda- és pusztulási anomáliák jelentkeztek. Az egység rozsdaoldó és zárt hulladékkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy rozsdás kikötőben – bevetési jelentés",
+          "text": "A Rust-5 egy rozsdás kikötőben végzett bevetést, ahol rozsda- és pusztulási anomáliák jelentkeztek. Az egység rozsdaoldó és zárt hulladékkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1972",
+      "strength": "24 fő",
+      "losses": "0 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Suture-1",
+      "slug": "suture-1",
+      "order": 45,
+      "name": "Varratok",
+      "category": "Sebek, vér és orvostudomány",
+      "category_key": "medicine",
+      "role": "A Suture-1 („Varratok”) mobilis feladatcsoport. Működési területe: Sebek, vér és orvostudomány. Fő feladata önmagukat varró sebek és testi anomáliák kezelése.",
+      "motto": "A seb mindig beszél.",
+      "description": [
+        "A Suture-1 („Varratok”) mobilis feladatcsoport. Működési területe: Sebek, vér és orvostudomány. Fő feladata önmagukat varró sebek és testi anomáliák kezelése.",
+        "A csoportot biológiai és sebészeti anomáliák kezelésére képezték ki. Bevetései során sebészeti készlet, vérszkenner és steril konténer használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Suture-1 1973 óta működik. Jelenlegi létszáma 11 fő, ismert vesztesége 1 fő. Státusza: Átszervezés alatt. Minden ügynöknek teljes biológiai védőfelszerelésben kell dolgoznia."
+      ],
+      "equipment": [
+        "sebészeti készlet",
+        "vérszkenner",
+        "steril konténer",
+        "érzéstelenítő"
+      ],
+      "operations": [
+        {
+          "title": "Egy elhagyott kórházban – bevetési jelentés",
+          "text": "A Suture-1 egy elhagyott kórházban végzett bevetést, ahol biológiai és sebészeti anomáliák jelentkeztek. Az egység sebészeti készlet és vérszkenner segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy műtőszínpadon – bevetési jelentés",
+          "text": "A Suture-1 egy műtőszínpadon végzett bevetést, ahol biológiai és sebészeti anomáliák jelentkeztek. Az egység sebészeti készlet és vérszkenner segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1973",
+      "strength": "11 fő",
+      "losses": "1 fő",
+      "status": "Átszervezés alatt"
+    },
+    {
+      "code": "Suture-2",
+      "slug": "suture-2",
+      "order": 46,
+      "name": "Vérnyomok",
+      "category": "Sebek, vér és orvostudomány",
+      "category_key": "medicine",
+      "role": "A Suture-2 („Vérnyomok”) mobilis feladatcsoport. Működési területe: Sebek, vér és orvostudomány. Fő feladata vérből táplálkozó vagy vérrel terjedő entitások izolálása.",
+      "motto": "A vér nem hazudik.",
+      "description": [
+        "A Suture-2 („Vérnyomok”) mobilis feladatcsoport. Működési területe: Sebek, vér és orvostudomány. Fő feladata vérből táplálkozó vagy vérrel terjedő entitások izolálása.",
+        "A csoportot biológiai és sebészeti anomáliák kezelésére képezték ki. Bevetései során steril konténer, érzéstelenítő és fertőtlenítő oldat használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Suture-2 1974 óta működik. Jelenlegi létszáma 16 fő, ismert vesztesége 2 fő. Státusza: Aktív. Minden ügynöknek teljes biológiai védőfelszerelésben kell dolgoznia."
+      ],
+      "equipment": [
+        "steril konténer",
+        "érzéstelenítő",
+        "fertőtlenítő oldat",
+        "hordozható műtőlámpa"
+      ],
+      "operations": [
+        {
+          "title": "Egy vérplazma-laborban – bevetési jelentés",
+          "text": "A Suture-2 egy vérplazma-laborban végzett bevetést, ahol biológiai és sebészeti anomáliák jelentkeztek. Az egység steril konténer és érzéstelenítő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy fertőzött sebesültszálláson – bevetési jelentés",
+          "text": "A Suture-2 egy fertőzött sebesültszálláson végzett bevetést, ahol biológiai és sebészeti anomáliák jelentkeztek. Az egység steril konténer és érzéstelenítő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1974",
+      "strength": "16 fő",
+      "losses": "2 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Suture-3",
+      "slug": "suture-3",
+      "order": 47,
+      "name": "Műtőszövők",
+      "category": "Sebek, vér és orvostudomány",
+      "category_key": "medicine",
+      "role": "A Suture-3 („Műtőszövők”) mobilis feladatcsoport. Működési területe: Sebek, vér és orvostudomány. Fő feladata műtéti beavatkozást utánzó jelenségek felszámolása.",
+      "motto": "A varrat elszakad.",
+      "description": [
+        "A Suture-3 („Műtőszövők”) mobilis feladatcsoport. Működési területe: Sebek, vér és orvostudomány. Fő feladata műtéti beavatkozást utánzó jelenségek felszámolása.",
+        "A csoportot biológiai és sebészeti anomáliák kezelésére képezték ki. Bevetései során fertőtlenítő oldat, hordozható műtőlámpa és vészvérkészlet használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Suture-3 1975 óta működik. Jelenlegi létszáma 21 fő, ismert vesztesége 3 fő. Státusza: Aktív. Minden ügynöknek teljes biológiai védőfelszerelésben kell dolgoznia."
+      ],
+      "equipment": [
+        "fertőtlenítő oldat",
+        "hordozható műtőlámpa",
+        "vészvérkészlet",
+        "testhőmérő"
+      ],
+      "operations": [
+        {
+          "title": "Egy műtőszínpadon – bevetési jelentés",
+          "text": "A Suture-3 egy műtőszínpadon végzett bevetést, ahol biológiai és sebészeti anomáliák jelentkeztek. Az egység fertőtlenítő oldat és hordozható műtőlámpa segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy holttest-kutató intézetben – bevetési jelentés",
+          "text": "A Suture-3 egy holttest-kutató intézetben végzett bevetést, ahol biológiai és sebészeti anomáliák jelentkeztek. Az egység fertőtlenítő oldat és hordozható műtőlámpa segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1975",
+      "strength": "21 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Suture-4",
+      "slug": "suture-4",
+      "order": 48,
+      "name": "Sebtérképezők",
+      "category": "Sebek, vér és orvostudomány",
+      "category_key": "medicine",
+      "role": "A Suture-4 („Sebtérképezők”) mobilis feladatcsoport. Működési területe: Sebek, vér és orvostudomány. Fő feladata sebeket térképező és testet deformáló anomáliák begyűjtése.",
+      "motto": "A test emlékszik.",
+      "description": [
+        "A Suture-4 („Sebtérképezők”) mobilis feladatcsoport. Működési területe: Sebek, vér és orvostudomány. Fő feladata sebeket térképező és testet deformáló anomáliák begyűjtése.",
+        "A csoportot biológiai és sebészeti anomáliák kezelésére képezték ki. Bevetései során vészvérkészlet, testhőmérő és sebészeti készlet használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Suture-4 1976 óta működik. Jelenlegi létszáma 26 fő, ismert vesztesége 0 fő. Státusza: Aktív. Minden ügynöknek teljes biológiai védőfelszerelésben kell dolgoznia."
+      ],
+      "equipment": [
+        "vészvérkészlet",
+        "testhőmérő",
+        "sebészeti készlet",
+        "vérszkenner"
+      ],
+      "operations": [
+        {
+          "title": "Egy fertőzött sebesültszálláson – bevetési jelentés",
+          "text": "A Suture-4 egy fertőzött sebesültszálláson végzett bevetést, ahol biológiai és sebészeti anomáliák jelentkeztek. Az egység vészvérkészlet és testhőmérő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy elhagyott kórházban – bevetési jelentés",
+          "text": "A Suture-4 egy elhagyott kórházban végzett bevetést, ahol biológiai és sebészeti anomáliák jelentkeztek. Az egység vészvérkészlet és testhőmérő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1976",
+      "strength": "26 fő",
+      "losses": "0 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Suture-5",
+      "slug": "suture-5",
+      "order": 49,
+      "name": "Fehér Köpenyek",
+      "category": "Sebek, vér és orvostudomány",
+      "category_key": "medicine",
+      "role": "A Suture-5 („Fehér Köpenyek”) mobilis feladatcsoport. Működési területe: Sebek, vér és orvostudomány. Fő feladata kórházi fertőzéseket terjesztő entitások elkülönítése.",
+      "motto": "A fehér köpeny nem véd meg.",
+      "description": [
+        "A Suture-5 („Fehér Köpenyek”) mobilis feladatcsoport. Működési területe: Sebek, vér és orvostudomány. Fő feladata kórházi fertőzéseket terjesztő entitások elkülönítése.",
+        "A csoportot biológiai és sebészeti anomáliák kezelésére képezték ki. Bevetései során sebészeti készlet, vérszkenner és steril konténer használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Suture-5 1977 óta működik. Jelenlegi létszáma 11 fő, ismert vesztesége 1 fő. Státusza: Feltöltés alatt. Minden ügynöknek teljes biológiai védőfelszerelésben kell dolgoznia."
+      ],
+      "equipment": [
+        "sebészeti készlet",
+        "vérszkenner",
+        "steril konténer",
+        "érzéstelenítő"
+      ],
+      "operations": [
+        {
+          "title": "Egy holttest-kutató intézetben – bevetési jelentés",
+          "text": "A Suture-5 egy holttest-kutató intézetben végzett bevetést, ahol biológiai és sebészeti anomáliák jelentkeztek. Az egység sebészeti készlet és vérszkenner segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy vérplazma-laborban – bevetési jelentés",
+          "text": "A Suture-5 egy vérplazma-laborban végzett bevetést, ahol biológiai és sebészeti anomáliák jelentkeztek. Az egység sebészeti készlet és vérszkenner segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1977",
+      "strength": "11 fő",
+      "losses": "1 fő",
+      "status": "Feltöltés alatt"
+    },
+    {
+      "code": "Dream-1",
+      "slug": "dream-1",
+      "order": 50,
+      "name": "Rémálomküszöb",
+      "category": "Álom, alvás és rémálom",
+      "category_key": "dreams",
+      "role": "A Dream-1 („Rémálomküszöb”) mobilis feladatcsoport. Működési területe: Álom, alvás és rémálom. Fő feladata álmokból kilépő entitások elfogása.",
+      "motto": "Aki alszik, nem menekül.",
+      "description": [
+        "A Dream-1 („Rémálomküszöb”) mobilis feladatcsoport. Működési területe: Álom, alvás és rémálom. Fő feladata álmokból kilépő entitások elfogása.",
+        "A csoportot álom- és alvási anomáliák kezelésére képezték ki. Bevetései során alvásszkenner, álomnapló és ébren tartó szer használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Dream-1 1978 óta működik. Jelenlegi létszáma 18 fő, ismert vesztesége 2 fő. Státusza: Aktív. Az egység tagjai legfeljebb hat órán át maradhatnak alvás közeli állapotban."
+      ],
+      "equipment": [
+        "alvásszkenner",
+        "álomnapló",
+        "ébren tartó szer",
+        "hordozható altatókamra"
+      ],
+      "operations": [
+        {
+          "title": "Egy alvóklinikán – bevetési jelentés",
+          "text": "A Dream-1 egy alvóklinikán végzett bevetést, ahol álom- és alvási anomáliák jelentkeztek. Az egység alvásszkenner és álomnapló segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy álomlaborban – bevetési jelentés",
+          "text": "A Dream-1 egy álomlaborban végzett bevetést, ahol álom- és alvási anomáliák jelentkeztek. Az egység alvásszkenner és álomnapló segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1978",
+      "strength": "18 fő",
+      "losses": "2 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Dream-2",
+      "slug": "dream-2",
+      "order": 51,
+      "name": "Alvó Kapuk",
+      "category": "Álom, alvás és rémálom",
+      "category_key": "dreams",
+      "role": "A Dream-2 („Alvó Kapuk”) mobilis feladatcsoport. Működési területe: Álom, alvás és rémálom. Fő feladata alvás közben nyíló kapuk lezárása.",
+      "motto": "Az álom kapuja mindig nyitva van.",
+      "description": [
+        "A Dream-2 („Alvó Kapuk”) mobilis feladatcsoport. Működési területe: Álom, alvás és rémálom. Fő feladata alvás közben nyíló kapuk lezárása.",
+        "A csoportot álom- és alvási anomáliák kezelésére képezték ki. Bevetései során ébren tartó szer, hordozható altatókamra és rémálom-szűrő használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Dream-2 1979 óta működik. Jelenlegi létszáma 23 fő, ismert vesztesége 3 fő. Státusza: Aktív. Az egység tagjai legfeljebb hat órán át maradhatnak alvás közeli állapotban."
+      ],
+      "equipment": [
+        "ébren tartó szer",
+        "hordozható altatókamra",
+        "rémálom-szűrő",
+        "EEG-jelölő"
+      ],
+      "operations": [
+        {
+          "title": "Egy elhagyott szanatóriumban – bevetési jelentés",
+          "text": "A Dream-2 egy elhagyott szanatóriumban végzett bevetést, ahol álom- és alvási anomáliák jelentkeztek. Az egység ébren tartó szer és hordozható altatókamra segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy éjszakai kollégiumban – bevetési jelentés",
+          "text": "A Dream-2 egy éjszakai kollégiumban végzett bevetést, ahol álom- és alvási anomáliák jelentkeztek. Az egység ébren tartó szer és hordozható altatókamra segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1979",
+      "strength": "23 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Dream-3",
+      "slug": "dream-3",
+      "order": 52,
+      "name": "Álomfogók",
+      "category": "Álom, alvás és rémálom",
+      "category_key": "dreams",
+      "role": "A Dream-3 („Álomfogók”) mobilis feladatcsoport. Működési területe: Álom, alvás és rémálom. Fő feladata rémálmokat anyagi formába öltöztető jelenségek begyűjtése.",
+      "motto": "A rémálom emlékszik rád.",
+      "description": [
+        "A Dream-3 („Álomfogók”) mobilis feladatcsoport. Működési területe: Álom, alvás és rémálom. Fő feladata rémálmokat anyagi formába öltöztető jelenségek begyűjtése.",
+        "A csoportot álom- és alvási anomáliák kezelésére képezték ki. Bevetései során rémálom-szűrő, EEG-jelölő és vészébresztő használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Dream-3 1980 óta működik. Jelenlegi létszáma 8 fő, ismert vesztesége 0 fő. Státusza: Aktív. Az egység tagjai legfeljebb hat órán át maradhatnak alvás közeli állapotban."
+      ],
+      "equipment": [
+        "rémálom-szűrő",
+        "EEG-jelölő",
+        "vészébresztő",
+        "sötétítő konténer"
+      ],
+      "operations": [
+        {
+          "title": "Egy álomlaborban – bevetési jelentés",
+          "text": "A Dream-3 egy álomlaborban végzett bevetést, ahol álom- és alvási anomáliák jelentkeztek. Az egység rémálom-szűrő és EEG-jelölő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy mélyálom-kísérlet helyszínén – bevetési jelentés",
+          "text": "A Dream-3 egy mélyálom-kísérlet helyszínén végzett bevetést, ahol álom- és alvási anomáliák jelentkeztek. Az egység rémálom-szűrő és EEG-jelölő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1980",
+      "strength": "8 fő",
+      "losses": "0 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Dream-4",
+      "slug": "dream-4",
+      "order": 53,
+      "name": "Ébren Tartók",
+      "category": "Álom, alvás és rémálom",
+      "category_key": "dreams",
+      "role": "A Dream-4 („Ébren Tartók”) mobilis feladatcsoport. Működési területe: Álom, alvás és rémálom. Fő feladata álmatlanságot és ébrenlétet fertőző anomáliák izolálása.",
+      "motto": "Az ébrenlét is álom.",
+      "description": [
+        "A Dream-4 („Ébren Tartók”) mobilis feladatcsoport. Működési területe: Álom, alvás és rémálom. Fő feladata álmatlanságot és ébrenlétet fertőző anomáliák izolálása.",
+        "A csoportot álom- és alvási anomáliák kezelésére képezték ki. Bevetései során vészébresztő, sötétítő konténer és alvásszkenner használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Dream-4 1981 óta működik. Jelenlegi létszáma 13 fő, ismert vesztesége 1 fő. Státusza: Feltöltés alatt. Az egység tagjai legfeljebb hat órán át maradhatnak alvás közeli állapotban."
+      ],
+      "equipment": [
+        "vészébresztő",
+        "sötétítő konténer",
+        "alvásszkenner",
+        "álomnapló"
+      ],
+      "operations": [
+        {
+          "title": "Egy éjszakai kollégiumban – bevetési jelentés",
+          "text": "A Dream-4 egy éjszakai kollégiumban végzett bevetést, ahol álom- és alvási anomáliák jelentkeztek. Az egység vészébresztő és sötétítő konténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy alvóklinikán – bevetési jelentés",
+          "text": "A Dream-4 egy alvóklinikán végzett bevetést, ahol álom- és alvási anomáliák jelentkeztek. Az egység vészébresztő és sötétítő konténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1981",
+      "strength": "13 fő",
+      "losses": "1 fő",
+      "status": "Feltöltés alatt"
+    },
+    {
+      "code": "Dream-5",
+      "slug": "dream-5",
+      "order": 54,
+      "name": "Mélyálom Őrei",
+      "category": "Álom, alvás és rémálom",
+      "category_key": "dreams",
+      "role": "A Dream-5 („Mélyálom Őrei”) mobilis feladatcsoport. Működési területe: Álom, alvás és rémálom. Fő feladata mélyálomba süllyesztő entitások visszaszorítása.",
+      "motto": "A mélyben nincs hajnal.",
+      "description": [
+        "A Dream-5 („Mélyálom Őrei”) mobilis feladatcsoport. Működési területe: Álom, alvás és rémálom. Fő feladata mélyálomba süllyesztő entitások visszaszorítása.",
+        "A csoportot álom- és alvási anomáliák kezelésére képezték ki. Bevetései során alvásszkenner, álomnapló és ébren tartó szer használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Dream-5 1982 óta működik. Jelenlegi létszáma 18 fő, ismert vesztesége 2 fő. Státusza: Aktív. Az egység tagjai legfeljebb hat órán át maradhatnak alvás közeli állapotban."
+      ],
+      "equipment": [
+        "alvásszkenner",
+        "álomnapló",
+        "ébren tartó szer",
+        "hordozható altatókamra"
+      ],
+      "operations": [
+        {
+          "title": "Egy mélyálom-kísérlet helyszínén – bevetési jelentés",
+          "text": "A Dream-5 egy mélyálom-kísérlet helyszínén végzett bevetést, ahol álom- és alvási anomáliák jelentkeztek. Az egység alvásszkenner és álomnapló segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy elhagyott szanatóriumban – bevetési jelentés",
+          "text": "A Dream-5 egy elhagyott szanatóriumban végzett bevetést, ahol álom- és alvási anomáliák jelentkeztek. Az egység alvásszkenner és álomnapló segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1982",
+      "strength": "18 fő",
+      "losses": "2 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Mnemo-1",
+      "slug": "mnemo-1",
+      "order": 55,
+      "name": "Emlékrablók",
+      "category": "Emlékek, identitás és személyiség",
+      "category_key": "memory",
+      "role": "A Mnemo-1 („Emlékrablók”) mobilis feladatcsoport. Működési területe: Emlékek, identitás és személyiség. Fő feladata emlékeket elrabló entitások izolálása.",
+      "motto": "Az emlék nem a tiéd.",
+      "description": [
+        "A Mnemo-1 („Emlékrablók”) mobilis feladatcsoport. Működési területe: Emlékek, identitás és személyiség. Fő feladata emlékeket elrabló entitások izolálása.",
+        "A csoportot emlék- és identitásanomáliák kezelésére képezték ki. Bevetései során memória-szkenner, emlékizoláló kapszula és agyi aktivitásmérő használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Mnemo-1 1983 óta működik. Jelenlegi létszáma 25 fő, ismert vesztesége 3 fő. Státusza: Aktív. A bevetés után minden ügynöknek független emlékellenőrzésen kell átesnie."
+      ],
+      "equipment": [
+        "memória-szkenner",
+        "emlékizoláló kapszula",
+        "agyi aktivitásmérő",
+        "identitásnapló"
+      ],
+      "operations": [
+        {
+          "title": "Egy emlékklinikán – bevetési jelentés",
+          "text": "A Mnemo-1 egy emlékklinikán végzett bevetést, ahol emlék- és identitásanomáliák jelentkeztek. Az egység memória-szkenner és emlékizoláló kapszula segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy identitáskutató laborban – bevetési jelentés",
+          "text": "A Mnemo-1 egy identitáskutató laborban végzett bevetést, ahol emlék- és identitásanomáliák jelentkeztek. Az egység memória-szkenner és emlékizoláló kapszula segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1983",
+      "strength": "25 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Mnemo-2",
+      "slug": "mnemo-2",
+      "order": 56,
+      "name": "Felejtés Kertészei",
+      "category": "Emlékek, identitás és személyiség",
+      "category_key": "memory",
+      "role": "A Mnemo-2 („Felejtés Kertészei”) mobilis feladatcsoport. Működési területe: Emlékek, identitás és személyiség. Fő feladata felejtést terjesztő növényi és kémiai anomáliák felszámolása.",
+      "motto": "Aki felejt, újra él.",
+      "description": [
+        "A Mnemo-2 („Felejtés Kertészei”) mobilis feladatcsoport. Működési területe: Emlékek, identitás és személyiség. Fő feladata felejtést terjesztő növényi és kémiai anomáliák felszámolása.",
+        "A csoportot emlék- és identitásanomáliák kezelésére képezték ki. Bevetései során agyi aktivitásmérő, identitásnapló és amnéziagránát használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Mnemo-2 1984 óta működik. Jelenlegi létszáma 10 fő, ismert vesztesége 0 fő. Státusza: Aktív. A bevetés után minden ügynöknek független emlékellenőrzésen kell átesnie."
+      ],
+      "equipment": [
+        "agyi aktivitásmérő",
+        "identitásnapló",
+        "amnéziagránát",
+        "tükörfólia"
+      ],
+      "operations": [
+        {
+          "title": "Egy elhagyott elmegyógyintézetben – bevetési jelentés",
+          "text": "A Mnemo-2 egy elhagyott elmegyógyintézetben végzett bevetést, ahol emlék- és identitásanomáliák jelentkeztek. Az egység agyi aktivitásmérő és identitásnapló segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy tükörszínházban – bevetési jelentés",
+          "text": "A Mnemo-2 egy tükörszínházban végzett bevetést, ahol emlék- és identitásanomáliák jelentkeztek. Az egység agyi aktivitásmérő és identitásnapló segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1984",
+      "strength": "10 fő",
+      "losses": "0 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Mnemo-3",
+      "slug": "mnemo-3",
+      "order": 57,
+      "name": "Identitásvarrók",
+      "category": "Emlékek, identitás és személyiség",
+      "category_key": "memory",
+      "role": "A Mnemo-3 („Identitásvarrók”) mobilis feladatcsoport. Működési területe: Emlékek, identitás és személyiség. Fő feladata identitást átíró és személyiséget cserélő jelenségek kezelése.",
+      "motto": "Az identitás varrás.",
+      "description": [
+        "A Mnemo-3 („Identitásvarrók”) mobilis feladatcsoport. Működési területe: Emlékek, identitás és személyiség. Fő feladata identitást átíró és személyiséget cserélő jelenségek kezelése.",
+        "A csoportot emlék- és identitásanomáliák kezelésére képezték ki. Bevetései során amnéziagránát, tükörfólia és felejtésgátló használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Mnemo-3 1985 óta működik. Jelenlegi létszáma 15 fő, ismert vesztesége 1 fő. Státusza: Feltöltés alatt. A bevetés után minden ügynöknek független emlékellenőrzésen kell átesnie."
+      ],
+      "equipment": [
+        "amnéziagránát",
+        "tükörfólia",
+        "felejtésgátló",
+        "vészjegyzet"
+      ],
+      "operations": [
+        {
+          "title": "Egy identitáskutató laborban – bevetési jelentés",
+          "text": "A Mnemo-3 egy identitáskutató laborban végzett bevetést, ahol emlék- és identitásanomáliák jelentkeztek. Az egység amnéziagránát és tükörfólia segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy feledéskertben – bevetési jelentés",
+          "text": "A Mnemo-3 egy feledéskertben végzett bevetést, ahol emlék- és identitásanomáliák jelentkeztek. Az egység amnéziagránát és tükörfólia segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1985",
+      "strength": "15 fő",
+      "losses": "1 fő",
+      "status": "Feltöltés alatt"
+    },
+    {
+      "code": "Mnemo-4",
+      "slug": "mnemo-4",
+      "order": 58,
+      "name": "Tükörén",
+      "category": "Emlékek, identitás és személyiség",
+      "category_key": "memory",
+      "role": "A Mnemo-4 („Tükörén”) mobilis feladatcsoport. Működési területe: Emlékek, identitás és személyiség. Fő feladata tükörén át más személyt mutató entitások begyűjtése.",
+      "motto": "A tükör más emléket mutat.",
+      "description": [
+        "A Mnemo-4 („Tükörén”) mobilis feladatcsoport. Működési területe: Emlékek, identitás és személyiség. Fő feladata tükörén át más személyt mutató entitások begyűjtése.",
+        "A csoportot emlék- és identitásanomáliák kezelésére képezték ki. Bevetései során felejtésgátló, vészjegyzet és memória-szkenner használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Mnemo-4 1986 óta működik. Jelenlegi létszáma 20 fő, ismert vesztesége 2 fő. Státusza: Aktív. A bevetés után minden ügynöknek független emlékellenőrzésen kell átesnie."
+      ],
+      "equipment": [
+        "felejtésgátló",
+        "vészjegyzet",
+        "memória-szkenner",
+        "emlékizoláló kapszula"
+      ],
+      "operations": [
+        {
+          "title": "Egy tükörszínházban – bevetési jelentés",
+          "text": "A Mnemo-4 egy tükörszínházban végzett bevetést, ahol emlék- és identitásanomáliák jelentkeztek. Az egység felejtésgátló és vészjegyzet segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy emlékklinikán – bevetési jelentés",
+          "text": "A Mnemo-4 egy emlékklinikán végzett bevetést, ahol emlék- és identitásanomáliák jelentkeztek. Az egység felejtésgátló és vészjegyzet segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1986",
+      "strength": "20 fő",
+      "losses": "2 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Mnemo-5",
+      "slug": "mnemo-5",
+      "order": 59,
+      "name": "Feledéskéreg",
+      "category": "Emlékek, identitás és személyiség",
+      "category_key": "memory",
+      "role": "A Mnemo-5 („Feledéskéreg”) mobilis feladatcsoport. Működési területe: Emlékek, identitás és személyiség. Fő feladata emlékeket kéregként magukra rakó anomáliák feltárása.",
+      "motto": "A feledés is növekszik.",
+      "description": [
+        "A Mnemo-5 („Feledéskéreg”) mobilis feladatcsoport. Működési területe: Emlékek, identitás és személyiség. Fő feladata emlékeket kéregként magukra rakó anomáliák feltárása.",
+        "A csoportot emlék- és identitásanomáliák kezelésére képezték ki. Bevetései során memória-szkenner, emlékizoláló kapszula és agyi aktivitásmérő használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Mnemo-5 1987 óta működik. Jelenlegi létszáma 25 fő, ismert vesztesége 3 fő. Státusza: Aktív. A bevetés után minden ügynöknek független emlékellenőrzésen kell átesnie."
+      ],
+      "equipment": [
+        "memória-szkenner",
+        "emlékizoláló kapszula",
+        "agyi aktivitásmérő",
+        "identitásnapló"
+      ],
+      "operations": [
+        {
+          "title": "Egy feledéskertben – bevetési jelentés",
+          "text": "A Mnemo-5 egy feledéskertben végzett bevetést, ahol emlék- és identitásanomáliák jelentkeztek. Az egység memória-szkenner és emlékizoláló kapszula segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy elhagyott elmegyógyintézetben – bevetési jelentés",
+          "text": "A Mnemo-5 egy elhagyott elmegyógyintézetben végzett bevetést, ahol emlék- és identitásanomáliák jelentkeztek. Az egység memória-szkenner és emlékizoláló kapszula segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1987",
+      "strength": "25 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Cradle-1",
+      "slug": "cradle-1",
+      "order": 60,
+      "name": "Bábszínház",
+      "category": "Gyermekkor, babák és játékok",
+      "category_key": "childhood",
+      "role": "A Cradle-1 („Bábszínház”) mobilis feladatcsoport. Működési területe: Gyermekkor, babák és játékok. Fő feladata életre kelt babák és bábok begyűjtése.",
+      "motto": "A játék nem játék.",
+      "description": [
+        "A Cradle-1 („Bábszínház”) mobilis feladatcsoport. Működési területe: Gyermekkor, babák és játékok. Fő feladata életre kelt babák és bábok begyűjtése.",
+        "A csoportot gyermekkori és játék-anomáliák kezelésére képezték ki. Bevetései során bábfejelszerelés, zárt játékkonténer és gyermekpszichológus használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Cradle-1 1988 óta működik. Jelenlegi létszáma 12 fő, ismert vesztesége 0 fő. Státusza: Aktív. Az egység tagjai kötelesek a helyszínen talált gyermekjátékokat érintés nélkül begyűjteni."
+      ],
+      "equipment": [
+        "bábfejelszerelés",
+        "zárt játékkonténer",
+        "gyermekpszichológus",
+        "mesekönyv-szkenner"
+      ],
+      "operations": [
+        {
+          "title": "Egy elhagyott bábszínházban – bevetési jelentés",
+          "text": "A Cradle-1 egy elhagyott bábszínházban végzett bevetést, ahol gyermekkori és játék-anomáliák jelentkeztek. Az egység bábfejelszerelés és zárt játékkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy kísértetjárta óvodában – bevetési jelentés",
+          "text": "A Cradle-1 egy kísértetjárta óvodában végzett bevetést, ahol gyermekkori és játék-anomáliák jelentkeztek. Az egység bábfejelszerelés és zárt játékkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1988",
+      "strength": "12 fő",
+      "losses": "0 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Cradle-2",
+      "slug": "cradle-2",
+      "order": 61,
+      "name": "Elveszett Játékok",
+      "category": "Gyermekkor, babák és játékok",
+      "category_key": "childhood",
+      "role": "A Cradle-2 („Elveszett Játékok”) mobilis feladatcsoport. Működési területe: Gyermekkor, babák és játékok. Fő feladata eltűnt gyermekek után maradt játékok izolálása.",
+      "motto": "A báb mindig visszanéz.",
+      "description": [
+        "A Cradle-2 („Elveszett Játékok”) mobilis feladatcsoport. Működési területe: Gyermekkor, babák és játékok. Fő feladata eltűnt gyermekek után maradt játékok izolálása.",
+        "A csoportot gyermekkori és játék-anomáliák kezelésére képezték ki. Bevetései során gyermekpszichológus, mesekönyv-szkenner és hinta-zároló használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Cradle-2 1989 óta működik. Jelenlegi létszáma 17 fő, ismert vesztesége 1 fő. Státusza: Feltöltés alatt. Az egység tagjai kötelesek a helyszínen talált gyermekjátékokat érintés nélkül begyűjteni."
+      ],
+      "equipment": [
+        "gyermekpszichológus",
+        "mesekönyv-szkenner",
+        "hinta-zároló",
+        "éjszakai fény"
+      ],
+      "operations": [
+        {
+          "title": "Egy vidámparkban – bevetési jelentés",
+          "text": "A Cradle-2 egy vidámparkban végzett bevetést, ahol gyermekkori és játék-anomáliák jelentkeztek. Az egység gyermekpszichológus és mesekönyv-szkenner segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy játékgyárban – bevetési jelentés",
+          "text": "A Cradle-2 egy játékgyárban végzett bevetést, ahol gyermekkori és játék-anomáliák jelentkeztek. Az egység gyermekpszichológus és mesekönyv-szkenner segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1989",
+      "strength": "17 fő",
+      "losses": "1 fő",
+      "status": "Feltöltés alatt"
+    },
+    {
+      "code": "Cradle-3",
+      "slug": "cradle-3",
+      "order": 62,
+      "name": "Kárhozat Hintái",
+      "category": "Gyermekkor, babák és játékok",
+      "category_key": "childhood",
+      "role": "A Cradle-3 („Kárhozat Hintái”) mobilis feladatcsoport. Működési területe: Gyermekkor, babák és játékok. Fő feladata kárhozatos hintákat és játszótereket felszámolása.",
+      "motto": "Aki hintázik, nem száll le.",
+      "description": [
+        "A Cradle-3 („Kárhozat Hintái”) mobilis feladatcsoport. Működési területe: Gyermekkor, babák és játékok. Fő feladata kárhozatos hintákat és játszótereket felszámolása.",
+        "A csoportot gyermekkori és játék-anomáliák kezelésére képezték ki. Bevetései során hinta-zároló, éjszakai fény és plüssminta-készlet használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Cradle-3 1990 óta működik. Jelenlegi létszáma 22 fő, ismert vesztesége 2 fő. Státusza: Aktív. Az egység tagjai kötelesek a helyszínen talált gyermekjátékokat érintés nélkül begyűjteni."
+      ],
+      "equipment": [
+        "hinta-zároló",
+        "éjszakai fény",
+        "plüssminta-készlet",
+        "vészjáték"
+      ],
+      "operations": [
+        {
+          "title": "Egy kísértetjárta óvodában – bevetési jelentés",
+          "text": "A Cradle-3 egy kísértetjárta óvodában végzett bevetést, ahol gyermekkori és játék-anomáliák jelentkeztek. Az egység hinta-zároló és éjszakai fény segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy elhagyott gyermekszobában – bevetési jelentés",
+          "text": "A Cradle-3 egy elhagyott gyermekszobában végzett bevetést, ahol gyermekkori és játék-anomáliák jelentkeztek. Az egység hinta-zároló és éjszakai fény segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1990",
+      "strength": "22 fő",
+      "losses": "2 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Cradle-4",
+      "slug": "cradle-4",
+      "order": 63,
+      "name": "Mesekönyv Őrei",
+      "category": "Gyermekkor, babák és játékok",
+      "category_key": "childhood",
+      "role": "A Cradle-4 („Mesekönyv Őrei”) mobilis feladatcsoport. Működési területe: Gyermekkor, babák és játékok. Fő feladata mesekönyvekből kilépő entitások elfogása.",
+      "motto": "A mese véget ér.",
+      "description": [
+        "A Cradle-4 („Mesekönyv Őrei”) mobilis feladatcsoport. Működési területe: Gyermekkor, babák és játékok. Fő feladata mesekönyvekből kilépő entitások elfogása.",
+        "A csoportot gyermekkori és játék-anomáliák kezelésére képezték ki. Bevetései során plüssminta-készlet, vészjáték és bábfejelszerelés használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Cradle-4 1991 óta működik. Jelenlegi létszáma 27 fő, ismert vesztesége 3 fő. Státusza: Aktív. Az egység tagjai kötelesek a helyszínen talált gyermekjátékokat érintés nélkül begyűjteni."
+      ],
+      "equipment": [
+        "plüssminta-készlet",
+        "vészjáték",
+        "bábfejelszerelés",
+        "zárt játékkonténer"
+      ],
+      "operations": [
+        {
+          "title": "Egy játékgyárban – bevetési jelentés",
+          "text": "A Cradle-4 egy játékgyárban végzett bevetést, ahol gyermekkori és játék-anomáliák jelentkeztek. Az egység plüssminta-készlet és vészjáték segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy elhagyott bábszínházban – bevetési jelentés",
+          "text": "A Cradle-4 egy elhagyott bábszínházban végzett bevetést, ahol gyermekkori és játék-anomáliák jelentkeztek. Az egység plüssminta-készlet és vészjáték segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1991",
+      "strength": "27 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Cradle-5",
+      "slug": "cradle-5",
+      "order": 64,
+      "name": "Gyermekszoba",
+      "category": "Gyermekkor, babák és játékok",
+      "category_key": "childhood",
+      "role": "A Cradle-5 („Gyermekszoba”) mobilis feladatcsoport. Működési területe: Gyermekkor, babák és játékok. Fő feladata gyermekszobákat utánzó csapdák feltárása.",
+      "motto": "A szoba emlékszik.",
+      "description": [
+        "A Cradle-5 („Gyermekszoba”) mobilis feladatcsoport. Működési területe: Gyermekkor, babák és játékok. Fő feladata gyermekszobákat utánzó csapdák feltárása.",
+        "A csoportot gyermekkori és játék-anomáliák kezelésére képezték ki. Bevetései során bábfejelszerelés, zárt játékkonténer és gyermekpszichológus használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Cradle-5 1992 óta működik. Jelenlegi létszáma 12 fő, ismert vesztesége 0 fő. Státusza: Aktív. Az egység tagjai kötelesek a helyszínen talált gyermekjátékokat érintés nélkül begyűjteni."
+      ],
+      "equipment": [
+        "bábfejelszerelés",
+        "zárt játékkonténer",
+        "gyermekpszichológus",
+        "mesekönyv-szkenner"
+      ],
+      "operations": [
+        {
+          "title": "Egy elhagyott gyermekszobában – bevetési jelentés",
+          "text": "A Cradle-5 egy elhagyott gyermekszobában végzett bevetést, ahol gyermekkori és játék-anomáliák jelentkeztek. Az egység bábfejelszerelés és zárt játékkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy vidámparkban – bevetési jelentés",
+          "text": "A Cradle-5 egy vidámparkban végzett bevetést, ahol gyermekkori és játék-anomáliák jelentkeztek. Az egység bábfejelszerelés és zárt játékkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1992",
+      "strength": "12 fő",
+      "losses": "0 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Gambit-1",
+      "slug": "gambit-1",
+      "order": 65,
+      "name": "Bábuvarázslók",
+      "category": "Társasjáték, verseny és stratégia",
+      "category_key": "games",
+      "role": "A Gambit-1 („Bábuvarázslók”) mobilis feladatcsoport. Működési területe: Társasjáték, verseny és stratégia. Fő feladata élő bábukat mozgató társasjátékok izolálása.",
+      "motto": "A bábu nem léphet vissza.",
+      "description": [
+        "A Gambit-1 („Bábuvarázslók”) mobilis feladatcsoport. Működési területe: Társasjáték, verseny és stratégia. Fő feladata élő bábukat mozgató társasjátékok izolálása.",
+        "A csoportot játék- és stratégiai anomáliák kezelésére képezték ki. Bevetései során játéktábla-szkenner, bábujelölő és kockaelemző használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Gambit-1 1993 óta működik. Jelenlegi létszáma 19 fő, ismert vesztesége 1 fő. Státusza: Feltöltés alatt. Az egység csak akkor lép be, ha a játék szabályai dokumentáltak."
+      ],
+      "equipment": [
+        "játéktábla-szkenner",
+        "bábujelölő",
+        "kockaelemző",
+        "stratégiai napló"
+      ],
+      "operations": [
+        {
+          "title": "Egy elhagyott játékteremben – bevetési jelentés",
+          "text": "A Gambit-1 egy elhagyott játékteremben végzett bevetést, ahol játék- és stratégiai anomáliák jelentkeztek. Az egység játéktábla-szkenner és bábujelölő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy társasjáték-barlangban – bevetési jelentés",
+          "text": "A Gambit-1 egy társasjáték-barlangban végzett bevetést, ahol játék- és stratégiai anomáliák jelentkeztek. Az egység játéktábla-szkenner és bábujelölő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1993",
+      "strength": "19 fő",
+      "losses": "1 fő",
+      "status": "Feltöltés alatt"
+    },
+    {
+      "code": "Gambit-2",
+      "slug": "gambit-2",
+      "order": 66,
+      "name": "Sakkmesterek",
+      "category": "Társasjáték, verseny és stratégia",
+      "category_key": "games",
+      "role": "A Gambit-2 („Sakkmesterek”) mobilis feladatcsoport. Működési területe: Társasjáték, verseny és stratégia. Fő feladata sakkmeccseken át támadó entitások elfogása.",
+      "motto": "A sakk nem enged.",
+      "description": [
+        "A Gambit-2 („Sakkmesterek”) mobilis feladatcsoport. Működési területe: Társasjáték, verseny és stratégia. Fő feladata sakkmeccseken át támadó entitások elfogása.",
+        "A csoportot játék- és stratégiai anomáliák kezelésére képezték ki. Bevetései során kockaelemző, stratégiai napló és zárt játékasztal használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Gambit-2 1994 óta működik. Jelenlegi létszáma 24 fő, ismert vesztesége 2 fő. Státusza: Aktív. Az egység csak akkor lép be, ha a játék szabályai dokumentáltak."
+      ],
+      "equipment": [
+        "kockaelemző",
+        "stratégiai napló",
+        "zárt játékasztal",
+        "vészlépés"
+      ],
+      "operations": [
+        {
+          "title": "Egy sakkklubban – bevetési jelentés",
+          "text": "A Gambit-2 egy sakkklubban végzett bevetést, ahol játék- és stratégiai anomáliák jelentkeztek. Az egység kockaelemző és stratégiai napló segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy stratégiai laborban – bevetési jelentés",
+          "text": "A Gambit-2 egy stratégiai laborban végzett bevetést, ahol játék- és stratégiai anomáliák jelentkeztek. Az egység kockaelemző és stratégiai napló segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1994",
+      "strength": "24 fő",
+      "losses": "2 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Gambit-3",
+      "slug": "gambit-3",
+      "order": 67,
+      "name": "Kockavetők",
+      "category": "Társasjáték, verseny és stratégia",
+      "category_key": "games",
+      "role": "A Gambit-3 („Kockavetők”) mobilis feladatcsoport. Működési területe: Társasjáték, verseny és stratégia. Fő feladata kockavetéssel sorsot író játékok begyűjtése.",
+      "motto": "A kocka már el van vetve.",
+      "description": [
+        "A Gambit-3 („Kockavetők”) mobilis feladatcsoport. Működési területe: Társasjáték, verseny és stratégia. Fő feladata kockavetéssel sorsot író játékok begyűjtése.",
+        "A csoportot játék- és stratégiai anomáliák kezelésére képezték ki. Bevetései során zárt játékasztal, vészlépés és időmérő használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Gambit-3 1995 óta működik. Jelenlegi létszáma 9 fő, ismert vesztesége 3 fő. Státusza: Aktív. Az egység csak akkor lép be, ha a játék szabályai dokumentáltak."
+      ],
+      "equipment": [
+        "zárt játékasztal",
+        "vészlépés",
+        "időmérő",
+        "figurakonténer"
+      ],
+      "operations": [
+        {
+          "title": "Egy társasjáték-barlangban – bevetési jelentés",
+          "text": "A Gambit-3 egy társasjáték-barlangban végzett bevetést, ahol játék- és stratégiai anomáliák jelentkeztek. Az egység zárt játékasztal és vészlépés segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy végjáték-arzénumban – bevetési jelentés",
+          "text": "A Gambit-3 egy végjáték-arzénumban végzett bevetést, ahol játék- és stratégiai anomáliák jelentkeztek. Az egység zárt játékasztal és vészlépés segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1995",
+      "strength": "9 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Gambit-4",
+      "slug": "gambit-4",
+      "order": 68,
+      "name": "Stratégák Asztala",
+      "category": "Társasjáték, verseny és stratégia",
+      "category_key": "games",
+      "role": "A Gambit-4 („Stratégák Asztala”) mobilis feladatcsoport. Működési területe: Társasjáték, verseny és stratégia. Fő feladata stratégiai asztalokat utánzó csapdák felszámolása.",
+      "motto": "A stratégia csapda.",
+      "description": [
+        "A Gambit-4 („Stratégák Asztala”) mobilis feladatcsoport. Működési területe: Társasjáték, verseny és stratégia. Fő feladata stratégiai asztalokat utánzó csapdák felszámolása.",
+        "A csoportot játék- és stratégiai anomáliák kezelésére képezték ki. Bevetései során időmérő, figurakonténer és játéktábla-szkenner használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Gambit-4 1996 óta működik. Jelenlegi létszáma 14 fő, ismert vesztesége 0 fő. Státusza: Aktív. Az egység csak akkor lép be, ha a játék szabályai dokumentáltak."
+      ],
+      "equipment": [
+        "időmérő",
+        "figurakonténer",
+        "játéktábla-szkenner",
+        "bábujelölő"
+      ],
+      "operations": [
+        {
+          "title": "Egy stratégiai laborban – bevetési jelentés",
+          "text": "A Gambit-4 egy stratégiai laborban végzett bevetést, ahol játék- és stratégiai anomáliák jelentkeztek. Az egység időmérő és figurakonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy elhagyott játékteremben – bevetési jelentés",
+          "text": "A Gambit-4 egy elhagyott játékteremben végzett bevetést, ahol játék- és stratégiai anomáliák jelentkeztek. Az egység időmérő és figurakonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1996",
+      "strength": "14 fő",
+      "losses": "0 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Gambit-5",
+      "slug": "gambit-5",
+      "order": 69,
+      "name": "Végjáték",
+      "category": "Társasjáték, verseny és stratégia",
+      "category_key": "games",
+      "role": "A Gambit-5 („Végjáték”) mobilis feladatcsoport. Működési területe: Társasjáték, verseny és stratégia. Fő feladata végjátékokat kikényszerítő anomáliák lezárása.",
+      "motto": "A végjáték mindig jön.",
+      "description": [
+        "A Gambit-5 („Végjáték”) mobilis feladatcsoport. Működési területe: Társasjáték, verseny és stratégia. Fő feladata végjátékokat kikényszerítő anomáliák lezárása.",
+        "A csoportot játék- és stratégiai anomáliák kezelésére képezték ki. Bevetései során játéktábla-szkenner, bábujelölő és kockaelemző használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Gambit-5 1997 óta működik. Jelenlegi létszáma 19 fő, ismert vesztesége 1 fő. Státusza: Aktív. Az egység csak akkor lép be, ha a játék szabályai dokumentáltak."
+      ],
+      "equipment": [
+        "játéktábla-szkenner",
+        "bábujelölő",
+        "kockaelemző",
+        "stratégiai napló"
+      ],
+      "operations": [
+        {
+          "title": "Egy végjáték-arzénumban – bevetési jelentés",
+          "text": "A Gambit-5 egy végjáték-arzénumban végzett bevetést, ahol játék- és stratégiai anomáliák jelentkeztek. Az egység játéktábla-szkenner és bábujelölő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy sakkklubban – bevetési jelentés",
+          "text": "A Gambit-5 egy sakkklubban végzett bevetést, ahol játék- és stratégiai anomáliák jelentkeztek. Az egység játéktábla-szkenner és bábujelölő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1997",
+      "strength": "19 fő",
+      "losses": "1 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Babel-1",
+      "slug": "babel-1",
+      "order": 70,
+      "name": "Labirintusjárók",
+      "category": "Építészet, labirintus és város",
+      "category_key": "architecture",
+      "role": "A Babel-1 („Labirintusjárók”) mobilis feladatcsoport. Működési területe: Építészet, labirintus és város. Fő feladata végtelen labirintusok feltérképezése.",
+      "motto": "Minden fal mögött van egy másik.",
+      "description": [
+        "A Babel-1 („Labirintusjárók”) mobilis feladatcsoport. Működési területe: Építészet, labirintus és város. Fő feladata végtelen labirintusok feltérképezése.",
+        "A csoportot tér- és építészeti anomáliák kezelésére képezték ki. Bevetései során térszkenner, falbontó készlet és építészeti napló használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Babel-1 1998 óta működik. Jelenlegi létszáma 26 fő, ismert vesztesége 2 fő. Státusza: Aktív. Az egység minden bevetésen három, egymástól független térképet visz magával."
+      ],
+      "equipment": [
+        "térszkenner",
+        "falbontó készlet",
+        "építészeti napló",
+        "hordozható térkép"
+      ],
+      "operations": [
+        {
+          "title": "Egy végtelen labirintusban – bevetési jelentés",
+          "text": "A Babel-1 egy végtelen labirintusban végzett bevetést, ahol tér- és építészeti anomáliák jelentkeztek. Az egység térszkenner és falbontó készlet segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy nem-euklideszi épületben – bevetési jelentés",
+          "text": "A Babel-1 egy nem-euklideszi épületben végzett bevetést, ahol tér- és építészeti anomáliák jelentkeztek. Az egység térszkenner és falbontó készlet segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1998",
+      "strength": "26 fő",
+      "losses": "2 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Babel-2",
+      "slug": "babel-2",
+      "order": 71,
+      "name": "Falontúliak",
+      "category": "Építészet, labirintus és város",
+      "category_key": "architecture",
+      "role": "A Babel-2 („Falontúliak”) mobilis feladatcsoport. Működési területe: Építészet, labirintus és város. Fő feladata falakon túli terekből kilépő entitások elfogása.",
+      "motto": "Az ajtó nem arra nyílik.",
+      "description": [
+        "A Babel-2 („Falontúliak”) mobilis feladatcsoport. Működési területe: Építészet, labirintus és város. Fő feladata falakon túli terekből kilépő entitások elfogása.",
+        "A csoportot tér- és építészeti anomáliák kezelésére képezték ki. Bevetései során építészeti napló, hordozható térkép és ajtójelölő használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Babel-2 1999 óta működik. Jelenlegi létszáma 11 fő, ismert vesztesége 3 fő. Státusza: Aktív. Az egység minden bevetésen három, egymástól független térképet visz magával."
+      ],
+      "equipment": [
+        "építészeti napló",
+        "hordozható térkép",
+        "ajtójelölő",
+        "betonfúró"
+      ],
+      "operations": [
+        {
+          "title": "Egy elhagyott városházán – bevetési jelentés",
+          "text": "A Babel-2 egy elhagyott városházán végzett bevetést, ahol tér- és építészeti anomáliák jelentkeztek. Az egység építészeti napló és hordozható térkép segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy betonlabirintusban – bevetési jelentés",
+          "text": "A Babel-2 egy betonlabirintusban végzett bevetést, ahol tér- és építészeti anomáliák jelentkeztek. Az egység építészeti napló és hordozható térkép segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1999",
+      "strength": "11 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Babel-3",
+      "slug": "babel-3",
+      "order": 72,
+      "name": "Ajtókeresők",
+      "category": "Építészet, labirintus és város",
+      "category_key": "architecture",
+      "role": "A Babel-3 („Ajtókeresők”) mobilis feladatcsoport. Működési területe: Építészet, labirintus és város. Fő feladata nem létező ajtókat nyitó jelenségek lezárása.",
+      "motto": "A város lélegzik.",
+      "description": [
+        "A Babel-3 („Ajtókeresők”) mobilis feladatcsoport. Működési területe: Építészet, labirintus és város. Fő feladata nem létező ajtókat nyitó jelenségek lezárása.",
+        "A csoportot tér- és építészeti anomáliák kezelésére képezték ki. Bevetései során ajtójelölő, betonfúró és vészjelző használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Babel-3 2000 óta működik. Jelenlegi létszáma 16 fő, ismert vesztesége 0 fő. Státusza: Aktív. Az egység minden bevetésen három, egymástól független térképet visz magával."
+      ],
+      "equipment": [
+        "ajtójelölő",
+        "betonfúró",
+        "vészjelző",
+        "alaprajz-konténer"
+      ],
+      "operations": [
+        {
+          "title": "Egy nem-euklideszi épületben – bevetési jelentés",
+          "text": "A Babel-3 egy nem-euklideszi épületben végzett bevetést, ahol tér- és építészeti anomáliák jelentkeztek. Az egység ajtójelölő és betonfúró segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy hajtogatott utcában – bevetési jelentés",
+          "text": "A Babel-3 egy hajtogatott utcában végzett bevetést, ahol tér- és építészeti anomáliák jelentkeztek. Az egység ajtójelölő és betonfúró segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2000",
+      "strength": "16 fő",
+      "losses": "0 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Babel-4",
+      "slug": "babel-4",
+      "order": 73,
+      "name": "Városhajtogatók",
+      "category": "Építészet, labirintus és város",
+      "category_key": "architecture",
+      "role": "A Babel-4 („Városhajtogatók”) mobilis feladatcsoport. Működési területe: Építészet, labirintus és város. Fő feladata városokat hajtogató anomáliák izolálása.",
+      "motto": "A labirintus nem enged.",
+      "description": [
+        "A Babel-4 („Városhajtogatók”) mobilis feladatcsoport. Működési területe: Építészet, labirintus és város. Fő feladata városokat hajtogató anomáliák izolálása.",
+        "A csoportot tér- és építészeti anomáliák kezelésére képezték ki. Bevetései során vészjelző, alaprajz-konténer és térszkenner használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Babel-4 2001 óta működik. Jelenlegi létszáma 21 fő, ismert vesztesége 1 fő. Státusza: Aktív. Az egység minden bevetésen három, egymástól független térképet visz magával."
+      ],
+      "equipment": [
+        "vészjelző",
+        "alaprajz-konténer",
+        "térszkenner",
+        "falbontó készlet"
+      ],
+      "operations": [
+        {
+          "title": "Egy betonlabirintusban – bevetési jelentés",
+          "text": "A Babel-4 egy betonlabirintusban végzett bevetést, ahol tér- és építészeti anomáliák jelentkeztek. Az egység vészjelző és alaprajz-konténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy végtelen labirintusban – bevetési jelentés",
+          "text": "A Babel-4 egy végtelen labirintusban végzett bevetést, ahol tér- és építészeti anomáliák jelentkeztek. Az egység vészjelző és alaprajz-konténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2001",
+      "strength": "21 fő",
+      "losses": "1 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Babel-5",
+      "slug": "babel-5",
+      "order": 74,
+      "name": "Betonalapok",
+      "category": "Építészet, labirintus és város",
+      "category_key": "architecture",
+      "role": "A Babel-5 („Betonalapok”) mobilis feladatcsoport. Működési területe: Építészet, labirintus és város. Fő feladata betonalapokból épült csapdák feltárása.",
+      "motto": "Az alapok mélyebbek.",
+      "description": [
+        "A Babel-5 („Betonalapok”) mobilis feladatcsoport. Működési területe: Építészet, labirintus és város. Fő feladata betonalapokból épült csapdák feltárása.",
+        "A csoportot tér- és építészeti anomáliák kezelésére képezték ki. Bevetései során térszkenner, falbontó készlet és építészeti napló használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Babel-5 2002 óta működik. Jelenlegi létszáma 26 fő, ismert vesztesége 2 fő. Státusza: Átszervezés alatt. Az egység minden bevetésen három, egymástól független térképet visz magával."
+      ],
+      "equipment": [
+        "térszkenner",
+        "falbontó készlet",
+        "építészeti napló",
+        "hordozható térkép"
+      ],
+      "operations": [
+        {
+          "title": "Egy hajtogatott utcában – bevetési jelentés",
+          "text": "A Babel-5 egy hajtogatott utcában végzett bevetést, ahol tér- és építészeti anomáliák jelentkeztek. Az egység térszkenner és falbontó készlet segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy elhagyott városházán – bevetési jelentés",
+          "text": "A Babel-5 egy elhagyott városházán végzett bevetést, ahol tér- és építészeti anomáliák jelentkeztek. Az egység térszkenner és falbontó készlet segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2002",
+      "strength": "26 fő",
+      "losses": "2 fő",
+      "status": "Átszervezés alatt"
+    },
+    {
+      "code": "Transit-1",
+      "slug": "transit-1",
+      "order": 75,
+      "name": "Útvesztők",
+      "category": "Közlekedés, utak és utazás",
+      "category_key": "transit",
+      "role": "A Transit-1 („Útvesztők”) mobilis feladatcsoport. Működési területe: Közlekedés, utak és utazás. Fő feladata eltűnő utak és végtelen autópályák feltérképezése.",
+      "motto": "Az út mindig visz valahova.",
+      "description": [
+        "A Transit-1 („Útvesztők”) mobilis feladatcsoport. Működési területe: Közlekedés, utak és utazás. Fő feladata eltűnő utak és végtelen autópályák feltérképezése.",
+        "A csoportot közlekedési és útanomáliák kezelésére képezték ki. Bevetései során hordozható térkép, GPS-jelölő és sínzár használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Transit-1 2003 óta működik. Jelenlegi létszáma 13 fő, ismert vesztesége 3 fő. Státusza: Aktív. Az egység soha nem használja ugyanazt az útvonalat oda és vissza."
+      ],
+      "equipment": [
+        "hordozható térkép",
+        "GPS-jelölő",
+        "sínzár",
+        "hídvizsgáló"
+      ],
+      "operations": [
+        {
+          "title": "Egy eltűnő autópályán – bevetési jelentés",
+          "text": "A Transit-1 egy eltűnő autópályán végzett bevetést, ahol közlekedési és útanomáliák jelentkeztek. Az egység hordozható térkép és GPS-jelölő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy hídon – bevetési jelentés",
+          "text": "A Transit-1 egy hídon végzett bevetést, ahol közlekedési és útanomáliák jelentkeztek. Az egység hordozható térkép és GPS-jelölő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2003",
+      "strength": "13 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Transit-2",
+      "slug": "transit-2",
+      "order": 76,
+      "name": "Vasúti Kísértetek",
+      "category": "Közlekedés, utak és utazás",
+      "category_key": "transit",
+      "role": "A Transit-2 („Vasúti Kísértetek”) mobilis feladatcsoport. Működési területe: Közlekedés, utak és utazás. Fő feladata kísértetjárta vonatok és vasúti entitások elfogása.",
+      "motto": "A vonat nem áll meg.",
+      "description": [
+        "A Transit-2 („Vasúti Kísértetek”) mobilis feladatcsoport. Működési területe: Közlekedés, utak és utazás. Fő feladata kísértetjárta vonatok és vasúti entitások elfogása.",
+        "A csoportot közlekedési és útanomáliák kezelésére képezték ki. Bevetései során sínzár, hídvizsgáló és járműszkenner használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Transit-2 2004 óta működik. Jelenlegi létszáma 18 fő, ismert vesztesége 0 fő. Státusza: Aktív. Az egység soha nem használja ugyanazt az útvonalat oda és vissza."
+      ],
+      "equipment": [
+        "sínzár",
+        "hídvizsgáló",
+        "járműszkenner",
+        "vészjelző"
+      ],
+      "operations": [
+        {
+          "title": "Egy kísértetvonaton – bevetési jelentés",
+          "text": "A Transit-2 egy kísértetvonaton végzett bevetést, ahol közlekedési és útanomáliák jelentkeztek. Az egység sínzár és hídvizsgáló segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy földalatti pályaudvaron – bevetési jelentés",
+          "text": "A Transit-2 egy földalatti pályaudvaron végzett bevetést, ahol közlekedési és útanomáliák jelentkeztek. Az egység sínzár és hídvizsgáló segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2004",
+      "strength": "18 fő",
+      "losses": "0 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Transit-3",
+      "slug": "transit-3",
+      "order": 77,
+      "name": "Hídőrök",
+      "category": "Közlekedés, utak és utazás",
+      "category_key": "transit",
+      "role": "A Transit-3 („Hídőrök”) mobilis feladatcsoport. Működési területe: Közlekedés, utak és utazás. Fő feladata hidakon át terjedő anomáliák lezárása.",
+      "motto": "A híd alatt nincs semmi.",
+      "description": [
+        "A Transit-3 („Hídőrök”) mobilis feladatcsoport. Működési területe: Közlekedés, utak és utazás. Fő feladata hidakon át terjedő anomáliák lezárása.",
+        "A csoportot közlekedési és útanomáliák kezelésére képezték ki. Bevetései során járműszkenner, vészjelző és útvonalnapló használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Transit-3 2005 óta működik. Jelenlegi létszáma 23 fő, ismert vesztesége 1 fő. Státusza: Aktív. Az egység soha nem használja ugyanazt az útvonalat oda és vissza."
+      ],
+      "equipment": [
+        "járműszkenner",
+        "vészjelző",
+        "útvonalnapló",
+        "vontatókötél"
+      ],
+      "operations": [
+        {
+          "title": "Egy hídon – bevetési jelentés",
+          "text": "A Transit-3 egy hídon végzett bevetést, ahol közlekedési és útanomáliák jelentkeztek. Az egység járműszkenner és vészjelző segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy utolsó megállóban – bevetési jelentés",
+          "text": "A Transit-3 egy utolsó megállóban végzett bevetést, ahol közlekedési és útanomáliák jelentkeztek. Az egység járműszkenner és vészjelző segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2005",
+      "strength": "23 fő",
+      "losses": "1 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Transit-4",
+      "slug": "transit-4",
+      "order": 78,
+      "name": "Térkép nélküliek",
+      "category": "Közlekedés, utak és utazás",
+      "category_key": "transit",
+      "role": "A Transit-4 („Térkép nélküliek”) mobilis feladatcsoport. Működési területe: Közlekedés, utak és utazás. Fő feladata térkép nélküli utazókat elrabló jelenségek felszámolása.",
+      "motto": "Aki nem térképez, eltűnik.",
+      "description": [
+        "A Transit-4 („Térkép nélküliek”) mobilis feladatcsoport. Működési területe: Közlekedés, utak és utazás. Fő feladata térkép nélküli utazókat elrabló jelenségek felszámolása.",
+        "A csoportot közlekedési és útanomáliák kezelésére képezték ki. Bevetései során útvonalnapló, vontatókötél és hordozható térkép használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Transit-4 2006 óta működik. Jelenlegi létszáma 8 fő, ismert vesztesége 2 fő. Státusza: Átszervezés alatt. Az egység soha nem használja ugyanazt az útvonalat oda és vissza."
+      ],
+      "equipment": [
+        "útvonalnapló",
+        "vontatókötél",
+        "hordozható térkép",
+        "GPS-jelölő"
+      ],
+      "operations": [
+        {
+          "title": "Egy földalatti pályaudvaron – bevetési jelentés",
+          "text": "A Transit-4 egy földalatti pályaudvaron végzett bevetést, ahol közlekedési és útanomáliák jelentkeztek. Az egység útvonalnapló és vontatókötél segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy eltűnő autópályán – bevetési jelentés",
+          "text": "A Transit-4 egy eltűnő autópályán végzett bevetést, ahol közlekedési és útanomáliák jelentkeztek. Az egység útvonalnapló és vontatókötél segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2006",
+      "strength": "8 fő",
+      "losses": "2 fő",
+      "status": "Átszervezés alatt"
+    },
+    {
+      "code": "Transit-5",
+      "slug": "transit-5",
+      "order": 79,
+      "name": "Utolsó Megálló",
+      "category": "Közlekedés, utak és utazás",
+      "category_key": "transit",
+      "role": "A Transit-5 („Utolsó Megálló”) mobilis feladatcsoport. Működési területe: Közlekedés, utak és utazás. Fő feladata utolsó megállókat létrehozó csapdák feltárása.",
+      "motto": "Az utolsó megálló nem véletlen.",
+      "description": [
+        "A Transit-5 („Utolsó Megálló”) mobilis feladatcsoport. Működési területe: Közlekedés, utak és utazás. Fő feladata utolsó megállókat létrehozó csapdák feltárása.",
+        "A csoportot közlekedési és útanomáliák kezelésére képezték ki. Bevetései során hordozható térkép, GPS-jelölő és sínzár használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Transit-5 2007 óta működik. Jelenlegi létszáma 13 fő, ismert vesztesége 3 fő. Státusza: Aktív. Az egység soha nem használja ugyanazt az útvonalat oda és vissza."
+      ],
+      "equipment": [
+        "hordozható térkép",
+        "GPS-jelölő",
+        "sínzár",
+        "hídvizsgáló"
+      ],
+      "operations": [
+        {
+          "title": "Egy utolsó megállóban – bevetési jelentés",
+          "text": "A Transit-5 egy utolsó megállóban végzett bevetést, ahol közlekedési és útanomáliák jelentkeztek. Az egység hordozható térkép és GPS-jelölő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy kísértetvonaton – bevetési jelentés",
+          "text": "A Transit-5 egy kísértetvonaton végzett bevetést, ahol közlekedési és útanomáliák jelentkeztek. Az egység hordozható térkép és GPS-jelölő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2007",
+      "strength": "13 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Storm-1",
+      "slug": "storm-1",
+      "order": 80,
+      "name": "Viharmagok",
+      "category": "Időjárás, éghajlat és katasztrófa",
+      "category_key": "weather",
+      "role": "A Storm-1 („Viharmagok”) mobilis feladatcsoport. Működési területe: Időjárás, éghajlat és katasztrófa. Fő feladata időjárást irányító entitások izolálása.",
+      "motto": "Az ég nem kérdez.",
+      "description": [
+        "A Storm-1 („Viharmagok”) mobilis feladatcsoport. Működési területe: Időjárás, éghajlat és katasztrófa. Fő feladata időjárást irányító entitások izolálása.",
+        "A csoportot időjárási és éghajlati anomáliák kezelésére képezték ki. Bevetései során hordozható időjárás-állomás, villámhárító és jégoldó használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Storm-1 2008 óta működik. Jelenlegi létszáma 20 fő, ismert vesztesége 0 fő. Státusza: Aktív. A bevetés csak legalább két meteorológus jóváhagyásával indulhat."
+      ],
+      "equipment": [
+        "hordozható időjárás-állomás",
+        "villámhárító",
+        "jégoldó",
+        "szélmérő"
+      ],
+      "operations": [
+        {
+          "title": "Egy viharközpontban – bevetési jelentés",
+          "text": "A Storm-1 egy viharközpontban végzett bevetést, ahol időjárási és éghajlati anomáliák jelentkeztek. Az egység hordozható időjárás-állomás és villámhárító segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy jégvölgyben – bevetési jelentés",
+          "text": "A Storm-1 egy jégvölgyben végzett bevetést, ahol időjárási és éghajlati anomáliák jelentkeztek. Az egység hordozható időjárás-állomás és villámhárító segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2008",
+      "strength": "20 fő",
+      "losses": "0 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Storm-2",
+      "slug": "storm-2",
+      "order": 81,
+      "name": "Felhőszakadók",
+      "category": "Időjárás, éghajlat és katasztrófa",
+      "category_key": "weather",
+      "role": "A Storm-2 („Felhőszakadók”) mobilis feladatcsoport. Működési területe: Időjárás, éghajlat és katasztrófa. Fő feladata mesterséges felhőszakadásokat okozó anomáliák felszámolása.",
+      "motto": "Minden felhő hoz valamit.",
+      "description": [
+        "A Storm-2 („Felhőszakadók”) mobilis feladatcsoport. Működési területe: Időjárás, éghajlat és katasztrófa. Fő feladata mesterséges felhőszakadásokat okozó anomáliák felszámolása.",
+        "A csoportot időjárási és éghajlati anomáliák kezelésére képezték ki. Bevetései során jégoldó, szélmérő és felhőszkanner használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Storm-2 2009 óta működik. Jelenlegi létszáma 25 fő, ismert vesztesége 1 fő. Státusza: Aktív. A bevetés csak legalább két meteorológus jóváhagyásával indulhat."
+      ],
+      "equipment": [
+        "jégoldó",
+        "szélmérő",
+        "felhőszkanner",
+        "vészjelző"
+      ],
+      "operations": [
+        {
+          "title": "Egy elhagyott meteorológiai állomáson – bevetési jelentés",
+          "text": "A Storm-2 egy elhagyott meteorológiai állomáson végzett bevetést, ahol időjárási és éghajlati anomáliák jelentkeztek. Az egység jégoldó és szélmérő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy szélcsendes zónában – bevetési jelentés",
+          "text": "A Storm-2 egy szélcsendes zónában végzett bevetést, ahol időjárási és éghajlati anomáliák jelentkeztek. Az egység jégoldó és szélmérő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2009",
+      "strength": "25 fő",
+      "losses": "1 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Storm-3",
+      "slug": "storm-3",
+      "order": 82,
+      "name": "Jégcsapok",
+      "category": "Időjárás, éghajlat és katasztrófa",
+      "category_key": "weather",
+      "role": "A Storm-3 („Jégcsapok”) mobilis feladatcsoport. Működési területe: Időjárás, éghajlat és katasztrófa. Fő feladata jégcsapokból épült csapdák feltárása.",
+      "motto": "A jég megvár.",
+      "description": [
+        "A Storm-3 („Jégcsapok”) mobilis feladatcsoport. Működési területe: Időjárás, éghajlat és katasztrófa. Fő feladata jégcsapokból épült csapdák feltárása.",
+        "A csoportot időjárási és éghajlati anomáliák kezelésére képezték ki. Bevetései során felhőszkanner, vészjelző és hőmérő használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Storm-3 2010 óta működik. Jelenlegi létszáma 10 fő, ismert vesztesége 2 fő. Státusza: Átszervezés alatt. A bevetés csak legalább két meteorológus jóváhagyásával indulhat."
+      ],
+      "equipment": [
+        "felhőszkanner",
+        "vészjelző",
+        "hőmérő",
+        "zárt meteorológiai konténer"
+      ],
+      "operations": [
+        {
+          "title": "Egy jégvölgyben – bevetési jelentés",
+          "text": "A Storm-3 egy jégvölgyben végzett bevetést, ahol időjárási és éghajlati anomáliák jelentkeztek. Az egység felhőszkanner és vészjelző segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy villámgyűjtő toronyban – bevetési jelentés",
+          "text": "A Storm-3 egy villámgyűjtő toronyban végzett bevetést, ahol időjárási és éghajlati anomáliák jelentkeztek. Az egység felhőszkanner és vészjelző segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2010",
+      "strength": "10 fő",
+      "losses": "2 fő",
+      "status": "Átszervezés alatt"
+    },
+    {
+      "code": "Storm-4",
+      "slug": "storm-4",
+      "order": 83,
+      "name": "Szélcsend",
+      "category": "Időjárás, éghajlat és katasztrófa",
+      "category_key": "weather",
+      "role": "A Storm-4 („Szélcsend”) mobilis feladatcsoport. Működési területe: Időjárás, éghajlat és katasztrófa. Fő feladata szélcsendet terjesztő jelenségek lezárása.",
+      "motto": "A szélcsend is vihar.",
+      "description": [
+        "A Storm-4 („Szélcsend”) mobilis feladatcsoport. Működési területe: Időjárás, éghajlat és katasztrófa. Fő feladata szélcsendet terjesztő jelenségek lezárása.",
+        "A csoportot időjárási és éghajlati anomáliák kezelésére képezték ki. Bevetései során hőmérő, zárt meteorológiai konténer és hordozható időjárás-állomás használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Storm-4 2011 óta működik. Jelenlegi létszáma 15 fő, ismert vesztesége 3 fő. Státusza: Aktív. A bevetés csak legalább két meteorológus jóváhagyásával indulhat."
+      ],
+      "equipment": [
+        "hőmérő",
+        "zárt meteorológiai konténer",
+        "hordozható időjárás-állomás",
+        "villámhárító"
+      ],
+      "operations": [
+        {
+          "title": "Egy szélcsendes zónában – bevetési jelentés",
+          "text": "A Storm-4 egy szélcsendes zónában végzett bevetést, ahol időjárási és éghajlati anomáliák jelentkeztek. Az egység hőmérő és zárt meteorológiai konténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy viharközpontban – bevetési jelentés",
+          "text": "A Storm-4 egy viharközpontban végzett bevetést, ahol időjárási és éghajlati anomáliák jelentkeztek. Az egység hőmérő és zárt meteorológiai konténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2011",
+      "strength": "15 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Storm-5",
+      "slug": "storm-5",
+      "order": 84,
+      "name": "Villámvetők",
+      "category": "Időjárás, éghajlat és katasztrófa",
+      "category_key": "weather",
+      "role": "A Storm-5 („Villámvetők”) mobilis feladatcsoport. Működési területe: Időjárás, éghajlat és katasztrófa. Fő feladata villámokat irányító entitások elfogása.",
+      "motto": "A villám nem téved.",
+      "description": [
+        "A Storm-5 („Villámvetők”) mobilis feladatcsoport. Működési területe: Időjárás, éghajlat és katasztrófa. Fő feladata villámokat irányító entitások elfogása.",
+        "A csoportot időjárási és éghajlati anomáliák kezelésére képezték ki. Bevetései során hordozható időjárás-állomás, villámhárító és jégoldó használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Storm-5 2012 óta működik. Jelenlegi létszáma 20 fő, ismert vesztesége 0 fő. Státusza: Aktív. A bevetés csak legalább két meteorológus jóváhagyásával indulhat."
+      ],
+      "equipment": [
+        "hordozható időjárás-állomás",
+        "villámhárító",
+        "jégoldó",
+        "szélmérő"
+      ],
+      "operations": [
+        {
+          "title": "Egy villámgyűjtő toronyban – bevetési jelentés",
+          "text": "A Storm-5 egy villámgyűjtő toronyban végzett bevetést, ahol időjárási és éghajlati anomáliák jelentkeztek. Az egység hordozható időjárás-állomás és villámhárító segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy elhagyott meteorológiai állomáson – bevetési jelentés",
+          "text": "A Storm-5 egy elhagyott meteorológiai állomáson végzett bevetést, ahol időjárási és éghajlati anomáliák jelentkeztek. Az egység hordozható időjárás-állomás és villámhárító segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2012",
+      "strength": "20 fő",
+      "losses": "0 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Cairn-1",
+      "slug": "cairn-1",
+      "order": 85,
+      "name": "Kőszívűek",
+      "category": "Talaj, ásvány és földmély",
+      "category_key": "earth",
+      "role": "A Cairn-1 („Kőszívűek”) mobilis feladatcsoport. Működési területe: Talaj, ásvány és földmély. Fő feladata kőzetté váló entitások izolálása.",
+      "motto": "A kő emlékszik.",
+      "description": [
+        "A Cairn-1 („Kőszívűek”) mobilis feladatcsoport. Működési területe: Talaj, ásvány és földmély. Fő feladata kőzetté váló entitások izolálása.",
+        "A csoportot geológiai és mélységi anomáliák kezelésére képezték ki. Bevetései során geológiai szkenner, fúrófelszerelés és kőzetminta-konténer használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Cairn-1 2013 óta működik. Jelenlegi létszáma 27 fő, ismert vesztesége 1 fő. Státusza: Aktív. A bevetés után a felszínre hozott kőzetmintákat 24 órán át karanténban kell tartani."
+      ],
+      "equipment": [
+        "geológiai szkenner",
+        "fúrófelszerelés",
+        "kőzetminta-konténer",
+        "kristályjelölő"
+      ],
+      "operations": [
+        {
+          "title": "Egy elhagyott bányában – bevetési jelentés",
+          "text": "A Cairn-1 egy elhagyott bányában végzett bevetést, ahol geológiai és mélységi anomáliák jelentkeztek. Az egység geológiai szkenner és fúrófelszerelés segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy mélyfúrási platformon – bevetési jelentés",
+          "text": "A Cairn-1 egy mélyfúrási platformon végzett bevetést, ahol geológiai és mélységi anomáliák jelentkeztek. Az egység geológiai szkenner és fúrófelszerelés segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2013",
+      "strength": "27 fő",
+      "losses": "1 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Cairn-2",
+      "slug": "cairn-2",
+      "order": 86,
+      "name": "Kristályvér",
+      "category": "Talaj, ásvány és földmély",
+      "category_key": "earth",
+      "role": "A Cairn-2 („Kristályvér”) mobilis feladatcsoport. Működési területe: Talaj, ásvány és földmély. Fő feladata kristályokat növesztő anomáliák begyűjtése.",
+      "motto": "A kristály nem hazudik.",
+      "description": [
+        "A Cairn-2 („Kristályvér”) mobilis feladatcsoport. Működési területe: Talaj, ásvány és földmély. Fő feladata kristályokat növesztő anomáliák begyűjtése.",
+        "A csoportot geológiai és mélységi anomáliák kezelésére képezték ki. Bevetései során kőzetminta-konténer, kristályjelölő és mélységmérő használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Cairn-2 2014 óta működik. Jelenlegi létszáma 12 fő, ismert vesztesége 2 fő. Státusza: Átszervezés alatt. A bevetés után a felszínre hozott kőzetmintákat 24 órán át karanténban kell tartani."
+      ],
+      "equipment": [
+        "kőzetminta-konténer",
+        "kristályjelölő",
+        "mélységmérő",
+        "vészjelző"
+      ],
+      "operations": [
+        {
+          "title": "Egy kristálybarlangban – bevetési jelentés",
+          "text": "A Cairn-2 egy kristálybarlangban végzett bevetést, ahol geológiai és mélységi anomáliák jelentkeztek. Az egység kőzetminta-konténer és kristályjelölő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy földalatti katedrálisban – bevetési jelentés",
+          "text": "A Cairn-2 egy földalatti katedrálisban végzett bevetést, ahol geológiai és mélységi anomáliák jelentkeztek. Az egység kőzetminta-konténer és kristályjelölő segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2014",
+      "strength": "12 fő",
+      "losses": "2 fő",
+      "status": "Átszervezés alatt"
+    },
+    {
+      "code": "Cairn-3",
+      "slug": "cairn-3",
+      "order": 87,
+      "name": "Mélyfúrók",
+      "category": "Talaj, ásvány és földmély",
+      "category_key": "earth",
+      "role": "A Cairn-3 („Mélyfúrók”) mobilis feladatcsoport. Működési területe: Talaj, ásvány és földmély. Fő feladata mélyfúrásokból előtörő entitások elfogása.",
+      "motto": "A mélyben mindig van valami.",
+      "description": [
+        "A Cairn-3 („Mélyfúrók”) mobilis feladatcsoport. Működési területe: Talaj, ásvány és földmély. Fő feladata mélyfúrásokból előtörő entitások elfogása.",
+        "A csoportot geológiai és mélységi anomáliák kezelésére képezték ki. Bevetései során mélységmérő, vészjelző és statikus rögzítő használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Cairn-3 2015 óta működik. Jelenlegi létszáma 17 fő, ismert vesztesége 3 fő. Státusza: Aktív. A bevetés után a felszínre hozott kőzetmintákat 24 órán át karanténban kell tartani."
+      ],
+      "equipment": [
+        "mélységmérő",
+        "vészjelző",
+        "statikus rögzítő",
+        "barlangi világítás"
+      ],
+      "operations": [
+        {
+          "title": "Egy mélyfúrási platformon – bevetési jelentés",
+          "text": "A Cairn-3 egy mélyfúrási platformon végzett bevetést, ahol geológiai és mélységi anomáliák jelentkeztek. Az egység mélységmérő és vészjelző segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy rétegvölgyben – bevetési jelentés",
+          "text": "A Cairn-3 egy rétegvölgyben végzett bevetést, ahol geológiai és mélységi anomáliák jelentkeztek. Az egység mélységmérő és vészjelző segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "2015",
+      "strength": "17 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Cairn-4",
+      "slug": "cairn-4",
+      "order": 88,
+      "name": "Rétegvadászok",
+      "category": "Talaj, ásvány és földmély",
+      "category_key": "earth",
+      "role": "A Cairn-4 („Rétegvadászok”) mobilis feladatcsoport. Működési területe: Talaj, ásvány és földmély. Fő feladata földalatti rétegekben mozgó jelenségek feltérképezése.",
+      "motto": "A rétegek eltemetnek.",
+      "description": [
+        "A Cairn-4 („Rétegvadászok”) mobilis feladatcsoport. Működési területe: Talaj, ásvány és földmély. Fő feladata földalatti rétegekben mozgó jelenségek feltérképezése.",
+        "A csoportot geológiai és mélységi anomáliák kezelésére képezték ki. Bevetései során statikus rögzítő, barlangi világítás és geológiai szkenner használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Cairn-4 1972 óta működik. Jelenlegi létszáma 22 fő, ismert vesztesége 0 fő. Státusza: Aktív. A bevetés után a felszínre hozott kőzetmintákat 24 órán át karanténban kell tartani."
+      ],
+      "equipment": [
+        "statikus rögzítő",
+        "barlangi világítás",
+        "geológiai szkenner",
+        "fúrófelszerelés"
+      ],
+      "operations": [
+        {
+          "title": "Egy földalatti katedrálisban – bevetési jelentés",
+          "text": "A Cairn-4 egy földalatti katedrálisban végzett bevetést, ahol geológiai és mélységi anomáliák jelentkeztek. Az egység statikus rögzítő és barlangi világítás segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy elhagyott bányában – bevetési jelentés",
+          "text": "A Cairn-4 egy elhagyott bányában végzett bevetést, ahol geológiai és mélységi anomáliák jelentkeztek. Az egység statikus rögzítő és barlangi világítás segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1972",
+      "strength": "22 fő",
+      "losses": "0 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Cairn-5",
+      "slug": "cairn-5",
+      "order": 89,
+      "name": "Földcsontok",
+      "category": "Talaj, ásvány és földmély",
+      "category_key": "earth",
+      "role": "A Cairn-5 („Földcsontok”) mobilis feladatcsoport. Működési területe: Talaj, ásvány és földmély. Fő feladata földcsontokat utánzó szerkezetek feltárása.",
+      "motto": "A föld csontjai mozognak.",
+      "description": [
+        "A Cairn-5 („Földcsontok”) mobilis feladatcsoport. Működési területe: Talaj, ásvány és földmély. Fő feladata földcsontokat utánzó szerkezetek feltárása.",
+        "A csoportot geológiai és mélységi anomáliák kezelésére képezték ki. Bevetései során geológiai szkenner, fúrófelszerelés és kőzetminta-konténer használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Cairn-5 1973 óta működik. Jelenlegi létszáma 27 fő, ismert vesztesége 1 fő. Státusza: Aktív. A bevetés után a felszínre hozott kőzetmintákat 24 órán át karanténban kell tartani."
+      ],
+      "equipment": [
+        "geológiai szkenner",
+        "fúrófelszerelés",
+        "kőzetminta-konténer",
+        "kristályjelölő"
+      ],
+      "operations": [
+        {
+          "title": "Egy rétegvölgyben – bevetési jelentés",
+          "text": "A Cairn-5 egy rétegvölgyben végzett bevetést, ahol geológiai és mélységi anomáliák jelentkeztek. Az egység geológiai szkenner és fúrófelszerelés segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy kristálybarlangban – bevetési jelentés",
+          "text": "A Cairn-5 egy kristálybarlangban végzett bevetést, ahol geológiai és mélységi anomáliák jelentkeztek. Az egység geológiai szkenner és fúrófelszerelés segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1973",
+      "strength": "27 fő",
+      "losses": "1 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Shard-1",
+      "slug": "shard-1",
+      "order": 90,
+      "name": "Üvegszilánkok",
+      "category": "Üveg, kerámia és törékeny tárgyak",
+      "category_key": "fragile",
+      "role": "A Shard-1 („Üvegszilánkok”) mobilis feladatcsoport. Működési területe: Üveg, kerámia és törékeny tárgyak. Fő feladata üvegtörésekből kilépő entitások elfogása.",
+      "motto": "Ami eltörik, visszanéz.",
+      "description": [
+        "A Shard-1 („Üvegszilánkok”) mobilis feladatcsoport. Működési területe: Üveg, kerámia és törékeny tárgyak. Fő feladata üvegtörésekből kilépő entitások elfogása.",
+        "A csoportot üveg- és törékenységi anomáliák kezelésére képezték ki. Bevetései során üvegszkenner, porcelánkonténer és repedésjelölő használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Shard-1 1974 óta működik. Jelenlegi létszáma 14 fő, ismert vesztesége 2 fő. Státusza: Átszervezés alatt. A begyűjtött tárgyakat egyedi, ütésálló konténerekben kell szállítani."
+      ],
+      "equipment": [
+        "üvegszkenner",
+        "porcelánkonténer",
+        "repedésjelölő",
+        "kristályfúró"
+      ],
+      "operations": [
+        {
+          "title": "Egy elhagyott porcelángyárban – bevetési jelentés",
+          "text": "A Shard-1 egy elhagyott porcelángyárban végzett bevetést, ahol üveg- és törékenységi anomáliák jelentkeztek. Az egység üvegszkenner és porcelánkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy kristálykoporsós kriptában – bevetési jelentés",
+          "text": "A Shard-1 egy kristálykoporsós kriptában végzett bevetést, ahol üveg- és törékenységi anomáliák jelentkeztek. Az egység üvegszkenner és porcelánkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1974",
+      "strength": "14 fő",
+      "losses": "2 fő",
+      "status": "Átszervezés alatt"
+    },
+    {
+      "code": "Shard-2",
+      "slug": "shard-2",
+      "order": 91,
+      "name": "Porcelánfalók",
+      "category": "Üveg, kerámia és törékeny tárgyak",
+      "category_key": "fragile",
+      "role": "A Shard-2 („Porcelánfalók”) mobilis feladatcsoport. Működési területe: Üveg, kerámia és törékeny tárgyak. Fő feladata porcelánt fogyasztó anomáliák izolálása.",
+      "motto": "A porcelán nem felejt.",
+      "description": [
+        "A Shard-2 („Porcelánfalók”) mobilis feladatcsoport. Működési területe: Üveg, kerámia és törékeny tárgyak. Fő feladata porcelánt fogyasztó anomáliák izolálása.",
+        "A csoportot üveg- és törékenységi anomáliák kezelésére képezték ki. Bevetései során repedésjelölő, kristályfúró és törésminta-készlet használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Shard-2 1975 óta működik. Jelenlegi létszáma 19 fő, ismert vesztesége 3 fő. Státusza: Aktív. A begyűjtött tárgyakat egyedi, ütésálló konténerekben kell szállítani."
+      ],
+      "equipment": [
+        "repedésjelölő",
+        "kristályfúró",
+        "törésminta-készlet",
+        "védőkesztyű"
+      ],
+      "operations": [
+        {
+          "title": "Egy üvegtemplomban – bevetési jelentés",
+          "text": "A Shard-2 egy üvegtemplomban végzett bevetést, ahol üveg- és törékenységi anomáliák jelentkeztek. Az egység repedésjelölő és kristályfúró segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy repedezett toronyban – bevetési jelentés",
+          "text": "A Shard-2 egy repedezett toronyban végzett bevetést, ahol üveg- és törékenységi anomáliák jelentkeztek. Az egység repedésjelölő és kristályfúró segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1975",
+      "strength": "19 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Shard-3",
+      "slug": "shard-3",
+      "order": 92,
+      "name": "Törékeny Eskük",
+      "category": "Üveg, kerámia és törékeny tárgyak",
+      "category_key": "fragile",
+      "role": "A Shard-3 („Törékeny Eskük”) mobilis feladatcsoport. Működési területe: Üveg, kerámia és törékeny tárgyak. Fő feladata törékeny esküket kikényszerítő tárgyak begyűjtése.",
+      "motto": "Az eskü eltörhetetlen.",
+      "description": [
+        "A Shard-3 („Törékeny Eskük”) mobilis feladatcsoport. Működési területe: Üveg, kerámia és törékeny tárgyak. Fő feladata törékeny esküket kikényszerítő tárgyak begyűjtése.",
+        "A csoportot üveg- és törékenységi anomáliák kezelésére képezték ki. Bevetései során törésminta-készlet, védőkesztyű és ragasztópisztoly használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Shard-3 1976 óta működik. Jelenlegi létszáma 24 fő, ismert vesztesége 0 fő. Státusza: Aktív. A begyűjtött tárgyakat egyedi, ütésálló konténerekben kell szállítani."
+      ],
+      "equipment": [
+        "törésminta-készlet",
+        "védőkesztyű",
+        "ragasztópisztoly",
+        "vészjelző"
+      ],
+      "operations": [
+        {
+          "title": "Egy kristálykoporsós kriptában – bevetési jelentés",
+          "text": "A Shard-3 egy kristálykoporsós kriptában végzett bevetést, ahol üveg- és törékenységi anomáliák jelentkeztek. Az egység törésminta-készlet és védőkesztyű segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy törött tükörteremben – bevetési jelentés",
+          "text": "A Shard-3 egy törött tükörteremben végzett bevetést, ahol üveg- és törékenységi anomáliák jelentkeztek. Az egység törésminta-készlet és védőkesztyű segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1976",
+      "strength": "24 fő",
+      "losses": "0 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Shard-4",
+      "slug": "shard-4",
+      "order": 93,
+      "name": "Kristálykoporsók",
+      "category": "Üveg, kerámia és törékeny tárgyak",
+      "category_key": "fragile",
+      "role": "A Shard-4 („Kristálykoporsók”) mobilis feladatcsoport. Működési területe: Üveg, kerámia és törékeny tárgyak. Fő feladata kristálykoporsók feltárása.",
+      "motto": "A kristály zárva tart.",
+      "description": [
+        "A Shard-4 („Kristálykoporsók”) mobilis feladatcsoport. Működési területe: Üveg, kerámia és törékeny tárgyak. Fő feladata kristálykoporsók feltárása.",
+        "A csoportot üveg- és törékenységi anomáliák kezelésére képezték ki. Bevetései során ragasztópisztoly, vészjelző és üvegszkenner használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Shard-4 1977 óta működik. Jelenlegi létszáma 9 fő, ismert vesztesége 1 fő. Státusza: Aktív. A begyűjtött tárgyakat egyedi, ütésálló konténerekben kell szállítani."
+      ],
+      "equipment": [
+        "ragasztópisztoly",
+        "vészjelző",
+        "üvegszkenner",
+        "porcelánkonténer"
+      ],
+      "operations": [
+        {
+          "title": "Egy repedezett toronyban – bevetési jelentés",
+          "text": "A Shard-4 egy repedezett toronyban végzett bevetést, ahol üveg- és törékenységi anomáliák jelentkeztek. Az egység ragasztópisztoly és vészjelző segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy elhagyott porcelángyárban – bevetési jelentés",
+          "text": "A Shard-4 egy elhagyott porcelángyárban végzett bevetést, ahol üveg- és törékenységi anomáliák jelentkeztek. Az egység ragasztópisztoly és vészjelző segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1977",
+      "strength": "9 fő",
+      "losses": "1 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Shard-5",
+      "slug": "shard-5",
+      "order": 94,
+      "name": "Repedéskutatók",
+      "category": "Üveg, kerámia és törékeny tárgyak",
+      "category_key": "fragile",
+      "role": "A Shard-5 („Repedéskutatók”) mobilis feladatcsoport. Működési területe: Üveg, kerámia és törékeny tárgyak. Fő feladata repedéseken át terjedő jelenségek lezárása.",
+      "motto": "Minden repedés út.",
+      "description": [
+        "A Shard-5 („Repedéskutatók”) mobilis feladatcsoport. Működési területe: Üveg, kerámia és törékeny tárgyak. Fő feladata repedéseken át terjedő jelenségek lezárása.",
+        "A csoportot üveg- és törékenységi anomáliák kezelésére képezték ki. Bevetései során üvegszkenner, porcelánkonténer és repedésjelölő használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Shard-5 1978 óta működik. Jelenlegi létszáma 14 fő, ismert vesztesége 2 fő. Státusza: Feltöltés alatt. A begyűjtött tárgyakat egyedi, ütésálló konténerekben kell szállítani."
+      ],
+      "equipment": [
+        "üvegszkenner",
+        "porcelánkonténer",
+        "repedésjelölő",
+        "kristályfúró"
+      ],
+      "operations": [
+        {
+          "title": "Egy törött tükörteremben – bevetési jelentés",
+          "text": "A Shard-5 egy törött tükörteremben végzett bevetést, ahol üveg- és törékenységi anomáliák jelentkeztek. Az egység üvegszkenner és porcelánkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy üvegtemplomban – bevetési jelentés",
+          "text": "A Shard-5 egy üvegtemplomban végzett bevetést, ahol üveg- és törékenységi anomáliák jelentkeztek. Az egység üvegszkenner és porcelánkonténer segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1978",
+      "strength": "14 fő",
+      "losses": "2 fő",
+      "status": "Feltöltés alatt"
+    },
+    {
+      "code": "Serpent-1",
+      "slug": "serpent-1",
+      "order": 95,
+      "name": "Mérges Ütőerek",
+      "category": "Kígyók, mérgek és rajok",
+      "category_key": "serpents",
+      "role": "A Serpent-1 („Mérges Ütőerek”) mobilis feladatcsoport. Működési területe: Kígyók, mérgek és rajok. Fő feladata mérgező kígyóentitások begyűjtése.",
+      "motto": "A méreg nem öl azonnal.",
+      "description": [
+        "A Serpent-1 („Mérges Ütőerek”) mobilis feladatcsoport. Működési területe: Kígyók, mérgek és rajok. Fő feladata mérgező kígyóentitások begyűjtése.",
+        "A csoportot mérgezési és raj-anomáliák kezelésére képezték ki. Bevetései során méregellenes szérum, kígyófogó és rajriasztó használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Serpent-1 1979 óta működik. Jelenlegi létszáma 21 fő, ismert vesztesége 3 fő. Státusza: Aktív. Az egység tagjai kötelesek legalább két adag méregellenes szérumot magukkal vinni."
+      ],
+      "equipment": [
+        "méregellenes szérum",
+        "kígyófogó",
+        "rajriasztó",
+        "zárt terrárium"
+      ],
+      "operations": [
+        {
+          "title": "Egy elhagyott kígyóházban – bevetési jelentés",
+          "text": "A Serpent-1 egy elhagyott kígyóházban végzett bevetést, ahol mérgezési és raj-anomáliák jelentkeztek. Az egység méregellenes szérum és kígyófogó segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy rajlabirintusban – bevetési jelentés",
+          "text": "A Serpent-1 egy rajlabirintusban végzett bevetést, ahol mérgezési és raj-anomáliák jelentkeztek. Az egység méregellenes szérum és kígyófogó segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1979",
+      "strength": "21 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Serpent-2",
+      "slug": "serpent-2",
+      "order": 96,
+      "name": "Kígyófészkek",
+      "category": "Kígyók, mérgek és rajok",
+      "category_key": "serpents",
+      "role": "A Serpent-2 („Kígyófészkek”) mobilis feladatcsoport. Működési területe: Kígyók, mérgek és rajok. Fő feladata kígyófészkekből előtörő rajok felszámolása.",
+      "motto": "A fészek mindig mélyebb.",
+      "description": [
+        "A Serpent-2 („Kígyófészkek”) mobilis feladatcsoport. Működési területe: Kígyók, mérgek és rajok. Fő feladata kígyófészkekből előtörő rajok felszámolása.",
+        "A csoportot mérgezési és raj-anomáliák kezelésére képezték ki. Bevetései során rajriasztó, zárt terrárium és fullánkvédő ruha használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Serpent-2 1980 óta működik. Jelenlegi létszáma 26 fő, ismert vesztesége 0 fő. Státusza: Aktív. Az egység tagjai kötelesek legalább két adag méregellenes szérumot magukkal vinni."
+      ],
+      "equipment": [
+        "rajriasztó",
+        "zárt terrárium",
+        "fullánkvédő ruha",
+        "vérszkenner"
+      ],
+      "operations": [
+        {
+          "title": "Egy mérgezett mocsárban – bevetési jelentés",
+          "text": "A Serpent-2 egy mérgezett mocsárban végzett bevetést, ahol mérgezési és raj-anomáliák jelentkeztek. Az egység rajriasztó és zárt terrárium segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy vérkígyó-fészekben – bevetési jelentés",
+          "text": "A Serpent-2 egy vérkígyó-fészekben végzett bevetést, ahol mérgezési és raj-anomáliák jelentkeztek. Az egység rajriasztó és zárt terrárium segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1980",
+      "strength": "26 fő",
+      "losses": "0 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Serpent-3",
+      "slug": "serpent-3",
+      "order": 97,
+      "name": "Rajzó Elmék",
+      "category": "Kígyók, mérgek és rajok",
+      "category_key": "serpents",
+      "role": "A Serpent-3 („Rajzó Elmék”) mobilis feladatcsoport. Működési területe: Kígyók, mérgek és rajok. Fő feladata telepatikusan kapcsolódó rajok izolálása.",
+      "motto": "A raj egy elme.",
+      "description": [
+        "A Serpent-3 („Rajzó Elmék”) mobilis feladatcsoport. Működési területe: Kígyók, mérgek és rajok. Fő feladata telepatikusan kapcsolódó rajok izolálása.",
+        "A csoportot mérgezési és raj-anomáliák kezelésére képezték ki. Bevetései során fullánkvédő ruha, vérszkenner és fertőtlenítő használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Serpent-3 1981 óta működik. Jelenlegi létszáma 11 fő, ismert vesztesége 1 fő. Státusza: Aktív. Az egység tagjai kötelesek legalább két adag méregellenes szérumot magukkal vinni."
+      ],
+      "equipment": [
+        "fullánkvédő ruha",
+        "vérszkenner",
+        "fertőtlenítő",
+        "vészjelző"
+      ],
+      "operations": [
+        {
+          "title": "Egy rajlabirintusban – bevetési jelentés",
+          "text": "A Serpent-3 egy rajlabirintusban végzett bevetést, ahol mérgezési és raj-anomáliák jelentkeztek. Az egység fullánkvédő ruha és vérszkenner segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy fullánkos kertben – bevetési jelentés",
+          "text": "A Serpent-3 egy fullánkos kertben végzett bevetést, ahol mérgezési és raj-anomáliák jelentkeztek. Az egység fullánkvédő ruha és vérszkenner segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1981",
+      "strength": "11 fő",
+      "losses": "1 fő",
+      "status": "Aktív"
+    },
+    {
+      "code": "Serpent-4",
+      "slug": "serpent-4",
+      "order": 98,
+      "name": "Fullánkmesterek",
+      "category": "Kígyók, mérgek és rajok",
+      "category_key": "serpents",
+      "role": "A Serpent-4 („Fullánkmesterek”) mobilis feladatcsoport. Működési területe: Kígyók, mérgek és rajok. Fő feladata fullánkokkal támadó entitások elfogása.",
+      "motto": "A fullánk nem téved.",
+      "description": [
+        "A Serpent-4 („Fullánkmesterek”) mobilis feladatcsoport. Működési területe: Kígyók, mérgek és rajok. Fő feladata fullánkokkal támadó entitások elfogása.",
+        "A csoportot mérgezési és raj-anomáliák kezelésére képezték ki. Bevetései során fertőtlenítő, vészjelző és méregellenes szérum használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Serpent-4 1982 óta működik. Jelenlegi létszáma 16 fő, ismert vesztesége 2 fő. Státusza: Feltöltés alatt. Az egység tagjai kötelesek legalább két adag méregellenes szérumot magukkal vinni."
+      ],
+      "equipment": [
+        "fertőtlenítő",
+        "vészjelző",
+        "méregellenes szérum",
+        "kígyófogó"
+      ],
+      "operations": [
+        {
+          "title": "Egy vérkígyó-fészekben – bevetési jelentés",
+          "text": "A Serpent-4 egy vérkígyó-fészekben végzett bevetést, ahol mérgezési és raj-anomáliák jelentkeztek. Az egység fertőtlenítő és vészjelző segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy elhagyott kígyóházban – bevetési jelentés",
+          "text": "A Serpent-4 egy elhagyott kígyóházban végzett bevetést, ahol mérgezési és raj-anomáliák jelentkeztek. Az egység fertőtlenítő és vészjelző segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1982",
+      "strength": "16 fő",
+      "losses": "2 fő",
+      "status": "Feltöltés alatt"
+    },
+    {
+      "code": "Serpent-5",
+      "slug": "serpent-5",
+      "order": 99,
+      "name": "Vérkígyók",
+      "category": "Kígyók, mérgek és rajok",
+      "category_key": "serpents",
+      "role": "A Serpent-5 („Vérkígyók”) mobilis feladatcsoport. Működési területe: Kígyók, mérgek és rajok. Fő feladata vérből születő kígyóanomáliák kezelése.",
+      "motto": "A vér kígyót szül.",
+      "description": [
+        "A Serpent-5 („Vérkígyók”) mobilis feladatcsoport. Működési területe: Kígyók, mérgek és rajok. Fő feladata vérből születő kígyóanomáliák kezelése.",
+        "A csoportot mérgezési és raj-anomáliák kezelésére képezték ki. Bevetései során méregellenes szérum, kígyófogó és rajriasztó használ; a helyszíni izolációt követően a mintákat a kutatórészlegnek adja át.",
+        "A Serpent-5 1983 óta működik. Jelenlegi létszáma 21 fő, ismert vesztesége 3 fő. Státusza: Aktív. Az egység tagjai kötelesek legalább két adag méregellenes szérumot magukkal vinni."
+      ],
+      "equipment": [
+        "méregellenes szérum",
+        "kígyófogó",
+        "rajriasztó",
+        "zárt terrárium"
+      ],
+      "operations": [
+        {
+          "title": "Egy fullánkos kertben – bevetési jelentés",
+          "text": "A Serpent-5 egy fullánkos kertben végzett bevetést, ahol mérgezési és raj-anomáliák jelentkeztek. Az egység méregellenes szérum és kígyófogó segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        },
+        {
+          "title": "Egy mérgezett mocsárban – bevetési jelentés",
+          "text": "A Serpent-5 egy mérgezett mocsárban végzett bevetést, ahol mérgezési és raj-anomáliák jelentkeztek. Az egység méregellenes szérum és kígyófogó segítségével izolálta a jelenséget, majd átadta a kutatórészlegnek."
+        }
+      ],
+      "founded": "1983",
+      "strength": "21 fő",
+      "losses": "3 fő",
+      "status": "Aktív"
+    }
+  ]
+}
