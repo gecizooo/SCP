@@ -1,0 +1,260 @@
+{
+  "meta": {
+    "title": "Interdimensionális SCP-k – SCP Entitásarchívum",
+    "subtitle": "Tíz entitás a dimenziók határáról.",
+    "updated": "2026-12-05",
+    "disclaimer": "Az Interdimensionális szekció az SCP Entitásarchívum önálló, rajongói kiegészítése. A benne szereplő SCP-1001–1010 tételek nem részei a fő 1000-es archívumnak."
+  },
+  "scps": [
+    {
+      "id": "1001",
+      "title": "A Tükörkapu",
+      "dimension_class": "Tükörsík",
+      "status": "Tárolt",
+      "quote": "A tükör nem hazudik, csak máshonnan mutat.",
+      "description": "Az SCP-1001 egy 2,4 méter magas, ezüstözött tükör, amelynek felületén a visszatükröződés néhány másodperccel elmarad a valóságtól. Ha egy ember a tükör előtt áll, és a saját visszatükröződésével szemkontaktust létesít, a tükör egy másik valóság ugyanazon helyiségét nyitja meg.",
+      "bullets": [
+        "Objektumosztály / Object Class: Euclid",
+        "Tárolási eljárás / Special Containment Procedures — HU: Az SCP-1001-et a 09-es telephely tükörzárában kell tartani, minden oldalról fényzáró falakkal. A tükör felületét naponta ellenőrizni kell; ha a visszatükröződés eltér a valóságtól, a zónát azonnal le kell zárni. | EN: SCP-1001 is to be kept in the mirror lock at Site-09, surrounded by light-tight walls. The surface is to be checked daily; if the reflection deviates from reality, the zone is to be sealed immediately.",
+        "Leírás / Description (EN): SCP-1001 is a mirror that opens a doorway to a parallel room. The reflection lags behind reality by several seconds, and eye contact with the reflection activates the passage.",
+        "Viselkedés / Behavior — HU: A tükörkapun átlépő személyek a saját helyiségük tükörképében találják magukat. A másik oldalon a tárgyak és a személyek fordítottak; a visszatéréshez a tükör másik oldalán kell szemkontaktust létesíteni. A kapu 11 perc után spontán bezárul. | EN: Those who pass through find themselves in a mirrored version of their own room. Objects and people are reversed; returning requires eye contact from the other side. The gate closes spontaneously after 11 minutes.",
+        "Megjegyzés / Notes — HU: A tükörben néha olyan személyek jelennek meg, akik a fő valóságban nem léteznek. Ezeket a megfigyelőket nem szabad beengedni, és a velük való kommunikációt az O9 Tanács engedélyéhez kell kötni. | EN: The mirror sometimes shows people who do not exist in the main reality. These observers must not be admitted, and communication with them requires O9 Council approval.",
+        "Kapcsolódó dokumentumok / Related documents: SCP-1002, SCP-1009"
+      ],
+      "related": [
+        "1002",
+        "1009"
+      ],
+      "order": 1,
+      "slug": "scp-1001",
+      "tags": [
+        "interdimensional"
+      ]
+    },
+    {
+      "id": "1002",
+      "title": "A Hetedik Emelet",
+      "dimension_class": "Nem téri",
+      "status": "Megfigyelt",
+      "quote": "Az épület nem tud a saját hetedik emeletéről.",
+      "description": "Az SCP-1002 egy olyan emelet, amely csak bizonyos liftekben jelenik meg a hetes gomb megnyomásakor, még akkor is, ha az épület csak hatemeletes. A folyosó végtelennek tűnik, és a szobák száma minden visszatéréskor nő.",
+      "bullets": [
+        "Objektumosztály / Object Class: Keter",
+        "Tárolási eljárás / Special Containment Procedures — HU: Az érintett épületek liftjeit le kell szerelni, a hetes gombot pedig fizikailag el kell távolítani. A 09-es telephely térfigyelő rendszere minden olyan liftet figyel, amelynek paneljén ismeretlen gomb jelenik meg. | EN: Lifts in affected buildings are to be dismantled and the seventh button physically removed. Site-09 surveillance monitors any lift whose panel displays an unknown button.",
+        "Leírás / Description (EN): SCP-1002 is a spatial anomaly that manifests as a seventh floor in six-storey buildings. Its corridor appears endless and its room count increases after every visit.",
+        "Viselkedés / Behavior — HU: A lift ajtaja hét perc után nyílik; a folyosón a hőmérséklet 31 °C, a falakon régi intézményi tapéta látható. Aki harminc percnél tovább marad, elveszti az irányt, és a visszatérés után nem emlékszik a saját nevére. | EN: The lift opens after seven minutes; the corridor is held at 31 °C and covered in old institutional wallpaper. Anyone remaining longer than thirty minutes loses their sense of direction and cannot recall their own name after returning.",
+        "Megjegyzés / Notes — HU: A hetedik emelet térképe nem stabil. Az O9 Tanács szerint a folyosó egy másik épület folyosójával kapcsolódik össze, amelynek eredete ismeretlen. | EN: The map of the seventh floor is unstable. The O9 Council believes the corridor connects to a corridor in another building of unknown origin.",
+        "Kapcsolódó dokumentumok / Related documents: SCP-1001, SCP-1006"
+      ],
+      "related": [
+        "1001",
+        "1006"
+      ],
+      "order": 2,
+      "slug": "scp-1002",
+      "tags": [
+        "interdimensional"
+      ]
+    },
+    {
+      "id": "1003",
+      "title": "Az Idegen Nap",
+      "dimension_class": "Zsebdimenzió",
+      "status": "Tárolt",
+      "quote": "Egy csillag, amely csak egy üvegben ragyog.",
+      "description": "Az SCP-1003 egy 3 centiméter átmérőjű, vörös csillag, amely egy üvegkapszulában lebeg. A kapszula belsejében saját gravitáció és napszél van; a csillag fénye a kapszula falán kívül nem érzékelhető.",
+      "bullets": [
+        "Objektumosztály / Object Class: Euclid",
+        "Tárolási eljárás / Special Containment Procedures — HU: Az SCP-1003-at vákuumkamrában, mágneses rögzítéssel kell tárolni a 09-es telephely mélyszintjén. A kapszula falának integritását naponta ellenőrizni kell; repedés esetén a zónát evakuálni kell. | EN: SCP-1003 is to be stored in a vacuum chamber with magnetic suspension at the deep level of Site-09. The capsule wall is to be inspected daily; in case of a crack, the zone is to be evacuated.",
+        "Leírás / Description (EN): SCP-1003 is a miniature red star contained within a glass capsule. The capsule contains its own gravity and solar wind, while the light remains invisible outside the glass.",
+        "Viselkedés / Behavior — HU: A csillag 11 órás ciklusban pulzál; a kapszula belső hőmérséklete eléri az 5800 K-t. Ha a kapszula megreped, a csillag egy 40 méter sugarú zsebdimenziót nyit, amelyben a gravitáció a csillag felé mutat. | EN: The star pulses on an 11-hour cycle, reaching an internal temperature of 5800 K. If the capsule cracks, the star opens a 40-metre pocket dimension in which gravity points toward the star.",
+        "Megjegyzés / Notes — HU: Az O9 Tanács szerint a csillag egy másik világ napszilánkja. A kapszula anyaga nem laboratóriumi üveg, és nem sikerült reprodukálni. | EN: The O9 Council believes the star is a splinter of another world's sun. The capsule material is not laboratory glass and has not been reproduced.",
+        "Kapcsolódó dokumentumok / Related documents: SCP-1005, SCP-1009"
+      ],
+      "related": [
+        "1005",
+        "1009"
+      ],
+      "order": 3,
+      "slug": "scp-1003",
+      "tags": [
+        "interdimensional"
+      ]
+    },
+    {
+      "id": "1004",
+      "title": "A Papírváros",
+      "dimension_class": "Hajtogatott tér",
+      "status": "Tárolt",
+      "quote": "A város addig létezik, amíg ki nem hajtják.",
+      "description": "Az SCP-1004 egy 19. századi várostérkép, amelynek hajtásai mentén apró, papírszerű épületek és lakók jelennek meg. A térkép kiterítésekor a város térben kiterjed, de csak a papír felületén belül marad.",
+      "bullets": [
+        "Objektumosztály / Object Class: Euclid",
+        "Tárolási eljárás / Special Containment Procedures — HU: Az SCP-1004-et síkban, savmentes borítékban kell tárolni, nedvességtől és éles hajtásoktól védve. Kiterítése csak az O9 Tanács engedélyével, megfigyelőteremben történhet. | EN: SCP-1004 is to be stored flat in an acid-free sleeve, protected from moisture and sharp folds. Unfolding requires O9 Council approval and must take place in an observation room.",
+        "Leírás / Description (EN): SCP-1004 is a nineteenth-century city map. Tiny paper-like buildings and inhabitants appear along its folds, and the city expands only within the surface of the paper.",
+        "Viselkedés / Behavior — HU: A város lakói papírszerűek, de önállóan mozognak; ha a térkép egy hajtását elvágják, a város egy negyede megsemmisül, és a lakók hangtalanul eltűnnek. A kiterített városból hozott tárgyak papírként viselkednek. | EN: The inhabitants are paper-like but move independently; cutting a fold destroys a quarter of the city and the inhabitants vanish silently. Objects removed from the unfolded city behave as paper.",
+        "Megjegyzés / Notes — HU: A városban talált újságok más dátummal és más történelemmel jelennek meg. Egy 1911-es kiadás az O9 Tanácsot említi, amely akkor még nem létezett. | EN: Newspapers found in the city show different dates and histories. A 1911 issue mentions the O9 Council, which did not yet exist at the time.",
+        "Kapcsolódó dokumentumok / Related documents: SCP-1002, SCP-1007"
+      ],
+      "related": [
+        "1002",
+        "1007"
+      ],
+      "order": 4,
+      "slug": "scp-1004",
+      "tags": [
+        "interdimensional"
+      ]
+    },
+    {
+      "id": "1005",
+      "title": "A Visszhangszoba",
+      "dimension_class": "Visszhangdimenzió",
+      "status": "Tárolt",
+      "quote": "A csend is válaszol, ha kérdezed.",
+      "description": "Az SCP-1005 egy 4 × 4 méteres, üres szoba, amely minden hangot 11 másodperces késéssel ismétel. A visszhang néha olyan mondatokat tartalmaz, amelyeket senki nem mondott.",
+      "bullets": [
+        "Objektumosztály / Object Class: Safe",
+        "Tárolási eljárás / Special Containment Procedures — HU: Az SCP-1005-öt hangszigetelt cellában kell tartani, állandó mikrofon- és kamerafelügyelettel. A felvételeket naponta ellenőrizni kell, és a nem azonosított hangokat jelenteni kell az O9 Tanácsnak. | EN: SCP-1005 is to be kept in a soundproof cell under constant microphone and camera surveillance. Recordings are to be reviewed daily, and unidentified voices reported to the O9 Council.",
+        "Leírás / Description (EN): SCP-1005 is an empty room that repeats every sound with an 11-second delay. Some echoes contain sentences that no one in the room has spoken.",
+        "Viselkedés / Behavior — HU: A visszhangok más helyszínek beszélgetéseit is tartalmazhatják; a hangok azonosítása alapján más dimenziókra lehet következtetni. Ha valaki feltesz egy kérdést, a szoba néha olyan választ ad, amely a jövőből vagy egy másik valóságból származik. | EN: Echoes may contain conversations from other locations; identifying the voices allows inferences about other dimensions. If someone asks a question, the room sometimes answers with a voice from the future or another reality.",
+        "Megjegyzés / Notes — HU: A szoba válaszai nem mindig a jelenből származnak. Az O9 Tanács megtiltotta, hogy a személyzet a saját jövőjére vonatkozó kérdést tegyen fel. | EN: The room's answers do not always come from the present. The O9 Council has forbidden personnel from asking questions about their own future.",
+        "Kapcsolódó dokumentumok / Related documents: SCP-1001, SCP-1009"
+      ],
+      "related": [
+        "1001",
+        "1009"
+      ],
+      "order": 5,
+      "slug": "scp-1005",
+      "tags": [
+        "interdimensional"
+      ]
+    },
+    {
+      "id": "1006",
+      "title": "A Két Világ Közötti Vonat",
+      "dimension_class": "Átjáró",
+      "status": "Megfigyelt",
+      "quote": "A menetrend nem ismeri ezt a járatot.",
+      "description": "Az SCP-1006 egy 1980-as évekbeli külvárosi vonat, amely rendszertelenül jelenik meg elhagyatott peronokon. A vonat nem szerepel menetrendben, és utasai gyakran nem emlékeznek arra, honnan szálltak fel.",
+      "bullets": [
+        "Objektumosztály / Object Class: Keter",
+        "Tárolási eljárás / Special Containment Procedures — HU: Az érintett peronokat le kell zárni, a vonat érkezését műholdas és helyszíni megfigyeléssel kell követni. A begyűjtött jegyeket az O11 archívumában kell tárolni. | EN: Affected platforms are to be closed, and the train's arrivals monitored by satellite and on-site observation. Collected tickets are to be stored in the O11 archive.",
+        "Leírás / Description (EN): SCP-1006 is a suburban train from the 1980s that appears irregularly at abandoned platforms. It is absent from all timetables, and passengers often cannot remember where they boarded.",
+        "Viselkedés / Behavior — HU: A vonat 11 percig áll a peronon; az ajtók csak akkor nyílnak, ha valaki egy régi, lyukasztott jegyet tart. Az utasok egy másik városból érkeznek, amelynek neve nem azonosítható, és a vonat visszaindulása után a peronon csak olajfoltok maradnak. | EN: The train waits for 11 minutes; the doors open only for someone holding an old punched ticket. Passengers arrive from another city whose name cannot be identified, and after departure only oil stains remain on the platform.",
+        "Megjegyzés / Notes — HU: A vonat egyik kocsijában az O9 Tanács pecsétje található; a kapcsolat vizsgálata folyamatban van. Az O5 Tanács a vonat érkezésekor teljes peronzárlatot rendel el. | EN: One carriage bears the seal of the O9 Council; the connection is under investigation. The O5 Council orders a full platform lockdown whenever the train arrives.",
+        "Kapcsolódó dokumentumok / Related documents: SCP-1002, SCP-1010"
+      ],
+      "related": [
+        "1002",
+        "1010"
+      ],
+      "order": 6,
+      "slug": "scp-1006",
+      "tags": [
+        "interdimensional"
+      ]
+    },
+    {
+      "id": "1007",
+      "title": "A Fordított Eső",
+      "dimension_class": "Gravitációs anomália",
+      "status": "Tárolt",
+      "quote": "Néha az ég nem ad, hanem elvesz.",
+      "description": "Az SCP-1007 egy 12 méter sugarú terület, ahol az eső felfelé hullik. A jelenség akkor jelenik meg, amikor a páratartalom meghaladja a 80%-ot, és a területen belül a víz a felhők felé emelkedik.",
+      "bullets": [
+        "Objektumosztály / Object Class: Safe",
+        "Tárolási eljárás / Special Containment Procedures — HU: A területet kerítéssel és esővíz-elvezető árkokkal kell körbevenni. A belépés csak esővédő felszerelésben és az O9 Tanács engedélyével történhet. | EN: The area is to be surrounded by a fence and rainwater drainage ditches. Entry requires rain protection and O9 Council approval.",
+        "Leírás / Description (EN): SCP-1007 is a 12-metre radius area where rain falls upward. The phenomenon appears when humidity exceeds 80%, and water within the area rises toward the clouds.",
+        "Viselkedés / Behavior — HU: A felfelé hulló eső a talajból emeli a vizet, és a levegőben lebegő tócsákat hoz létre. A területen belül a gravitáció iránya megfordul a víz számára, de a szilárd tárgyakra nem hat. | EN: Upward rain lifts water from the ground and creates floating puddles in the air. Within the area gravity reverses for water but does not affect solid objects.",
+        "Megjegyzés / Notes — HU: A jelenség nem terjed tovább, de a szél elszállíthatja a lebegő vízcseppeket. A területen kívül lehulló víz emlékeket idézhet fel a látogatókban. | EN: The phenomenon does not spread, but wind can carry the floating droplets. Water falling outside the area may trigger memories in visitors.",
+        "Kapcsolódó dokumentumok / Related documents: SCP-1003, SCP-1008"
+      ],
+      "related": [
+        "1003",
+        "1008"
+      ],
+      "order": 7,
+      "slug": "scp-1007",
+      "tags": [
+        "interdimensional"
+      ]
+    },
+    {
+      "id": "1008",
+      "title": "Az Árnyékutas",
+      "dimension_class": "Árnyéksík",
+      "status": "Aktív",
+      "quote": "A fény nem űzi el, csak megmutatja, hol nincs.",
+      "description": "Az SCP-1008 egy humanoid alak, amely csak árnyékokban jelenik meg. A figura nem rendelkezik saját árnyékkal, és a falakon, padlón és tárgyakon át közlekedik.",
+      "bullets": [
+        "Objektumosztály / Object Class: Keter",
+        "Tárolási eljárás / Special Containment Procedures — HU: A 09-es telephely folyosóin folyamatos fényt kell biztosítani, és az árnyékos zónákat minimalizálni kell. Az entitást nem lehet elfogni, csak távol tartani; a sötét helyiségekbe való belépés tilos. | EN: Continuous lighting is to be maintained in Site-09 corridors, and shadowed zones minimized. The entity cannot be captured, only kept away; entry into dark rooms is forbidden.",
+        "Leírás / Description (EN): SCP-1008 is a humanoid figure that appears only in shadows. It casts no shadow of its own and moves through walls, floors, and objects.",
+        "Viselkedés / Behavior — HU: Az entitás a sötét foltokon keresztül más helyszínekre képes átlépni; mozgása során halk suttogás hallható. A fény nem sebezheti, de megakadályozza az átlépést, ezért a folyamatos világítás a legfontosabb védelem. | EN: The entity can cross to other locations through dark patches; a faint whisper accompanies its movement. Light does not harm it, but prevents passage, making continuous lighting the primary defence.",
+        "Megjegyzés / Notes — HU: Az entitás néha emberi hangon szólítja a személyzetet, és a nevükön nevezi őket. A válaszadás tilos; az O7 Tanács minden ilyen esetet belső vizsgálatként kezel. | EN: The entity sometimes calls to personnel in a human voice and addresses them by name. Answering is forbidden; the O7 Council treats every such incident as an internal investigation.",
+        "Kapcsolódó dokumentumok / Related documents: SCP-1001, SCP-1010"
+      ],
+      "related": [
+        "1001",
+        "1010"
+      ],
+      "order": 8,
+      "slug": "scp-1008",
+      "tags": [
+        "interdimensional"
+      ]
+    },
+    {
+      "id": "1009",
+      "title": "A Dimenziós Vetület",
+      "dimension_class": "Vetület",
+      "status": "Tárolt",
+      "quote": "A negyedik irányt nem lehet lefordítani.",
+      "description": "Az SCP-1009 egy négydimenziós tárgy háromdimenziós vetülete, amely egy 1 méteres, fekete kockában jelenik meg. A kocka belsejében a geometria nem euklideszi; a tárgy alakja a néző szögétől függ.",
+      "bullets": [
+        "Objektumosztály / Object Class: Euclid",
+        "Tárolási eljárás / Special Containment Procedures — HU: Az SCP-1009-et optikai izolációban kell tartani; a kocka belsejének megfigyelése csak kamerán keresztül engedélyezett. A kockába tárgyat vagy testrészt helyezni szigorúan tilos. | EN: SCP-1009 is to be kept under optical isolation; observation of the cube's interior is permitted only via camera. Inserting objects or body parts into the cube is strictly forbidden.",
+        "Leírás / Description (EN): SCP-1009 is the three-dimensional projection of a four-dimensional object, manifested inside a one-metre black cube. The interior geometry is non-Euclidean, and the object's shape depends on the viewing angle.",
+        "Viselkedés / Behavior — HU: A kocka belsejébe nyúló tárgyak eltűnnek, majd más helyen, torzult formában jelennek meg. Az emberi testrészekre gyakorolt hatás súlyos; a vetület és a valós tárgy közötti kapcsolat nem lineáris. | EN: Objects inserted into the cube disappear and reappear elsewhere in a distorted form. The effect on human body parts is severe; the relationship between projection and original object is non-linear.",
+        "Megjegyzés / Notes — HU: A vetület az O9 Tanács egyik kulcsfontosságú kutatási eszköze; a kocka eredete ismeretlen. A kutatási eredményeket az O11 archívuma elkülönítve tárolja. | EN: The projection is a key research tool of the O9 Council; the cube's origin is unknown. Research results are stored separately in the O11 archive.",
+        "Kapcsolódó dokumentumok / Related documents: SCP-1001, SCP-1003"
+      ],
+      "related": [
+        "1001",
+        "1003"
+      ],
+      "order": 9,
+      "slug": "scp-1009",
+      "tags": [
+        "interdimensional"
+      ]
+    },
+    {
+      "id": "1010",
+      "title": "A Határőr",
+      "dimension_class": "Határlény",
+      "status": "Aktív",
+      "quote": "A határ nem tiltás, hanem emlékeztető.",
+      "description": "Az SCP-1010 egy 2,8 méter magas, köpenyes alak, amely a dimenziós határokon jelenik meg. Nem támad, de mindenkit megállít, aki engedély nélkül próbál átlépni egy kapun.",
+      "bullets": [
+        "Objektumosztály / Object Class: Keter",
+        "Tárolási eljárás / Special Containment Procedures — HU: Az SCP-1010 nem tárolható; a dimenziós kapukat folyamatosan figyelni kell. Az O9 Tanács protokollja szerint a határőrrel csak kijelölt összekötő kommunikálhat, és minden átlépéshez pecsét szükséges. | EN: SCP-1010 cannot be contained; dimensional gates are to be continuously monitored. Under O9 Council protocol, only a designated liaison may communicate with the Border Guard, and every crossing requires a seal.",
+        "Leírás / Description (EN): SCP-1010 is a 2.8-metre tall, cloaked figure that appears at dimensional borders. It does not attack, but stops anyone attempting to cross a gate without authorization.",
+        "Viselkedés / Behavior — HU: Az entitás egyetlen kérdést tesz fel: „Van pecséted?” A helyes pecsét nélkül a kapu bezárul, és a próbálkozó 11 napig nem találja a visszautat. A határőr néha segít a bajba jutott utazóknak, de a segítségért cserébe emlékeket kér. | EN: The entity asks a single question: “Do you have the seal?” Without the correct seal, the gate closes and the attempt leads to eleven days of being unable to find the way back. The Border Guard sometimes helps stranded travellers, but asks for memories in return.",
+        "Megjegyzés / Notes — HU: A határőr nem azonosítható a Foundation személyzetével, és nem reagál a parancsokra. Az O9 Tanács szerint a határőr egy ősi határfelügyelő, amelyet nem lehet megkerülni, csak elfogadni. | EN: The Border Guard cannot be identified with Foundation personnel and does not respond to orders. The O9 Council believes it is an ancient border overseer that cannot be bypassed, only acknowledged.",
+        "Kapcsolódó dokumentumok / Related documents: SCP-1006, SCP-1008"
+      ],
+      "related": [
+        "1006",
+        "1008"
+      ],
+      "order": 10,
+      "slug": "scp-1010",
+      "tags": [
+        "interdimensional"
+      ]
+    }
+  ]
+}

@@ -4,8 +4,8 @@ Indítás:
     python3 -m uvicorn app:app --host 0.0.0.0 --port 9000
 
 A FastAPI a generált statikus oldalakat szolgálja ki, valamint JSON API-t ad
-az SCP- és MTF-adatokhoz. Az oldalak újragenerálása továbbra is a build.py
-feladata.
+az SCP-, MTF-, SCP-DEVIL-, tanácsi és interdimenziós adatokhoz. Az oldalak
+újragenerálása továbbra is a build.py feladata.
 """
 
 from __future__ import annotations
@@ -25,15 +25,19 @@ from starlette.exceptions import HTTPException as StarletteHTTPException
 ROOT = Path(__file__).resolve().parent
 SCP_FILE = ROOT / "data" / "scps.json"
 MTF_FILE = ROOT / "data" / "mtf.json"
+DEVIL_FILE = ROOT / "data" / "devils.json"
+COUNCIL_FILE = ROOT / "data" / "councils.json"
+DIMENSION_FILE = ROOT / "data" / "interdimensional.json"
 INDEX_FILE = ROOT / "index.html"
 NOT_FOUND_FILE = ROOT / "404.html"
 
 app = FastAPI(
     title="SCP Entitásarchívum – FastAPI",
-    version="1.0.0",
+    version="1.1.0",
     description=(
-        "Az SCP Entitásarchívum és az MTF-archívum FastAPI-s kiszolgálója. "
-        "A HTML-oldalak mellett JSON API is elérhető."
+        "Az SCP Entitásarchívum, az MTF-, az SCP-DEVIL-, a Tanácsok és az "
+        "Interdimensionális szekció FastAPI-s kiszolgálója. A HTML-oldalak "
+        "mellett JSON API is elérhető."
     ),
 )
 
@@ -58,12 +62,36 @@ def mtf_data() -> dict[str, Any]:
     return _read_json(str(MTF_FILE), MTF_FILE.stat().st_mtime_ns)
 
 
+def devil_data() -> dict[str, Any]:
+    return _read_json(str(DEVIL_FILE), DEVIL_FILE.stat().st_mtime_ns)
+
+
+def council_data() -> dict[str, Any]:
+    return _read_json(str(COUNCIL_FILE), COUNCIL_FILE.stat().st_mtime_ns)
+
+
+def dimension_data() -> dict[str, Any]:
+    return _read_json(str(DIMENSION_FILE), DIMENSION_FILE.stat().st_mtime_ns)
+
+
 def scps() -> list[dict[str, Any]]:
     return scp_data()["scps"]
 
 
 def mtfs() -> list[dict[str, Any]]:
     return mtf_data()["mtfs"]
+
+
+def devils() -> list[dict[str, Any]]:
+    return devil_data()["devils"]
+
+
+def councils() -> list[dict[str, Any]]:
+    return council_data()["councils"]
+
+
+def dimensions() -> list[dict[str, Any]]:
+    return dimension_data()["scps"]
 
 
 def scp_by_id(sid: str) -> dict[str, Any] | None:
@@ -74,6 +102,34 @@ def mtf_by_name(value: str) -> dict[str, Any] | None:
     value = value.strip().casefold()
     for item in mtfs():
         if item["code"].casefold() == value or item["slug"].casefold() == value:
+            return item
+    return None
+
+
+def devil_by_name(value: str) -> dict[str, Any] | None:
+    value = value.strip().casefold()
+    if value.isdigit():
+        value = f"scp-devil-{int(value):03d}"
+    elif value.startswith("devil-"):
+        value = f"scp-{value}"
+    for item in devils():
+        if item["code"].casefold() == value or item["slug"].casefold() == value:
+            return item
+    return None
+
+
+def council_by_name(value: str) -> dict[str, Any] | None:
+    value = value.strip().casefold()
+    for item in councils():
+        if item["code"].casefold() == value or item["slug"].casefold() == value:
+            return item
+    return None
+
+
+def dimension_by_id(value: str) -> dict[str, Any] | None:
+    value = value.strip().casefold()
+    for item in dimensions():
+        if item["id"].casefold() == value or item["slug"].casefold() == value:
             return item
     return None
 
@@ -138,6 +194,25 @@ def mtf_blob(entry: dict[str, Any]) -> str:
     )
 
 
+def devil_blob(entry: dict[str, Any]) -> str:
+    return fold(
+        " ".join(
+            [
+                entry.get("code", ""),
+                entry.get("name", ""),
+                entry.get("alias", ""),
+                entry.get("concept", ""),
+                entry.get("danger_class", ""),
+                entry.get("status", ""),
+                entry.get("role", ""),
+                entry.get("quote", ""),
+                *[str(item) for item in entry.get("abilities", [])],
+                *[str(item) for item in entry.get("contracts", [])],
+            ]
+        )
+    )
+
+
 def scp_summary(entry: dict[str, Any]) -> dict[str, Any]:
     return {
         "id": entry["id"],
@@ -158,6 +233,81 @@ def mtf_summary(entry: dict[str, Any]) -> dict[str, Any]:
         "role": entry.get("role", ""),
         "motto": entry.get("motto", ""),
         "url": f"/mtf/{entry['slug']}.html",
+    }
+
+
+def devil_summary(entry: dict[str, Any]) -> dict[str, Any]:
+    return {
+        "code": entry["code"],
+        "name": entry.get("name", ""),
+        "alias": entry.get("alias", ""),
+        "concept": entry.get("concept", ""),
+        "danger_class": entry.get("danger_class", ""),
+        "status": entry.get("status", ""),
+        "role": entry.get("role", ""),
+        "url": f"/devil/{entry['slug']}.html",
+    }
+
+
+def council_blob(entry: dict[str, Any]) -> str:
+    operations = " ".join(
+        f"{operation.get('title', '')} {operation.get('text', '')}"
+        for operation in entry.get("operations", [])
+    )
+    return fold(
+        " ".join(
+            [
+                entry.get("code", ""),
+                entry.get("name", ""),
+                entry.get("domain", ""),
+                entry.get("mandate", ""),
+                entry.get("role", ""),
+                entry.get("status", ""),
+                entry.get("quote", ""),
+                *[str(item) for item in entry.get("responsibilities", [])],
+                operations,
+            ]
+        )
+    )
+
+
+def dimension_blob(entry: dict[str, Any]) -> str:
+    return fold(
+        " ".join(
+            [
+                entry.get("id", ""),
+                entry.get("title", ""),
+                entry.get("dimension_class", ""),
+                entry.get("status", ""),
+                entry.get("quote", ""),
+                entry.get("description", ""),
+                *[str(bullet) for bullet in entry.get("bullets", [])],
+            ]
+        )
+    )
+
+
+def council_summary(entry: dict[str, Any]) -> dict[str, Any]:
+    return {
+        "code": entry["code"],
+        "name": entry.get("name", ""),
+        "domain": entry.get("domain", ""),
+        "mandate": entry.get("mandate", ""),
+        "role": entry.get("role", ""),
+        "status": entry.get("status", ""),
+        "url": f"/council/{entry['slug']}.html",
+    }
+
+
+def dimension_summary(entry: dict[str, Any]) -> dict[str, Any]:
+    return {
+        "id": entry["id"],
+        "title": entry.get("title", ""),
+        "object_class": object_class(entry),
+        "dimension_class": entry.get("dimension_class", ""),
+        "status": entry.get("status", ""),
+        "description": entry.get("description", ""),
+        "url": f"/dimension/{entry['slug']}.html",
     }
 
 
@@ -225,6 +375,81 @@ def mtf_page(name: str):
     return RedirectResponse(f"/mtf/{entry['slug']}.html", status_code=307)
 
 
+@app.get("/devil")
+def devil_index() -> RedirectResponse:
+    return RedirectResponse("/devil/index.html", status_code=307)
+
+
+@app.get("/devil/")
+def devil_index_slash() -> RedirectResponse:
+    return RedirectResponse("/devil/index.html", status_code=307)
+
+
+@app.get("/devil/{name}")
+def devil_page(name: str):
+    if name == "index.html":
+        return html_file(ROOT / "devil" / "index.html")
+    if name.endswith(".html"):
+        entry = devil_by_name(name[:-5])
+        if entry is None:
+            raise HTTPException(status_code=404)
+        return html_file(ROOT / "devil" / f"{entry['slug']}.html")
+    entry = devil_by_name(name)
+    if entry is None:
+        raise HTTPException(status_code=404)
+    return RedirectResponse(f"/devil/{entry['slug']}.html", status_code=307)
+
+
+@app.get("/council")
+def council_index() -> RedirectResponse:
+    return RedirectResponse("/council/index.html", status_code=307)
+
+
+@app.get("/council/")
+def council_index_slash() -> RedirectResponse:
+    return RedirectResponse("/council/index.html", status_code=307)
+
+
+@app.get("/council/{name}")
+def council_page(name: str):
+    if name == "index.html":
+        return html_file(ROOT / "council" / "index.html")
+    if name.endswith(".html"):
+        entry = council_by_name(name[:-5])
+        if entry is None:
+            raise HTTPException(status_code=404)
+        return html_file(ROOT / "council" / f"{entry['slug']}.html")
+    entry = council_by_name(name)
+    if entry is None:
+        raise HTTPException(status_code=404)
+    return RedirectResponse(f"/council/{entry['slug']}.html", status_code=307)
+
+
+@app.get("/dimension")
+def dimension_index() -> RedirectResponse:
+    return RedirectResponse("/dimension/index.html", status_code=307)
+
+
+@app.get("/dimension/")
+def dimension_index_slash() -> RedirectResponse:
+    return RedirectResponse("/dimension/index.html", status_code=307)
+
+
+@app.get("/dimension/{name}")
+def dimension_page(name: str):
+    if name == "index.html":
+        return html_file(ROOT / "dimension" / "index.html")
+    match = re.fullmatch(r"(?:scp-)?(\d{3,4})(?:\.html)?", name, re.IGNORECASE)
+    if not match:
+        raise HTTPException(status_code=404)
+    entry = dimension_by_id(match.group(1))
+    if entry is None:
+        raise HTTPException(status_code=404)
+    if name.endswith(".html"):
+        return html_file(ROOT / "dimension" / f"{entry['slug']}.html")
+    return RedirectResponse(f"/dimension/{entry['slug']}.html", status_code=307)
+
+
 @app.get("/404.html", response_class=FileResponse)
 def not_found_page() -> FileResponse:
     return html_file(NOT_FOUND_FILE)
@@ -241,8 +466,14 @@ def api_health() -> dict[str, Any]:
         "status": "ok",
         "scps": len(scps()),
         "mtf": len(mtfs()),
+        "devil": len(devils()),
+        "council": len(councils()),
+        "dimension": len(dimensions()),
         "scp_updated": scp_data().get("meta", {}).get("updated", ""),
         "mtf_updated": mtf_data().get("meta", {}).get("updated", ""),
+        "devil_updated": devil_data().get("meta", {}).get("updated", ""),
+        "council_updated": council_data().get("meta", {}).get("updated", ""),
+        "dimension_updated": dimension_data().get("meta", {}).get("updated", ""),
     }
 
 
@@ -324,6 +555,123 @@ def api_mtf_detail(code: str) -> dict[str, Any]:
     if entry is None:
         raise HTTPException(status_code=404)
     return {**entry, "url": f"/mtf/{entry['slug']}.html"}
+
+
+@app.get("/api/devil")
+def api_devil(
+    q: str | None = None,
+    class_filter: str | None = Query(default=None, alias="class"),
+    limit: int = Query(default=50, ge=1, le=100),
+    offset: int = Query(default=0, ge=0),
+) -> dict[str, Any]:
+    query = fold(q or "")
+    danger_class = (class_filter or "").strip().casefold()
+    items = [
+        entry
+        for entry in devils()
+        if (
+            not danger_class
+            or entry.get("danger_class", "").casefold() == danger_class
+        )
+        and (not query or query in devil_blob(entry))
+    ]
+    items.sort(key=lambda entry: entry.get("order", 0))
+    total = len(items)
+    page = items[offset : offset + limit]
+    return {
+        "total": total,
+        "count": len(page),
+        "offset": offset,
+        "limit": limit,
+        "items": [devil_summary(entry) for entry in page],
+    }
+
+
+@app.get("/api/devil/{code}")
+def api_devil_detail(code: str) -> dict[str, Any]:
+    entry = devil_by_name(code)
+    if entry is None:
+        raise HTTPException(status_code=404)
+    return {**entry, "url": f"/devil/{entry['slug']}.html"}
+
+
+@app.get("/api/council")
+def api_council(
+    q: str | None = None,
+    limit: int = Query(default=50, ge=1, le=100),
+    offset: int = Query(default=0, ge=0),
+) -> dict[str, Any]:
+    query = fold(q or "")
+    items = [
+        entry
+        for entry in councils()
+        if not query or query in council_blob(entry)
+    ]
+    items.sort(key=lambda entry: entry.get("order", 0))
+    total = len(items)
+    page = items[offset : offset + limit]
+    return {
+        "total": total,
+        "count": len(page),
+        "offset": offset,
+        "limit": limit,
+        "items": [council_summary(entry) for entry in page],
+    }
+
+
+@app.get("/api/council/{code}")
+def api_council_detail(code: str) -> dict[str, Any]:
+    entry = council_by_name(code)
+    if entry is None:
+        raise HTTPException(status_code=404)
+    return {**entry, "url": f"/council/{entry['slug']}.html"}
+
+
+@app.get("/api/dimension")
+def api_dimension(
+    q: str | None = None,
+    class_filter: str | None = Query(default=None, alias="class"),
+    limit: int = Query(default=50, ge=1, le=100),
+    offset: int = Query(default=0, ge=0),
+) -> dict[str, Any]:
+    query = fold(q or "")
+    danger_class = (class_filter or "").strip().casefold()
+    items = [
+        entry
+        for entry in dimensions()
+        if (
+            not danger_class
+            or object_class(entry).casefold() == danger_class
+        )
+        and (not query or query in dimension_blob(entry))
+    ]
+    items.sort(key=lambda entry: entry.get("order", 0))
+    total = len(items)
+    page = items[offset : offset + limit]
+    return {
+        "total": total,
+        "count": len(page),
+        "offset": offset,
+        "limit": limit,
+        "items": [dimension_summary(entry) for entry in page],
+    }
+
+
+@app.get("/api/dimension/{dimension_id}")
+def api_dimension_detail(dimension_id: str) -> dict[str, Any]:
+    match = re.fullmatch(
+        r"(?:scp-)?(\d{3,4})(?:\.html)?", dimension_id.strip(), re.IGNORECASE
+    )
+    if not match:
+        raise HTTPException(status_code=404)
+    entry = dimension_by_id(match.group(1))
+    if entry is None:
+        raise HTTPException(status_code=404)
+    return {
+        **entry,
+        "object_class": object_class(entry),
+        "url": f"/dimension/{entry['slug']}.html",
+    }
 
 
 # --------------------------------------------------------------------------- #

@@ -20,13 +20,16 @@
 <header class="site-header">
   <div class="wrap site-header__inner">
     <a class="brand" href="index.html" aria-label="SCP Entitásarchívum – főoldal">
-      <span class="brand__mark" aria-hidden="true"><span></span></span>
+      <span class="brand__mark brand__mark--logo" aria-hidden="true"><img src="assets/scp-logo.svg" alt=""></span>
       <span class="brand__text"><strong>SCP</strong><small>ENTITÁS-ARCHÍVUM</small></span>
     </a>
     <nav class="site-nav" aria-label="Fő navigáció">
       <a class="site-nav__link" href="index.html" aria-current="page">Archívum</a>
       <a class="site-nav__link" href="index.html#jegyzek">Jegyzék</a>
       <a class="site-nav__link" href="mtf/index.html">MTF</a>
+      <a class="site-nav__link" href="devil/index.html">SCP-DEVIL</a>
+      <a class="site-nav__link" href="council/index.html">Tanácsok</a>
+      <a class="site-nav__link" href="dimension/index.html">Dimenzió</a>
       
       <span class="system-status"><span class="system-status__dot" aria-hidden="true"></span>ONLINE</span>
     </nav>
@@ -36,13 +39,14 @@
 <main id="tartalom">
   <section class="hero">
     <div class="wrap hero__inner">
-      <p class="kicker"><span class="kicker__line" aria-hidden="true"></span>BELSŐ ARCHÍVUM<span class="kicker__sep">/</span>SCP-001 — SCP-1000</p>
+      <p class="kicker"><img class="kicker__logo" src="assets/scp-logo.svg" alt=""><span class="kicker__line" aria-hidden="true"></span>BELSŐ ARCHÍVUM<span class="kicker__sep">/</span>SCP-001 — SCP-1000</p>
       <h1 class="hero__title">Minden entitás.<br> <span>Egy archívum.</span></h1>
       <p class="hero__lead">1000 entitásdokumentum egyetlen, teljesen összelinkelt archívumban. Minden SCP-azonosító saját dokumentumoldalra vezet, a szövegen belüli kereszthivatkozások pedig automatikusan követhetők.</p>
       <div class="hero__actions">
         <a class="button button--primary" href="#jegyzek">Jegyzék megnyitása <span aria-hidden="true">↓</span></a>
         <a class="button button--ghost" href="scp/scp-001.html">SCP-001 megnyitása <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="mtf/index.html">MTF-egységek <span aria-hidden="true">→</span></a>
+        <a class="button button--ghost" href="devil/index.html">SCP-DEVIL <span aria-hidden="true">→</span></a>
       </div>
       <dl class="stats">
         <div class="stats__item"><dt>Dokumentum</dt><dd>1000</dd></div>
@@ -70,13 +74,49 @@
     </div>
   </div>
 
+  <section class="wrap section-hub" aria-labelledby="szekciok-cim">
+    <div class="section-head section-head--compact">
+      <div>
+        <p class="eyebrow">KÜLÖN SZEKCIÓK</p>
+        <h2 id="szekciok-cim">Az archívum további részei</h2>
+      </div>
+      <p class="section-head__note">A fő SCP-jegyzéken kívül négy önálló szekció érhető el. Mindegyik saját dossziékkal és keresővel rendelkezik.</p>
+    </div>
+    <div class="hub-grid">
+      <a class="hub-card" href="mtf/index.html">
+        <span class="hub-card__meta">100 egység</span>
+        <strong>MTF-egységek</strong>
+        <span>Mobilis feladatcsoportok kategóriákra bontva.</span>
+        <span class="hub-card__arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="hub-card" href="devil/index.html">
+        <span class="hub-card__meta">20 ördög</span>
+        <strong>SCP-DEVIL</strong>
+        <span>Chainsaw Man ihlette ördögdossziék külön azonosítókkal.</span>
+        <span class="hub-card__arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="hub-card" href="council/index.html">
+        <span class="hub-card__meta">05 tanács</span>
+        <strong>Tanácsok</strong>
+        <span>O3, O5, O7, O9 és O11 – öt külön tanács, öt hatáskör.</span>
+        <span class="hub-card__arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="hub-card" href="dimension/index.html">
+        <span class="hub-card__meta">10 entitás</span>
+        <strong>Interdimensionális</strong>
+        <span>SCP-1001–1010 – külön szekció a dimenziók határáról.</span>
+        <span class="hub-card__arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
   <section class="archive wrap" id="jegyzek" aria-labelledby="jegyzek-cim">
     <div class="section-head">
       <div>
         <p class="eyebrow">01 / JEGYZÉK</p>
         <h2 id="jegyzek-cim">Az összes entitás</h2>
       </div>
-      <p class="section-head__note">Válassz egy azonosítót, vagy szűrj sorozat és szöveg alapján. A kártyák teljes felülete kattintható. Az MTF-egységek külön szekcióban érhetők el: <a class="meta-link" href="mtf/index.html">MTF-archívum →</a></p>
+      <p class="section-head__note">Válassz egy azonosítót, vagy szűrj sorozat és szöveg alapján. A kártyák teljes felülete kattintható. Az MTF, SCP-DEVIL, a Tanácsok és az Interdimensionális szekció külön érhető el: <a class="meta-link" href="mtf/index.html">MTF →</a> · <a class="meta-link" href="devil/index.html">SCP-DEVIL →</a> · <a class="meta-link" href="council/index.html">Tanácsok →</a> · <a class="meta-link" href="dimension/index.html">Dimenzió →</a></p>
     </div>
 
     <div class="toolbar">
@@ -9114,16 +9154,19 @@
 <footer class="site-footer">
   <div class="wrap site-footer__inner">
     <div class="site-footer__brand">
-      <span class="site-footer__sigil" aria-hidden="true">SCP</span>
+      <span class="site-footer__sigil" aria-hidden="true"><img src="assets/scp-logo.svg" alt=""></span>
       <div>
         <strong>Entitásarchívum</strong>
-        <span>1000 dokumentum · 100 MTF · teljesen összelinkelve</span>
+        <span>1000 SCP · 100 MTF · 20 SCP-DEVIL · 5 tanács · 10 interdimenziós</span>
       </div>
     </div>
-    <p class="site-footer__note">Rajongói archívum. Nem hivatalos SCP Foundation-kiadvány.</p>
+    <p class="site-footer__note">Rajongói archívum. Nem hivatalos SCP Foundation- és Chainsaw Man-kiadvány.</p>
     <div class="site-footer__links">
       <a href="index.html">Archívum</a>
       <a href="mtf/index.html">MTF</a>
+      <a href="devil/index.html">SCP-DEVIL</a>
+      <a href="council/index.html">Tanácsok</a>
+      <a href="dimension/index.html">Dimenzió</a>
       <a href="#top">Oldal tetejére ↑</a>
     </div>
   </div>

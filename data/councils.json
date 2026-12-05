@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "title": "Tanácsok – SCP Entitásarchívum",
+    "subtitle": "Öt külön tanács, öt külön hatáskör.",
+    "updated": "2026-12-05"
+  },
+  "councils": [
+    {
+      "code": "O3",
+      "slug": "o3",
+      "order": 1,
+      "name": "O3 Tanács",
+      "domain": "Külső kapcsolatok és diplomácia",
+      "mandate": "A Foundation és a világ kormányai, ipari szereplői, valamint rivális szervezetei közötti kapcsolatok felügyelete.",
+      "status": "Aktív",
+      "founded": "19██",
+      "clearance": "5. szint",
+      "role": "Az O3 Tanács kezeli a fedőtörténeteket, a nemzetközi egyezményeket és a nyilvánosság elől elzárt incidensek kommunikációját.",
+      "description": [
+        "Az O3 Tanács a Foundation külügyi testülete. Tagjai döntenek arról, mely kormányok kaphatnak részleges információt, mely incidenseket lehet „balesetnek” minősíteni, és mikor kell egy egész városrészt evakuálni.",
+        "A tanács nem egyetlen személyből áll, hanem szakterületek képviselőiből; a döntéseket konszenzussal hozzák. Az O3 különösen érzékeny az interdimenziós események nyilvános következményeire, ezért minden ilyen ügyben egyeztet az O9 Tanáccsal.",
+        "Az O3 hatásköre kiterjed a sajtóval, a helyi hatóságokkal és a nemzetközi szervezetekkel való tárgyalásokra. A tanács hitelesítése nélkül semmilyen nyilvános nyilatkozat nem hagyhatja el a Foundation telephelyeit."
+      ],
+      "responsibilities": [
+        "Nemzetközi szerződések és titoktartási megállapodások kezelése.",
+        "Fedőtörténetek és nyilvános magyarázatok jóváhagyása.",
+        "Civil evakuálások és helyreállítási műveletek koordinálása.",
+        "Kapcsolattartás a kormányokkal, a sajtóval és a rivális szervezetekkel."
+      ],
+      "operations": [
+        {
+          "title": "Tükörvárosi evakuálás",
+          "text": "Az O3 az O9-cel közösen három utcányi lakosságot telepített ki egy tükörkapu-incidens miatt, hivatalosan gázvezeték-javításra hivatkozva."
+        },
+        {
+          "title": "Csendes nyilatkozat",
+          "text": "Egy meghiúsult SCP-DEVIL-szerződés nyomán az O3 által jóváhagyott közlemény „állatkerti szökésként” magyarázta a nyilvános károkat."
+        }
+      ],
+      "section_links": [
+        {
+          "label": "MTF-egységek",
+          "url": "../mtf/index.html"
+        },
+        {
+          "label": "SCP-DEVIL szekció",
+          "url": "../devil/index.html"
+        }
+      ],
+      "quote": "A világ nyugalma nem véletlen."
+    },
+    {
+      "code": "O5",
+      "slug": "o5",
+      "order": 2,
+      "name": "O5 Tanács",
+      "domain": "Műveleti koordináció és végrehajtás",
+      "mandate": "Az SCP-objektumok tárolásának, a telephelyek működésének és a nagyobb műveleteknek a koordinálása.",
+      "status": "Aktív",
+      "founded": "19██",
+      "clearance": "5. szint",
+      "role": "Az O5 Tanács a Foundation operatív magja: a többi tanács javaslatait ők fordítják végrehajtható parancsokká.",
+      "description": [
+        "Az O5 Tanács nem a legfelsőbb, hanem a leginkább operatív tanács: a telephelyek közötti erőforrás-elosztás, az MTF-bevezetések és a tárolási protokollok frissítése tartozik hozzá.",
+        "Az O5 különleges mandátuma, hogy válság esetén a többi tanácsot összehívja, és ideiglenes rendkívüli jogkörrel rendelkezzen. A döntéseit az O11 archívuma hitelesíti, az O7 pedig folyamatosan ellenőrzi a végrehajtás biztonságát.",
+        "A tanács heti ülésein a telephelyek vezetői és az MTF-parancsnokok is beszámolnak. Az O5 nem tart fenn saját fegyveres egységet; a végrehajtás a meglévő struktúrákon keresztül történik."
+      ],
+      "responsibilities": [
+        "Telephelyek közötti erőforrás- és személyzetelosztás.",
+        "MTF-bevezetések engedélyezése és felügyelete.",
+        "Tárolási protokollok és riasztási szintek frissítése.",
+        "Válságkoordináció és rendkívüli jogkörök aktiválása."
+      ],
+      "operations": [
+        {
+          "title": "13-as telephely riadó",
+          "text": "Az O5 rendelte el a 13-as telephely teljes lezárását, amikor az SCP-1006 vonat egy ismeretlen peronon jelent meg."
+        },
+        {
+          "title": "Üvegfal-protokoll",
+          "text": "Az O5 az O9 javaslatára három MTF-egységet vezényelt a 09-es telephely tükörzárához, miközben a civil forgalmat az O3 kezelte."
+        }
+      ],
+      "section_links": [
+        {
+          "label": "MTF-egységek",
+          "url": "../mtf/index.html"
+        },
+        {
+          "label": "Fő SCP-archívum",
+          "url": "../index.html"
+        }
+      ],
+      "quote": "A parancs akkor válik valóra, ha valaki végrehajtja."
+    },
+    {
+      "code": "O7",
+      "slug": "o7",
+      "order": 3,
+      "name": "O7 Tanács",
+      "domain": "Belső biztonság és incidenskezelés",
+      "mandate": "A Foundation belső integritásának, a személyzet megbízhatóságának és a memetikai védelemnek a felügyelete.",
+      "status": "Aktív",
+      "founded": "19██",
+      "clearance": "5. szint",
+      "role": "Az O7 Tanács a belső ellenséget keresi: beszivárgókat, memetikai fertőzéseket, korrupt ügynököket és a telephelyek közötti információszivárgást.",
+      "description": [
+        "Az O7 Tanács nem a külső fenyegetésekkel foglalkozik, hanem azzal, ami a falakon belül romlik el. Ők vizsgálják a személyzet viselkedését, a memetikai expozíciókat és a biztonsági incidensek láncolatát.",
+        "Az O7 különleges jogköre, hogy bármely telephelyen azonnali karantént rendelhessen el. Az O9-cel közösen vizsgálja az interdimenziós behatolásokat, mert a más valóságból érkező személyek nem mindig azok, akiknek látszanak.",
+        "A tanács saját vizsgálati anyagait az O11 „csendes archívumában” tárolja. Ezekhez csak az O7 vezetője és az O11 által kijelölt archivisták férhetnek hozzá."
+      ],
+      "responsibilities": [
+        "Belső vizsgálatok és megbízhatósági ellenőrzések.",
+        "Memetikai és kognitív fertőzések szűrése.",
+        "Azonnali karantén elrendelése bármely telephelyen.",
+        "Információszivárgás és beszivárgás felderítése."
+      ],
+      "operations": [
+        {
+          "title": "Csendes szoba",
+          "text": "Az O7 három munkatársat különített el, miután a 09-es telephelyen ugyanazt a mondatot kezdték ismételni egy tükörkapu-incidens után."
+        },
+        {
+          "title": "Kettős ügynök protokoll",
+          "text": "Egy MTF-összekötőről kiderült, hogy egy másik dimenzióban készült másolat; az O7 az O9 segítségével azonosította és elkülönítette."
+        }
+      ],
+      "section_links": [
+        {
+          "label": "Fő SCP-archívum",
+          "url": "../index.html"
+        },
+        {
+          "label": "Tanácsok áttekintése",
+          "url": "index.html"
+        }
+      ],
+      "quote": "A legveszélyesebb entitás néha belülről nyitja ki az ajtót."
+    },
+    {
+      "code": "O9",
+      "slug": "o9",
+      "order": 4,
+      "name": "O9 Tanács",
+      "domain": "Interdimensionális ügyek",
+      "mandate": "A dimenziókapuk, párhuzamos valóságok, tértorzulások és az interdimenziós SCP-k felügyelete.",
+      "status": "Aktív",
+      "founded": "19██",
+      "clearance": "5. szint",
+      "role": "Az O9 Tanács az egyetlen testület, amelynek jogosultsága van az SCP-1001–1010 jelzésű entitásokkal kapcsolatos bevetések engedélyezésére.",
+      "description": [
+        "Az O9 Tanács a dimenziók közötti határfelület őre. Tagjai döntenek arról, mikor lehet egy kaput kinyitni, mikor kell lezárni, és mikor kell egy egész valóságot karanténba helyezni.",
+        "A tanács különleges kapcsolatban áll az interdimenziós SCP-archívummal; minden onnan származó tárgy és személy az O9 jóváhagyásával léphet be a fő valóságba. Az O9 és az O7 közös protokollt tart fenn a másolatok és a behatolók azonosítására.",
+        "Az O9 nem tart fenn állandó katonai egységet, de minden interdimenziós bevetéshez kijelöl egy összekötőt az MTF és az O5 között. A tanács pecsétje nélkül egyetlen határátlépés sem engedélyezett."
+      ],
+      "responsibilities": [
+        "Dimenziókapuk és tértorzulások felügyelete.",
+        "Párhuzamos valóságokból érkező entitások karanténja.",
+        "Az SCP-1001–1010 interdimenziós sorozat felügyelete.",
+        "Határátlépési engedélyek és pecsétek kiadása."
+      ],
+      "operations": [
+        {
+          "title": "Tükörkapu",
+          "text": "Az O9 engedélyezte az SCP-1001 első ellenőrzött átjárását; a művelet során két kutató és egy MTF-összekötő lépett át a tükörsíkba."
+        },
+        {
+          "title": "A Hetedik Emelet lezárása",
+          "text": "Az O9 és az O5 közösen zárolta az SCP-1002 által érintett irodaépület liftjeit, miután a hetedik emelet folyosója elkezdett terjedni."
+        }
+      ],
+      "section_links": [
+        {
+          "label": "Interdimensionális SCP-k",
+          "url": "../dimension/index.html"
+        },
+        {
+          "label": "Fő SCP-archívum",
+          "url": "../index.html"
+        }
+      ],
+      "quote": "A határ nem vonal, hanem döntés."
+    },
+    {
+      "code": "O11",
+      "slug": "o11",
+      "order": 5,
+      "name": "O11 Tanács",
+      "domain": "Archívum és titkosítás",
+      "mandate": "Az archívum hitelességének, a dokumentumok titkosításának és az antimemetikai védelemnek a felügyelete.",
+      "status": "Aktív",
+      "founded": "19██",
+      "clearance": "5. szint",
+      "role": "Az O11 Tanács őrzi az archívumot: tagjai döntenek arról, mi maradhat meg, mit kell törölni, és ki olvashatja.",
+      "description": [
+        "Az O11 Tanács nem harcol, hanem emlékezik. Felügyelete alatt áll minden SCP-dosszié, minden tanácsi jegyzőkönyv és minden olyan dokumentum, amelyet a valóság védelme érdekében módosítani kell.",
+        "Az O11 különleges eszköze az antimemetikai tinta és a „csendes archívum”: olyan rekordok, amelyeket csak az arra jogosultak képesek észlelni. Az O3-mal közösen kezeli a nyilvánosság elől titkosított anyagokat.",
+        "A tanács hitelesíti az O5 döntéseit, és felügyeli az SCP-DEVIL, valamint az interdimenziós szekció dokumentumainak integritását. Egyetlen archívumi bejegyzés sem törölhető az O11 pecsétje nélkül."
+      ],
+      "responsibilities": [
+        "Archívumi dokumentumok hitelesítése és verziókövetése.",
+        "Titkosítási szintek és hozzáférési jogosultságok kezelése.",
+        "Antimemetikai védelem és „csendes archívum” fenntartása.",
+        "A többi tanács döntéseinek archiválása és hitelesítése."
+      ],
+      "operations": [
+        {
+          "title": "Vörös pecsét",
+          "text": "Az O11 hitelesítette az SCP-1010 első határátlépési jegyzőkönyvét, majd a dokumentum egyes részeit antimemetikai tintával zárta le."
+        },
+        {
+          "title": "Csendes archívum",
+          "text": "Az O7 kérésére az O11 elkülönített egy olyan feljegyzést, amelyet a 09-es telephely személyzete nem volt képes visszaidézni."
+        }
+      ],
+      "section_links": [
+        {
+          "label": "Fő SCP-archívum",
+          "url": "../index.html"
+        },
+        {
+          "label": "SCP-DEVIL szekció",
+          "url": "../devil/index.html"
+        }
+      ],
+      "quote": "Amit nem lehet elfelejteni, azt el kell zárni."
+    }
+  ]
+}

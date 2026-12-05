@@ -1,0 +1,649 @@
+{
+  "meta": {
+    "title": "SCP-DEVIL – Chainsaw Man archívum",
+    "subtitle": "20 ördög a félelem és a szerződések univerzumából.",
+    "updated": "2026-12-05",
+    "disclaimer": "Rajongói, nem hivatalos Chainsaw Man-ihlette tartalom. Chainsaw Man © Tatsuki Fujimoto / Shueisha."
+  },
+  "devils": [
+    {
+      "code": "SCP-DEVIL-001",
+      "name": "Chainsaw Devil",
+      "alias": "Pochita / Chainsaw Man",
+      "concept": "a láncfűrészektől való félelem",
+      "danger_class": "Keter",
+      "status": "Aktív",
+      "role": "A láncfűrészektől való félelem megtestesülése; a legyőzött ördögök fogalmát is képes eltüntetni.",
+      "quote": "A láncfűrész nem felejt.",
+      "description": [
+        "Az SCP-DEVIL-001 a láncfűrészektől való félelemből született ördög. Eredeti formájában kis, kutyaszerű lény, amely Pochita néven vált ismertté; harci formájában láncfűrész-pengéket növeszt a testéből.",
+        "Az entitás képes eltüntetni a legyőzött ördögök fogalmát a világból, ami visszafordíthatatlan változásokat okozhat. A vérrel való regeneráció és a félelemből való újjászületés miatt hagyományos módon nem semlegesíthető.",
+        "A Public Safety különleges megfigyelés alatt tartja; a Denji nevű hibrid hordozóval kötött szerződés miatt az entitás jelenleg egy emberi testben létezik."
+      ],
+      "abilities": [
+        "láncfűrész-pengék növesztése",
+        "vérből való regeneráció",
+        "legyőzött ördögök fogalmának eltüntetése",
+        "félelemből való újjászületés"
+      ],
+      "containment": "Az SCP-DEVIL-001-et nem lehet hagyományos módon tárolni. A hordozótestet folyamatos megfigyelés alatt kell tartani, és a láncfűrész használatát naplózni kell.",
+      "contracts": [
+        "Denji hibrid szerződése: a vér és a félelem cseréje.",
+        "A Public Safety eseti együttműködése."
+      ],
+      "related": [
+        "SCP-DEVIL-002",
+        "SCP-DEVIL-004"
+      ],
+      "order": 1,
+      "slug": "scp-devil-001"
+    },
+    {
+      "code": "SCP-DEVIL-002",
+      "name": "Blood Devil",
+      "alias": "Power",
+      "concept": "a vértől való félelem",
+      "danger_class": "Euclid",
+      "status": "Szerződés alatt",
+      "role": "A vértől való félelem megtestesülése; vérből fegyvereket és ideiglenes testrészeket formál.",
+      "quote": "A vér mindig visszatalál.",
+      "description": [
+        "Az SCP-DEVIL-002 a vértől való félelemből született ördög. Emberi alakban Power néven ismert; vérből pengéket, láncokat és ideiglenes testrészeket képes létrehozni.",
+        "Az entitás a vér mennyiségétől függően növeli erejét, és sérüléseit a környezetéből elvont vérrel képes helyreállítani. A vérhiány és a vasalapú fegyverek gyengítik.",
+        "Jelenleg önkéntes együttműködés keretében dolgozik a Public Safety egységeivel; a szerződés feltételeit rendszeresen felülvizsgálják."
+      ],
+      "abilities": [
+        "vérből pengék és láncok formálása",
+        "vérrel való regeneráció",
+        "vérszívás és erőnövelés",
+        "ideiglenes testrészek létrehozása"
+      ],
+      "containment": "Az SCP-DEVIL-002-t vérbankkal felszerelt, elkülönített tartályban kell tartani. A vérkészletet napi szinten ellenőrizni kell.",
+      "contracts": [
+        "Power együttműködése: harc és felderítés a Public Safety számára.",
+        "Vérátömlesztési tilalom a szerződésen kívül."
+      ],
+      "related": [
+        "SCP-DEVIL-001",
+        "SCP-DEVIL-005"
+      ],
+      "order": 2,
+      "slug": "scp-devil-002"
+    },
+    {
+      "code": "SCP-DEVIL-003",
+      "name": "Fox Devil",
+      "alias": "A Rókafej",
+      "concept": "a rókától való félelem",
+      "danger_class": "Safe",
+      "status": "Szerződés alatt",
+      "role": "A rókától való félelem; hatalmas rókafej jelenik meg, és felfalja a célpontot.",
+      "quote": "A róka kér, de nem kérdez.",
+      "description": [
+        "Az SCP-DEVIL-003 a rókától való félelemből született ördög. Szerződéses hívásra egy hatalmas rókafej jelenik meg, amely képes egyetlen harapással elnyelni az emberi testeket.",
+        "A fej mérete és erőssége a szerződő fél által felajánlott áldozattól függ. A szerződés megszegése esetén a róka a szerződőt is felfalhatja.",
+        "A Hayakawa család hagyományos szerződésben áll vele; a szentély és a rituális ételáldozat biztosítja az együttműködést."
+      ],
+      "abilities": [
+        "hatalmas rókafej megidézése",
+        "azonnali elnyelés",
+        "szerződéses erőnövelés"
+      ],
+      "containment": "Az SCP-DEVIL-003-at egy elkerített szentélyben kell tartani, ahol a szerződéses rituálékat felügyelet mellett végzik.",
+      "contracts": [
+        "Aki Hayakawa szerződése: a rókafej használata ételáldozatért cserébe.",
+        "A szerződés megszegése azonnali felfalást eredményez."
+      ],
+      "related": [
+        "SCP-DEVIL-006",
+        "SCP-DEVIL-008"
+      ],
+      "order": 3,
+      "slug": "scp-devil-003"
+    },
+    {
+      "code": "SCP-DEVIL-004",
+      "name": "Gun Devil",
+      "alias": "A Fegyver Ördöge",
+      "concept": "a lőfegyverektől való félelem",
+      "danger_class": "Keter",
+      "status": "Megfigyelt",
+      "role": "A lőfegyverektől való félelem megtestesülése; nagy hatótávolságú lövedékekkel pusztít.",
+      "quote": "A golyó nem kér bocsánatot.",
+      "description": [
+        "Az SCP-DEVIL-004 a lőfegyverektől való félelemből született ördög. Testéből lövedékeket és ágyúcsöveket növeszt, amelyekkel több kilométeres távolságból képes célpontokat megsemmisíteni.",
+        "Az entitás a félelem kollektív növekedésével erősödik; a háborús övezetekben való megjelenése tömeges pusztítással jár. A lövedékek pályája fémmel és mágneses terekkel zavarható.",
+        "A maradványait a 13-as telephelyen tárolják; a teljes entitás jelenleg ismeretlen helyen, műholdas megfigyelés alatt áll."
+      ],
+      "abilities": [
+        "lövedékek és ágyúcsövek növesztése",
+        "nagy hatótávolságú célzás",
+        "félelemből való erősödés",
+        "tömegpusztító sortűz"
+      ],
+      "containment": "Az SCP-DEVIL-004 maradványait ólomfallal körülvett, mágnesesen árnyékolt kamrában kell tárolni. A teljes entitás észlelése esetén a 13-as telephely riasztását kell elrendelni.",
+      "contracts": [
+        "Nincs ismert aktív szerződés.",
+        "A maradványokból származó fegyverek használata szigorúan tilos."
+      ],
+      "related": [
+        "SCP-DEVIL-001",
+        "SCP-DEVIL-014"
+      ],
+      "order": 4,
+      "slug": "scp-devil-004"
+    },
+    {
+      "code": "SCP-DEVIL-005",
+      "name": "Bomb Devil",
+      "alias": "Reze",
+      "concept": "a bombáktól való félelem",
+      "danger_class": "Keter",
+      "status": "Aktív",
+      "role": "A bombáktól való félelem megtestesülése; robbanásokat kelt és robbanó testrészeket formál.",
+      "quote": "A csend csak a robbanás előszobája.",
+      "description": [
+        "Az SCP-DEVIL-005 a bombáktól való félelemből született ördög. Emberi alakban Reze néven ismert; karjaiból és lábából robbanó szerkezeteket képes létrehozni.",
+        "Az entitás robbanásai pontosan irányíthatók, és a detonációt követően a testrészek újra összeállnak. A víz és a nyomáshullámok lassítják a regenerációt.",
+        "A városi bevetések során a polgári lakosság evakuálása kötelező; a robbanások utóhatásait a 04-es telephely kutatócsoportja vizsgálja."
+      ],
+      "abilities": [
+        "robbanó testrészek létrehozása",
+        "irányított detonáció",
+        "robbanás utáni regeneráció",
+        "repülés a robbanások tolóerejével"
+      ],
+      "containment": "Az SCP-DEVIL-005-et robbanásbiztos, nyomáscsökkentett cellában kell tartani. A cella falainak integritását naponta kell ellenőrizni.",
+      "contracts": [
+        "Reze hibrid szerződése: rombolás és felderítés.",
+        "A szerződés feltétele a civil áldozatok minimalizálása."
+      ],
+      "related": [
+        "SCP-DEVIL-006",
+        "SCP-DEVIL-014"
+      ],
+      "order": 5,
+      "slug": "scp-devil-005"
+    },
+    {
+      "code": "SCP-DEVIL-006",
+      "name": "Katana Devil",
+      "alias": "Katana Man",
+      "concept": "a kardoktól való félelem",
+      "danger_class": "Euclid",
+      "status": "Aktív",
+      "role": "A kardoktól való félelem; pengéket növeszt a testéből, és emberi testben is harcképes.",
+      "quote": "A penge nem tárgyal.",
+      "description": [
+        "Az SCP-DEVIL-006 a kardoktól való félelemből született ördög. Hibrid hordozójának testéből pengék törnek elő, amelyekkel emberfeletti sebességgel képes vágni.",
+        "A pengék hossza és száma a hordozó félelmével növekszik. Mágneses terek és puha, rugalmas anyagok hatékonyan lassítják a mozgását.",
+        "A Public Safety és a Yakuza közötti konfliktusban többször felbukkant; jelenlegi hordozója ismeretlen, a nyomkövetés folyamatban van."
+      ],
+      "abilities": [
+        "pengék növesztése",
+        "emberfeletti gyorsaság",
+        "távoli vágások",
+        "hibrid regeneráció"
+      ],
+      "containment": "Az SCP-DEVIL-006 hordozóját mágneses rögzítésű, rugalmas falú cellában kell tartani. A pengék észlelésekor a cellát azonnal le kell zárni.",
+      "contracts": [
+        "Ismeretlen hordozószerződés.",
+        "A pengék használata ellen mágneses pajzs ajánlott."
+      ],
+      "related": [
+        "SCP-DEVIL-005",
+        "SCP-DEVIL-003"
+      ],
+      "order": 6,
+      "slug": "scp-devil-006"
+    },
+    {
+      "code": "SCP-DEVIL-007",
+      "name": "Shark Devil",
+      "alias": "Beam",
+      "concept": "a cápáktól való félelem",
+      "danger_class": "Euclid",
+      "status": "Szerződés alatt",
+      "role": "A cápáktól való félelem; vízben és viharban gyorsan mozog, és harapással támad.",
+      "quote": "A víz mindent elvisz.",
+      "description": [
+        "Az SCP-DEVIL-007 a cápáktól való félelemből született ördög. Emberi alakban Beam néven ismert; a vízben rendkívüli sebességre tesz szert, és képes vihart idézni.",
+        "Az entitás a tengervíz és az eső jelenlétében erősödik. Száraz környezetben gyengül, de a szerződéses hordozó vérével képes ideiglenesen pótolni a nedvességet.",
+        "A part menti bevetéseken a Public Safety 7. egységével működik együtt; a tengeri forgalmat a művelet idejére lezárják."
+      ],
+      "abilities": [
+        "vízben való nagy sebesség",
+        "viharidézés",
+        "harapás és regeneráció",
+        "nedvességérzékelés"
+      ],
+      "containment": "Az SCP-DEVIL-007-et sós vizű, áramlásos tartályban kell tartani. A tartályt fedett, viharjelzővel felszerelt területen kell elhelyezni.",
+      "contracts": [
+        "Beam szerződése: vízi felderítés és mentés.",
+        "A szerződés tengeri bevetésekre korlátozódik."
+      ],
+      "related": [
+        "SCP-DEVIL-008",
+        "SCP-DEVIL-017"
+      ],
+      "order": 7,
+      "slug": "scp-devil-007"
+    },
+    {
+      "code": "SCP-DEVIL-008",
+      "name": "Snake Devil",
+      "alias": "A Kígyó",
+      "concept": "a kígyóktól való félelem",
+      "danger_class": "Euclid",
+      "status": "Aktív",
+      "role": "A kígyóktól való félelem; óriási kígyót idéz, amely mérget és szorítást használ.",
+      "quote": "A kígyó nem siet.",
+      "description": [
+        "Az SCP-DEVIL-008 a kígyóktól való félelemből született ördög. Szerződéses hívásra egy több méter hosszú kígyó jelenik meg, amely mérget fecskendez és körbetekeri a célpontot.",
+        "A kígyó pikkelyei ellenállnak a hagyományos lőfegyvereknek; a has és a száj belseje sebezhető. A méreg lassan hat, de a szorítás azonnali.",
+        "A szerződéses hordozót a 12-es telephelyen tartják megfigyelés alatt; a kígyó csak engedélyezett bevetéseken idézhető meg."
+      ],
+      "abilities": [
+        "óriási kígyó megidézése",
+        "méregfecskendezés",
+        "körbetekerés és szorítás",
+        "pikkelypáncél"
+      ],
+      "containment": "Az SCP-DEVIL-008-at zárt terráriumban, hőmérséklet-szabályozott környezetben kell tartani. A méregmintákat külön konténerben kell őrizni.",
+      "contracts": [
+        "A szerződéses hordozó engedélyezett bevetései.",
+        "Méregminta-vétel csak védőfelszerelésben."
+      ],
+      "related": [
+        "SCP-DEVIL-003",
+        "SCP-DEVIL-007"
+      ],
+      "order": 8,
+      "slug": "scp-devil-008"
+    },
+    {
+      "code": "SCP-DEVIL-009",
+      "name": "Curse Devil",
+      "alias": "Az Átok",
+      "concept": "az átkoktól való félelem",
+      "danger_class": "Keter",
+      "status": "Aktív",
+      "role": "Az átkoktól való félelem; szögekkel és rituális jelekkel távoli célpontot képes megölni.",
+      "quote": "Az átok nem felejt, csak vár.",
+      "description": [
+        "Az SCP-DEVIL-009 az átkoktól való félelemből született ördög. Áldozatába szögeket juttat, majd egy rituális jel aktiválásával távolról képes halálos sebet ejteni.",
+        "A rituáléhoz az áldozat nevére vagy testrészére van szükség. A folyamat lassú, de a védekezés rendkívül nehéz; a szögek eltávolítása nem szünteti meg az átkot.",
+        "A Public Safety tiltja a szerződéskötést az entitással. A 09-es telephelyen elkülönített rituális körben tartják, állandó felügyelet mellett."
+      ],
+      "abilities": [
+        "távoli átok aktiválása",
+        "szögek megjelenítése",
+        "halálos seb okozása",
+        "nyomkövetés név alapján"
+      ],
+      "containment": "Az SCP-DEVIL-009-et rituális körrel határolt, elkülönített cellában kell tartani. A cellába név és személyes tárgy nem vihető be.",
+      "contracts": [
+        "Szerződéskötés szigorúan tilos.",
+        "Aktív átok észlelése esetén azonnali evakuálás."
+      ],
+      "related": [
+        "SCP-DEVIL-012",
+        "SCP-DEVIL-013"
+      ],
+      "order": 9,
+      "slug": "scp-devil-009"
+    },
+    {
+      "code": "SCP-DEVIL-010",
+      "name": "Future Devil",
+      "alias": "A Jövő",
+      "concept": "a jövőtől való félelem",
+      "danger_class": "Safe",
+      "status": "Szerződés alatt",
+      "role": "A jövőtől való félelem; látja a lehetséges jövőket, és szerződésben osztja meg a tudását.",
+      "quote": "A jövő már megtörtént.",
+      "description": [
+        "Az SCP-DEVIL-010 a jövőtől való félelemből született ördög. Képes rövid időre előre látni a lehetséges eseményeket, és a szerződő félnek mutatja a közelgő veszélyeket.",
+        "A látomások nem determinisztikusak; a szerződő döntései megváltoztathatják a látott jövőt. A túl gyakori előrejelzés az entitás és a szerződő elméjét is kimeríti.",
+        "A Hayakawa család szerződésében áll; a jövőbelátásért cserébe az entitás a szerződő élettartamából kap."
+      ],
+      "abilities": [
+        "rövid távú jövőbelátás",
+        "veszélyérzékelés",
+        "szerződéses tudásmegosztás",
+        "időbeli kimerítés"
+      ],
+      "containment": "Az SCP-DEVIL-010-et időbeli izolációval védett, csendes szobában kell tartani. A szerződéses látomásokat naplózni kell.",
+      "contracts": [
+        "Aki Hayakawa szerződése: jövőbelátás az élettartam egy részéért.",
+        "A látomások nem használhatók kereskedelmi célra."
+      ],
+      "related": [
+        "SCP-DEVIL-011",
+        "SCP-DEVIL-012"
+      ],
+      "order": 10,
+      "slug": "scp-devil-010"
+    },
+    {
+      "code": "SCP-DEVIL-011",
+      "name": "Angel Devil",
+      "alias": "Az Angyal",
+      "concept": "az angyaloktól való félelem",
+      "danger_class": "Euclid",
+      "status": "Aktív",
+      "role": "Az angyaloktól való félelem; életerőt szív el, és fehér szárnyakkal rendelkezik.",
+      "quote": "Az érintés is lehet ítélet.",
+      "description": [
+        "Az SCP-DEVIL-011 az angyaloktól való félelemből született ördög. Emberi alakja fiatal, szárnyai fehérek; érintése az érintett élettartamát rövidíti.",
+        "Az entitás nem képes szándékosan ölni, de az életerő elszívása végzetes lehet. A hosszú életű emberekkel való kapcsolat különösen veszélyes.",
+        "A 04-es telephelyen tartják, érintésmentes protokoll mellett. A szerződéses együttműködés során csak védőfelszerelésben dolgozhat."
+      ],
+      "abilities": [
+        "életerő elszívása érintéssel",
+        "fehér szárnyak",
+        "gyógyítás és életerő-átadás",
+        "emberi alak"
+      ],
+      "containment": "Az SCP-DEVIL-011-et érintésmentes, fertőtlenített szobában kell tartani. A személyzet csak kesztyűben és védőruhában közelíthet.",
+      "contracts": [
+        "Korlátozott együttműködés a Public Safety egységeivel.",
+        "Érintéses szerződés szigorúan tilos."
+      ],
+      "related": [
+        "SCP-DEVIL-010",
+        "SCP-DEVIL-013"
+      ],
+      "order": 11,
+      "slug": "scp-devil-011"
+    },
+    {
+      "code": "SCP-DEVIL-012",
+      "name": "Darkness Devil",
+      "alias": "A Sötétség Ősördöge",
+      "concept": "a sötétségtől való félelem",
+      "danger_class": "Keter",
+      "status": "Megfigyelt",
+      "role": "A sötétségtől való félelem ősördöge; a fényt elnyeli, és a sötétben korlátlanul mozog.",
+      "quote": "Ahol nincs fény, ott ő van.",
+      "description": [
+        "Az SCP-DEVIL-012 a sötétségtől való félelem legősibb megtestesülése. Jelenlétében a fényforrások kialszanak, a hőmérséklet zuhan, és a környezet határai elmosódnak.",
+        "Az entitás a sötétben képes bárhol megjelenni; a fény nem sebezheti, de a szent fény és a rituális jelképek átmenetileg távol tarthatják. A közvetlen konfrontáció öngyilkos.",
+        "A 09-es telephely mélyszintjén tartják fenn a megfigyelést; a bejáratokat folyamatos fényárammal és pszichikai szűrőkkel védik."
+      ],
+      "abilities": [
+        "fényelnyelés",
+        "sötétben való teleportáció",
+        "hőmérséklet-csökkentés",
+        "pszichikai nyomás"
+      ],
+      "containment": "Az SCP-DEVIL-012-től minden bevetésen legalább három független fényforrást kell biztosítani. A 09-es telephely mélyszintjére csak külön engedéllyel lehet belépni.",
+      "contracts": [
+        "Nincs ismert szerződés.",
+        "A kapcsolatfelvétel szigorúan tilos."
+      ],
+      "related": [
+        "SCP-DEVIL-009",
+        "SCP-DEVIL-013"
+      ],
+      "order": 12,
+      "slug": "scp-devil-012"
+    },
+    {
+      "code": "SCP-DEVIL-013",
+      "name": "Control Devil",
+      "alias": "Makima",
+      "concept": "az irányítástól való félelem",
+      "danger_class": "Keter",
+      "status": "Megfigyelt",
+      "role": "Az irányítástól való félelem; a gyengébb elméket és a szerződéseket akarata alá hajtja.",
+      "quote": "Mindenki lánc, csak nem látod.",
+      "description": [
+        "Az SCP-DEVIL-013 az irányítástól való félelem megtestesülése. Emberi alakban Makima néven ismert; szavakkal és tekintettel képes befolyásolni a környezetében lévő emberek döntéseit.",
+        "Az entitás szerződéseket és hierarchiákat használ az irányításra; a közvetlen támadás helyett a rendszer erőforrásait mozgatja. A befolyásolás jelei a viselkedés hirtelen megváltozása és a közös mondatok ismétlése.",
+        "A 13-as telephelyen tartják, távoli megfigyeléssel. A személyzet rotációja kötelező, és minden döntést két független ügynök hagy jóvá."
+      ],
+      "abilities": [
+        "akaratbefolyásolás",
+        "szerződések kényszerítése",
+        "tömegirányítás",
+        "láncok és kötődések létrehozása"
+      ],
+      "containment": "Az SCP-DEVIL-013-at távoli megfigyelés alatt kell tartani. A személyzet nem kommunikálhat vele közvetlenül, és a döntéseket rotációs bizottság hagyja jóvá.",
+      "contracts": [
+        "Nincs engedélyezett szerződés.",
+        "A befolyásolás gyanúja esetén azonnali karantén."
+      ],
+      "related": [
+        "SCP-DEVIL-012",
+        "SCP-DEVIL-014"
+      ],
+      "order": 13,
+      "slug": "scp-devil-013"
+    },
+    {
+      "code": "SCP-DEVIL-014",
+      "name": "War Devil",
+      "alias": "Yoru",
+      "concept": "a háborútól való félelem",
+      "danger_class": "Keter",
+      "status": "Aktív",
+      "role": "A háborútól való félelem; fegyvereket teremt, és a konfliktusokat táplálja.",
+      "quote": "A béke csak a háború szünete.",
+      "description": [
+        "Az SCP-DEVIL-014 a háborútól való félelemből született ördög. Emberi alakban Yoru néven ismert; bármilyen tárgyból fegyvert képes formálni, és a környező konfliktusokból nyer erőt.",
+        "Az entitás a harci zaj, a félelem és a pusztítás jelenlétében erősödik. A tárgyak fegyverré alakítása átmeneti, de a sebek tartósak.",
+        "A 14-es telephelyen, fegyverszüneti zónában tartják; a környezetében minden tárgyat rögzíteni kell, és a harci zajt minimalizálni kell."
+      ],
+      "abilities": [
+        "tárgyak fegyverré alakítása",
+        "harci zajból való erősödés",
+        "robbanóeszközök létrehozása",
+        "frontvonal-érzékelés"
+      ],
+      "containment": "Az SCP-DEVIL-014-et fegyverszüneti zónában, rögzített tárgyakkal körülvéve kell tartani. A harci zaj szintjét folyamatosan mérni kell.",
+      "contracts": [
+        "Korlátozott szerződés a Public Safety fegyveres egységeivel.",
+        "Fegyvergyártás csak engedélyezett bevetésen."
+      ],
+      "related": [
+        "SCP-DEVIL-004",
+        "SCP-DEVIL-005"
+      ],
+      "order": 14,
+      "slug": "scp-devil-014"
+    },
+    {
+      "code": "SCP-DEVIL-015",
+      "name": "Falling Devil",
+      "alias": "A Zuhanás",
+      "concept": "a zuhanástól való félelem",
+      "danger_class": "Keter",
+      "status": "Aktív",
+      "role": "A zuhanástól való félelem; a gravitációt irányítja, és mindent a mélybe ránt.",
+      "quote": "A föld mindig vár.",
+      "description": [
+        "Az SCP-DEVIL-015 a zuhanástól való félelemből született ördög. Jelenlétében a gravitáció iránya megváltozik, és a tárgyak, valamint az emberek a mennyezet vagy a mélység felé zuhannak.",
+        "Az entitás a magaslatokat és a nyitott tereket részesíti előnyben; a zárt, alacsony mennyezetű terek csökkentik a hatását. A zuhanás utáni sérülések gyakran végzetesek.",
+        "A 15-ös telephelyen, rögzített padlójú, alacsony belmagasságú cellában tartják; a bevetéseken hevederek és gravitációs stabilizátorok használhatók."
+      ],
+      "abilities": [
+        "gravitáció irányítása",
+        "zuhanás kiváltása",
+        "tárgyak emelése és ejtése",
+        "mélységérzékelés"
+      ],
+      "containment": "Az SCP-DEVIL-015-et alacsony belmagasságú, rögzített tárgyakkal berendezett cellában kell tartani. A bevetési személyzet gravitációs stabilizátort visel.",
+      "contracts": [
+        "Nincs ismert szerződés.",
+        "A magasban végzett bevetés tilos."
+      ],
+      "related": [
+        "SCP-DEVIL-016",
+        "SCP-DEVIL-012"
+      ],
+      "order": 15,
+      "slug": "scp-devil-015"
+    },
+    {
+      "code": "SCP-DEVIL-016",
+      "name": "Typhoon Devil",
+      "alias": "A Tájfun",
+      "concept": "a tájfunoktól való félelem",
+      "danger_class": "Keter",
+      "status": "Megfigyelt",
+      "role": "A tájfunoktól való félelem; viharokat és szélsőséges időjárást kelt.",
+      "quote": "A szél nem kérdez, csak visz.",
+      "description": [
+        "Az SCP-DEVIL-016 a tájfunoktól való félelemből született ördög. Jelenlétében hirtelen szélviharok, felhőszakadás és villámlás alakul ki, amelyek a környező területeket elpusztítják.",
+        "Az entitás a légnyomás és a páratartalom változásait használja; a száraz, zárt terekben gyengül. A viharok ereje a félelem és a médiában látott katasztrófák hatására nő.",
+        "A 16-os telephely meteorológiai zárában tartják; a bevetéseket csak evakuálás után engedélyezik."
+      ],
+      "abilities": [
+        "szélviharok keltése",
+        "felhőszakadás",
+        "villámcsapások irányítása",
+        "légnyomás-változtatás"
+      ],
+      "containment": "Az SCP-DEVIL-016-et meteorológiai zárral ellátott, alacsony páratartalmú cellában kell tartani. A környező területeket evakuálni kell a vizsgálatok idejére.",
+      "contracts": [
+        "Nincs ismert szerződés.",
+        "A viharok előrejelzése a 16-os telephely feladata."
+      ],
+      "related": [
+        "SCP-DEVIL-015",
+        "SCP-DEVIL-017"
+      ],
+      "order": 16,
+      "slug": "scp-devil-016"
+    },
+    {
+      "code": "SCP-DEVIL-017",
+      "name": "Eternity Devil",
+      "alias": "Az Örökkévalóság",
+      "concept": "az örökkévalóságtól való félelem",
+      "danger_class": "Euclid",
+      "status": "Aktív",
+      "role": "Az örökkévalóságtól való félelem; időhurokba zárja az áldozatait.",
+      "quote": "A végtelenben minden nap ugyanaz.",
+      "description": [
+        "Az SCP-DEVIL-017 az örökkévalóságtól való félelemből született ördög. Képes egy épületet vagy szobát időhurokba zárni, amelyben az áldozatok ugyanazokat a napokat élik újra.",
+        "A hurok addig tart, amíg a szerződéses feltétel nem teljesül, vagy az entitást meg nem semmisítik. A hurokban eltöltött idő a valóságban nem telik, de az emlékek megmaradnak.",
+        "A 17-es telephelyen, időbélyeggel ellátott, elkülönített szobában tartják; a hurkokba küldött ügynökök emlékeit rögzíteni kell."
+      ],
+      "abilities": [
+        "időhurok létrehozása",
+        "emlékek megőrzése",
+        "tér-idő elkülönítés",
+        "szerződéses feltétel kényszerítése"
+      ],
+      "containment": "Az SCP-DEVIL-017-et időbélyeggel ellátott, elkülönített szobában kell tartani. A hurokba csak önkéntes, felkészített ügynök léphet.",
+      "contracts": [
+        "Korlátozott kísérleti szerződés.",
+        "A hurokból való kilépés feltételeit írásban kell rögzíteni."
+      ],
+      "related": [
+        "SCP-DEVIL-016",
+        "SCP-DEVIL-018"
+      ],
+      "order": 17,
+      "slug": "scp-devil-017"
+    },
+    {
+      "code": "SCP-DEVIL-018",
+      "name": "Zombie Devil",
+      "alias": "A Zombi",
+      "concept": "a zombiktól való félelem",
+      "danger_class": "Euclid",
+      "status": "Aktív",
+      "role": "A zombiktól való félelem; halott testeket mozgat és fertőz.",
+      "quote": "A halál nem akadály.",
+      "description": [
+        "Az SCP-DEVIL-018 a zombiktól való félelemből született ördög. Képes halott testeket mozgatni, és harapásával lassú fertőzést terjeszteni.",
+        "A fertőzött testek nem kelnek fel azonnal; a folyamat órákig tart, és a testek a fertőzés után az entitás irányítása alá kerülnek. A tűz és a teljes megsemmisítés hatékony.",
+        "A 18-as telephelyen, krematóriummal felszerelt karanténban tartják; a fertőzött testeket azonnal el kell hamvasztani."
+      ],
+      "abilities": [
+        "halott testek mozgatása",
+        "fertőzés terjesztése",
+        "tömegirányítás",
+        "lassú regeneráció"
+      ],
+      "containment": "Az SCP-DEVIL-018-at krematóriummal felszerelt, elkülönített karanténban kell tartani. A fertőzött testeket azonnal meg kell semmisíteni.",
+      "contracts": [
+        "Nincs ismert szerződés.",
+        "A holttestek szállítása zárt konténerben történik."
+      ],
+      "related": [
+        "SCP-DEVIL-019",
+        "SCP-DEVIL-009"
+      ],
+      "order": 18,
+      "slug": "scp-devil-018"
+    },
+    {
+      "code": "SCP-DEVIL-019",
+      "name": "Spider Devil",
+      "alias": "A Pók",
+      "concept": "a pókoktól való félelem",
+      "danger_class": "Safe",
+      "status": "Szerződés alatt",
+      "role": "A pókoktól való félelem; hálókat sző, és a hálón keresztül érzékeli a mozgást.",
+      "quote": "A háló mindent lát.",
+      "description": [
+        "Az SCP-DEVIL-019 a pókoktól való félelemből született ördög. Emberi alakban hosszú végtagokkal és pókszerű mozgással rendelkezik; hálója a rezgéseket és a mozgást érzékeli.",
+        "Az entitás a háló segítségével képes távoli helyszíneket megfigyelni, és a szálakon keresztül mérget juttatni az áldozatba. A háló tűzzel és mechanikai rombolással szakítható.",
+        "A 19-es telephelyen, zárt hálóteremben tartják; a szerződéses együttműködés felderítésre és megfigyelésre korlátozódik."
+      ],
+      "abilities": [
+        "hálószövés",
+        "rezgésérzékelés",
+        "távoli megfigyelés",
+        "mérgezett szálak"
+      ],
+      "containment": "Az SCP-DEVIL-019-et zárt hálóteremben kell tartani. A hálót rendszeresen ellenőrizni kell, és a szakadásokat azonnal javítani.",
+      "contracts": [
+        "Felderítési és megfigyelési szerződés.",
+        "A háló katonai célú felhasználása tilos."
+      ],
+      "related": [
+        "SCP-DEVIL-018",
+        "SCP-DEVIL-007"
+      ],
+      "order": 19,
+      "slug": "scp-devil-019"
+    },
+    {
+      "code": "SCP-DEVIL-020",
+      "name": "Tomato Devil",
+      "alias": "A Paradicsom",
+      "concept": "a paradicsomtól való félelem",
+      "danger_class": "Safe",
+      "status": "Szerződés alatt",
+      "role": "A paradicsomtól való félelem; viszonylag ártalmatlan, de meglepően kitartó.",
+      "quote": "Néha a legkisebb félelem a legmakacsabb.",
+      "description": [
+        "Az SCP-DEVIL-020 a paradicsomtól való félelemből született ördög. Kis, paradicsom alakú testéből vörös lé szivárog, amely enyhe irritációt okoz, de komoly sérülést nem.",
+        "Az entitás meglepően gyorsan szaporodik nedves környezetben, és képes a salátákban, szendvicsekben észrevétlenül elrejtőzni. A félelem hiánya miatt ereje csekély.",
+        "A 20-as telephely konyhájában, karanténban tartják; a személyzet számára tiltott a paradicsom fogyasztása a bevetések előtt."
+      ],
+      "abilities": [
+        "vörös lé kibocsátása",
+        "gyors szaporodás",
+        "rejtőzködés élelmiszerben",
+        "enyhe irritáció"
+      ],
+      "containment": "Az SCP-DEVIL-020-at a 20-as telephely konyhájától elkülönített, száraz kamrában kell tartani. A személyzet bevetés előtt nem fogyaszthat paradicsomot.",
+      "contracts": [
+        "Korlátozott konyhai együttműködés.",
+        "Élelmiszer-beültetés tilos."
+      ],
+      "related": [
+        "SCP-DEVIL-003",
+        "SCP-DEVIL-018"
+      ],
+      "order": 20,
+      "slug": "scp-devil-020"
+    }
+  ]
+}

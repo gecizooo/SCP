@@ -16,6 +16,9 @@ def test_health():
     assert payload["status"] == "ok"
     assert payload["scps"] == 1000
     assert payload["mtf"] == 100
+    assert payload["devil"] == 20
+    assert payload["council"] == 5
+    assert payload["dimension"] == 10
 
 
 def test_home_page():
@@ -23,6 +26,8 @@ def test_home_page():
     assert response.status_code == 200
     assert "Minden entitás" in response.text
     assert "1000" in response.text
+    assert "council/index.html" in response.text
+    assert "dimension/index.html" in response.text
 
 
 def test_scp_page():
@@ -109,6 +114,123 @@ def test_mtf_api_detail():
     payload = response.json()
     assert payload["code"] == "Lexicon-1"
     assert payload["url"] == "/mtf/lexicon-1.html"
+
+
+def test_devil_index_and_detail():
+    response = client.get("/devil/index.html")
+    assert response.status_code == 200
+    assert "SCP-DEVIL-001" in response.text
+    assert "Chainsaw" in response.text
+
+    detail = client.get("/devil/scp-devil-001.html")
+    assert detail.status_code == 200
+    assert "Chainsaw Devil" in detail.text
+
+
+def test_devil_alias_redirects():
+    response = client.get("/devil/001", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/devil/scp-devil-001.html"
+
+
+def test_devil_api():
+    response = client.get("/api/devil")
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["total"] == 20
+    assert payload["count"] == 20
+
+    filtered = client.get("/api/devil", params={"class": "keter"})
+    assert filtered.status_code == 200
+    assert all(
+        item["danger_class"] == "Keter" for item in filtered.json()["items"]
+    )
+
+    detail = client.get("/api/devil/001")
+    assert detail.status_code == 200
+    assert detail.json()["url"] == "/devil/scp-devil-001.html"
+
+
+def test_council_index_and_detail():
+    response = client.get("/council/index.html")
+    assert response.status_code == 200
+    for code in ("O3", "O5", "O7", "O9", "O11"):
+        assert code in response.text
+    assert "Öt tanács" in response.text
+
+    detail = client.get("/council/o3.html")
+    assert detail.status_code == 200
+    assert "O3 Tanács" in detail.text
+    assert "Külső kapcsolatok" in detail.text
+
+
+def test_council_alias_redirects():
+    response = client.get("/council/O3", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/council/o3.html"
+
+
+def test_dimension_index_and_detail():
+    response = client.get("/dimension/index.html")
+    assert response.status_code == 200
+    assert "SCP-1001" in response.text
+    assert "SCP-1010" in response.text
+    assert "O9 Tanács" in response.text
+
+    detail = client.get("/dimension/scp-1001.html")
+    assert detail.status_code == 200
+    assert "A Tükörkapu" in detail.text
+    assert "INTERDIMENSIONÁLIS" in detail.text
+
+
+def test_dimension_alias_redirects():
+    response = client.get("/dimension/1001", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/dimension/scp-1001.html"
+
+    response = client.get("/dimension/scp-1010", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/dimension/scp-1010.html"
+
+
+def test_council_api():
+    response = client.get("/api/council")
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["total"] == 5
+    assert payload["count"] == 5
+    assert all(item["code"] in {"O3", "O5", "O7", "O9", "O11"} for item in payload["items"])
+
+    detail = client.get("/api/council/O9")
+    assert detail.status_code == 200
+    assert detail.json()["domain"] == "Interdimensionális ügyek"
+
+
+def test_dimension_api():
+    response = client.get("/api/dimension")
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["total"] == 10
+    assert payload["count"] == 10
+
+    filtered = client.get("/api/dimension", params={"class": "safe"})
+    assert filtered.status_code == 200
+    filtered_payload = filtered.json()
+    assert filtered_payload["total"] == 2
+    assert all(
+        item["object_class"] == "Safe" for item in filtered_payload["items"]
+    )
+
+    detail = client.get("/api/dimension/1001")
+    assert detail.status_code == 200
+    assert detail.json()["title"] == "A Tükörkapu"
+    assert detail.json()["url"] == "/dimension/scp-1001.html"
+
+
+def test_dimension_api_404():
+    response = client.get("/api/dimension/9999")
+    assert response.status_code == 404
+    assert response.headers["content-type"].startswith("application/json")
 
 
 def test_api_404_is_json():
