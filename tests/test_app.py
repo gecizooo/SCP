@@ -18,7 +18,7 @@ def test_health():
     assert payload["mtf"] == 100
     assert payload["devil"] == 3400
     assert payload["pc"] == 100
-    assert payload["item"] == 100
+    assert payload["item"] == 10000
     assert payload["gates"] == 100
     assert payload["anomaly"] == 100
     assert payload["interdimidri"] == 200
@@ -247,12 +247,19 @@ def test_item_index_and_detail():
     assert response.status_code == 200
     assert "SCP-ITEM-001" in response.text
     assert "SCP-ITEM-100" in response.text
+    assert "item-10k/index.html" in response.text
     assert "jótékony" in response.text
 
     detail = client.get("/item/scp-item-001.html")
     assert detail.status_code == 200
     assert "A meleg Gyógyító Kéz" in detail.text
     assert "Használati útmutató" in detail.text
+
+    simple_index = client.get("/item-10k/index.html")
+    assert simple_index.status_code == 200
+    assert "SCP-ITEM-101" in simple_index.text
+    assert "SCP-ITEM-10000" in simple_index.text
+    assert "Az üveg Időkapszula" in simple_index.text
 
 
 def test_item_alias_redirects():
@@ -264,12 +271,16 @@ def test_item_alias_redirects():
     assert response.status_code == 307
     assert response.headers["location"] == "/item/scp-item-100.html"
 
+    response = client.get("/item/10000", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/item-10k/index.html#scp-item-10000"
+
 
 def test_item_api():
     response = client.get("/api/item")
     assert response.status_code == 200
     payload = response.json()
-    assert payload["total"] == 100
+    assert payload["total"] == 10000
     assert payload["limit"] == 50
     assert payload["count"] == 50
     assert len(payload["items"]) == 50
@@ -277,7 +288,7 @@ def test_item_api():
     filtered = client.get("/api/item", params={"class": "safe"})
     assert filtered.status_code == 200
     filtered_payload = filtered.json()
-    assert filtered_payload["total"] == 50
+    assert filtered_payload["total"] == 5000
     assert all(
         item["danger_class"] == "Safe" for item in filtered_payload["items"]
     )
@@ -286,9 +297,9 @@ def test_item_api():
     assert detail.status_code == 200
     assert detail.json()["url"] == "/item/scp-item-001.html"
 
-    last = client.get("/api/item/100")
+    last = client.get("/api/item/10000")
     assert last.status_code == 200
-    assert last.json()["url"] == "/item/scp-item-100.html"
+    assert last.json()["url"] == "/item-10k/index.html#scp-item-10000"
 
 
 def test_gates_index_and_detail():

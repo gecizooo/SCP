@@ -489,6 +489,12 @@ def pc_summary(entry: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def item_url(entry: dict[str, Any]) -> str:
+    if entry.get("order", 0) > 100:
+        return f"/item-10k/index.html#{entry['slug']}"
+    return f"/item/{entry['slug']}.html"
+
+
 def item_summary(entry: dict[str, Any]) -> dict[str, Any]:
     return {
         "code": entry["code"],
@@ -498,7 +504,7 @@ def item_summary(entry: dict[str, Any]) -> dict[str, Any]:
         "effect": entry.get("effect", ""),
         "danger_class": entry.get("danger_class", ""),
         "status": entry.get("status", ""),
-        "url": f"/item/{entry['slug']}.html",
+        "url": item_url(entry),
     }
 
 
@@ -751,11 +757,34 @@ def item_page(name: str):
         entry = item_by_name(name[:-5])
         if entry is None:
             raise HTTPException(status_code=404)
+        if entry["order"] > 100:
+            return RedirectResponse(
+                f"/item-10k/index.html#{entry['slug']}", status_code=307
+            )
         return html_file(ROOT / "item" / f"{entry['slug']}.html")
     entry = item_by_name(name)
     if entry is None:
         raise HTTPException(status_code=404)
+    if entry["order"] > 100:
+        return RedirectResponse(
+            f"/item-10k/index.html#{entry['slug']}", status_code=307
+        )
     return RedirectResponse(f"/item/{entry['slug']}.html", status_code=307)
+
+
+@app.get("/item-10k")
+def item10k_index() -> RedirectResponse:
+    return RedirectResponse("/item-10k/index.html", status_code=307)
+
+
+@app.get("/item-10k/")
+def item10k_index_slash() -> RedirectResponse:
+    return RedirectResponse("/item-10k/index.html", status_code=307)
+
+
+@app.get("/item-10k/index.html")
+def item10k_index_file() -> FileResponse:
+    return html_file(ROOT / "item-10k" / "index.html")
 
 
 @app.get("/gates")
@@ -1219,7 +1248,7 @@ def api_item_detail(code: str) -> dict[str, Any]:
     entry = item_by_name(code)
     if entry is None:
         raise HTTPException(status_code=404)
-    return {**entry, "url": f"/item/{entry['slug']}.html"}
+    return {**entry, "url": item_url(entry)}
 
 
 @app.get("/api/gates")

@@ -22,13 +22,13 @@ def test_item_count_and_identifiers_are_separate():
     pcs = json.loads(PC_FILE.read_text(encoding="utf-8"))["pcs"]
     scps = json.loads(SCP_FILE.read_text(encoding="utf-8"))["scps"]
 
-    assert len(items) == 100
+    assert len(items) == 10000
     assert [item["code"] for item in items] == [
-        f"SCP-ITEM-{index:03d}" for index in range(1, 101)
+        f"SCP-ITEM-{index:03d}" for index in range(1, 10001)
     ]
-    assert [item["order"] for item in items] == list(range(1, 101))
-    assert len({item["name"] for item in items}) == 100
-    assert len({item["slug"] for item in items}) == 100
+    assert [item["order"] for item in items] == list(range(1, 10001))
+    assert len({item["name"] for item in items}) == 10000
+    assert len({item["slug"] for item in items}) == 10000
     assert all(item["code"].startswith("SCP-ITEM-") for item in items)
     assert all(item["slug"] == item["code"].lower() for item in items)
     assert {item["code"] for item in items}.isdisjoint(
@@ -88,7 +88,7 @@ def test_item_class_distribution_and_positive_tone():
         name: sum(item["danger_class"] == name for item in items)
         for name in ("Safe", "Euclid", "Keter")
     }
-    assert counts == {"Safe": 50, "Euclid": 35, "Keter": 15}
+    assert counts == {"Safe": 5000, "Euclid": 3500, "Keter": 1500}
 
     blob = " ".join(
         " ".join(

@@ -76,6 +76,10 @@ ITEMS = ITEM_SITE["items"]
 ITEM_BY_CODE = {item["code"]: item for item in ITEMS}
 ITEM_TOTAL = len(ITEMS)
 ITEM_CLASSES = ("Safe", "Euclid", "Keter")
+ITEM_FULL = ITEMS[:100]
+ITEM_FULL_TOTAL = len(ITEM_FULL)
+ITEM_SIMPLE = ITEMS[100:]
+ITEM_SIMPLE_TOTAL = len(ITEM_SIMPLE)
 
 GATES_FILE = ROOT / "data" / "gates.json"
 GATES_SITE = json.loads(GATES_FILE.read_text(encoding="utf-8"))
@@ -1997,15 +2001,15 @@ def item_card(item: dict, index: int) -> str:
 
 
 def build_item_index() -> str:
-    cards = "".join(item_card(item, index) for index, item in enumerate(ITEMS))
+    cards = "".join(item_card(item, index) for index, item in enumerate(ITEM_FULL))
     class_counts = {
         danger_class: sum(
-            1 for item in ITEMS if item["danger_class"] == danger_class
+            1 for item in ITEM_FULL if item["danger_class"] == danger_class
         )
         for danger_class in ITEM_CLASSES
     }
     chips = [
-        f'<button class="chip is-active" type="button" data-item-filter="all" aria-pressed="true">Mind <span>{ITEM_TOTAL}</span></button>'
+        f'<button class="chip is-active" type="button" data-item-filter="all" aria-pressed="true">Mind <span>{ITEM_FULL_TOTAL}</span></button>'
     ]
     for danger_class in ITEM_CLASSES:
         chips.append(
@@ -2018,15 +2022,15 @@ def build_item_index() -> str:
     <div class="wrap hero__inner">
       <p class="kicker"><img class="kicker__logo" src="../assets/scp-logo.svg" alt=""><span class="kicker__line" aria-hidden="true"></span>BELSŐ ARCHÍVUM<span class="kicker__sep">/</span>SCP-ITEM</p>
       <h1 class="hero__title">A jó tárgyak<br> <span>archívuma.</span></h1>
-      <p class="hero__lead">{esc(ITEM_SITE['meta']['subtitle'])} Segítő, gyógyító, szerencsét hozó és emléket őrző eszközök SCP-stílusú, de kifejezetten barátságos dossziékban.</p>
+      <p class="hero__lead">{esc(ITEM_SITE['meta']['subtitle'])} Segítő, gyógyító, szerencsét hozó és emléket őrző eszközök SCP-stílusú, de kifejezetten barátságos dossziékban. Az első 100 teljes dosszié, a 101–10000 közötti 9900 egyszerű katalógusbejegyzés.</p>
       <div class="hero__actions">
-        <a class="button button--primary" href="#jegyzek">Dossziék megnyitása <span aria-hidden="true">↓</span></a>
-        <a class="button button--ghost" href="../index.html">Vissza az SCP-archívumhoz <span aria-hidden="true">→</span></a>
+        <a class="button button--primary" href="#jegyzek">Teljes dossziék megnyitása <span aria-hidden="true">↓</span></a>
+        <a class="button button--ghost" href="../item-10k/index.html">10 000-es katalógus <span aria-hidden="true">→</span></a>
       </div>
       <dl class="stats">
-        <div class="stats__item"><dt>Tárgy</dt><dd>{ITEM_TOTAL:02d}</dd></div>
-        <div class="stats__item"><dt>Osztály</dt><dd>{len(ITEM_CLASSES):02d}</dd></div>
-        <div class="stats__item"><dt>Dosszié</dt><dd>{ITEM_TOTAL:02d}</dd></div>
+        <div class="stats__item"><dt>Összes</dt><dd>{ITEM_TOTAL}</dd></div>
+        <div class="stats__item"><dt>Teljes dosszié</dt><dd>{ITEM_FULL_TOTAL}</dd></div>
+        <div class="stats__item"><dt>Egyszerű</dt><dd>{ITEM_SIMPLE_TOTAL}</dd></div>
         <div class="stats__item"><dt>Kategória</dt><dd>10</dd></div>
       </dl>
     </div>
@@ -2053,9 +2057,9 @@ def build_item_index() -> str:
     <div class="section-head">
       <div>
         <p class="eyebrow">01 / SCP-ITEM JEGYZÉK</p>
-        <h2 id="item-jegyzek-cim">Az összes tárgy</h2>
+        <h2 id="item-jegyzek-cim">A teljes dossziék</h2>
       </div>
-      <p class="section-head__note">Válassz veszélyességi osztályt, vagy keress névre, kategóriára és hatásra. A kártyák teljes felülete kattintható.</p>
+      <p class="section-head__note">Itt a 100 teljes dosszié látható. A 9900 egyszerű tárgy külön katalógusban van: <a class="meta-link" href="../item-10k/index.html">SCP-ITEM-10K →</a> A kártyák teljes felülete kattintható.</p>
     </div>
 
     <div class="toolbar">
@@ -2071,7 +2075,7 @@ def build_item_index() -> str:
     </div>
 
     <div class="results-line">
-      <p aria-live="polite"><strong data-item-count>{ITEM_TOTAL}</strong> tárgy megjelenítve</p>
+      <p aria-live="polite"><strong data-item-count>{ITEM_FULL_TOTAL}</strong> teljes dosszié megjelenítve</p>
       <button class="text-button" type="button" data-item-reset hidden>Szűrők törlése</button>
     </div>
 
@@ -2080,7 +2084,7 @@ def build_item_index() -> str:
     </div>
 
     <div class="empty-state" data-item-empty hidden>
-      <span class="empty-state__code" aria-hidden="true">0 / {ITEM_TOTAL:03d}</span>
+      <span class="empty-state__code" aria-hidden="true">0 / {ITEM_FULL_TOTAL:03d}</span>
       <h3>Nincs találat</h3>
       <p>Próbálj másik nevet, kategóriát, hatást vagy veszélyességi osztályt.</p>
       <button class="button button--ghost button--small" type="button" data-item-reset>Összes tárgy megjelenítése</button>
@@ -2101,10 +2105,117 @@ def build_item_index() -> str:
     )
 
 
+def build_item_simple_index() -> str:
+    cards = []
+    for index, item in enumerate(ITEM_SIMPLE):
+        search = " ".join(
+            [
+                item["code"],
+                item["name"],
+                item.get("alias", ""),
+                item.get("category", ""),
+                item.get("effect", ""),
+                item["danger_class"],
+                item["status"],
+            ]
+        )
+        cards.append(
+            f"""
+      <article class="simple-card" id="{esc(item['slug'])}" data-item10k-card data-class="{esc(item['danger_class'])}" data-search="{esc(search)}" style="--i:{index % 12}">
+        <span class="simple-card__top">
+          <span class="simple-card__id">{esc(item['code'])}</span>
+          <span class="simple-card__class simple-card__class--{item['danger_class'].lower()}">{esc(item['danger_class'])}</span>
+        </span>
+        <h3 class="simple-card__title">{esc(item['name'])}</h3>
+        <p class="simple-card__category">{esc(item.get('category', ''))} · {esc(item['status'])}</p>
+        <p class="simple-card__summary">{esc(item.get('effect', ''))}</p>
+        <p class="simple-card__containment">{esc(item.get('usage', ''))}</p>
+      </article>"""
+        )
+    class_counts = {
+        name: sum(1 for item in ITEM_SIMPLE if item["danger_class"] == name)
+        for name in ITEM_CLASSES
+    }
+    chips = [
+        f'<button class="chip is-active" type="button" data-item10k-filter="all" aria-pressed="true">Mind <span>{ITEM_SIMPLE_TOTAL}</span></button>'
+    ]
+    for name in ITEM_CLASSES:
+        chips.append(
+            f'<button class="chip" type="button" data-item10k-filter="{name}" aria-pressed="false">{name.upper()} <span>{class_counts[name]}</span></button>'
+        )
+
+    body = f"""
+<main id="tartalom">
+  <section class="hero">
+    <div class="wrap hero__inner">
+      <p class="kicker"><img class="kicker__logo" src="../assets/scp-logo.svg" alt=""><span class="kicker__line" aria-hidden="true"></span>BELSŐ ARCHÍVUM<span class="kicker__sep">/</span>SCP-ITEM-10K</p>
+      <h1 class="hero__title">Tízezer<br> <span>jó tárgy.</span></h1>
+      <p class="hero__lead">A 101–10000 közötti SCP-ITEM katalógus rövid, kereshető bejegyzésekkel. A 100 teljes dosszié a külön SCP-ITEM szekcióban marad.</p>
+      <div class="hero__actions">
+        <a class="button button--primary" href="#katalogus">Katalógus megnyitása <span aria-hidden="true">↓</span></a>
+        <a class="button button--ghost" href="../item/index.html">Teljes SCP-ITEM dossziék <span aria-hidden="true">→</span></a>
+      </div>
+      <dl class="stats">
+        <div class="stats__item"><dt>Egyszerű tárgy</dt><dd>{ITEM_SIMPLE_TOTAL}</dd></div>
+        <div class="stats__item"><dt>Teljes dosszié</dt><dd>{ITEM_FULL_TOTAL}</dd></div>
+        <div class="stats__item"><dt>Összes</dt><dd>{ITEM_TOTAL}</dd></div>
+        <div class="stats__item"><dt>Kategória</dt><dd>10</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="feature-strip" aria-label="Az SCP-ITEM-10K jellemzői">
+      <div class="feature"><span class="feature__num">01</span><div><strong>9900 egyszerű tárgy</strong><span>SCP-ITEM-101 – SCP-ITEM-10000.</span></div></div>
+      <div class="feature"><span class="feature__num">02</span><div><strong>Kereshető katalógus</strong><span>Kód, név, kategória, hatás és veszélyességi osztály szerint.</span></div></div>
+      <div class="feature"><span class="feature__num">03</span><div><strong>100 teljes dosszié</strong><span>A klasszikus SCP-ITEM-oldalak változatlanok.</span></div></div>
+    </div>
+  </div>
+
+  <section class="archive wrap" id="katalogus" aria-labelledby="item10k-cim">
+    <div class="section-head">
+      <div><p class="eyebrow">01 / SCP-ITEM-10K KATALÓGUS</p><h2 id="item10k-cim">Egyszerű tárgyak</h2></div>
+      <p class="section-head__note">Keress kódra, névre, kategóriára, hatásra vagy osztályra. A kártyák nem nyitnak külön oldalt.</p>
+    </div>
+    <div class="toolbar">
+      <div class="searchbox">
+        <svg class="searchbox__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.2 4.2"></path></svg>
+        <label class="sr-only" for="item10k-search">Keresés az SCP-ITEM-10K katalógusban</label>
+        <input id="item10k-search" type="search" placeholder="Keresés kódra, névre, kategóriára…" autocomplete="off" spellcheck="false" data-item10k-search>
+        <kbd class="searchbox__key" aria-hidden="true">/</kbd>
+      </div>
+      <div class="chips" role="group" aria-label="Szűrés veszélyességi osztály szerint">{"".join(chips)}</div>
+    </div>
+    <div class="results-line">
+      <p aria-live="polite"><strong data-item10k-count>{ITEM_SIMPLE_TOTAL}</strong> egyszerű tárgy megjelenítve</p>
+      <button class="text-button" type="button" data-item10k-reset hidden>Szűrők törlése</button>
+    </div>
+    <div class="scp7k-grid" data-item10k-grid>{"".join(cards)}</div>
+    <div class="empty-state" data-item10k-empty hidden>
+      <span class="empty-state__code" aria-hidden="true">0 / {ITEM_SIMPLE_TOTAL}</span>
+      <h3>Nincs találat</h3>
+      <p>Próbálj másik kódot, nevet, kategóriát, hatást vagy osztályt.</p>
+      <button class="button button--ghost button--small" type="button" data-item10k-reset>Összes egyszerű tárgy megjelenítése</button>
+    </div>
+    <p class="franchise-note">{esc(ITEM_SITE['meta']['disclaimer'])}</p>
+  </section>
+</main>"""
+
+    return shell(
+        title=f"SCP-ITEM-10K – {ITEM_SIMPLE_TOTAL} egyszerű tárgy // {SITE['meta']['title']}",
+        description="9900 egyszerű SCP-ITEM katalógusbejegyzés a 100 teljes dosszié mellett.",
+        prefix="../",
+        body=body,
+        page_class="page-item-10k-index",
+        active_nav="item",
+        extra_scripts=("item10k.js",),
+    )
+
+
 def item_pager(item: dict) -> str:
-    index = ITEMS.index(item)
-    previous = ITEMS[index - 1] if index > 0 else None
-    following = ITEMS[index + 1] if index < ITEM_TOTAL - 1 else None
+    index = ITEM_FULL.index(item)
+    previous = ITEM_FULL[index - 1] if index > 0 else None
+    following = ITEM_FULL[index + 1] if index < ITEM_FULL_TOTAL - 1 else None
 
     if previous:
         left = f"""
@@ -2143,7 +2254,7 @@ def item_map(item: dict) -> str:
     groups = []
     for danger_class in ITEM_CLASSES:
         relatives = [
-            entry for entry in ITEMS if entry["danger_class"] == danger_class
+            entry for entry in ITEM_FULL if entry["danger_class"] == danger_class
         ]
         links = []
         for entry in relatives:
@@ -2171,7 +2282,7 @@ def item_map(item: dict) -> str:
       <p class="eyebrow">02 / VESZÉLYESSÉGI OSZTÁLYOK</p>
       <h2 id="item-terkep-cim">Minden SCP-ITEM</h2>
     </div>
-    <p class="section-head__note">Az éppen olvasott tárgy kiemelve látható.</p>
+    <p class="section-head__note">A 100 teljes dosszié térképe. A 9900 egyszerű tárgy: <a class="meta-link" href="../item-10k/index.html">SCP-ITEM-10K →</a></p>
   </div>
   <div class="map-groups">
     {"".join(groups)}
@@ -4199,6 +4310,11 @@ def main() -> None:
     for old in item_dir.glob("*.html"):
         old.unlink()
 
+    item10k_dir = ROOT / "item-10k"
+    item10k_dir.mkdir(exist_ok=True)
+    for old in item10k_dir.glob("*.html"):
+        old.unlink()
+
     gates_dir = ROOT / "gates"
     gates_dir.mkdir(exist_ok=True)
     for old in gates_dir.glob("*.html"):
@@ -4256,6 +4372,7 @@ def main() -> None:
     (devil3k_dir / "index.html").write_text(build_devil_simple_index(), encoding="utf-8")
     (pc_dir / "index.html").write_text(build_pc_index(), encoding="utf-8")
     (item_dir / "index.html").write_text(build_item_index(), encoding="utf-8")
+    (item10k_dir / "index.html").write_text(build_item_simple_index(), encoding="utf-8")
     (gates_dir / "index.html").write_text(build_gates_index(), encoding="utf-8")
     (anomaly_dir / "index.html").write_text(build_anomaly_index(), encoding="utf-8")
     (gu_dir / "index.html").write_text(build_gu_index(), encoding="utf-8")
@@ -4292,7 +4409,7 @@ def main() -> None:
         (pc_dir / f"{item['slug']}.html").write_text(
             build_pc_detail(item), encoding="utf-8"
         )
-    for item in ITEMS:
+    for item in ITEM_FULL:
         (item_dir / f"{item['slug']}.html").write_text(
             build_item_detail(item), encoding="utf-8"
         )
@@ -4331,7 +4448,8 @@ def main() -> None:
         f"1 SCP-DEVIL-index és {DEVIL_FULL_TOTAL} SCP-DEVIL-dosszié, "
         f"1 SCP-DEVIL-3K-index és {DEVIL_SIMPLE_TOTAL} egyszerű ördög, "
         f"1 SCP-PC-index és {PC_TOTAL} SCP-PC-dosszié, "
-        f"1 SCP-ITEM-index és {ITEM_TOTAL} SCP-ITEM-dosszié, "
+        f"1 SCP-ITEM-index és {ITEM_FULL_TOTAL} SCP-ITEM-dosszié, "
+        f"1 SCP-ITEM-10K-index és {ITEM_SIMPLE_TOTAL} egyszerű tárgy, "
         f"1 SCP-GATES-index és {GATES_TOTAL} SCP-GATES-dosszié, "
         f"1 SCP-ANOMALY-index és {ANOMALY_TOTAL} SCP-ANOMALY-dosszié, "
         f"1 SCP-GU-index és {GU_TOTAL} SCP-GU-dosszié, "
