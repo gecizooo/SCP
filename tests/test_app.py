@@ -26,6 +26,8 @@ def test_health():
     assert payload["ghoul"] == 100
     assert payload["library"] == 1472
     assert payload["levels"] == 6
+    assert payload["simple_scps"] == 4000
+    assert payload["total_scps"] == 7000
     assert payload["council"] == 5
     assert payload["dimension"] == 100
 
@@ -586,6 +588,38 @@ def test_levels_redirect():
     response = client.get("/levels", follow_redirects=False)
     assert response.status_code == 307
     assert response.headers["location"] == "/levels/index.html"
+
+
+def test_simple_scps_index_and_api():
+    response = client.get("/scp-7k/index.html")
+    assert response.status_code == 200
+    assert "SCP-3101" in response.text
+    assert "SCP-7100" in response.text
+    assert "7000" in response.text
+    assert "data-scp7k-grid" in response.text
+    assert "scp7k.js" in response.text
+
+    api = client.get("/api/simple-scps", params={"limit": 5000})
+    assert api.status_code == 200
+    payload = api.json()
+    assert payload["total"] == 4000
+    assert payload["count"] == 4000
+    assert payload["items"][0]["id"] == "3101"
+    assert payload["items"][-1]["id"] == "7100"
+
+    filtered = client.get("/api/simple-scps", params={"class": "apollyon", "limit": 5000})
+    assert filtered.status_code == 200
+    assert filtered.json()["total"] == 80
+
+    detail = client.get("/api/simple-scps/3101")
+    assert detail.status_code == 200
+    assert detail.json()["title"] == "Arany Kapu"
+
+
+def test_simple_scps_redirect():
+    response = client.get("/scp-7k", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/scp-7k/index.html"
 
 
 def test_council_index_and_detail():

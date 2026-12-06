@@ -6,7 +6,7 @@ Indítás:
 A FastAPI a generált statikus oldalakat szolgálja ki, valamint JSON API-t ad
 az SCP-, MTF-, SCP-DEVIL-, SCP-PC-, SCP-ITEM-, SCP-GATES-, SCP-ANOMALY-,
 SCP-GU-, SCP-GHOUL-, Illuminatus Könyvtár-, Keter feletti szintek-,
-Interdimidri-, tanácsi és interdimenziós adatokhoz. Az oldalak
+SCP-7K-, Interdimidri-, tanácsi és interdimenziós adatokhoz. Az oldalak
 újragenerálása továbbra is a build.py feladata.
 """
 
@@ -37,6 +37,7 @@ GU_FILE = ROOT / "data" / "gu.json"
 GHOUL_FILE = ROOT / "data" / "ghouls.json"
 LIBRARY_FILE = ROOT / "data" / "illuminatus.json"
 LEVELS_FILE = ROOT / "data" / "levels.json"
+SIMPLE_FILE = ROOT / "data" / "simple_scps.json"
 COUNCIL_FILE = ROOT / "data" / "councils.json"
 DIMENSION_FILE = ROOT / "data" / "interdimensional.json"
 INDEX_FILE = ROOT / "index.html"
@@ -115,6 +116,10 @@ def levels_data() -> dict[str, Any]:
     return _read_json(str(LEVELS_FILE), LEVELS_FILE.stat().st_mtime_ns)
 
 
+def simple_data() -> dict[str, Any]:
+    return _read_json(str(SIMPLE_FILE), SIMPLE_FILE.stat().st_mtime_ns)
+
+
 def council_data() -> dict[str, Any]:
     return _read_json(str(COUNCIL_FILE), COUNCIL_FILE.stat().st_mtime_ns)
 
@@ -169,6 +174,10 @@ def books() -> list[dict[str, Any]]:
 
 def levels() -> list[dict[str, Any]]:
     return levels_data()["levels"]
+
+
+def simple_scps() -> list[dict[str, Any]]:
+    return simple_data()["scps"]
 
 
 def councils() -> list[dict[str, Any]]:
@@ -887,6 +896,21 @@ def levels_index_file() -> FileResponse:
     return html_file(ROOT / "levels" / "index.html")
 
 
+@app.get("/scp-7k")
+def simple_index() -> RedirectResponse:
+    return RedirectResponse("/scp-7k/index.html", status_code=307)
+
+
+@app.get("/scp-7k/")
+def simple_index_slash() -> RedirectResponse:
+    return RedirectResponse("/scp-7k/index.html", status_code=307)
+
+
+@app.get("/scp-7k/index.html")
+def simple_index_file() -> FileResponse:
+    return html_file(ROOT / "scp-7k" / "index.html")
+
+
 @app.get("/council")
 def council_index() -> RedirectResponse:
     return RedirectResponse("/council/index.html", status_code=307)
@@ -963,6 +987,8 @@ def api_health() -> dict[str, Any]:
         "ghoul": len(ghouls()),
         "library": len(books()),
         "levels": len(levels()),
+        "simple_scps": len(simple_scps()),
+        "total_scps": len(scps()) + len(simple_scps()),
         "council": len(councils()),
         "dimension": len(dimensions()),
         "scp_updated": scp_data().get("meta", {}).get("updated", ""),
@@ -977,6 +1003,7 @@ def api_health() -> dict[str, Any]:
         "ghoul_updated": ghoul_data().get("meta", {}).get("updated", ""),
         "library_updated": library_data().get("meta", {}).get("updated", ""),
         "levels_updated": levels_data().get("meta", {}).get("updated", ""),
+        "simple_updated": simple_data().get("meta", {}).get("updated", ""),
         "council_updated": council_data().get("meta", {}).get("updated", ""),
         "dimension_updated": dimension_data().get("meta", {}).get("updated", ""),
     }
@@ -1429,6 +1456,57 @@ def api_levels_detail(name: str) -> dict[str, Any]:
     for level in levels():
         if level["code"].casefold() == value or level["name"].casefold() == value:
             return level
+    raise HTTPException(status_code=404)
+
+
+@app.get("/api/simple-scps")
+def api_simple_scps(
+    q: str | None = None,
+    class_filter: str | None = Query(default=None, alias="class"),
+    limit: int = Query(default=50, ge=1, le=5000),
+    offset: int = Query(default=0, ge=0),
+) -> dict[str, Any]:
+    query = fold(q or "")
+    object_class = (class_filter or "").strip().casefold()
+    entries = [
+        entry
+        for entry in simple_scps()
+        if (
+            not object_class
+            or entry.get("object_class", "").casefold() == object_class
+        )
+        and (
+            not query
+            or query in fold(
+                " ".join(
+                    [
+                        entry.get("id", ""), entry.get("title", ""),
+                        entry.get("object_class", ""), entry.get("category", ""),
+                        entry.get("summary", ""), entry.get("containment", ""),
+                        entry.get("status", ""),
+                    ]
+                )
+            )
+        )
+    ]
+    entries.sort(key=lambda entry: entry.get("order", 0))
+    total = len(entries)
+    page = entries[offset : offset + limit]
+    return {
+        "total": total,
+        "count": len(page),
+        "offset": offset,
+        "limit": limit,
+        "items": page,
+    }
+
+
+@app.get("/api/simple-scps/{scp_id}")
+def api_simple_scp_detail(scp_id: str) -> dict[str, Any]:
+    value = scp_id.strip().casefold().removeprefix("scp-")
+    for entry in simple_scps():
+        if entry["id"] == value:
+            return entry
     raise HTTPException(status_code=404)
 
 

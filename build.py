@@ -126,6 +126,12 @@ LEVELS_SITE = json.loads(LEVELS_FILE.read_text(encoding="utf-8"))
 LEVELS = LEVELS_SITE["levels"]
 LEVELS_TOTAL = len(LEVELS)
 
+SIMPLE_FILE = ROOT / "data" / "simple_scps.json"
+SIMPLE_SITE = json.loads(SIMPLE_FILE.read_text(encoding="utf-8"))
+SIMPLE_SCPS = SIMPLE_SITE["scps"]
+SIMPLE_TOTAL = len(SIMPLE_SCPS)
+SIMPLE_CLASSES = ("Safe", "Euclid", "Keter", "Thaumiel", "Apollyon")
+
 SECTION_CONFIGS = {
     "gates": {
         "entries": GATES,
@@ -515,6 +521,7 @@ def header(
     ghoul_current = ' aria-current="page"' if active_nav == "ghoul" else ""
     library_current = ' aria-current="page"' if active_nav == "library" else ""
     levels_current = ' aria-current="page"' if active_nav == "levels" else ""
+    simple_current = ' aria-current="page"' if active_nav == "simple" else ""
     interdimidri_current = ' aria-current="page"' if active_nav == "interdimidri" else ""
     dimension_current = ' aria-current="page"' if active_nav == "dimension" else ""
 
@@ -539,6 +546,7 @@ def header(
       <a class="site-nav__link" href="{prefix}ghoul/index.html"{ghoul_current}>SCP-GHOUL</a>
       <a class="site-nav__link" href="{prefix}library/index.html"{library_current}>Könyvtár</a>
       <a class="site-nav__link" href="{prefix}levels/index.html"{levels_current}>Szintek</a>
+      <a class="site-nav__link" href="{prefix}scp-7k/index.html"{simple_current}>7K SCP</a>
       <a class="site-nav__link" href="{prefix}interdimidri/index.html"{interdimidri_current}>Interdimidri</a>
       <a class="site-nav__link" href="{prefix}dimension/index.html"{dimension_current}>Dimenzió</a>
       {current}
@@ -556,7 +564,7 @@ def footer(prefix: str) -> str:
       <span class="site-footer__sigil" aria-hidden="true"><img src="{prefix}assets/scp-logo.svg" alt=""></span>
       <div>
         <strong>Entitásarchívum</strong>
-        <span>{TOTAL} SCP · {MTF_TOTAL} MTF · {DEVIL_TOTAL} SCP-DEVIL · {PC_TOTAL} SCP-PC · {ITEM_TOTAL} SCP-ITEM · {GATES_TOTAL} SCP-GATES · {ANOMALY_TOTAL} SCP-ANOMALY · {GU_TOTAL} SCP-GU · {GHOUL_TOTAL} SCP-GHOUL · {LIBRARY_TOTAL} könyv · {LEVELS_TOTAL} szint · {INTERDIMIDRI_TOTAL} Interdimidri · {COUNCIL_TOTAL} tanács · {DIMENSION_TOTAL} interdimenziós</span>
+        <span>{TOTAL} teljes SCP · {SIMPLE_TOTAL} egyszerű SCP · {MTF_TOTAL} MTF · {DEVIL_TOTAL} SCP-DEVIL · {PC_TOTAL} SCP-PC · {ITEM_TOTAL} SCP-ITEM · {GATES_TOTAL} SCP-GATES · {ANOMALY_TOTAL} SCP-ANOMALY · {GU_TOTAL} SCP-GU · {GHOUL_TOTAL} SCP-GHOUL · {LIBRARY_TOTAL} könyv · {LEVELS_TOTAL} szint · {INTERDIMIDRI_TOTAL} Interdimidri · {COUNCIL_TOTAL} tanács · {DIMENSION_TOTAL} interdimenziós</span>
       </div>
     </div>
     <p class="site-footer__note">Rajongói archívum. Nem hivatalos SCP Foundation- és Chainsaw Man-kiadvány.</p>
@@ -573,6 +581,7 @@ def footer(prefix: str) -> str:
       <a href="{prefix}ghoul/index.html">SCP-GHOUL</a>
       <a href="{prefix}library/index.html">Könyvtár</a>
       <a href="{prefix}levels/index.html">Szintek</a>
+      <a href="{prefix}scp-7k/index.html">7K SCP</a>
       <a href="{prefix}interdimidri/index.html">Interdimidri</a>
       <a href="{prefix}dimension/index.html">Dimenzió</a>
       <a href="#top">Oldal tetejére ↑</a>
@@ -687,6 +696,7 @@ def build_index() -> str:
         <a class="button button--ghost" href="ghoul/index.html">SCP-GHOUL <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="library/index.html">Illuminatus Könyvtár <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="levels/index.html">Keter+ szintek <span aria-hidden="true">→</span></a>
+        <a class="button button--ghost" href="scp-7k/index.html">7K SCP <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="interdimidri/index.html">Interdimidri <span aria-hidden="true">→</span></a>
       </div>
       <dl class="stats">
@@ -721,7 +731,7 @@ def build_index() -> str:
         <p class="eyebrow">KÜLÖN SZEKCIÓK</p>
         <h2 id="szekciok-cim">Az archívum további részei</h2>
       </div>
-      <p class="section-head__note">A fő SCP-jegyzéken kívül tizenhárom önálló szekció érhető el. Mindegyik saját dossziékkal és keresővel rendelkezik.</p>
+      <p class="section-head__note">A fő SCP-jegyzéken kívül tizennégy önálló szekció érhető el. Mindegyik saját dossziékkal és keresővel rendelkezik.</p>
     </div>
     <div class="hub-grid">
       <a class="hub-card" href="mtf/index.html">
@@ -790,6 +800,12 @@ def build_index() -> str:
         <span>Fidra · Didra · Sidra · Asidra · Kadria · Daria – külön magyarázatokkal.</span>
         <span class="hub-card__arrow" aria-hidden="true">→</span>
       </a>
+      <a class="hub-card" href="scp-7k/index.html">
+        <span class="hub-card__meta">{SIMPLE_TOTAL} egyszerű SCP</span>
+        <strong>SCP-7K</strong>
+        <span>4000 rövid katalógusbejegyzés a 3000 teljes dosszié mellett.</span>
+        <span class="hub-card__arrow" aria-hidden="true">→</span>
+      </a>
       <a class="hub-card" href="interdimidri/index.html">
         <span class="hub-card__meta">{INTERDIMIDRI_TOTAL:02d} meta-dosszié</span>
         <strong>Interdimidri</strong>
@@ -811,7 +827,7 @@ def build_index() -> str:
         <p class="eyebrow">01 / JEGYZÉK</p>
         <h2 id="jegyzek-cim">Az összes entitás</h2>
       </div>
-      <p class="section-head__note">Válassz egy azonosítót, vagy szűrj sorozat és szöveg alapján. A kártyák teljes felülete kattintható. Az MTF, SCP-DEVIL, SCP-PC, SCP-ITEM, SCP-GATES, SCP-ANOMALY, SCP-GU, SCP-GHOUL, Illuminatus Könyvtár, Keter+ szintek, Interdimidri, a Tanácsok és az Interdimensionális szekció külön érhető el: <a class="meta-link" href="mtf/index.html">MTF →</a> · <a class="meta-link" href="devil/index.html">SCP-DEVIL →</a> · <a class="meta-link" href="pc/index.html">SCP-PC →</a> · <a class="meta-link" href="item/index.html">SCP-ITEM →</a> · <a class="meta-link" href="gates/index.html">SCP-GATES →</a> · <a class="meta-link" href="anomaly/index.html">SCP-ANOMALY →</a> · <a class="meta-link" href="gu/index.html">SCP-GU →</a> · <a class="meta-link" href="ghoul/index.html">SCP-GHOUL →</a> · <a class="meta-link" href="library/index.html">Könyvtár →</a> · <a class="meta-link" href="levels/index.html">Szintek →</a> · <a class="meta-link" href="interdimidri/index.html">Interdimidri →</a> · <a class="meta-link" href="council/index.html">Tanácsok →</a> · <a class="meta-link" href="dimension/index.html">Dimenzió →</a></p>
+      <p class="section-head__note">Válassz egy azonosítót, vagy szűrj sorozat és szöveg alapján. A kártyák teljes felülete kattintható. Az MTF, SCP-DEVIL, SCP-PC, SCP-ITEM, SCP-GATES, SCP-ANOMALY, SCP-GU, SCP-GHOUL, Illuminatus Könyvtár, Keter+ szintek, 7K SCP, Interdimidri, a Tanácsok és az Interdimensionális szekció külön érhető el: <a class="meta-link" href="mtf/index.html">MTF →</a> · <a class="meta-link" href="devil/index.html">SCP-DEVIL →</a> · <a class="meta-link" href="pc/index.html">SCP-PC →</a> · <a class="meta-link" href="item/index.html">SCP-ITEM →</a> · <a class="meta-link" href="gates/index.html">SCP-GATES →</a> · <a class="meta-link" href="anomaly/index.html">SCP-ANOMALY →</a> · <a class="meta-link" href="gu/index.html">SCP-GU →</a> · <a class="meta-link" href="ghoul/index.html">SCP-GHOUL →</a> · <a class="meta-link" href="library/index.html">Könyvtár →</a> · <a class="meta-link" href="levels/index.html">Szintek →</a> · <a class="meta-link" href="scp-7k/index.html">7K SCP →</a> · <a class="meta-link" href="interdimidri/index.html">Interdimidri →</a> · <a class="meta-link" href="council/index.html">Tanácsok →</a> · <a class="meta-link" href="dimension/index.html">Dimenzió →</a></p>
     </div>
 
     <div class="toolbar">
@@ -2830,6 +2846,129 @@ def build_levels_index() -> str:
     )
 
 
+def simple_card(item: dict, index: int) -> str:
+    search = " ".join(
+        [
+            item["id"], item["title"], item["object_class"], item["category"],
+            item["summary"], item["containment"], item["status"],
+        ]
+    )
+    return f"""
+      <article class="simple-card" data-scp7k-card data-class="{esc(item['object_class'])}" data-search="{esc(search)}" style="--i:{index % 12}">
+        <span class="simple-card__top">
+          <span class="simple-card__id">SCP-{esc(item['id'])}</span>
+          <span class="simple-card__class simple-card__class--{item['object_class'].lower()}">{esc(item['object_class'])}</span>
+        </span>
+        <h3 class="simple-card__title">{esc(item['title'])}</h3>
+        <p class="simple-card__category">{esc(item['category'])} · {esc(item['status'])}</p>
+        <p class="simple-card__summary">{esc(item['summary'])}</p>
+        <p class="simple-card__containment">{esc(item['containment'])}</p>
+      </article>"""
+
+
+def build_simple_index() -> str:
+    cards = "".join(simple_card(item, index) for index, item in enumerate(SIMPLE_SCPS))
+    class_counts = {
+        name: sum(1 for item in SIMPLE_SCPS if item["object_class"] == name)
+        for name in SIMPLE_CLASSES
+    }
+    chips = [
+        f'<button class="chip is-active" type="button" data-scp7k-filter="all" aria-pressed="true">Mind <span>{SIMPLE_TOTAL}</span></button>'
+    ]
+    for name in SIMPLE_CLASSES:
+        chips.append(
+            f'<button class="chip" type="button" data-scp7k-filter="{name}" aria-pressed="false">{name.upper()} <span>{class_counts[name]}</span></button>'
+        )
+
+    body = f"""
+<main id="tartalom">
+  <section class="hero">
+    <div class="wrap hero__inner">
+      <p class="kicker"><img class="kicker__logo" src="../assets/scp-logo.svg" alt=""><span class="kicker__line" aria-hidden="true"></span>BELSŐ ARCHÍVUM<span class="kicker__sep">/</span>SCP-7K</p>
+      <h1 class="hero__title">Hétezer<br> <span>SCP.</span></h1>
+      <p class="hero__lead">{esc(SIMPLE_SITE['meta']['subtitle'])} A 3000 teljes dosszié mellett 4000 rövid, kereshető katalógusbejegyzés.</p>
+      <div class="hero__actions">
+        <a class="button button--primary" href="#katalogus">7K katalógus <span aria-hidden="true">↓</span></a>
+        <a class="button button--ghost" href="../index.html">Vissza az SCP-archívumhoz <span aria-hidden="true">→</span></a>
+      </div>
+      <dl class="stats">
+        <div class="stats__item"><dt>Teljes dosszié</dt><dd>{TOTAL}</dd></div>
+        <div class="stats__item"><dt>Egyszerű SCP</dt><dd>{SIMPLE_TOTAL}</dd></div>
+        <div class="stats__item"><dt>Összesen</dt><dd>{TOTAL + SIMPLE_TOTAL}</dd></div>
+        <div class="stats__item"><dt>Osztály</dt><dd>{len(SIMPLE_CLASSES):02d}</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="feature-strip" aria-label="Az SCP-7K katalógus jellemzői">
+      <div class="feature">
+        <span class="feature__num">01</span>
+        <div><strong>4000 egyszerű SCP</strong><span>Azonosítók: SCP-3101 – SCP-7100.</span></div>
+      </div>
+      <div class="feature">
+        <span class="feature__num">02</span>
+        <div><strong>Nem teljes dossziék</strong><span>Rövid, kereshető katalógusbejegyzések, a teljes oldalak nélkül.</span></div>
+      </div>
+      <div class="feature">
+        <span class="feature__num">03</span>
+        <div><strong>Összesen 7000 SCP</strong><span>3000 teljes dosszié + 4000 egyszerű bejegyzés.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="archive wrap" id="katalogus" aria-labelledby="scp7k-cim">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">01 / SCP-7K KATALÓGUS</p>
+        <h2 id="scp7k-cim">Egyszerű SCP-k</h2>
+      </div>
+      <p class="section-head__note">Keress azonosítóra, címre, kategóriára vagy osztályra. A kártyák nem nyitnak külön oldalt.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="searchbox">
+        <svg class="searchbox__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.2 4.2"></path></svg>
+        <label class="sr-only" for="scp7k-search">Keresés az SCP-7K katalógusban</label>
+        <input id="scp7k-search" type="search" placeholder="Keresés azonosítóra, címre, osztályra…" autocomplete="off" spellcheck="false" data-scp7k-search>
+        <kbd class="searchbox__key" aria-hidden="true">/</kbd>
+      </div>
+      <div class="chips" role="group" aria-label="Szűrés objektumosztály szerint">
+        {"".join(chips)}
+      </div>
+    </div>
+
+    <div class="results-line">
+      <p aria-live="polite"><strong data-scp7k-count>{SIMPLE_TOTAL}</strong> egyszerű SCP megjelenítve</p>
+      <button class="text-button" type="button" data-scp7k-reset hidden>Szűrők törlése</button>
+    </div>
+
+    <div class="scp7k-grid" data-scp7k-grid>
+      {cards}
+    </div>
+
+    <div class="empty-state" data-scp7k-empty hidden>
+      <span class="empty-state__code" aria-hidden="true">0 / {SIMPLE_TOTAL}</span>
+      <h3>Nincs találat</h3>
+      <p>Próbálj másik azonosítót, címet, kategóriát vagy osztályt.</p>
+      <button class="button button--ghost button--small" type="button" data-scp7k-reset>Összes egyszerű SCP megjelenítése</button>
+    </div>
+
+    <p class="franchise-note">{esc(SIMPLE_SITE['meta']['disclaimer'])}</p>
+  </section>
+</main>"""
+
+    return shell(
+        title=f"SCP-7K – {SIMPLE_TOTAL} egyszerű SCP // {SITE['meta']['title']}",
+        description=SIMPLE_SITE["meta"]["subtitle"],
+        prefix="../",
+        body=body,
+        page_class="page-scp7k-index",
+        active_nav="simple",
+        extra_scripts=("scp7k.js",),
+    )
+
+
 def build_interdimidri_index() -> str:
     return build_section_index("interdimidri")
 
@@ -3884,6 +4023,10 @@ def main() -> None:
         "Fidra", "Didra", "Sidra", "Asidra", "Kadria", "Daria"
     ]:
         raise SystemExit("Hiba: a Keter feletti szintek sorrendje nem Fidra–Daria.")
+    if len(SIMPLE_SCPS) != 4000 or len({item["id"] for item in SIMPLE_SCPS}) != 4000:
+        raise SystemExit("Hiba: az SCP-7K katalógus nem 4000 egyedi azonosítóból áll.")
+    if len({item["title"] for item in SIMPLE_SCPS}) != 4000:
+        raise SystemExit("Hiba: ismétlődő SCP-7K cím a data/simple_scps.json fájlban.")
     all_section_codes = (
         devil_codes | pc_codes | item_codes | gates_codes | anomaly_codes
         | interdimidri_codes | gu_codes | ghoul_codes
@@ -3983,6 +4126,11 @@ def main() -> None:
     for old in levels_dir.glob("*.html"):
         old.unlink()
 
+    simple_dir = ROOT / "scp-7k"
+    simple_dir.mkdir(exist_ok=True)
+    for old in simple_dir.glob("*.html"):
+        old.unlink()
+
     council_dir = ROOT / "council"
     council_dir.mkdir(exist_ok=True)
     for old in council_dir.glob("*.html"):
@@ -4005,6 +4153,7 @@ def main() -> None:
     (ghoul_dir / "index.html").write_text(build_ghoul_index(), encoding="utf-8")
     (library_dir / "index.html").write_text(build_library_index(), encoding="utf-8")
     (levels_dir / "index.html").write_text(build_levels_index(), encoding="utf-8")
+    (simple_dir / "index.html").write_text(build_simple_index(), encoding="utf-8")
     (interdimidri_dir / "index.html").write_text(
         build_interdimidri_index(), encoding="utf-8"
     )
@@ -4079,6 +4228,7 @@ def main() -> None:
         f"1 SCP-GHOUL-index és {GHOUL_TOTAL} SCP-GHOUL-dosszié, "
         f"1 Illuminatus Könyvtár-index és {LIBRARY_TOTAL} könyv, "
         f"1 Keter feletti szintoldal és {LEVELS_TOTAL} szint, "
+        f"1 SCP-7K-katalógus és {SIMPLE_TOTAL} egyszerű SCP, "
         f"1 Interdimidri-index és {INTERDIMIDRI_TOTAL} Interdimidri-dosszié, "
         f"1 tanácsindex és {COUNCIL_TOTAL} tanácsdosszié, "
         f"1 interdimenziós index és {DIMENSION_TOTAL} interdimenziós dosszié."
