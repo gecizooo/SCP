@@ -25,6 +25,7 @@ def test_health():
     assert payload["gu"] == 265
     assert payload["ghoul"] == 100
     assert payload["library"] == 1472
+    assert payload["levels"] == 6
     assert payload["council"] == 5
     assert payload["dimension"] == 100
 
@@ -557,6 +558,34 @@ def test_library_redirects():
     response = client.get("/library", follow_redirects=False)
     assert response.status_code == 307
     assert response.headers["location"] == "/library/index.html"
+
+
+def test_levels_index_and_api():
+    response = client.get("/levels/index.html")
+    assert response.status_code == 200
+    for name in ("Fidra", "Didra", "Sidra", "Asidra", "Kadria", "Daria"):
+        assert name in response.text
+    assert "Keter+1" in response.text
+    assert "Keter+6" in response.text
+    assert "A Taxonomia" in response.text
+
+    api = client.get("/api/levels")
+    assert api.status_code == 200
+    payload = api.json()
+    assert payload["total"] == 6
+    assert payload["count"] == 6
+    assert payload["items"][0]["name"] == "Fidra"
+    assert payload["items"][-1]["name"] == "Daria"
+
+    detail = client.get("/api/levels/Daria")
+    assert detail.status_code == 200
+    assert detail.json()["tier"] == "Keter+6"
+
+
+def test_levels_redirect():
+    response = client.get("/levels", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/levels/index.html"
 
 
 def test_council_index_and_detail():

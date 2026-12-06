@@ -5,9 +5,9 @@ Indítás:
 
 A FastAPI a generált statikus oldalakat szolgálja ki, valamint JSON API-t ad
 az SCP-, MTF-, SCP-DEVIL-, SCP-PC-, SCP-ITEM-, SCP-GATES-, SCP-ANOMALY-,
-SCP-GU-, SCP-GHOUL-, Illuminatus Könyvtár-, Interdimidri-, tanácsi és
-interdimenziós adatokhoz. Az oldalak újragenerálása továbbra is a build.py
-feladata.
+SCP-GU-, SCP-GHOUL-, Illuminatus Könyvtár-, Keter feletti szintek-,
+Interdimidri-, tanácsi és interdimenziós adatokhoz. Az oldalak
+újragenerálása továbbra is a build.py feladata.
 """
 
 from __future__ import annotations
@@ -36,6 +36,7 @@ INTERDIMIDRI_FILE = ROOT / "data" / "interdimidri.json"
 GU_FILE = ROOT / "data" / "gu.json"
 GHOUL_FILE = ROOT / "data" / "ghouls.json"
 LIBRARY_FILE = ROOT / "data" / "illuminatus.json"
+LEVELS_FILE = ROOT / "data" / "levels.json"
 COUNCIL_FILE = ROOT / "data" / "councils.json"
 DIMENSION_FILE = ROOT / "data" / "interdimensional.json"
 INDEX_FILE = ROOT / "index.html"
@@ -110,6 +111,10 @@ def library_data() -> dict[str, Any]:
     return _read_json(str(LIBRARY_FILE), LIBRARY_FILE.stat().st_mtime_ns)
 
 
+def levels_data() -> dict[str, Any]:
+    return _read_json(str(LEVELS_FILE), LEVELS_FILE.stat().st_mtime_ns)
+
+
 def council_data() -> dict[str, Any]:
     return _read_json(str(COUNCIL_FILE), COUNCIL_FILE.stat().st_mtime_ns)
 
@@ -160,6 +165,10 @@ def ghouls() -> list[dict[str, Any]]:
 
 def books() -> list[dict[str, Any]]:
     return library_data()["books"]
+
+
+def levels() -> list[dict[str, Any]]:
+    return levels_data()["levels"]
 
 
 def councils() -> list[dict[str, Any]]:
@@ -863,6 +872,21 @@ def library_index_file() -> FileResponse:
     return html_file(ROOT / "library" / "index.html")
 
 
+@app.get("/levels")
+def levels_index() -> RedirectResponse:
+    return RedirectResponse("/levels/index.html", status_code=307)
+
+
+@app.get("/levels/")
+def levels_index_slash() -> RedirectResponse:
+    return RedirectResponse("/levels/index.html", status_code=307)
+
+
+@app.get("/levels/index.html")
+def levels_index_file() -> FileResponse:
+    return html_file(ROOT / "levels" / "index.html")
+
+
 @app.get("/council")
 def council_index() -> RedirectResponse:
     return RedirectResponse("/council/index.html", status_code=307)
@@ -938,6 +962,7 @@ def api_health() -> dict[str, Any]:
         "gu": len(gus()),
         "ghoul": len(ghouls()),
         "library": len(books()),
+        "levels": len(levels()),
         "council": len(councils()),
         "dimension": len(dimensions()),
         "scp_updated": scp_data().get("meta", {}).get("updated", ""),
@@ -951,6 +976,7 @@ def api_health() -> dict[str, Any]:
         "gu_updated": gu_data().get("meta", {}).get("updated", ""),
         "ghoul_updated": ghoul_data().get("meta", {}).get("updated", ""),
         "library_updated": library_data().get("meta", {}).get("updated", ""),
+        "levels_updated": levels_data().get("meta", {}).get("updated", ""),
         "council_updated": council_data().get("meta", {}).get("updated", ""),
         "dimension_updated": dimension_data().get("meta", {}).get("updated", ""),
     }
@@ -1388,6 +1414,21 @@ def api_library_detail(catalog: str) -> dict[str, Any]:
     for book in books():
         if book["catalog"].casefold() == value:
             return book
+    raise HTTPException(status_code=404)
+
+
+@app.get("/api/levels")
+def api_levels() -> dict[str, Any]:
+    items = levels()
+    return {"total": len(items), "count": len(items), "items": items}
+
+
+@app.get("/api/levels/{name}")
+def api_levels_detail(name: str) -> dict[str, Any]:
+    value = name.strip().casefold()
+    for level in levels():
+        if level["code"].casefold() == value or level["name"].casefold() == value:
+            return level
     raise HTTPException(status_code=404)
 
 

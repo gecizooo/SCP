@@ -1,6 +1,6 @@
 # SCP Entitásarchívum
 
-Statikus, teljesen összelinkelt HTML-archívum 3000 SCP-entitásdokumentumhoz, 100 mobilis feladatcsoporthoz, 400 SCP-DEVIL-dossziéhoz, 100 SCP-PC-dossziéhoz, 100 SCP-ITEM-tárgyhoz, 100 SCP-GATES-kapuhoz, 100 SCP-ANOMALY-jelenséghez, 265 SCP-GU-dossziéhoz, 100 SCP-GHOUL-dossziéhoz, 1472 Illuminatus-kötethez, 200 Interdimidri-meta-dossziéhoz, öt külön tanácshoz és 100 interdimenziós entitáshoz.
+Statikus, teljesen összelinkelt HTML-archívum 3000 SCP-entitásdokumentumhoz, 100 mobilis feladatcsoporthoz, 400 SCP-DEVIL-dossziéhoz, 100 SCP-PC-dossziéhoz, 100 SCP-ITEM-tárgyhoz, 100 SCP-GATES-kapuhoz, 100 SCP-ANOMALY-jelenséghez, 265 SCP-GU-dossziéhoz, 100 SCP-GHOUL-dossziéhoz, 1472 Illuminatus-kötethez, 6 Keter feletti szinthez, 200 Interdimidri-meta-dossziéhoz, öt külön tanácshoz és 100 interdimenziós entitáshoz.
 
 ## Mit tartalmaz?
 
@@ -23,6 +23,7 @@ Statikus, teljesen összelinkelt HTML-archívum 3000 SCP-entitásdokumentumhoz, 
 - **`ghoul/index.html`** – a 100 Tokyo Ghoul ihlette ghoul-, kagune- és CCG-dosszié áttekintője.
 - **`ghoul/<kod>.html`** – 100 önálló SCP-GHOUL-dosszié.
 - **`library/index.html`** – az Illuminatus Könyvtár 1472 névvel ellátott, generált kötetének katalógusa.
+- **`levels/index.html`** – a Keter feletti szintek: Fidra, Didra, Sidra, Asidra, Kadria, Daria, külön magyarázattal.
 - **`interdimidri/index.html`** – a Dimenzió fölé rendelt 200 glyph-nyelvű meta-dosszié áttekintője.
 - **`interdimidri/map.html`** – külön oldal: **rajzolt canvas-térkép** a 101–200-as blokkhoz, ahol folyamatosan új random glyph-pontok jelennek meg.
 - **`interdimidri/<kod>.html`** – 200 önálló Interdimidri-dosszié.
@@ -55,6 +56,7 @@ Statikus, teljesen összelinkelt HTML-archívum 3000 SCP-entitásdokumentumhoz, 
 - **`data/gu.json`** – 265 SCP-GU-dosszié, a wiki Gu-listájából származó nevekkel és rank/path adatokkal.
 - **`data/ghouls.json`** – 100 Tokyo Ghoul ihlette SCP-GHOUL-dosszié.
 - **`data/illuminatus.json`** – 1472 generált kötet az Illuminatus Könyvtárhoz.
+- **`data/levels.json`** – a 6 Keter feletti szint (Fidra–Daria) leírása.
 - **`data/interdimidri.json`** – 200 Interdimidri-meta-dosszié és glyph-beszéd forrásfájlja.
 - **`data/interdimidri_map.json`** – a random térkép 100 csomópontja és 180 glyph-éle.
 - **`scripts/generate_interdimidri_map.py`** – a random térkép és a 101–200-as blokk generátora.
@@ -250,6 +252,24 @@ az Illuminatus! trilógia szövegének részletei. A könyvtár 10 kategóriába
 rendeződik (okkkult, konspirációs, fikció, történelem, költészet, kémia,
 csillagászat, zene, utazás, filozófia).
 
+## Keter feletti szintek
+
+A `levels/index.html` a **Keter feletti** hat fiktív szintet mutatja be,
+alulról felfelé:
+
+| Szint | Tier | Rövid jelentés |
+|---|---|---|
+| **Fidra** | Keter+1 | A saját tárolási szabályát írja felül. |
+| **Didra** | Keter+2 | Hatása átterjed a szomszédos valóságrétegekre. |
+| **Sidra** | Keter+3 | A helyi idő vagy oksági rendet változtatja meg. |
+| **Asidra** | Keter+4 | Kollektív emlékezetet vagy nyelvet módosít. |
+| **Kadria** | Keter+5 | Egy egész szervezet vagy világ működését írja át. |
+| **Daria** | Keter+6 | Magát a klasszifikációs rendszert is befolyásolja. |
+
+Minden szinthez tartozik részletes magyarázat, tárolási eljárás, vészjelzés és
+példa-entitás. A szintek **nem hivatalos SCP-osztályok**, hanem az archívum
+saját, fiktív taxonómiája. API: `/api/levels`, `/api/levels/Daria`.
+
 ## Tanácsok – öt külön testület
 
 A `council/index.html` öt külön tanácsot mutat be. Fontos, hogy az **O3, O5,
@@ -320,6 +340,7 @@ Ezután:
 - <http://localhost:9000/gu/index.html> – SCP-GU-index
 - <http://localhost:9000/ghoul/index.html> – SCP-GHOUL-index
 - <http://localhost:9000/library/index.html> – Illuminatus Könyvtár
+- <http://localhost:9000/levels/index.html> – Keter feletti szintek
 - <http://localhost:9000/interdimidri/index.html> – Interdimidri-index
 - <http://localhost:9000/interdimidri/map.html> – Interdimidri random térkép
 - <http://localhost:9000/council/index.html> – Tanácsok
@@ -328,7 +349,7 @@ Ezután:
 
 Rövid címek is működnek: a `/scp/001` átirányít a `scp-001.html` oldalra,
 a `/mtf/Lexicon-1` pedig a `lexicon-1.html` dossziéra. A `/mtf`, `/devil`,
-`/pc`, `/item`, `/gates`, `/anomaly`, `/gu`, `/ghoul`, `/library`,
+`/pc`, `/item`, `/gates`, `/anomaly`, `/gu`, `/ghoul`, `/library`, `/levels`,
 `/interdimidri`, `/council` és `/dimension` cím a megfelelő `index.html`
 oldalra irányít. A `/council/O3` a `council/o3.html`,
 a `/dimension/1001`, a `/dimension/3011` és a `/dimension/3100` pedig a
@@ -370,6 +391,8 @@ Fontosabb API-végpontok:
 | `GET /api/ghoul/100` | A századik ghoul-dosszié |
 | `GET /api/library` | Illuminatus-könyvkeresés: `q`, `category`, `limit`, `offset` |
 | `GET /api/library/ILL-0001` | Az első könyv katalógusrekordja |
+| `GET /api/levels` | A hat Keter feletti szint |
+| `GET /api/levels/Daria` | A legfelső szint teljes leírása |
 | `GET /api/interdimidri` | Interdimidri-keresés: `q`, `class`, `limit`, `offset` |
 | `GET /api/interdimidri/001` | Az első glyph-dosszié |
 | `GET /api/interdimidri/200` | A kétszázadik, térképből generált dosszié |
@@ -384,7 +407,7 @@ után futtasd a `python3 build.py` parancsot (az admin ezt mentéskor automatiku
 megteszi). Az API közvetlenül a `data/scps.json`, `data/mtf.json`,
 `data/devils.json`, `data/pcs.json`, `data/items.json`, `data/gates.json`,
 `data/anomalies.json`, `data/gu.json`, `data/ghouls.json`,
-`data/illuminatus.json`, `data/interdimidri.json`,
+`data/illuminatus.json`, `data/levels.json`, `data/interdimidri.json`,
 `data/interdimidri_map.json`, `data/councils.json` és
 `data/interdimensional.json` fájlokból olvas.
 
@@ -452,10 +475,10 @@ A generátor minden szinten külön oldalra mutató hivatkozásokat készít:
 2. **Szövegen belüli hivatkozások** – a `description` és `bullets` mezőkben szereplő összes `SCP-XXX` automatikusan a megfelelő dokumentumra linkel. Az SCP-1001–1010 és SCP-3011–3100 az interdimenziós szekcióba mutat.
 3. **Kimenő és bejövő hivatkozások** – a részoldal oldalsávja kiszámolja, mely dokumentumokra hivatkozik az adott bejegyzés, és melyek hivatkoznak rá vissza.
 4. **Előző / következő dokumentum** – minden oldal alján lapozható; ez a Tanácsok, az SCP-PC, az SCP-ITEM, az SCP-GATES, az SCP-ANOMALY, az SCP-GU, az SCP-GHOUL, az Interdimidri és az Interdimensionális szekció dossziéira is igaz.
-5. **Archívumtérkép** – a fő SCP-részoldalakon mind a 3000 azonosító, a tanácsoldalakon mind az öt tanács, az SCP-PC / SCP-ITEM / SCP-GATES / SCP-ANOMALY oldalakon mind a 100 saját tétel, az SCP-GU oldalain mind a 265 Gu, az SCP-GHOUL oldalain mind a 100 ghoul, az Illuminatus Könyvtárban mind a 1472 kötet, az Interdimidri oldalain mind a 200 meta-dosszié, az interdimenziós oldalakon pedig mind a 100 entitás közvetlen linkkel szerepel. Az Interdimidri 101–200 blokkjához külön random térkép is tartozik.
-6. **Morzsamenü, fejléc, lábléc** – szintén a megfelelő oldalakra mutatnak, beleértve a Tanácsok, az SCP-PC, az SCP-ITEM, az SCP-GATES, az SCP-ANOMALY, az SCP-GU, az SCP-GHOUL, az Illuminatus Könyvtár, az Interdimidri és a Dimenzió szekciót.
+5. **Archívumtérkép** – a fő SCP-részoldalakon mind a 3000 azonosító, a tanácsoldalakon mind az öt tanács, az SCP-PC / SCP-ITEM / SCP-GATES / SCP-ANOMALY oldalakon mind a 100 saját tétel, az SCP-GU oldalain mind a 265 Gu, az SCP-GHOUL oldalain mind a 100 ghoul, az Illuminatus Könyvtárban mind a 1472 kötet, a Keter feletti szintek oldalon mind a 6 szint, az Interdimidri oldalain mind a 200 meta-dosszié, az interdimenziós oldalakon pedig mind a 100 entitás közvetlen linkkel szerepel. Az Interdimidri 101–200 blokkjához külön random térkép is tartozik.
+6. **Morzsamenü, fejléc, lábléc** – szintén a megfelelő oldalakra mutatnak, beleértve a Tanácsok, az SCP-PC, az SCP-ITEM, az SCP-GATES, az SCP-ANOMALY, az SCP-GU, az SCP-GHOUL, az Illuminatus Könyvtár, a Keter feletti szintek, az Interdimidri és a Dimenzió szekciót.
 
-A generálás után a linkek ellenőrizhetők; a jelenlegi buildben 4585 HTML-fájlon 9 595 665 belső hivatkozás ellenőrizhető, törött hivatkozás nélkül. A fő SCP-archívumban 10039 egyedi kimenő hivatkozás szerepel.
+A generálás után a linkek ellenőrizhetők; a jelenlegi buildben 4586 HTML-fájlon 9 604 875 belső hivatkozás ellenőrizhető, törött hivatkozás nélkül. A fő SCP-archívumban 10039 egyedi kimenő hivatkozás szerepel.
 
 ## A bejegyzések szerkezete
 
@@ -546,6 +569,7 @@ A generátor:
 - újragenerálja az SCP-GU-indexet és mind a 265 Gu-dossziét a `data/gu.json` alapján,
 - újragenerálja az SCP-GHOUL-indexet és mind a 100 ghoul-dossziét a `data/ghouls.json` alapján,
 - újragenerálja az Illuminatus Könyvtár katalógusát a `data/illuminatus.json` alapján,
+- újragenerálja a Keter feletti szintek oldalát a `data/levels.json` alapján,
 - újragenerálja az Interdimidri-indexet, mind a 200 dossziét és a külön `interdimidri/map.html` canvas-ra rajzolt, animált térképet a `data/interdimidri.json` és `data/interdimidri_map.json` alapján,
 - eltávolítja a már nem létező, korábban generált részoldalakat.
 
@@ -563,6 +587,7 @@ Az azonosító három- vagy négyjegyű, csupa szám legyen. A címek és a szö
 - **SCP-GU-tartalom:** `data/gu.json` – 265 Gu, a wiki Gu-listája alapján.
 - **SCP-GHOUL-tartalom:** `data/ghouls.json` – 100 Tokyo Ghoul ihlette dosszié.
 - **Illuminatus Könyvtár:** `data/illuminatus.json` – 1472 generált kötet.
+- **Keter feletti szintek:** `data/levels.json` – Fidra–Daria, 6 szint.
 - **Interdimidri-tartalom:** `data/interdimidri.json` – 200 glyph-dosszié.
 - **Interdimidri random térkép:** `scripts/generate_interdimidri_map.py` és `data/interdimidri_map.json`.
 - **Rajzolt élő térkép animáció:** `assets/interdimidri-map.js`.
@@ -601,6 +626,7 @@ data/anomalies.json – 100 SCP-ANOMALY-jelenség forrásadatai
 data/gu.json     – 265 SCP-GU-dosszié forrásadatai
 data/ghouls.json – 100 SCP-GHOUL-dosszié forrásadatai
 data/illuminatus.json – 1472 Illuminatus-kötet forrásadatai
+data/levels.json – a 6 Keter feletti szint forrásadatai
 data/interdimidri.json – 200 Interdimidri-meta-dosszié forrásadatai
 data/interdimidri_map.json – a random térkép csomópontjai és élei
 data/councils.json – az öt tanács forrásadatai
@@ -616,6 +642,7 @@ anomaly/         – generált SCP-ANOMALY-index és dossziék
 gu/              – generált SCP-GU-index és 265 dosszié
 ghoul/           – generált SCP-GHOUL-index és 100 dosszié
 library/         – generált Illuminatus Könyvtár-katalógus, 1472 kötettel
+levels/          – generált Keter feletti szintek oldal, 6 szinttel
 interdimidri/    – generált Interdimidri-index, 200 dosszié és rajzolt, animált map.html
 council/         – generált tanácsindex és dossziék
 dimension/       – generált interdimenziós index és dossziék
@@ -643,9 +670,9 @@ A `.github/workflows/pages.yml` workflow minden `main` branchre történő push
 után, illetve kézi `workflow_dispatch` indításra is lefuttatja a
 `python3 build.py` generátort, a statikus kimenetet (az `scp/`, `mtf/`,
 `devil/`, `pc/`, `item/`, `gates/`, `anomaly/`, `gu/`, `ghoul/`,
-`library/`, `interdimidri/`, `council/` és `dimension/` mappákkal együtt) a
-`_site/` mappába másolja, majd az `actions/deploy-pages` segítségével
-publikálja. A `.nojekyll` fájl megakadályozza, hogy a Jekyll
+`library/`, `levels/`, `interdimidri/`, `council/` és `dimension/` mappákkal
+együtt) a `_site/` mappába másolja, majd az `actions/deploy-pages`
+segítségével publikálja. A `.nojekyll` fájl megakadályozza, hogy a Jekyll
 feldolgozza a generált könyvtárakat.
 
 A Pages forrását a tároló **Settings → Pages** menüjében **GitHub Actions**

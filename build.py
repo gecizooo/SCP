@@ -121,6 +121,11 @@ BOOKS = LIBRARY_SITE["books"]
 LIBRARY_TOTAL = len(BOOKS)
 LIBRARY_CATEGORIES = tuple(dict.fromkeys(book["category"] for book in BOOKS))
 
+LEVELS_FILE = ROOT / "data" / "levels.json"
+LEVELS_SITE = json.loads(LEVELS_FILE.read_text(encoding="utf-8"))
+LEVELS = LEVELS_SITE["levels"]
+LEVELS_TOTAL = len(LEVELS)
+
 SECTION_CONFIGS = {
     "gates": {
         "entries": GATES,
@@ -509,6 +514,7 @@ def header(
     gu_current = ' aria-current="page"' if active_nav == "gu" else ""
     ghoul_current = ' aria-current="page"' if active_nav == "ghoul" else ""
     library_current = ' aria-current="page"' if active_nav == "library" else ""
+    levels_current = ' aria-current="page"' if active_nav == "levels" else ""
     interdimidri_current = ' aria-current="page"' if active_nav == "interdimidri" else ""
     dimension_current = ' aria-current="page"' if active_nav == "dimension" else ""
 
@@ -532,6 +538,7 @@ def header(
       <a class="site-nav__link" href="{prefix}gu/index.html"{gu_current}>SCP-GU</a>
       <a class="site-nav__link" href="{prefix}ghoul/index.html"{ghoul_current}>SCP-GHOUL</a>
       <a class="site-nav__link" href="{prefix}library/index.html"{library_current}>Könyvtár</a>
+      <a class="site-nav__link" href="{prefix}levels/index.html"{levels_current}>Szintek</a>
       <a class="site-nav__link" href="{prefix}interdimidri/index.html"{interdimidri_current}>Interdimidri</a>
       <a class="site-nav__link" href="{prefix}dimension/index.html"{dimension_current}>Dimenzió</a>
       {current}
@@ -549,7 +556,7 @@ def footer(prefix: str) -> str:
       <span class="site-footer__sigil" aria-hidden="true"><img src="{prefix}assets/scp-logo.svg" alt=""></span>
       <div>
         <strong>Entitásarchívum</strong>
-        <span>{TOTAL} SCP · {MTF_TOTAL} MTF · {DEVIL_TOTAL} SCP-DEVIL · {PC_TOTAL} SCP-PC · {ITEM_TOTAL} SCP-ITEM · {GATES_TOTAL} SCP-GATES · {ANOMALY_TOTAL} SCP-ANOMALY · {GU_TOTAL} SCP-GU · {GHOUL_TOTAL} SCP-GHOUL · {LIBRARY_TOTAL} könyv · {INTERDIMIDRI_TOTAL} Interdimidri · {COUNCIL_TOTAL} tanács · {DIMENSION_TOTAL} interdimenziós</span>
+        <span>{TOTAL} SCP · {MTF_TOTAL} MTF · {DEVIL_TOTAL} SCP-DEVIL · {PC_TOTAL} SCP-PC · {ITEM_TOTAL} SCP-ITEM · {GATES_TOTAL} SCP-GATES · {ANOMALY_TOTAL} SCP-ANOMALY · {GU_TOTAL} SCP-GU · {GHOUL_TOTAL} SCP-GHOUL · {LIBRARY_TOTAL} könyv · {LEVELS_TOTAL} szint · {INTERDIMIDRI_TOTAL} Interdimidri · {COUNCIL_TOTAL} tanács · {DIMENSION_TOTAL} interdimenziós</span>
       </div>
     </div>
     <p class="site-footer__note">Rajongói archívum. Nem hivatalos SCP Foundation- és Chainsaw Man-kiadvány.</p>
@@ -565,6 +572,7 @@ def footer(prefix: str) -> str:
       <a href="{prefix}gu/index.html">SCP-GU</a>
       <a href="{prefix}ghoul/index.html">SCP-GHOUL</a>
       <a href="{prefix}library/index.html">Könyvtár</a>
+      <a href="{prefix}levels/index.html">Szintek</a>
       <a href="{prefix}interdimidri/index.html">Interdimidri</a>
       <a href="{prefix}dimension/index.html">Dimenzió</a>
       <a href="#top">Oldal tetejére ↑</a>
@@ -678,6 +686,7 @@ def build_index() -> str:
         <a class="button button--ghost" href="gu/index.html">SCP-GU <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="ghoul/index.html">SCP-GHOUL <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="library/index.html">Illuminatus Könyvtár <span aria-hidden="true">→</span></a>
+        <a class="button button--ghost" href="levels/index.html">Keter+ szintek <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="interdimidri/index.html">Interdimidri <span aria-hidden="true">→</span></a>
       </div>
       <dl class="stats">
@@ -712,7 +721,7 @@ def build_index() -> str:
         <p class="eyebrow">KÜLÖN SZEKCIÓK</p>
         <h2 id="szekciok-cim">Az archívum további részei</h2>
       </div>
-      <p class="section-head__note">A fő SCP-jegyzéken kívül tizenkettő önálló szekció érhető el. Mindegyik saját dossziékkal és keresővel rendelkezik.</p>
+      <p class="section-head__note">A fő SCP-jegyzéken kívül tizenhárom önálló szekció érhető el. Mindegyik saját dossziékkal és keresővel rendelkezik.</p>
     </div>
     <div class="hub-grid">
       <a class="hub-card" href="mtf/index.html">
@@ -775,6 +784,12 @@ def build_index() -> str:
         <span>1472 névvel ellátott, generált könyv külön katalógusban.</span>
         <span class="hub-card__arrow" aria-hidden="true">→</span>
       </a>
+      <a class="hub-card" href="levels/index.html">
+        <span class="hub-card__meta">{LEVELS_TOTAL} szint</span>
+        <strong>Keter feletti szintek</strong>
+        <span>Fidra · Didra · Sidra · Asidra · Kadria · Daria – külön magyarázatokkal.</span>
+        <span class="hub-card__arrow" aria-hidden="true">→</span>
+      </a>
       <a class="hub-card" href="interdimidri/index.html">
         <span class="hub-card__meta">{INTERDIMIDRI_TOTAL:02d} meta-dosszié</span>
         <strong>Interdimidri</strong>
@@ -796,7 +811,7 @@ def build_index() -> str:
         <p class="eyebrow">01 / JEGYZÉK</p>
         <h2 id="jegyzek-cim">Az összes entitás</h2>
       </div>
-      <p class="section-head__note">Válassz egy azonosítót, vagy szűrj sorozat és szöveg alapján. A kártyák teljes felülete kattintható. Az MTF, SCP-DEVIL, SCP-PC, SCP-ITEM, SCP-GATES, SCP-ANOMALY, SCP-GU, SCP-GHOUL, Illuminatus Könyvtár, Interdimidri, a Tanácsok és az Interdimensionális szekció külön érhető el: <a class="meta-link" href="mtf/index.html">MTF →</a> · <a class="meta-link" href="devil/index.html">SCP-DEVIL →</a> · <a class="meta-link" href="pc/index.html">SCP-PC →</a> · <a class="meta-link" href="item/index.html">SCP-ITEM →</a> · <a class="meta-link" href="gates/index.html">SCP-GATES →</a> · <a class="meta-link" href="anomaly/index.html">SCP-ANOMALY →</a> · <a class="meta-link" href="gu/index.html">SCP-GU →</a> · <a class="meta-link" href="ghoul/index.html">SCP-GHOUL →</a> · <a class="meta-link" href="library/index.html">Könyvtár →</a> · <a class="meta-link" href="interdimidri/index.html">Interdimidri →</a> · <a class="meta-link" href="council/index.html">Tanácsok →</a> · <a class="meta-link" href="dimension/index.html">Dimenzió →</a></p>
+      <p class="section-head__note">Válassz egy azonosítót, vagy szűrj sorozat és szöveg alapján. A kártyák teljes felülete kattintható. Az MTF, SCP-DEVIL, SCP-PC, SCP-ITEM, SCP-GATES, SCP-ANOMALY, SCP-GU, SCP-GHOUL, Illuminatus Könyvtár, Keter+ szintek, Interdimidri, a Tanácsok és az Interdimensionális szekció külön érhető el: <a class="meta-link" href="mtf/index.html">MTF →</a> · <a class="meta-link" href="devil/index.html">SCP-DEVIL →</a> · <a class="meta-link" href="pc/index.html">SCP-PC →</a> · <a class="meta-link" href="item/index.html">SCP-ITEM →</a> · <a class="meta-link" href="gates/index.html">SCP-GATES →</a> · <a class="meta-link" href="anomaly/index.html">SCP-ANOMALY →</a> · <a class="meta-link" href="gu/index.html">SCP-GU →</a> · <a class="meta-link" href="ghoul/index.html">SCP-GHOUL →</a> · <a class="meta-link" href="library/index.html">Könyvtár →</a> · <a class="meta-link" href="levels/index.html">Szintek →</a> · <a class="meta-link" href="interdimidri/index.html">Interdimidri →</a> · <a class="meta-link" href="council/index.html">Tanácsok →</a> · <a class="meta-link" href="dimension/index.html">Dimenzió →</a></p>
     </div>
 
     <div class="toolbar">
@@ -2731,6 +2746,90 @@ def build_library_index() -> str:
     )
 
 
+def build_levels_index() -> str:
+    cards = []
+    for level in LEVELS:
+        paragraphs = "".join(f"<p>{esc(text)}</p>" for text in level["explanation"])
+        cards.append(
+            f"""
+      <article class="level-card">
+        <div class="level-card__top">
+          <span class="level-card__rank">{level['rank']:02d}</span>
+          <span class="level-card__tier">{esc(level['tier'])}</span>
+        </div>
+        <h3>{esc(level['name'])}</h3>
+        <p class="level-card__summary">{esc(level['summary'])}</p>
+        <div class="level-card__body">{paragraphs}</div>
+        <dl class="detail-list">
+          <div><dt>Tárolás</dt><dd>{esc(level['containment'])}</dd></div>
+          <div><dt>Figyelmeztetés</dt><dd>{esc(level['warning'])}</dd></div>
+          <div><dt>Példa</dt><dd>{esc(level['example'])}</dd></div>
+        </dl>
+      </article>"""
+        )
+
+    body = f"""
+<main id="tartalom">
+  <section class="hero">
+    <div class="wrap hero__inner">
+      <p class="kicker"><img class="kicker__logo" src="../assets/scp-logo.svg" alt=""><span class="kicker__line" aria-hidden="true"></span>BELSŐ ARCHÍVUM<span class="kicker__sep">/</span>KETER FELETTI SZINTEK</p>
+      <h1 class="hero__title">Keter<br> <span>fölött.</span></h1>
+      <p class="hero__lead">{esc(LEVELS_SITE['meta']['subtitle'])} – hat fiktív, egymásra épülő szint a Keter felett, külön magyarázattal, tárolási eljárással és példával.</p>
+      <div class="hero__actions">
+        <a class="button button--primary" href="#szintek">Szintek megnyitása <span aria-hidden="true">↓</span></a>
+        <a class="button button--ghost" href="../index.html">Vissza az SCP-archívumhoz <span aria-hidden="true">→</span></a>
+      </div>
+      <dl class="stats">
+        <div class="stats__item"><dt>Szint</dt><dd>{LEVELS_TOTAL:02d}</dd></div>
+        <div class="stats__item"><dt>Legalsó</dt><dd>Fidra</dd></div>
+        <div class="stats__item"><dt>Legfelső</dt><dd>Daria</dd></div>
+        <div class="stats__item"><dt>Rendszer</dt><dd>Keter+</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="feature-strip" aria-label="A Keter feletti szintek jellemzői">
+      <div class="feature">
+        <span class="feature__num">01</span>
+        <div><strong>Hat szint</strong><span>Fidra, Didra, Sidra, Asidra, Kadria és Daria – a Keter felett.</span></div>
+      </div>
+      <div class="feature">
+        <span class="feature__num">02</span>
+        <div><strong>Külön magyarázat</strong><span>Minden szintnél definíció, tárolás, figyelmeztetés és példa.</span></div>
+      </div>
+      <div class="feature">
+        <span class="feature__num">03</span>
+        <div><strong>Fiktív taxonómia</strong><span>Nem hivatalos SCP-osztályok, hanem az archívum saját rendszere.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="archive wrap" id="szintek" aria-labelledby="szintek-cim">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">01 / KETER FELETTI SZINTEK</p>
+        <h2 id="szintek-cim">Fidra – Daria</h2>
+      </div>
+      <p class="section-head__note">A szintek alulról felfelé épülnek. Minden kártya külön magyarázatot, példát és vészjelzést tartalmaz.</p>
+    </div>
+    <div class="level-grid">
+      {"".join(cards)}
+    </div>
+    <p class="franchise-note">{esc(LEVELS_SITE['meta']['disclaimer'])}</p>
+  </section>
+</main>"""
+
+    return shell(
+        title=f"Keter feletti szintek – Fidra–Daria // {SITE['meta']['title']}",
+        description=LEVELS_SITE["meta"]["subtitle"],
+        prefix="../",
+        body=body,
+        page_class="page-levels-index",
+        active_nav="levels",
+    )
+
+
 def build_interdimidri_index() -> str:
     return build_section_index("interdimidri")
 
@@ -3781,6 +3880,10 @@ def main() -> None:
         raise SystemExit("Hiba: az Illuminatus Könyvtár nem 1472 egyedi címből áll.")
     if len({book["catalog"] for book in BOOKS}) != 1472:
         raise SystemExit("Hiba: ismétlődő katalógusszám az Illuminatus Könyvtárban.")
+    if [level["name"] for level in LEVELS] != [
+        "Fidra", "Didra", "Sidra", "Asidra", "Kadria", "Daria"
+    ]:
+        raise SystemExit("Hiba: a Keter feletti szintek sorrendje nem Fidra–Daria.")
     all_section_codes = (
         devil_codes | pc_codes | item_codes | gates_codes | anomaly_codes
         | interdimidri_codes | gu_codes | ghoul_codes
@@ -3875,6 +3978,11 @@ def main() -> None:
     for old in library_dir.glob("*.html"):
         old.unlink()
 
+    levels_dir = ROOT / "levels"
+    levels_dir.mkdir(exist_ok=True)
+    for old in levels_dir.glob("*.html"):
+        old.unlink()
+
     council_dir = ROOT / "council"
     council_dir.mkdir(exist_ok=True)
     for old in council_dir.glob("*.html"):
@@ -3896,6 +4004,7 @@ def main() -> None:
     (gu_dir / "index.html").write_text(build_gu_index(), encoding="utf-8")
     (ghoul_dir / "index.html").write_text(build_ghoul_index(), encoding="utf-8")
     (library_dir / "index.html").write_text(build_library_index(), encoding="utf-8")
+    (levels_dir / "index.html").write_text(build_levels_index(), encoding="utf-8")
     (interdimidri_dir / "index.html").write_text(
         build_interdimidri_index(), encoding="utf-8"
     )
@@ -3969,6 +4078,7 @@ def main() -> None:
         f"1 SCP-GU-index és {GU_TOTAL} SCP-GU-dosszié, "
         f"1 SCP-GHOUL-index és {GHOUL_TOTAL} SCP-GHOUL-dosszié, "
         f"1 Illuminatus Könyvtár-index és {LIBRARY_TOTAL} könyv, "
+        f"1 Keter feletti szintoldal és {LEVELS_TOTAL} szint, "
         f"1 Interdimidri-index és {INTERDIMIDRI_TOTAL} Interdimidri-dosszié, "
         f"1 tanácsindex és {COUNCIL_TOTAL} tanácsdosszié, "
         f"1 interdimenziós index és {DIMENSION_TOTAL} interdimenziós dosszié."

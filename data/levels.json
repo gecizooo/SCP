@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "title": "Keter feletti szintek",
+    "subtitle": "Fidra · Didra · Sidra · Asidra · Kadria · Daria",
+    "updated": "2026-12-06",
+    "disclaimer": "Fiktív, rajongói kiegészítés. A Fidra–Daria szintek nem hivatalos SCP-osztályok, hanem az SCP Entitásarchívum saját, Keter feletti taxonómiája."
+  },
+  "levels": [
+    {
+      "code": "FIDRA",
+      "name": "Fidra",
+      "rank": 7,
+      "tier": "Keter+1",
+      "summary": "Az első Keter feletti szint: az entitás a saját tárolási szabályát írja felül.",
+      "explanation": [
+        "A Fidra szintre akkor kerül egy entitás, ha a Keter-osztályú viselkedés már nem elég a leírására: a lény nem csupán a tárolását veszélyezteti, hanem a telephely egyik alapvető szabályát írja át.",
+        "A Fidra-entitások ellen nem elegendő erősebb falakat építeni; a szabályt kell megérteni, amelyet használnak. A dossziét minden incidens után újra kell hitelesíteni.",
+        "Példa: A Küszöbíró, amely a karanténajtók zárási sorrendjét cseréli fel, és ezzel a menekülési útvonalat is átrajzolja."
+      ],
+      "containment": "O5+O9 közös engedély, szabály-hitelesítő napló, legalább két független karantén.",
+      "warning": "Ha a dosszié utasításai ellentmondanak egymásnak, azonnali Fidra-protokoll lép életbe.",
+      "example": "A Küszöbíró"
+    },
+    {
+      "code": "DIDRA",
+      "name": "Didra",
+      "rank": 8,
+      "tier": "Keter+2",
+      "summary": "A második szint: az entitás hatása átterjed a szomszédos valóságrétegekre.",
+      "explanation": [
+        "A Didra-entitás jelenléte már nem lokális: a szomszédos helyiségek, idővonalak vagy archívumok is átíródnak. A tárolási eljárásnak ezért egyszerre kell kezelnie a fizikai és a dokumentációs terjedést.",
+        "A Didra-szintű entitásokat többrétegű karanténban, valóságvarrat-ellenőrzéssel kell tartani. A dosszié minden oldalát külön hitelesíteni kell, mert a szomszédos szekciókban is megjelenhetnek a nyomai.",
+        "Példa: A Szomszéd Rekesz, amely a szomszédos raktárhelyiség polcait rendezi át a saját dossziéja szerint."
+      ],
+      "containment": "Többrétegű karantén, valóságvarrat-ellenőrzés, O5 felügyelet.",
+      "warning": "Ha két szomszédos helyiség leltára egyszerre változik, Didra-jelzés.",
+      "example": "A Szomszéd Rekesz"
+    },
+    {
+      "code": "SIDRA",
+      "name": "Sidra",
+      "rank": 9,
+      "tier": "Keter+3",
+      "summary": "A harmadik szint: az entitás a helyi idő vagy oksági rendet változtatja meg.",
+      "explanation": [
+        "A Sidra-entitásnál a megfigyelés és a feljegyzés sorrendje felcserélődhet; a dosszié csak elméleti, mert a leírás megváltoztatja a leírt eseményt.",
+        "A Sidra-szintű entitásokat időbélyeg nélküli naplóval, több független kronométerrel és legalább két, egymástól elszigetelt megfigyelőcsoporttal kell követni.",
+        "Példa: Az Oksági Csomó, amelynél a mérés eredménye mindig a mérés előtti állapotot írja le."
+      ],
+      "containment": "Időbélyeg nélküli napló, független kronométerek, O5+O9 felügyelet.",
+      "warning": "Ha a naplóban a bejegyzés dátuma későbbi, mint a következő bejegyzésé, Sidra-protokoll.",
+      "example": "Az Oksági Csomó"
+    },
+    {
+      "code": "ASIDRA",
+      "name": "Asidra",
+      "rank": 10,
+      "tier": "Keter+4",
+      "summary": "A negyedik szint: az entitás kollektív emlékezetet vagy nyelvet módosít.",
+      "explanation": [
+        "Az Asidra-entitás a nevét, a dossziéját vagy a róla szóló emlékeket is képes átírni; csak többszörös, egymástól független archívumban tartható.",
+        "A személyzet rotációja kötelező, mert a hosszabb kitettség után a nevek és a szabályok összemosódhatnak. Az Asidra-dosszié minden példányát külön pecséttel és eltérő nyelven kell tárolni.",
+        "Példa: A Névtelen Név, amely a róla szóló feljegyzésekből törli a saját nevét, majd a helyére a megfigyelő nevét írja."
+      ],
+      "containment": "Három független archívum, papír és digitális másolat, kötelező személyzetrotáció.",
+      "warning": "Ha két archívumban eltérő néven szerepel ugyanaz az entitás, Asidra-jelzés.",
+      "example": "A Névtelen Név"
+    },
+    {
+      "code": "KADRIA",
+      "name": "Kadria",
+      "rank": 11,
+      "tier": "Keter+5",
+      "summary": "Az ötödik szint: az entitás egy egész szervezet vagy világ működését írja át.",
+      "explanation": [
+        "A Kadria-entitás hatása már nem egyetlen telephelyre korlátozódik; a tárolása csak karanténvilágban, teljesen elszigetelt szervezeti struktúrával lehetséges.",
+        "A Kadria-szintű entitás képes egy szervezet döntési láncát, hierarchiáját vagy teljes világának alapszabályát átírni. Az O5 Tanács csak önmegsemmisítő protokollal közelítheti meg.",
+        "Példa: A Világír, amely egy egész kutatótelep szabályzatát írja át egyetlen éjszaka alatt."
+      ],
+      "containment": "Karanténvilág, teljes szervezeti elszigetelés, O5 közvetlen felügyelet, önmegsemmisítő protokoll.",
+      "warning": "Ha egy telephely belső szabályzata és a központi archívum egy időben változik, Kadria-jelzés.",
+      "example": "A Világír"
+    },
+    {
+      "code": "DARIA",
+      "name": "Daria",
+      "rank": 12,
+      "tier": "Keter+6",
+      "summary": "A hatodik, legfelső szint: az entitás magát a klasszifikációs rendszert is befolyásolja.",
+      "explanation": [
+        "A Daria-entitás a Keter feletti szintek taxonómiáját is átírhatja; a dossziéja önmagát frissíti, és csak az O5 Tanács olvashatja.",
+        "A Daria-szint nem stabil tárolási kategória, hanem elméleti felső határ. Minden Daria-jelzést három, egymástól független O5-meghatalmazottnak kell hitelesítenie.",
+        "Példa: A Taxonomia, amely a saját besorolását minden olvasás után egy szinttel feljebb írja."
+      ],
+      "containment": "Nincs stabil tárolás; elméleti dosszié, három O5-meghatalmazott, önzáró protokoll.",
+      "warning": "Ha a dosszié saját magát átsorolja, vagy új szintet hoz létre, Daria-protokoll.",
+      "example": "A Taxonomia"
+    }
+  ]
+}
