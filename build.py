@@ -101,6 +101,13 @@ INTERDIMIDRI_MAP = json.loads(INTERDIMIDRI_MAP_FILE.read_text(encoding="utf-8"))
 INTERDIMIDRI_MAP_NODES = INTERDIMIDRI_MAP["nodes"]
 INTERDIMIDRI_MAP_EDGES = INTERDIMIDRI_MAP["edges"]
 
+GU_FILE = ROOT / "data" / "gu.json"
+GU_SITE = json.loads(GU_FILE.read_text(encoding="utf-8"))
+GUS = GU_SITE["gus"]
+GU_BY_CODE = {item["code"]: item for item in GUS}
+GU_TOTAL = len(GUS)
+GU_CLASSES = ("Safe", "Euclid", "Keter")
+
 SECTION_CONFIGS = {
     "gates": {
         "entries": GATES,
@@ -230,6 +237,47 @@ SECTION_CONFIGS = {
         "glyph_alphabet": INTERDIMIDRI_ALPHABET,
         "glyph_note": "A jeleket nem kell kiejteni. Minden glyph-sorhoz tartozik egy magyar fordítás, amely a dossziéban olvasható.",
         "map_button": True,
+    },
+    "gu": {
+        "entries": GUS,
+        "by_code": GU_BY_CODE,
+        "total": GU_TOTAL,
+        "classes": GU_CLASSES,
+        "site": GU_SITE,
+        "label": "SCP-GU",
+        "nav": "gu",
+        "dir": "gu",
+        "script": "gu.js",
+        "title": "SCP-GU – A Gu világ",
+        "hero_title": "A Gu világ<br> <span>archívuma.</span>",
+        "hero_lead": "265 Gu a Reverend Insanity ihlette interdimenziós világból, saját SCP-stílusú dossziékkal.",
+        "feature1": ("Gu-lista", "265 egyedi Gu a wiki listájából, saját, nem hivatalos értelmezésben."),
+        "feature2": ("Rank + path", "Minden dosszié mutatja a Gu rankját, pathját és fejezetét."),
+        "feature3": ("Külön azonosítók", "Az SCP-GU sorozat nem keveredik a numerikus SCP- vagy más külön szekciókkal."),
+        "stats4_label": "Gu",
+        "stats4_value": "265",
+        "eyebrow": "01 / SCP-GU JEGYZÉK",
+        "section_title": "Az összes Gu",
+        "section_note": "Válassz veszélyességi osztályt, vagy keress Gu-névre, pathra és rankra. A kártyák teljes felülete kattintható.",
+        "search_label": "Keresés az SCP-GU archívumban",
+        "search_placeholder": "Keresés Gu-névre, pathra, rankra…",
+        "result_word": "Gu",
+        "empty_word": "Gut",
+        "empty_hint": "Próbálj másik Gu-nevet, pathot, rankot vagy veszélyességi osztályt.",
+        "doc_kicker": "SCP-GU / A GU VILÁG",
+        "doc_meta_category": "Path",
+        "effect_title": "Gu-hatás",
+        "usage_title": "Használat / finomítás",
+        "notes_title": "Rank, eredet és megjegyzések",
+        "side_aria": "Az SCP-GU adatai",
+        "related_title": "Kapcsolódó Gu-k",
+        "map_title": "Minden SCP-GU",
+        "map_note": "Az éppen olvasott Gu kiemelve látható.",
+        "pager_prev": "Előző Gu",
+        "pager_next": "Következő Gu",
+        "pager_archive": "Vissza az összes Gu-hoz",
+        "page_index": "page-gu-index",
+        "page_detail": "page-gu-detail",
     },
 }
 
@@ -404,6 +452,7 @@ def header(
     gates_current = ' aria-current="page"' if active_nav == "gates" else ""
     anomaly_current = ' aria-current="page"' if active_nav == "anomaly" else ""
     council_current = ' aria-current="page"' if active_nav == "council" else ""
+    gu_current = ' aria-current="page"' if active_nav == "gu" else ""
     interdimidri_current = ' aria-current="page"' if active_nav == "interdimidri" else ""
     dimension_current = ' aria-current="page"' if active_nav == "dimension" else ""
 
@@ -424,6 +473,7 @@ def header(
       <a class="site-nav__link" href="{prefix}gates/index.html"{gates_current}>SCP-GATES</a>
       <a class="site-nav__link" href="{prefix}anomaly/index.html"{anomaly_current}>SCP-ANOMALY</a>
       <a class="site-nav__link" href="{prefix}council/index.html"{council_current}>Tanácsok</a>
+      <a class="site-nav__link" href="{prefix}gu/index.html"{gu_current}>SCP-GU</a>
       <a class="site-nav__link" href="{prefix}interdimidri/index.html"{interdimidri_current}>Interdimidri</a>
       <a class="site-nav__link" href="{prefix}dimension/index.html"{dimension_current}>Dimenzió</a>
       {current}
@@ -441,7 +491,7 @@ def footer(prefix: str) -> str:
       <span class="site-footer__sigil" aria-hidden="true"><img src="{prefix}assets/scp-logo.svg" alt=""></span>
       <div>
         <strong>Entitásarchívum</strong>
-        <span>{TOTAL} SCP · {MTF_TOTAL} MTF · {DEVIL_TOTAL} SCP-DEVIL · {PC_TOTAL} SCP-PC · {ITEM_TOTAL} SCP-ITEM · {GATES_TOTAL} SCP-GATES · {ANOMALY_TOTAL} SCP-ANOMALY · {INTERDIMIDRI_TOTAL} Interdimidri · {COUNCIL_TOTAL} tanács · {DIMENSION_TOTAL} interdimenziós</span>
+        <span>{TOTAL} SCP · {MTF_TOTAL} MTF · {DEVIL_TOTAL} SCP-DEVIL · {PC_TOTAL} SCP-PC · {ITEM_TOTAL} SCP-ITEM · {GATES_TOTAL} SCP-GATES · {ANOMALY_TOTAL} SCP-ANOMALY · {GU_TOTAL} SCP-GU · {INTERDIMIDRI_TOTAL} Interdimidri · {COUNCIL_TOTAL} tanács · {DIMENSION_TOTAL} interdimenziós</span>
       </div>
     </div>
     <p class="site-footer__note">Rajongói archívum. Nem hivatalos SCP Foundation- és Chainsaw Man-kiadvány.</p>
@@ -454,6 +504,7 @@ def footer(prefix: str) -> str:
       <a href="{prefix}gates/index.html">SCP-GATES</a>
       <a href="{prefix}anomaly/index.html">SCP-ANOMALY</a>
       <a href="{prefix}council/index.html">Tanácsok</a>
+      <a href="{prefix}gu/index.html">SCP-GU</a>
       <a href="{prefix}interdimidri/index.html">Interdimidri</a>
       <a href="{prefix}dimension/index.html">Dimenzió</a>
       <a href="#top">Oldal tetejére ↑</a>
@@ -564,6 +615,7 @@ def build_index() -> str:
         <a class="button button--ghost" href="item/index.html">SCP-ITEM <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="gates/index.html">SCP-GATES <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="anomaly/index.html">SCP-ANOMALY <span aria-hidden="true">→</span></a>
+        <a class="button button--ghost" href="gu/index.html">SCP-GU <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="interdimidri/index.html">Interdimidri <span aria-hidden="true">→</span></a>
       </div>
       <dl class="stats">
@@ -598,7 +650,7 @@ def build_index() -> str:
         <p class="eyebrow">KÜLÖN SZEKCIÓK</p>
         <h2 id="szekciok-cim">Az archívum további részei</h2>
       </div>
-      <p class="section-head__note">A fő SCP-jegyzéken kívül kilenc önálló szekció érhető el. Mindegyik saját dossziékkal és keresővel rendelkezik.</p>
+      <p class="section-head__note">A fő SCP-jegyzéken kívül tíz önálló szekció érhető el. Mindegyik saját dossziékkal és keresővel rendelkezik.</p>
     </div>
     <div class="hub-grid">
       <a class="hub-card" href="mtf/index.html">
@@ -643,6 +695,12 @@ def build_index() -> str:
         <span>O3, O5, O7, O9 és O11 – öt külön tanács, öt hatáskör.</span>
         <span class="hub-card__arrow" aria-hidden="true">→</span>
       </a>
+      <a class="hub-card" href="gu/index.html">
+        <span class="hub-card__meta">{GU_TOTAL:02d} Gu</span>
+        <strong>SCP-GU</strong>
+        <span>265 Gu a Reverend Insanity ihlette interdimenziós világból.</span>
+        <span class="hub-card__arrow" aria-hidden="true">→</span>
+      </a>
       <a class="hub-card" href="interdimidri/index.html">
         <span class="hub-card__meta">{INTERDIMIDRI_TOTAL:02d} meta-dosszié</span>
         <strong>Interdimidri</strong>
@@ -664,7 +722,7 @@ def build_index() -> str:
         <p class="eyebrow">01 / JEGYZÉK</p>
         <h2 id="jegyzek-cim">Az összes entitás</h2>
       </div>
-      <p class="section-head__note">Válassz egy azonosítót, vagy szűrj sorozat és szöveg alapján. A kártyák teljes felülete kattintható. Az MTF, SCP-DEVIL, SCP-PC, SCP-ITEM, SCP-GATES, SCP-ANOMALY, Interdimidri, a Tanácsok és az Interdimensionális szekció külön érhető el: <a class="meta-link" href="mtf/index.html">MTF →</a> · <a class="meta-link" href="devil/index.html">SCP-DEVIL →</a> · <a class="meta-link" href="pc/index.html">SCP-PC →</a> · <a class="meta-link" href="item/index.html">SCP-ITEM →</a> · <a class="meta-link" href="gates/index.html">SCP-GATES →</a> · <a class="meta-link" href="anomaly/index.html">SCP-ANOMALY →</a> · <a class="meta-link" href="interdimidri/index.html">Interdimidri →</a> · <a class="meta-link" href="council/index.html">Tanácsok →</a> · <a class="meta-link" href="dimension/index.html">Dimenzió →</a></p>
+      <p class="section-head__note">Válassz egy azonosítót, vagy szűrj sorozat és szöveg alapján. A kártyák teljes felülete kattintható. Az MTF, SCP-DEVIL, SCP-PC, SCP-ITEM, SCP-GATES, SCP-ANOMALY, SCP-GU, Interdimidri, a Tanácsok és az Interdimensionális szekció külön érhető el: <a class="meta-link" href="mtf/index.html">MTF →</a> · <a class="meta-link" href="devil/index.html">SCP-DEVIL →</a> · <a class="meta-link" href="pc/index.html">SCP-PC →</a> · <a class="meta-link" href="item/index.html">SCP-ITEM →</a> · <a class="meta-link" href="gates/index.html">SCP-GATES →</a> · <a class="meta-link" href="anomaly/index.html">SCP-ANOMALY →</a> · <a class="meta-link" href="gu/index.html">SCP-GU →</a> · <a class="meta-link" href="interdimidri/index.html">Interdimidri →</a> · <a class="meta-link" href="council/index.html">Tanácsok →</a> · <a class="meta-link" href="dimension/index.html">Dimenzió →</a></p>
     </div>
 
     <div class="toolbar">
@@ -2062,6 +2120,9 @@ def section_search_blob(item: dict) -> str:
             item.get("quote", ""),
             item.get("utterance", ""),
             item.get("translation", ""),
+            item.get("gu_rank", ""),
+            item.get("gu_path", ""),
+            item.get("gu_chapter", ""),
             item.get("danger_class", ""),
             item.get("status", ""),
             *[str(paragraph) for paragraph in item.get("description", [])],
@@ -2450,6 +2511,14 @@ def build_anomaly_index() -> str:
 
 def build_anomaly_detail(item: dict) -> str:
     return build_section_detail("anomaly", item)
+
+
+def build_gu_index() -> str:
+    return build_section_index("gu")
+
+
+def build_gu_detail(item: dict) -> str:
+    return build_section_detail("gu", item)
 
 
 def build_interdimidri_index() -> str:
@@ -3492,13 +3561,18 @@ def main() -> None:
     interdimidri_codes = {item["code"] for item in INTERDIMIDRI}
     if len(INTERDIMIDRI) != len(interdimidri_codes) or len(INTERDIMIDRI) != len({item["slug"] for item in INTERDIMIDRI}):
         raise SystemExit("Hiba: ismétlődő SCP-INTERDIMIDRI-kód vagy -slug a data/interdimidri.json fájlban.")
+    gu_codes = {item["code"] for item in GUS}
+    if len(GUS) != len(gu_codes) or len(GUS) != len({item["slug"] for item in GUS}):
+        raise SystemExit("Hiba: ismétlődő SCP-GU-kód vagy -slug a data/gu.json fájlban.")
     all_section_codes = (
-        devil_codes | pc_codes | item_codes | gates_codes | anomaly_codes | interdimidri_codes
+        devil_codes | pc_codes | item_codes | gates_codes | anomaly_codes
+        | interdimidri_codes | gu_codes
     )
     for codes, label in (
         (gates_codes, "SCP-GATES"),
         (anomaly_codes, "SCP-ANOMALY"),
         (interdimidri_codes, "SCP-INTERDIMIDRI"),
+        (gu_codes, "SCP-GU"),
     ):
         if codes & (all_section_codes - codes):
             raise SystemExit(f"Hiba: a(z) {label} kódok átfednek más külön szekciókkal.")
@@ -3506,6 +3580,7 @@ def main() -> None:
         (GATES, gates_codes, "SCP-GATES"),
         (ANOMALIES, anomaly_codes, "SCP-ANOMALY"),
         (INTERDIMIDRI, interdimidri_codes, "SCP-INTERDIMIDRI"),
+        (GUS, gu_codes, "SCP-GU"),
     ):
         for item in entries:
             for ref in item.get("related", []):
@@ -3566,6 +3641,11 @@ def main() -> None:
     for old in interdimidri_dir.glob("*.html"):
         old.unlink()
 
+    gu_dir = ROOT / "gu"
+    gu_dir.mkdir(exist_ok=True)
+    for old in gu_dir.glob("*.html"):
+        old.unlink()
+
     council_dir = ROOT / "council"
     council_dir.mkdir(exist_ok=True)
     for old in council_dir.glob("*.html"):
@@ -3584,6 +3664,7 @@ def main() -> None:
     (item_dir / "index.html").write_text(build_item_index(), encoding="utf-8")
     (gates_dir / "index.html").write_text(build_gates_index(), encoding="utf-8")
     (anomaly_dir / "index.html").write_text(build_anomaly_index(), encoding="utf-8")
+    (gu_dir / "index.html").write_text(build_gu_index(), encoding="utf-8")
     (interdimidri_dir / "index.html").write_text(
         build_interdimidri_index(), encoding="utf-8"
     )
@@ -3625,6 +3706,10 @@ def main() -> None:
         (anomaly_dir / f"{item['slug']}.html").write_text(
             build_anomaly_detail(item), encoding="utf-8"
         )
+    for item in GUS:
+        (gu_dir / f"{item['slug']}.html").write_text(
+            build_gu_detail(item), encoding="utf-8"
+        )
     for item in INTERDIMIDRI:
         (interdimidri_dir / f"{item['slug']}.html").write_text(
             build_interdimidri_detail(item), encoding="utf-8"
@@ -3646,6 +3731,7 @@ def main() -> None:
         f"1 SCP-ITEM-index és {ITEM_TOTAL} SCP-ITEM-dosszié, "
         f"1 SCP-GATES-index és {GATES_TOTAL} SCP-GATES-dosszié, "
         f"1 SCP-ANOMALY-index és {ANOMALY_TOTAL} SCP-ANOMALY-dosszié, "
+        f"1 SCP-GU-index és {GU_TOTAL} SCP-GU-dosszié, "
         f"1 Interdimidri-index és {INTERDIMIDRI_TOTAL} Interdimidri-dosszié, "
         f"1 tanácsindex és {COUNCIL_TOTAL} tanácsdosszié, "
         f"1 interdimenziós index és {DIMENSION_TOTAL} interdimenziós dosszié."

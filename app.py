@@ -5,8 +5,8 @@ Indítás:
 
 A FastAPI a generált statikus oldalakat szolgálja ki, valamint JSON API-t ad
 az SCP-, MTF-, SCP-DEVIL-, SCP-PC-, SCP-ITEM-, SCP-GATES-, SCP-ANOMALY-,
-Interdimidri-, tanácsi és interdimenziós adatokhoz. Az oldalak újragenerálása
-továbbra is a build.py feladata.
+SCP-GU-, Interdimidri-, tanácsi és interdimenziós adatokhoz. Az oldalak
+újragenerálása továbbra is a build.py feladata.
 """
 
 from __future__ import annotations
@@ -32,6 +32,7 @@ ITEM_FILE = ROOT / "data" / "items.json"
 GATES_FILE = ROOT / "data" / "gates.json"
 ANOMALY_FILE = ROOT / "data" / "anomalies.json"
 INTERDIMIDRI_FILE = ROOT / "data" / "interdimidri.json"
+GU_FILE = ROOT / "data" / "gu.json"
 COUNCIL_FILE = ROOT / "data" / "councils.json"
 DIMENSION_FILE = ROOT / "data" / "interdimensional.json"
 INDEX_FILE = ROOT / "index.html"
@@ -42,9 +43,9 @@ app = FastAPI(
     version="1.1.0",
     description=(
         "Az SCP Entitásarchívum, az MTF-, az SCP-DEVIL-, az SCP-PC-, az "
-        "SCP-ITEM-, az SCP-GATES-, az SCP-ANOMALY-, az Interdimidri-, a "
-        "Tanácsok és az Interdimensionális szekció FastAPI-s kiszolgálója. A "
-        "HTML-oldalak mellett JSON API is elérhető."
+        "SCP-ITEM-, az SCP-GATES-, az SCP-ANOMALY-, az SCP-GU-, az "
+        "Interdimidri-, a Tanácsok és az Interdimensionális szekció FastAPI-s "
+        "kiszolgálója. A HTML-oldalak mellett JSON API is elérhető."
     ),
 )
 
@@ -93,6 +94,10 @@ def interdimidri_data() -> dict[str, Any]:
     return _read_json(str(INTERDIMIDRI_FILE), INTERDIMIDRI_FILE.stat().st_mtime_ns)
 
 
+def gu_data() -> dict[str, Any]:
+    return _read_json(str(GU_FILE), GU_FILE.stat().st_mtime_ns)
+
+
 def council_data() -> dict[str, Any]:
     return _read_json(str(COUNCIL_FILE), COUNCIL_FILE.stat().st_mtime_ns)
 
@@ -131,6 +136,10 @@ def anomalies() -> list[dict[str, Any]]:
 
 def interdimidri() -> list[dict[str, Any]]:
     return interdimidri_data()["interdimidri"]
+
+
+def gus() -> list[dict[str, Any]]:
+    return gu_data()["gus"]
 
 
 def councils() -> list[dict[str, Any]]:
@@ -220,6 +229,18 @@ def interdimidri_by_name(value: str) -> dict[str, Any] | None:
     elif value.startswith("interdimidri-"):
         value = f"scp-{value}"
     for item in interdimidri():
+        if item["code"].casefold() == value or item["slug"].casefold() == value:
+            return item
+    return None
+
+
+def gu_by_name(value: str) -> dict[str, Any] | None:
+    value = value.strip().casefold()
+    if value.isdigit():
+        value = f"scp-gu-{int(value):03d}"
+    elif value.startswith("gu-"):
+        value = f"scp-{value}"
+    for item in gus():
         if item["code"].casefold() == value or item["slug"].casefold() == value:
             return item
     return None
@@ -353,6 +374,9 @@ def item_blob(entry: dict[str, Any]) -> str:
                 entry.get("quote", ""),
                 entry.get("utterance", ""),
                 entry.get("translation", ""),
+                entry.get("gu_rank", ""),
+                entry.get("gu_path", ""),
+                entry.get("gu_chapter", ""),
                 entry.get("danger_class", ""),
                 entry.get("status", ""),
                 *[str(paragraph) for paragraph in entry.get("description", [])],
@@ -440,6 +464,16 @@ def interdimidri_summary(entry: dict[str, Any]) -> dict[str, Any]:
         "utterance": entry.get("utterance", ""),
         "translation": entry.get("translation", ""),
         "url": f"/interdimidri/{entry['slug']}.html",
+    }
+
+
+def gu_summary(entry: dict[str, Any]) -> dict[str, Any]:
+    return {
+        **item_summary(entry),
+        "gu_rank": entry.get("gu_rank", ""),
+        "gu_path": entry.get("gu_path", ""),
+        "gu_chapter": entry.get("gu_chapter", ""),
+        "url": f"/gu/{entry['slug']}.html",
     }
 
 
@@ -721,6 +755,31 @@ def interdimidri_page(name: str):
     return RedirectResponse(f"/interdimidri/{entry['slug']}.html", status_code=307)
 
 
+@app.get("/gu")
+def gu_index() -> RedirectResponse:
+    return RedirectResponse("/gu/index.html", status_code=307)
+
+
+@app.get("/gu/")
+def gu_index_slash() -> RedirectResponse:
+    return RedirectResponse("/gu/index.html", status_code=307)
+
+
+@app.get("/gu/{name}")
+def gu_page(name: str):
+    if name == "index.html":
+        return html_file(ROOT / "gu" / "index.html")
+    if name.endswith(".html"):
+        entry = gu_by_name(name[:-5])
+        if entry is None:
+            raise HTTPException(status_code=404)
+        return html_file(ROOT / "gu" / f"{entry['slug']}.html")
+    entry = gu_by_name(name)
+    if entry is None:
+        raise HTTPException(status_code=404)
+    return RedirectResponse(f"/gu/{entry['slug']}.html", status_code=307)
+
+
 @app.get("/council")
 def council_index() -> RedirectResponse:
     return RedirectResponse("/council/index.html", status_code=307)
@@ -793,6 +852,7 @@ def api_health() -> dict[str, Any]:
         "gates": len(gates()),
         "anomaly": len(anomalies()),
         "interdimidri": len(interdimidri()),
+        "gu": len(gus()),
         "council": len(councils()),
         "dimension": len(dimensions()),
         "scp_updated": scp_data().get("meta", {}).get("updated", ""),
@@ -803,6 +863,7 @@ def api_health() -> dict[str, Any]:
         "gates_updated": gates_data().get("meta", {}).get("updated", ""),
         "anomaly_updated": anomaly_data().get("meta", {}).get("updated", ""),
         "interdimidri_updated": interdimidri_data().get("meta", {}).get("updated", ""),
+        "gu_updated": gu_data().get("meta", {}).get("updated", ""),
         "council_updated": council_data().get("meta", {}).get("updated", ""),
         "dimension_updated": dimension_data().get("meta", {}).get("updated", ""),
     }
@@ -1114,6 +1175,44 @@ def api_interdimidri_detail(code: str) -> dict[str, Any]:
     if entry is None:
         raise HTTPException(status_code=404)
     return {**entry, "url": f"/interdimidri/{entry['slug']}.html"}
+
+
+@app.get("/api/gu")
+def api_gu(
+    q: str | None = None,
+    class_filter: str | None = Query(default=None, alias="class"),
+    limit: int = Query(default=50, ge=1, le=300),
+    offset: int = Query(default=0, ge=0),
+) -> dict[str, Any]:
+    query = fold(q or "")
+    danger_class = (class_filter or "").strip().casefold()
+    entries = [
+        entry
+        for entry in gus()
+        if (
+            not danger_class
+            or entry.get("danger_class", "").casefold() == danger_class
+        )
+        and (not query or query in item_blob(entry))
+    ]
+    entries.sort(key=lambda entry: entry.get("order", 0))
+    total = len(entries)
+    page = entries[offset : offset + limit]
+    return {
+        "total": total,
+        "count": len(page),
+        "offset": offset,
+        "limit": limit,
+        "items": [gu_summary(entry) for entry in page],
+    }
+
+
+@app.get("/api/gu/{code}")
+def api_gu_detail(code: str) -> dict[str, Any]:
+    entry = gu_by_name(code)
+    if entry is None:
+        raise HTTPException(status_code=404)
+    return {**entry, "url": f"/gu/{entry['slug']}.html"}
 
 
 @app.get("/api/council")

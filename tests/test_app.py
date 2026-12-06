@@ -22,6 +22,7 @@ def test_health():
     assert payload["gates"] == 100
     assert payload["anomaly"] == 100
     assert payload["interdimidri"] == 200
+    assert payload["gu"] == 265
     assert payload["council"] == 5
     assert payload["dimension"] == 100
 
@@ -426,6 +427,53 @@ def test_interdimidri_api():
     last = client.get("/api/interdimidri/200")
     assert last.status_code == 200
     assert last.json()["url"] == "/interdimidri/scp-interdimidri-200.html"
+
+
+def test_gu_index_and_detail():
+    response = client.get("/gu/index.html")
+    assert response.status_code == 200
+    assert "SCP-GU-001" in response.text
+    assert "SCP-GU-265" in response.text
+    assert "Moonlight Gu" in response.text
+    assert "Thieves Den" in response.text
+
+    detail = client.get("/gu/scp-gu-001.html")
+    assert detail.status_code == 200
+    assert "Moonlight Gu" in detail.text
+    assert "Gu-hatás" in detail.text
+    assert "Rank, eredet és megjegyzések" in detail.text
+
+
+def test_gu_alias_redirects():
+    response = client.get("/gu/001", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/gu/scp-gu-001.html"
+
+    response = client.get("/gu/265", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/gu/scp-gu-265.html"
+
+
+def test_gu_api():
+    response = client.get("/api/gu", params={"limit": 300})
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["total"] == 265
+    assert payload["count"] == 265
+    assert all(item["gu_rank"] for item in payload["items"])
+
+    filtered = client.get("/api/gu", params={"class": "keter", "limit": 300})
+    assert filtered.status_code == 200
+    assert filtered.json()["total"] == 115
+
+    detail = client.get("/api/gu/001")
+    assert detail.status_code == 200
+    assert detail.json()["name"] == "Moonlight Gu"
+    assert detail.json()["url"] == "/gu/scp-gu-001.html"
+
+    last = client.get("/api/gu/265")
+    assert last.status_code == 200
+    assert last.json()["url"] == "/gu/scp-gu-265.html"
 
 
 def test_council_index_and_detail():
