@@ -87,6 +87,20 @@ ANOMALY_BY_CODE = {item["code"]: item for item in ANOMALIES}
 ANOMALY_TOTAL = len(ANOMALIES)
 ANOMALY_CLASSES = ("Safe", "Euclid", "Keter")
 
+INTERDIMIDRI_FILE = ROOT / "data" / "interdimidri.json"
+INTERDIMIDRI_SITE = json.loads(INTERDIMIDRI_FILE.read_text(encoding="utf-8"))
+INTERDIMIDRI = INTERDIMIDRI_SITE["interdimidri"]
+INTERDIMIDRI_BY_CODE = {item["code"]: item for item in INTERDIMIDRI}
+INTERDIMIDRI_TOTAL = len(INTERDIMIDRI)
+INTERDIMIDRI_CLASSES = ("Safe", "Euclid", "Keter")
+INTERDIMIDRI_SAMPLE = "-_-___ >;* >*;"
+INTERDIMIDRI_ALPHABET = "-_>;*<:!?~^=+|/\\"
+
+INTERDIMIDRI_MAP_FILE = ROOT / "data" / "interdimidri_map.json"
+INTERDIMIDRI_MAP = json.loads(INTERDIMIDRI_MAP_FILE.read_text(encoding="utf-8"))
+INTERDIMIDRI_MAP_NODES = INTERDIMIDRI_MAP["nodes"]
+INTERDIMIDRI_MAP_EDGES = INTERDIMIDRI_MAP["edges"]
+
 SECTION_CONFIGS = {
     "gates": {
         "entries": GATES,
@@ -169,6 +183,53 @@ SECTION_CONFIGS = {
         "pager_archive": "Vissza az összes anomáliához",
         "page_index": "page-anomaly-index",
         "page_detail": "page-anomaly-detail",
+    },
+    "interdimidri": {
+        "entries": INTERDIMIDRI,
+        "by_code": INTERDIMIDRI_BY_CODE,
+        "total": INTERDIMIDRI_TOTAL,
+        "classes": INTERDIMIDRI_CLASSES,
+        "site": INTERDIMIDRI_SITE,
+        "label": "SCP-INTERDIMIDRI",
+        "nav": "interdimidri",
+        "dir": "interdimidri",
+        "script": "interdimidri.js",
+        "title": "SCP-INTERDIMIDRI – A dimenziók fölötti glyph-archívum",
+        "hero_title": "A dimenziók<br> <span>fölött.</span>",
+        "hero_lead": "100 fölérendelt meta-dosszié, amelyek véletlenszerűen generált glyph-sorokon szólalnak meg; minden jelhez magyar fordítás tartozik.",
+        "feature1": ("Fölérendelt réteg", "Az Interdimensionális szekció fölött álló, csendes meta-dossziék."),
+        "feature2": ("Glyph-nyelv", "Véletlen jelek, mint a -_-___ >;* >*; – nem kiejtendők, csak rögzítendők."),
+        "feature3": ("Külön azonosítók", "Az SCP-INTERDIMIDRI sorozat nem keveredik a numerikus SCP- vagy más külön szekciókkal."),
+        "stats4_label": "Felső téma",
+        "stats4_value": "10",
+        "eyebrow": "01 / SCP-INTERDIMIDRI JEGYZÉK",
+        "section_title": "Az összes fölérendelt dosszié",
+        "section_note": "Válassz veszélyességi osztályt, vagy keress névre, kategóriára és glyph-sorra. A kártyák teljes felülete kattintható.",
+        "search_label": "Keresés az SCP-INTERDIMIDRI archívumban",
+        "search_placeholder": "Keresés névre, kategóriára, glyph-re…",
+        "result_word": "meta-dosszié",
+        "empty_word": "meta-dossziét",
+        "empty_hint": "Próbálj másik nevet, kategóriát, glyph-sort vagy veszélyességi osztályt.",
+        "doc_kicker": "SCP-INTERDIMIDRI / FÖLÉRENDELT GLYPH-ARCHÍVUM",
+        "doc_meta_category": "Felső kategória",
+        "effect_title": "Fölérendelt hatás",
+        "usage_title": "Megfigyelés / rögzítés",
+        "notes_title": "Származás és glyph-megjegyzések",
+        "side_aria": "Az SCP-INTERDIMIDRI adatai",
+        "related_title": "Kapcsolódó felső dossziék",
+        "map_title": "Minden SCP-INTERDIMIDRI",
+        "map_note": "Az éppen olvasott fölérendelt dosszié kiemelve látható.",
+        "pager_prev": "Előző felső dosszié",
+        "pager_next": "Következő felső dosszié",
+        "pager_archive": "Vissza az összes felső dossziéhoz",
+        "page_index": "page-interdimidri-index",
+        "page_detail": "page-interdimidri-detail",
+        "card_excerpt": "utterance",
+        "show_utterance": True,
+        "glyph_sample": INTERDIMIDRI_SAMPLE,
+        "glyph_alphabet": INTERDIMIDRI_ALPHABET,
+        "glyph_note": "A jeleket nem kell kiejteni. Minden glyph-sorhoz tartozik egy magyar fordítás, amely a dossziéban olvasható.",
+        "map_button": True,
     },
 }
 
@@ -343,6 +404,7 @@ def header(
     gates_current = ' aria-current="page"' if active_nav == "gates" else ""
     anomaly_current = ' aria-current="page"' if active_nav == "anomaly" else ""
     council_current = ' aria-current="page"' if active_nav == "council" else ""
+    interdimidri_current = ' aria-current="page"' if active_nav == "interdimidri" else ""
     dimension_current = ' aria-current="page"' if active_nav == "dimension" else ""
 
     return f"""
@@ -362,6 +424,7 @@ def header(
       <a class="site-nav__link" href="{prefix}gates/index.html"{gates_current}>SCP-GATES</a>
       <a class="site-nav__link" href="{prefix}anomaly/index.html"{anomaly_current}>SCP-ANOMALY</a>
       <a class="site-nav__link" href="{prefix}council/index.html"{council_current}>Tanácsok</a>
+      <a class="site-nav__link" href="{prefix}interdimidri/index.html"{interdimidri_current}>Interdimidri</a>
       <a class="site-nav__link" href="{prefix}dimension/index.html"{dimension_current}>Dimenzió</a>
       {current}
       <span class="system-status"><span class="system-status__dot" aria-hidden="true"></span>ONLINE</span>
@@ -378,7 +441,7 @@ def footer(prefix: str) -> str:
       <span class="site-footer__sigil" aria-hidden="true"><img src="{prefix}assets/scp-logo.svg" alt=""></span>
       <div>
         <strong>Entitásarchívum</strong>
-        <span>{TOTAL} SCP · {MTF_TOTAL} MTF · {DEVIL_TOTAL} SCP-DEVIL · {PC_TOTAL} SCP-PC · {ITEM_TOTAL} SCP-ITEM · {GATES_TOTAL} SCP-GATES · {ANOMALY_TOTAL} SCP-ANOMALY · {COUNCIL_TOTAL} tanács · {DIMENSION_TOTAL} interdimenziós</span>
+        <span>{TOTAL} SCP · {MTF_TOTAL} MTF · {DEVIL_TOTAL} SCP-DEVIL · {PC_TOTAL} SCP-PC · {ITEM_TOTAL} SCP-ITEM · {GATES_TOTAL} SCP-GATES · {ANOMALY_TOTAL} SCP-ANOMALY · {INTERDIMIDRI_TOTAL} Interdimidri · {COUNCIL_TOTAL} tanács · {DIMENSION_TOTAL} interdimenziós</span>
       </div>
     </div>
     <p class="site-footer__note">Rajongói archívum. Nem hivatalos SCP Foundation- és Chainsaw Man-kiadvány.</p>
@@ -391,6 +454,7 @@ def footer(prefix: str) -> str:
       <a href="{prefix}gates/index.html">SCP-GATES</a>
       <a href="{prefix}anomaly/index.html">SCP-ANOMALY</a>
       <a href="{prefix}council/index.html">Tanácsok</a>
+      <a href="{prefix}interdimidri/index.html">Interdimidri</a>
       <a href="{prefix}dimension/index.html">Dimenzió</a>
       <a href="#top">Oldal tetejére ↑</a>
     </div>
@@ -500,6 +564,7 @@ def build_index() -> str:
         <a class="button button--ghost" href="item/index.html">SCP-ITEM <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="gates/index.html">SCP-GATES <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="anomaly/index.html">SCP-ANOMALY <span aria-hidden="true">→</span></a>
+        <a class="button button--ghost" href="interdimidri/index.html">Interdimidri <span aria-hidden="true">→</span></a>
       </div>
       <dl class="stats">
         <div class="stats__item"><dt>Dokumentum</dt><dd>{TOTAL:02d}</dd></div>
@@ -533,7 +598,7 @@ def build_index() -> str:
         <p class="eyebrow">KÜLÖN SZEKCIÓK</p>
         <h2 id="szekciok-cim">Az archívum további részei</h2>
       </div>
-      <p class="section-head__note">A fő SCP-jegyzéken kívül nyolc önálló szekció érhető el. Mindegyik saját dossziékkal és keresővel rendelkezik.</p>
+      <p class="section-head__note">A fő SCP-jegyzéken kívül kilenc önálló szekció érhető el. Mindegyik saját dossziékkal és keresővel rendelkezik.</p>
     </div>
     <div class="hub-grid">
       <a class="hub-card" href="mtf/index.html">
@@ -578,6 +643,12 @@ def build_index() -> str:
         <span>O3, O5, O7, O9 és O11 – öt külön tanács, öt hatáskör.</span>
         <span class="hub-card__arrow" aria-hidden="true">→</span>
       </a>
+      <a class="hub-card" href="interdimidri/index.html">
+        <span class="hub-card__meta">{INTERDIMIDRI_TOTAL:02d} meta-dosszié</span>
+        <strong>Interdimidri</strong>
+        <span>A Dimenzió fölött: 100 glyph-nyelvű fölérendelt dosszié.</span>
+        <span class="hub-card__arrow" aria-hidden="true">→</span>
+      </a>
       <a class="hub-card" href="dimension/index.html">
         <span class="hub-card__meta">{DIMENSION_TOTAL:02d} entitás</span>
         <strong>Interdimensionális</strong>
@@ -593,7 +664,7 @@ def build_index() -> str:
         <p class="eyebrow">01 / JEGYZÉK</p>
         <h2 id="jegyzek-cim">Az összes entitás</h2>
       </div>
-      <p class="section-head__note">Válassz egy azonosítót, vagy szűrj sorozat és szöveg alapján. A kártyák teljes felülete kattintható. Az MTF, SCP-DEVIL, SCP-PC, SCP-ITEM, SCP-GATES, SCP-ANOMALY, a Tanácsok és az Interdimensionális szekció külön érhető el: <a class="meta-link" href="mtf/index.html">MTF →</a> · <a class="meta-link" href="devil/index.html">SCP-DEVIL →</a> · <a class="meta-link" href="pc/index.html">SCP-PC →</a> · <a class="meta-link" href="item/index.html">SCP-ITEM →</a> · <a class="meta-link" href="gates/index.html">SCP-GATES →</a> · <a class="meta-link" href="anomaly/index.html">SCP-ANOMALY →</a> · <a class="meta-link" href="council/index.html">Tanácsok →</a> · <a class="meta-link" href="dimension/index.html">Dimenzió →</a></p>
+      <p class="section-head__note">Válassz egy azonosítót, vagy szűrj sorozat és szöveg alapján. A kártyák teljes felülete kattintható. Az MTF, SCP-DEVIL, SCP-PC, SCP-ITEM, SCP-GATES, SCP-ANOMALY, Interdimidri, a Tanácsok és az Interdimensionális szekció külön érhető el: <a class="meta-link" href="mtf/index.html">MTF →</a> · <a class="meta-link" href="devil/index.html">SCP-DEVIL →</a> · <a class="meta-link" href="pc/index.html">SCP-PC →</a> · <a class="meta-link" href="item/index.html">SCP-ITEM →</a> · <a class="meta-link" href="gates/index.html">SCP-GATES →</a> · <a class="meta-link" href="anomaly/index.html">SCP-ANOMALY →</a> · <a class="meta-link" href="interdimidri/index.html">Interdimidri →</a> · <a class="meta-link" href="council/index.html">Tanácsok →</a> · <a class="meta-link" href="dimension/index.html">Dimenzió →</a></p>
     </div>
 
     <div class="toolbar">
@@ -1989,6 +2060,8 @@ def section_search_blob(item: dict) -> str:
             item.get("usage", ""),
             item.get("origin", ""),
             item.get("quote", ""),
+            item.get("utterance", ""),
+            item.get("translation", ""),
             item.get("danger_class", ""),
             item.get("status", ""),
             *[str(paragraph) for paragraph in item.get("description", [])],
@@ -2000,6 +2073,9 @@ def section_search_blob(item: dict) -> str:
 
 
 def section_card(item: dict, index: int, key: str) -> str:
+    cfg = SECTION_CONFIGS[key]
+    excerpt_key = cfg.get("card_excerpt", "effect")
+    excerpt = esc(item.get(excerpt_key, item.get("effect", "")))
     return f"""
       <a class="card" href="{item['slug']}.html" data-{key}-card data-class="{esc(item['danger_class'])}" data-search="{esc(section_search_blob(item))}" aria-label="{esc(item['code'])} – {esc(item['name'])} dosszié megnyitása" style="--i:{index % 12}">
         <span class="card__top">
@@ -2007,7 +2083,7 @@ def section_card(item: dict, index: int, key: str) -> str:
           <span class="card__series">{esc(item['danger_class'].upper())}</span>
         </span>
         <h3 class="card__title">{esc(item['name'])}</h3>
-        <span class="card__excerpt">{esc(item.get('effect', ''))}</span>
+        <span class="card__excerpt">{excerpt}</span>
         <span class="card__cta">Dosszié megnyitása <span class="card__arrow" aria-hidden="true">→</span></span>
       </a>"""
 
@@ -2029,6 +2105,22 @@ def build_section_index(key: str) -> str:
             f'<button class="chip" type="button" data-{key}-filter="{danger_class}" aria-pressed="false">{danger_class.upper()} <span>{class_counts[danger_class]}</span></button>'
         )
 
+    glyph_panel = ""
+    if cfg.get("glyph_sample"):
+        glyph_panel = f"""
+  <div class="wrap">
+    <div class="glyph-panel" aria-label="A(z) {cfg['label']} glyph-nyelv">
+      <p class="eyebrow">AZ INTERDIMIDRI NYELVE</p>
+      <p class="glyph-sample">{esc(cfg['glyph_sample'])}</p>
+      <p>{cfg['glyph_note']}</p>
+      <p class="glyph-alphabet">Jelek: <code>{esc(cfg['glyph_alphabet'])}</code></p>
+    </div>
+  </div>"""
+
+    map_button = ""
+    if cfg.get("map_button"):
+        map_button = '<a class="button button--ghost" href="map.html">Random térkép <span aria-hidden="true">→</span></a>'
+
     body = f"""
 <main id="tartalom">
   <section class="hero">
@@ -2038,6 +2130,7 @@ def build_section_index(key: str) -> str:
       <p class="hero__lead">{esc(cfg['site']['meta']['subtitle'])} {cfg['hero_lead']}</p>
       <div class="hero__actions">
         <a class="button button--primary" href="#jegyzek">Dossziék megnyitása <span aria-hidden="true">↓</span></a>
+        {map_button}
         <a class="button button--ghost" href="../index.html">Vissza az SCP-archívumhoz <span aria-hidden="true">→</span></a>
       </div>
       <dl class="stats">
@@ -2065,6 +2158,7 @@ def build_section_index(key: str) -> str:
       </div>
     </div>
   </div>
+  {glyph_panel}
 
   <section class="archive wrap" id="jegyzek" aria-labelledby="{key}-jegyzek-cim">
     <div class="section-head">
@@ -2218,6 +2312,15 @@ def build_section_detail(key: str, item: dict) -> str:
     if not related:
         related = '<p class="side-empty">Nincs kapcsolódó dosszié.</p>'
 
+    utterance_block = ""
+    if cfg.get("show_utterance") and item.get("utterance"):
+        utterance_block = f"""
+          <div class="mtf-subsection">
+            <h3>Beszéd / Utterance</h3>
+            <p class="glyph-speech">{esc(item['utterance'])}</p>
+            <p><em>Fordítás / Translation:</em> {esc(item.get('translation', ''))}</p>
+          </div>"""
+
     body = f"""
 <main id="tartalom">
   <div class="doc-chrome wrap">
@@ -2265,6 +2368,7 @@ def build_section_detail(key: str, item: dict) -> str:
           </div>
           <p class="doc-lead">{esc(item['description'][0])}</p>
           {paragraphs}
+          {utterance_block}
           <div class="mtf-subsection">
             <h3>{cfg['effect_title']}</h3>
             <p>{esc(item['effect'])}</p>
@@ -2346,6 +2450,99 @@ def build_anomaly_index() -> str:
 
 def build_anomaly_detail(item: dict) -> str:
     return build_section_detail("anomaly", item)
+
+
+def build_interdimidri_index() -> str:
+    return build_section_index("interdimidri")
+
+
+def build_interdimidri_detail(item: dict) -> str:
+    return build_section_detail("interdimidri", item)
+
+
+def build_interdimidri_map() -> str:
+    meta = INTERDIMIDRI_MAP["meta"]
+    cells = "".join(
+        f'<a class="map-node map-node--{node["danger_class"].lower()}" '
+        f'href="{node["id"].lower()}.html" '
+        f'style="--x:{node["x"]};--y:{node["y"]}">'
+        f'<span class="map-node__id">{esc(node["id"])}</span>'
+        f'<span class="map-node__glyph">{esc(node["glyph"])}</span>'
+        f'<span class="map-node__anomaly">{esc(node["anomaly"])}</span>'
+        f"</a>"
+        for node in INTERDIMIDRI_MAP_NODES
+    )
+    edge_rows = "".join(
+        f"<li><code>{esc(edge['label'])}</code> · "
+        f"{esc(edge['from'])} → {esc(edge['to'])}</li>"
+        for edge in INTERDIMIDRI_MAP_EDGES[:24]
+    )
+    body = f"""
+<main id="tartalom">
+  <section class="hero">
+    <div class="wrap hero__inner">
+      <p class="kicker"><img class="kicker__logo" src="../assets/scp-logo.svg" alt=""><span class="kicker__line" aria-hidden="true"></span>BELSŐ ARCHÍVUM<span class="kicker__sep">/</span>INTERDIMIDRI TÉRKÉP</p>
+      <h1 class="hero__title">Random<br> <span>anomália-térkép.</span></h1>
+      <p class="hero__lead">A 101–200-as Interdimidri-blokk 100 csomópontja, {len(INTERDIMIDRI_MAP_EDGES)} glyph-éllel és véletlenszerű anomáliákkal. Minden mező a saját dossziéjára mutat.</p>
+      <div class="hero__actions">
+        <a class="button button--primary" href="index.html">Vissza az Interdimidri-jegyzékhez <span aria-hidden="true">→</span></a>
+        <a class="button button--ghost" href="../dimension/index.html">Dimenzió <span aria-hidden="true">→</span></a>
+      </div>
+      <dl class="stats">
+        <div class="stats__item"><dt>Csomópont</dt><dd>{len(INTERDIMIDRI_MAP_NODES):03d}</dd></div>
+        <div class="stats__item"><dt>Él</dt><dd>{len(INTERDIMIDRI_MAP_EDGES):03d}</dd></div>
+        <div class="stats__item"><dt>Rács</dt><dd>{meta['width']}×{meta['height']}</dd></div>
+        <div class="stats__item"><dt>Seed</dt><dd>{meta['seed']}</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="feature-strip" aria-label="A térkép jellemzői">
+      <div class="feature">
+        <span class="feature__num">01</span>
+        <div><strong>Külön oldal</strong><span>A térkép nem a jegyzék, hanem önálló interdimidri/map.html oldal.</span></div>
+      </div>
+      <div class="feature">
+        <span class="feature__num">02</span>
+        <div><strong>Random anomáliák</strong><span>Minden csomópontra véletlen anomália és glyph-sor került.</span></div>
+      </div>
+      <div class="feature">
+        <span class="feature__num">03</span>
+        <div><strong>Következő 100-as blokk</strong><span>A 101–200 dossziék közvetlenül erről a térképről származnak.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="archive wrap" aria-labelledby="terkep-cim">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">01 / INTERDIMIDRI MAP</p>
+        <h2 id="terkep-cim">A 100 csomópont</h2>
+      </div>
+      <p class="section-head__note">A színek a veszélyességi osztályt, a glyph-sor az entitás beszédét jelöli. Kattints egy mezőre a dossziéhoz.</p>
+    </div>
+
+    <div class="interdimidri-map" style="--cols:{meta['width']}">
+      {cells}
+    </div>
+
+    <div class="mtf-subsection">
+      <h3>Minta glyph-élek</h3>
+      <ul class="doc-list">{edge_rows}</ul>
+    </div>
+    <p class="franchise-note">{esc(INTERDIMIDRI_SITE['meta']['disclaimer'])}</p>
+  </section>
+</main>"""
+
+    return shell(
+        title=f"Interdimidri random térkép // {SITE['meta']['title']}",
+        description=INTERDIMIDRI_SITE["meta"]["subtitle"],
+        prefix="../",
+        body=body,
+        page_class="page-interdimidri-map",
+        active_nav="interdimidri",
+    )
 
 
 def council_search_blob(item: dict) -> str:
@@ -2718,6 +2915,18 @@ def build_dimension_index() -> str:
 
     body = f"""
 <main id="tartalom">
+  <div class="wrap interdimidri-banner" aria-label="Fölérendelt Interdimidri szekció">
+    <div>
+      <p class="eyebrow">FÖLÉRENDELT SZEKCIÓ / A DIMENZIÓK FELETT</p>
+      <strong>Interdimidri</strong>
+      <p>200 glyph-nyelvű meta-dosszié és egy külön random anomália-térkép, amelyek <code>{esc(INTERDIMIDRI_SAMPLE)}</code> jelekkel szólalnak meg.</p>
+    </div>
+    <div class="interdimidri-banner__actions">
+      <a class="button button--ghost button--small" href="../interdimidri/index.html">Interdimidri <span aria-hidden="true">→</span></a>
+      <a class="button button--ghost button--small" href="../interdimidri/map.html">Random térkép <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+
   <section class="hero">
     <div class="wrap hero__inner">
       <p class="kicker"><img class="kicker__logo" src="../assets/scp-logo.svg" alt=""><span class="kicker__line" aria-hidden="true"></span>BELSŐ ARCHÍVUM<span class="kicker__sep">/</span>INTERDIMENSIONÁLIS</p>
@@ -3262,10 +3471,24 @@ def main() -> None:
     anomaly_codes = {item["code"] for item in ANOMALIES}
     if len(ANOMALIES) != len(anomaly_codes) or len(ANOMALIES) != len({item["slug"] for item in ANOMALIES}):
         raise SystemExit("Hiba: ismétlődő SCP-ANOMALY-kód vagy -slug a data/anomalies.json fájlban.")
-    all_section_codes = devil_codes | pc_codes | item_codes | gates_codes | anomaly_codes
-    if gates_codes & (all_section_codes - gates_codes) or anomaly_codes & (all_section_codes - anomaly_codes):
-        raise SystemExit("Hiba: az SCP-GATES / SCP-ANOMALY kódok átfednek más külön szekciókkal.")
-    for entries, codes, label in ((GATES, gates_codes, "SCP-GATES"), (ANOMALIES, anomaly_codes, "SCP-ANOMALY")):
+    interdimidri_codes = {item["code"] for item in INTERDIMIDRI}
+    if len(INTERDIMIDRI) != len(interdimidri_codes) or len(INTERDIMIDRI) != len({item["slug"] for item in INTERDIMIDRI}):
+        raise SystemExit("Hiba: ismétlődő SCP-INTERDIMIDRI-kód vagy -slug a data/interdimidri.json fájlban.")
+    all_section_codes = (
+        devil_codes | pc_codes | item_codes | gates_codes | anomaly_codes | interdimidri_codes
+    )
+    for codes, label in (
+        (gates_codes, "SCP-GATES"),
+        (anomaly_codes, "SCP-ANOMALY"),
+        (interdimidri_codes, "SCP-INTERDIMIDRI"),
+    ):
+        if codes & (all_section_codes - codes):
+            raise SystemExit(f"Hiba: a(z) {label} kódok átfednek más külön szekciókkal.")
+    for entries, codes, label in (
+        (GATES, gates_codes, "SCP-GATES"),
+        (ANOMALIES, anomaly_codes, "SCP-ANOMALY"),
+        (INTERDIMIDRI, interdimidri_codes, "SCP-INTERDIMIDRI"),
+    ):
         for item in entries:
             for ref in item.get("related", []):
                 if ref not in codes or ref == item["code"]:
@@ -3320,6 +3543,11 @@ def main() -> None:
     for old in anomaly_dir.glob("*.html"):
         old.unlink()
 
+    interdimidri_dir = ROOT / "interdimidri"
+    interdimidri_dir.mkdir(exist_ok=True)
+    for old in interdimidri_dir.glob("*.html"):
+        old.unlink()
+
     council_dir = ROOT / "council"
     council_dir.mkdir(exist_ok=True)
     for old in council_dir.glob("*.html"):
@@ -3338,6 +3566,12 @@ def main() -> None:
     (item_dir / "index.html").write_text(build_item_index(), encoding="utf-8")
     (gates_dir / "index.html").write_text(build_gates_index(), encoding="utf-8")
     (anomaly_dir / "index.html").write_text(build_anomaly_index(), encoding="utf-8")
+    (interdimidri_dir / "index.html").write_text(
+        build_interdimidri_index(), encoding="utf-8"
+    )
+    (interdimidri_dir / "map.html").write_text(
+        build_interdimidri_map(), encoding="utf-8"
+    )
     (council_dir / "index.html").write_text(
         build_council_index(), encoding="utf-8"
     )
@@ -3373,6 +3607,10 @@ def main() -> None:
         (anomaly_dir / f"{item['slug']}.html").write_text(
             build_anomaly_detail(item), encoding="utf-8"
         )
+    for item in INTERDIMIDRI:
+        (interdimidri_dir / f"{item['slug']}.html").write_text(
+            build_interdimidri_detail(item), encoding="utf-8"
+        )
     for item in COUNCILS:
         (council_dir / f"{item['slug']}.html").write_text(
             build_council_detail(item), encoding="utf-8"
@@ -3390,6 +3628,7 @@ def main() -> None:
         f"1 SCP-ITEM-index és {ITEM_TOTAL} SCP-ITEM-dosszié, "
         f"1 SCP-GATES-index és {GATES_TOTAL} SCP-GATES-dosszié, "
         f"1 SCP-ANOMALY-index és {ANOMALY_TOTAL} SCP-ANOMALY-dosszié, "
+        f"1 Interdimidri-index és {INTERDIMIDRI_TOTAL} Interdimidri-dosszié, "
         f"1 tanácsindex és {COUNCIL_TOTAL} tanácsdosszié, "
         f"1 interdimenziós index és {DIMENSION_TOTAL} interdimenziós dosszié."
     )

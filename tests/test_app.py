@@ -21,6 +21,7 @@ def test_health():
     assert payload["item"] == 100
     assert payload["gates"] == 100
     assert payload["anomaly"] == 100
+    assert payload["interdimidri"] == 200
     assert payload["council"] == 5
     assert payload["dimension"] == 100
 
@@ -358,6 +359,69 @@ def test_anomaly_api():
     last = client.get("/api/anomaly/100")
     assert last.status_code == 200
     assert last.json()["url"] == "/anomaly/scp-anomaly-100.html"
+
+
+def test_interdimidri_index_and_detail():
+    response = client.get("/interdimidri/index.html")
+    assert response.status_code == 200
+    assert "SCP-INTERDIMIDRI-001" in response.text
+    assert "SCP-INTERDIMIDRI-101" in response.text
+    assert "SCP-INTERDIMIDRI-200" in response.text
+    assert "-_-___ &gt;;* &gt;*;" in response.text
+    assert "map.html" in response.text
+
+    dimension = client.get("/dimension/index.html")
+    assert "Interdimidri" in dimension.text
+    assert "Random térkép" in dimension.text
+
+    detail = client.get("/interdimidri/scp-interdimidri-001.html")
+    assert detail.status_code == 200
+    assert "A vörös Fölérendelt Sík" in detail.text
+    assert "Beszéd / Utterance" in detail.text
+    assert "Fordítás / Translation" in detail.text
+
+    map_page = client.get("/interdimidri/map.html")
+    assert map_page.status_code == 200
+    assert "Random" in map_page.text
+    assert "SCP-INTERDIMIDRI-101" in map_page.text
+    assert "SCP-INTERDIMIDRI-200" in map_page.text
+
+    last_detail = client.get("/interdimidri/scp-interdimidri-200.html")
+    assert last_detail.status_code == 200
+    assert "A 200-as" in last_detail.text
+
+
+def test_interdimidri_alias_redirects():
+    response = client.get("/interdimidri/001", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/interdimidri/scp-interdimidri-001.html"
+
+    response = client.get("/interdimidri/200", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/interdimidri/scp-interdimidri-200.html"
+
+
+def test_interdimidri_api():
+    response = client.get("/api/interdimidri")
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["total"] == 200
+    assert payload["limit"] == 50
+    assert payload["count"] == 50
+    assert all(item["utterance"] for item in payload["items"])
+
+    filtered = client.get("/api/interdimidri", params={"class": "safe"})
+    assert filtered.status_code == 200
+    assert filtered.json()["total"] == 60
+
+    detail = client.get("/api/interdimidri/001")
+    assert detail.status_code == 200
+    assert detail.json()["url"] == "/interdimidri/scp-interdimidri-001.html"
+    assert detail.json()["utterance"] == "-_-___ >;* >*;"
+
+    last = client.get("/api/interdimidri/200")
+    assert last.status_code == 200
+    assert last.json()["url"] == "/interdimidri/scp-interdimidri-200.html"
 
 
 def test_council_index_and_detail():

@@ -1,0 +1,2013 @@
+{
+  "meta": {
+    "seed": 20261206,
+    "width": 10,
+    "height": 10,
+    "updated": "2026-12-06",
+    "title": "Interdimidri random anomália-térkép"
+  },
+  "nodes": [
+    {
+      "id": "SCP-INTERDIMIDRI-101",
+      "x": 0,
+      "y": 0,
+      "glyph": "^=+! /~ /\\",
+      "anomaly": "Óra-eltolás",
+      "anomaly_hu": "a mező időbélyege 11 perccel a jelen előtt van",
+      "utterance": "^=+! /~ /\\",
+      "translation": "A 101-as Óra-eltolás csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-102",
+      "x": 0,
+      "y": 1,
+      "glyph": "=-\\-! ?:~ >:\\>>; ;~\\+/",
+      "anomaly": "Cache-szellem",
+      "anomaly_hu": "egy törölt glyph-sor 11 másodperc után visszatér",
+      "utterance": "=-\\-! ?:~ >:\\>>; ;~\\+/",
+      "translation": "A 102-as Cache-szellem csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-103",
+      "x": 0,
+      "y": 2,
+      "glyph": "/;=; *_ *- /!*|! ^\\;<\\ =:-",
+      "anomaly": "Hangtalan rés",
+      "anomaly_hu": "a mező körül a hang 11 másodperccel később hallatszik",
+      "utterance": "/;=; *_ *- /!*|! ^\\;<\\ =:-",
+      "translation": "A 103-as Hangtalan rés csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-104",
+      "x": 0,
+      "y": 3,
+      "glyph": "_+ // =-^=^ ^=\\/ \\;*|_\\ :;>>= ;~",
+      "anomaly": "Határnév",
+      "anomaly_hu": "a mező neve 11 sorral a térkép elé kerül",
+      "utterance": "_+ // =-^=^ ^=\\/ \\;*|_\\ :;>>= ;~",
+      "translation": "A 104-as Határnév csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-105",
+      "x": 0,
+      "y": 4,
+      "glyph": "^\\:\\/; !/-- \\_<",
+      "anomaly": "Időcsomó",
+      "anomaly_hu": "a mező órája minden 11. percben visszalép egyet",
+      "utterance": "^\\:\\/; !/-- \\_<",
+      "translation": "A 105-as Időcsomó csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-106",
+      "x": 0,
+      "y": 5,
+      "glyph": ";;;~!: ^~ ^+_>^* _> :!~= !-: =:_< __;!><",
+      "anomaly": "Glyph-csomópont",
+      "anomaly_hu": "a csomópont 11 új jelet oszt szét a szomszédoknak",
+      "utterance": ";;;~!: ^~ ^+_>^* _> :!~= !-: =:_< __;!><",
+      "translation": "A 106-as Glyph-csomópont csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Keter"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-107",
+      "x": 0,
+      "y": 6,
+      "glyph": "<~~: *?;=<+ _!\\ /+~",
+      "anomaly": "Határnév",
+      "anomaly_hu": "a mező neve 11 sorral a térkép elé kerül",
+      "utterance": "<~~: *?;=<+ _!\\ /+~",
+      "translation": "A 107-as Határnév csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-108",
+      "x": 0,
+      "y": 7,
+      "glyph": ">+ ^->~=! |?",
+      "anomaly": "Fény-anomália",
+      "anomaly_hu": "a fény 11 perccel később érkezik a mezőre",
+      "utterance": ">+ ^->~=! |?",
+      "translation": "A 108-as Fény-anomália csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-109",
+      "x": 0,
+      "y": 8,
+      "glyph": "-^ =>;<; ^^!^:- ;^_<*! *\\== ~* ;\\/?:_",
+      "anomaly": "Cache-szellem",
+      "anomaly_hu": "egy törölt glyph-sor 11 másodperc után visszatér",
+      "utterance": "-^ =>;<; ^^!^:- ;^_<*! *\\== ~* ;\\/?:_",
+      "translation": "A 109-as Cache-szellem csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-110",
+      "x": 0,
+      "y": 9,
+      "glyph": "\\~: ~||?-\\ |<\\+\\ /?+\\| <:~ +<^+",
+      "anomaly": "Fény-anomália",
+      "anomaly_hu": "a fény 11 perccel később érkezik a mezőre",
+      "utterance": "\\~: ~||?-\\ |<\\+\\ /?+\\| <:~ +<^+",
+      "translation": "A 110-as Fény-anomália csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-111",
+      "x": 1,
+      "y": 0,
+      "glyph": "_\\<! =_: <:> />/| _* /-=+ /^;<",
+      "anomaly": "Port-reset",
+      "anomaly_hu": "a mező 11. érintésre csendesen újraindul",
+      "utterance": "_\\<! =_: <:> />/| _* /-=+ /^;<",
+      "translation": "A 111-as Port-reset csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Keter"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-112",
+      "x": 1,
+      "y": 1,
+      "glyph": "+/* =-/~ ^*? |~+* _=+?| _+\\ --_+< ~_*=->",
+      "anomaly": "Port-reset",
+      "anomaly_hu": "a mező 11. érintésre csendesen újraindul",
+      "utterance": "+/* =-/~ ^*? |~+* _=+?| _+\\ --_+< ~_*=->",
+      "translation": "A 112-as Port-reset csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-113",
+      "x": 1,
+      "y": 2,
+      "glyph": "-??+- *-_\\ *_-",
+      "anomaly": "Cache-szellem",
+      "anomaly_hu": "egy törölt glyph-sor 11 másodperc után visszatér",
+      "utterance": "-??+- *-_\\ *_-",
+      "translation": "A 113-as Cache-szellem csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-114",
+      "x": 1,
+      "y": 3,
+      "glyph": "<<~ \\; ;: -!!:/< ~=| <+; \\>=\\<~",
+      "anomaly": "Glyph-csomópont",
+      "anomaly_hu": "a csomópont 11 új jelet oszt szét a szomszédoknak",
+      "utterance": "<<~ \\; ;: -!!:/< ~=| <+; \\>=\\<~",
+      "translation": "A 114-as Glyph-csomópont csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-115",
+      "x": 1,
+      "y": 4,
+      "glyph": "||~ ;|~-! >+\\",
+      "anomaly": "Emlék-folt",
+      "anomaly_hu": "a mező egy 11 évvel korábbi glyph-mintát őriz",
+      "utterance": "||~ ;|~-! >+\\",
+      "translation": "A 115-as Emlék-folt csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-116",
+      "x": 1,
+      "y": 5,
+      "glyph": ";_? ;~+:>= /!",
+      "anomaly": "Hangtalan rés",
+      "anomaly_hu": "a mező körül a hang 11 másodperccel később hallatszik",
+      "utterance": ";_? ;~+:>= /!",
+      "translation": "A 116-as Hangtalan rés csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-117",
+      "x": 1,
+      "y": 6,
+      "glyph": "?~!</ ;?\\_> ^/*> !-? :|-/",
+      "anomaly": "Óra-eltolás",
+      "anomaly_hu": "a mező időbélyege 11 perccel a jelen előtt van",
+      "utterance": "?~!</ ;?\\_> ^/*> !-? :|-/",
+      "translation": "A 117-as Óra-eltolás csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Keter"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-118",
+      "x": 1,
+      "y": 7,
+      "glyph": ":\\= ?_ /!|?~ +/_~ ;**!+!",
+      "anomaly": "Időcsomó",
+      "anomaly_hu": "a mező órája minden 11. percben visszalép egyet",
+      "utterance": ":\\= ?_ /!|?~ +/_~ ;**!+!",
+      "translation": "A 118-as Időcsomó csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-119",
+      "x": 1,
+      "y": 8,
+      "glyph": ":^\\-* >|-~+ ^//^! <:*; |\\^/ */~/+! -/;; =^\\",
+      "anomaly": "Hangtalan rés",
+      "anomaly_hu": "a mező körül a hang 11 másodperccel később hallatszik",
+      "utterance": ":^\\-* >|-~+ ^//^! <:*; |\\^/ */~/+! -/;; =^\\",
+      "translation": "A 119-as Hangtalan rés csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-120",
+      "x": 1,
+      "y": 9,
+      "glyph": "!///~> >\\ /\\ /== /?!",
+      "anomaly": "Glyph-csomópont",
+      "anomaly_hu": "a csomópont 11 új jelet oszt szét a szomszédoknak",
+      "utterance": "!///~> >\\ /\\ /== /?!",
+      "translation": "A 120-as Glyph-csomópont csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Keter"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-121",
+      "x": 2,
+      "y": 0,
+      "glyph": "=+? =; ?;? \\*?= \\--:<: /=^!* ~++-+*",
+      "anomaly": "Tükrözött mező",
+      "anomaly_hu": "a szomszédos mezők glyph-jei felcserélődnek",
+      "utterance": "=+? =; ?;? \\*?= \\--:<: /=^!* ~++-+*",
+      "translation": "A 121-as Tükrözött mező csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-122",
+      "x": 2,
+      "y": 1,
+      "glyph": "-_/* -~ _<; *;!:*? ^!!",
+      "anomaly": "Cache-szellem",
+      "anomaly_hu": "egy törölt glyph-sor 11 másodperc után visszatér",
+      "utterance": "-_/* -~ _<; *;!:*? ^!!",
+      "translation": "A 122-as Cache-szellem csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-123",
+      "x": 2,
+      "y": 2,
+      "glyph": "/-: >;= -;/= >?\\\\! /</",
+      "anomaly": "Hangtalan rés",
+      "anomaly_hu": "a mező körül a hang 11 másodperccel később hallatszik",
+      "utterance": "/-: >;= -;/= >?\\\\! /</",
+      "translation": "A 123-as Hangtalan rés csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-124",
+      "x": 2,
+      "y": 3,
+      "glyph": "~=;< ?*/? ;~->=<",
+      "anomaly": "Hangtalan rés",
+      "anomaly_hu": "a mező körül a hang 11 másodperccel később hallatszik",
+      "utterance": "~=;< ?*/? ;~->=<",
+      "translation": "A 124-as Hangtalan rés csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-125",
+      "x": 2,
+      "y": 4,
+      "glyph": "=-~ =_=\\?~ -+ ~~_+ ~:+^^^ :<*< ^/_:; +|",
+      "anomaly": "Határnév",
+      "anomaly_hu": "a mező neve 11 sorral a térkép elé kerül",
+      "utterance": "=-~ =_=\\?~ -+ ~~_+ ~:+^^^ :<*< ^/_:; +|",
+      "translation": "A 125-as Határnév csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-126",
+      "x": 2,
+      "y": 5,
+      "glyph": "+=!+< +=| |_<-+ /*\\ -~=<*< =!",
+      "anomaly": "Határnév",
+      "anomaly_hu": "a mező neve 11 sorral a térkép elé kerül",
+      "utterance": "+=!+< +=| |_<-+ /*\\ -~=<*< =!",
+      "translation": "A 126-as Határnév csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Keter"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-127",
+      "x": 2,
+      "y": 6,
+      "glyph": "/<<?< ?+;= _+=+~^ ^~ +\\ _/ \\?~> -_+",
+      "anomaly": "Hangtalan rés",
+      "anomaly_hu": "a mező körül a hang 11 másodperccel később hallatszik",
+      "utterance": "/<<?< ?+;= _+=+~^ ^~ +\\ _/ \\?~> -_+",
+      "translation": "A 127-as Hangtalan rés csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-128",
+      "x": 2,
+      "y": 7,
+      "glyph": "?__-:- |~/ =*;= /-_< :-|_^+ _|+-_* \\*~_ __+~|?",
+      "anomaly": "Időcsomó",
+      "anomaly_hu": "a mező órája minden 11. percben visszalép egyet",
+      "utterance": "?__-:- |~/ =*;= /-_< :-|_^+ _|+-_* \\*~_ __+~|?",
+      "translation": "A 128-as Időcsomó csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-129",
+      "x": 2,
+      "y": 8,
+      "glyph": "~~ ^?<~_+ -\\_|- ?+ +: ?+_;=?",
+      "anomaly": "Emlék-folt",
+      "anomaly_hu": "a mező egy 11 évvel korábbi glyph-mintát őriz",
+      "utterance": "~~ ^?<~_+ -\\_|- ?+ +: ?+_;=?",
+      "translation": "A 129-as Emlék-folt csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-130",
+      "x": 2,
+      "y": 9,
+      "glyph": "\\= =^: ;^_^ :~",
+      "anomaly": "Glyph-csomópont",
+      "anomaly_hu": "a csomópont 11 új jelet oszt szét a szomszédoknak",
+      "utterance": "\\= =^: ;^_^ :~",
+      "translation": "A 130-as Glyph-csomópont csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-131",
+      "x": 3,
+      "y": 0,
+      "glyph": "!*** \\!- ?~;=+\\ /;~ /;_",
+      "anomaly": "Cache-szellem",
+      "anomaly_hu": "egy törölt glyph-sor 11 másodperc után visszatér",
+      "utterance": "!*** \\!- ?~;=+\\ /;~ /;_",
+      "translation": "A 131-as Cache-szellem csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Keter"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-132",
+      "x": 3,
+      "y": 1,
+      "glyph": ";:; *|?|~; !_ -/",
+      "anomaly": "Fény-anomália",
+      "anomaly_hu": "a fény 11 perccel később érkezik a mezőre",
+      "utterance": ";:; *|?|~; !_ -/",
+      "translation": "A 132-as Fény-anomália csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-133",
+      "x": 3,
+      "y": 2,
+      "glyph": "-~ /~!; ->* <+~>~ ><?<_> |< \\~;|/_",
+      "anomaly": "Emlék-folt",
+      "anomaly_hu": "a mező egy 11 évvel korábbi glyph-mintát őriz",
+      "utterance": "-~ /~!; ->* <+~>~ ><?<_> |< \\~;|/_",
+      "translation": "A 133-as Emlék-folt csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-134",
+      "x": 3,
+      "y": 3,
+      "glyph": "<?+= <|>\\; ;: ?_;<! <_! ?!\\--",
+      "anomaly": "Cache-szellem",
+      "anomaly_hu": "egy törölt glyph-sor 11 másodperc után visszatér",
+      "utterance": "<?+= <|>\\; ;: ?_;<! <_! ?!\\--",
+      "translation": "A 134-as Cache-szellem csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-135",
+      "x": 3,
+      "y": 4,
+      "glyph": "<\\*<> +!*!| >?;= +!!~/~",
+      "anomaly": "Emlék-folt",
+      "anomaly_hu": "a mező egy 11 évvel korábbi glyph-mintát őriz",
+      "utterance": "<\\*<> +!*!| >?;= +!!~/~",
+      "translation": "A 135-as Emlék-folt csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-136",
+      "x": 3,
+      "y": 5,
+      "glyph": "==~ =?!_ >?~ <+=|_\\ +;= =<\\/",
+      "anomaly": "Időcsomó",
+      "anomaly_hu": "a mező órája minden 11. percben visszalép egyet",
+      "utterance": "==~ =?!_ >?~ <+=|_\\ +;= =<\\/",
+      "translation": "A 136-as Időcsomó csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-137",
+      "x": 3,
+      "y": 6,
+      "glyph": "!~:;!> ~<_| ::\\>+ \\=! |?<_ =-~*+> /<:+> *+>;",
+      "anomaly": "Cache-szellem",
+      "anomaly_hu": "egy törölt glyph-sor 11 másodperc után visszatér",
+      "utterance": "!~:;!> ~<_| ::\\>+ \\=! |?<_ =-~*+> /<:+> *+>;",
+      "translation": "A 137-as Cache-szellem csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Keter"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-138",
+      "x": 3,
+      "y": 7,
+      "glyph": "!^*!!= ^+^:|= <<*+~",
+      "anomaly": "Tükrözött mező",
+      "anomaly_hu": "a szomszédos mezők glyph-jei felcserélődnek",
+      "utterance": "!^*!!= ^+^:|= <<*+~",
+      "translation": "A 138-as Tükrözött mező csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-139",
+      "x": 3,
+      "y": 8,
+      "glyph": "\\| ^+!> \\_ \\/*~ _!/ \\;~",
+      "anomaly": "Cache-szellem",
+      "anomaly_hu": "egy törölt glyph-sor 11 másodperc után visszatér",
+      "utterance": "\\| ^+!> \\_ \\/*~ _!/ \\;~",
+      "translation": "A 139-as Cache-szellem csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-140",
+      "x": 3,
+      "y": 9,
+      "glyph": "+- +;: /!?? ;</!:= :\\?__- ;:",
+      "anomaly": "Határnév",
+      "anomaly_hu": "a mező neve 11 sorral a térkép elé kerül",
+      "utterance": "+- +;: /!?? ;</!:= :\\?__- ;:",
+      "translation": "A 140-as Határnév csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Keter"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-141",
+      "x": 4,
+      "y": 0,
+      "glyph": "|^=!; =++=_ |-|",
+      "anomaly": "Cache-szellem",
+      "anomaly_hu": "egy törölt glyph-sor 11 másodperc után visszatér",
+      "utterance": "|^=!; =++=_ |-|",
+      "translation": "A 141-as Cache-szellem csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-142",
+      "x": 4,
+      "y": 1,
+      "glyph": "_;-- -|+|/ +\\; +_/| |+!:;^ \\\\ _> */-",
+      "anomaly": "Időcsomó",
+      "anomaly_hu": "a mező órája minden 11. percben visszalép egyet",
+      "utterance": "_;-- -|+|/ +\\; +_/| |+!:;^ \\\\ _> */-",
+      "translation": "A 142-as Időcsomó csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-143",
+      "x": 4,
+      "y": 2,
+      "glyph": "^:?/| _?^+ ;+|_- :*^<~ *<",
+      "anomaly": "Port-reset",
+      "anomaly_hu": "a mező 11. érintésre csendesen újraindul",
+      "utterance": "^:?/| _?^+ ;+|_- :*^<~ *<",
+      "translation": "A 143-as Port-reset csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-144",
+      "x": 4,
+      "y": 3,
+      "glyph": "\\-|: \\:?-<= ^<;-++ :|*: |:=*|; ===^> :?= ::~",
+      "anomaly": "Cache-szellem",
+      "anomaly_hu": "egy törölt glyph-sor 11 másodperc után visszatér",
+      "utterance": "\\-|: \\:?-<= ^<;-++ :|*: |:=*|; ===^> :?= ::~",
+      "translation": "A 144-as Cache-szellem csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-145",
+      "x": 4,
+      "y": 4,
+      "glyph": "^+ <| ^/;_< ^*^",
+      "anomaly": "Glyph-csomópont",
+      "anomaly_hu": "a csomópont 11 új jelet oszt szét a szomszédoknak",
+      "utterance": "^+ <| ^/;_< ^*^",
+      "translation": "A 145-as Glyph-csomópont csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-146",
+      "x": 4,
+      "y": 5,
+      "glyph": "_+-|> \\+?~ /=\\| ^= ?<- <;!^_ _*\\^ :?_|",
+      "anomaly": "Emlék-folt",
+      "anomaly_hu": "a mező egy 11 évvel korábbi glyph-mintát őriz",
+      "utterance": "_+-|> \\+?~ /=\\| ^= ?<- <;!^_ _*\\^ :?_|",
+      "translation": "A 146-as Emlék-folt csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Keter"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-147",
+      "x": 4,
+      "y": 6,
+      "glyph": "_=>*| =/> =_ <>_;?? |-_/! >-~!*",
+      "anomaly": "Tükrözött mező",
+      "anomaly_hu": "a szomszédos mezők glyph-jei felcserélődnek",
+      "utterance": "_=>*| =/> =_ <>_;?? |-_/! >-~!*",
+      "translation": "A 147-as Tükrözött mező csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-148",
+      "x": 4,
+      "y": 7,
+      "glyph": ":< /<_^_- _?",
+      "anomaly": "Emlék-folt",
+      "anomaly_hu": "a mező egy 11 évvel korábbi glyph-mintát őriz",
+      "utterance": ":< /<_^_- _?",
+      "translation": "A 148-as Emlék-folt csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-149",
+      "x": 4,
+      "y": 8,
+      "glyph": "~^* >| =/- !: !/^?",
+      "anomaly": "Tükrözött mező",
+      "anomaly_hu": "a szomszédos mezők glyph-jei felcserélődnek",
+      "utterance": "~^* >| =/- !: !/^?",
+      "translation": "A 149-as Tükrözött mező csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-150",
+      "x": 4,
+      "y": 9,
+      "glyph": "-<^:* !^* _;~>? <! >*|+",
+      "anomaly": "Fény-anomália",
+      "anomaly_hu": "a fény 11 perccel később érkezik a mezőre",
+      "utterance": "-<^:* !^* _;~>? <! >*|+",
+      "translation": "A 150-as Fény-anomália csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-151",
+      "x": 5,
+      "y": 0,
+      "glyph": "|; :?\\\\^- :?",
+      "anomaly": "Határnév",
+      "anomaly_hu": "a mező neve 11 sorral a térkép elé kerül",
+      "utterance": "|; :?\\\\^- :?",
+      "translation": "A 151-as Határnév csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Keter"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-152",
+      "x": 5,
+      "y": 1,
+      "glyph": "/=;:/ \\*!?; \\= ?_-/>",
+      "anomaly": "Fény-anomália",
+      "anomaly_hu": "a fény 11 perccel később érkezik a mezőre",
+      "utterance": "/=;:/ \\*!?; \\= ?_-/>",
+      "translation": "A 152-as Fény-anomália csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-153",
+      "x": 5,
+      "y": 2,
+      "glyph": "*;/\\ >\\\\~ =+ >\\>: !_*!- _:^^/ /:_^>!",
+      "anomaly": "Port-reset",
+      "anomaly_hu": "a mező 11. érintésre csendesen újraindul",
+      "utterance": "*;/\\ >\\\\~ =+ >\\>: !_*!- _:^^/ /:_^>!",
+      "translation": "A 153-as Port-reset csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-154",
+      "x": 5,
+      "y": 3,
+      "glyph": "+_* ~_*>~= ;/>|+",
+      "anomaly": "Tükrözött mező",
+      "anomaly_hu": "a szomszédos mezők glyph-jei felcserélődnek",
+      "utterance": "+_* ~_*>~= ;/>|+",
+      "translation": "A 154-as Tükrözött mező csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-155",
+      "x": 5,
+      "y": 4,
+      "glyph": "^|-^/? =\\=! --< ~- |<: \\|+ _:<>:\\ *:!>;",
+      "anomaly": "Port-reset",
+      "anomaly_hu": "a mező 11. érintésre csendesen újraindul",
+      "utterance": "^|-^/? =\\=! --< ~- |<: \\|+ _:<>:\\ *:!>;",
+      "translation": "A 155-as Port-reset csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-156",
+      "x": 5,
+      "y": 5,
+      "glyph": ";<:_ /|< /^:< >//",
+      "anomaly": "Hangtalan rés",
+      "anomaly_hu": "a mező körül a hang 11 másodperccel később hallatszik",
+      "utterance": ";<:_ /|< /^:< >//",
+      "translation": "A 156-as Hangtalan rés csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-157",
+      "x": 5,
+      "y": 6,
+      "glyph": "+^^ ~> !+ \\?>< ?!+ |!*?==",
+      "anomaly": "Cache-szellem",
+      "anomaly_hu": "egy törölt glyph-sor 11 másodperc után visszatér",
+      "utterance": "+^^ ~> !+ \\?>< ?!+ |!*?==",
+      "translation": "A 157-as Cache-szellem csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Keter"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-158",
+      "x": 5,
+      "y": 7,
+      "glyph": "+~* !* =;-+ :~ <->^? ~:;",
+      "anomaly": "Határnév",
+      "anomaly_hu": "a mező neve 11 sorral a térkép elé kerül",
+      "utterance": "+~* !* =;-+ :~ <->^? ~:;",
+      "translation": "A 158-as Határnév csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-159",
+      "x": 5,
+      "y": 8,
+      "glyph": "~:?>; __??<? |-_|^| !\\|~>- /-!<^ ;*",
+      "anomaly": "Glyph-csomópont",
+      "anomaly_hu": "a csomópont 11 új jelet oszt szét a szomszédoknak",
+      "utterance": "~:?>; __??<? |-_|^| !\\|~>- /-!<^ ;*",
+      "translation": "A 159-as Glyph-csomópont csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-160",
+      "x": 5,
+      "y": 9,
+      "glyph": "-~*> !< _//~;; =\\^~ ?*=|: /!~",
+      "anomaly": "Glyph-csomópont",
+      "anomaly_hu": "a csomópont 11 új jelet oszt szét a szomszédoknak",
+      "utterance": "-~*> !< _//~;; =\\^~ ?*=|: /!~",
+      "translation": "A 160-as Glyph-csomópont csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Keter"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-161",
+      "x": 6,
+      "y": 0,
+      "glyph": "\\:: _> |?*",
+      "anomaly": "Cache-szellem",
+      "anomaly_hu": "egy törölt glyph-sor 11 másodperc után visszatér",
+      "utterance": "\\:: _> |?*",
+      "translation": "A 161-as Cache-szellem csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-162",
+      "x": 6,
+      "y": 1,
+      "glyph": "/\\ ;<^ ==!!/< ?: -+^ -|*<",
+      "anomaly": "Időcsomó",
+      "anomaly_hu": "a mező órája minden 11. percben visszalép egyet",
+      "utterance": "/\\ ;<^ ==!!/< ?: -+^ -|*<",
+      "translation": "A 162-as Időcsomó csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-163",
+      "x": 6,
+      "y": 2,
+      "glyph": "\\>^//\\ =-?\\-+ *_ +?: ?* :\\-< _^!;! <>:>",
+      "anomaly": "Emlék-folt",
+      "anomaly_hu": "a mező egy 11 évvel korábbi glyph-mintát őriz",
+      "utterance": "\\>^//\\ =-?\\-+ *_ +?: ?* :\\-< _^!;! <>:>",
+      "translation": "A 163-as Emlék-folt csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-164",
+      "x": 6,
+      "y": 3,
+      "glyph": "!|/| \\!+ ^+? ?<=|= =\\~!+^ |/^:/?",
+      "anomaly": "Óra-eltolás",
+      "anomaly_hu": "a mező időbélyege 11 perccel a jelen előtt van",
+      "utterance": "!|/| \\!+ ^+? ?<=|= =\\~!+^ |/^:/?",
+      "translation": "A 164-as Óra-eltolás csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-165",
+      "x": 6,
+      "y": 4,
+      "glyph": "_/=: ?<^| +!\\~ ?++*>? !_+-^? \\|;~ <> _\\=",
+      "anomaly": "Tükrözött mező",
+      "anomaly_hu": "a szomszédos mezők glyph-jei felcserélődnek",
+      "utterance": "_/=: ?<^| +!\\~ ?++*>? !_+-^? \\|;~ <> _\\=",
+      "translation": "A 165-as Tükrözött mező csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-166",
+      "x": 6,
+      "y": 5,
+      "glyph": ";:|!^- |_ +~*:; ^| *>:^* +*\\>",
+      "anomaly": "Cache-szellem",
+      "anomaly_hu": "egy törölt glyph-sor 11 másodperc után visszatér",
+      "utterance": ";:|!^- |_ +~*:; ^| *>:^* +*\\>",
+      "translation": "A 166-as Cache-szellem csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Keter"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-167",
+      "x": 6,
+      "y": 6,
+      "glyph": "\\= *-? >\\*",
+      "anomaly": "Határnév",
+      "anomaly_hu": "a mező neve 11 sorral a térkép elé kerül",
+      "utterance": "\\= *-? >\\*",
+      "translation": "A 167-as Határnév csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-168",
+      "x": 6,
+      "y": 7,
+      "glyph": "</= != :_?~ |:> _!=!",
+      "anomaly": "Határnév",
+      "anomaly_hu": "a mező neve 11 sorral a térkép elé kerül",
+      "utterance": "</= != :_?~ |:> _!=!",
+      "translation": "A 168-as Határnév csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-169",
+      "x": 6,
+      "y": 8,
+      "glyph": ";*-\\ !/_: || ?:\\_ |?/*",
+      "anomaly": "Port-reset",
+      "anomaly_hu": "a mező 11. érintésre csendesen újraindul",
+      "utterance": ";*-\\ !/_: || ?:\\_ |?/*",
+      "translation": "A 169-as Port-reset csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-170",
+      "x": 6,
+      "y": 9,
+      "glyph": "*; -_? << =-\\ ><=_:= |: -:/\\+",
+      "anomaly": "Határnév",
+      "anomaly_hu": "a mező neve 11 sorral a térkép elé kerül",
+      "utterance": "*; -_? << =-\\ ><=_:= |: -:/\\+",
+      "translation": "A 170-as Határnév csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-171",
+      "x": 7,
+      "y": 0,
+      "glyph": "*//* ^~> <\\>|? +~ /- !:+",
+      "anomaly": "Határnév",
+      "anomaly_hu": "a mező neve 11 sorral a térkép elé kerül",
+      "utterance": "*//* ^~> <\\>|? +~ /- !:+",
+      "translation": "A 171-as Határnév csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Keter"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-172",
+      "x": 7,
+      "y": 1,
+      "glyph": "=*? >; <<=;!",
+      "anomaly": "Cache-szellem",
+      "anomaly_hu": "egy törölt glyph-sor 11 másodperc után visszatér",
+      "utterance": "=*? >; <<=;!",
+      "translation": "A 172-as Cache-szellem csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-173",
+      "x": 7,
+      "y": 2,
+      "glyph": "-^ >!~|_ /~",
+      "anomaly": "Tükrözött mező",
+      "anomaly_hu": "a szomszédos mezők glyph-jei felcserélődnek",
+      "utterance": "-^ >!~|_ /~",
+      "translation": "A 173-as Tükrözött mező csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-174",
+      "x": 7,
+      "y": 3,
+      "glyph": "~? -\\!!?! !/^| :*~: =\\ ?:<:<-",
+      "anomaly": "Fény-anomália",
+      "anomaly_hu": "a fény 11 perccel később érkezik a mezőre",
+      "utterance": "~? -\\!!?! !/^| :*~: =\\ ?:<:<-",
+      "translation": "A 174-as Fény-anomália csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-175",
+      "x": 7,
+      "y": 4,
+      "glyph": ";=>*>> :|\\:<| ~~?\\ |?|*=^ >/:|:",
+      "anomaly": "Határnév",
+      "anomaly_hu": "a mező neve 11 sorral a térkép elé kerül",
+      "utterance": ";=>*>> :|\\:<| ~~?\\ |?|*=^ >/:|:",
+      "translation": "A 175-as Határnév csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-176",
+      "x": 7,
+      "y": 5,
+      "glyph": "!**!>; =+|>_/ +<-^~/ ^: /|/_ ;!!<^+ /!\\>: >\\",
+      "anomaly": "Időcsomó",
+      "anomaly_hu": "a mező órája minden 11. percben visszalép egyet",
+      "utterance": "!**!>; =+|>_/ +<-^~/ ^: /|/_ ;!!<^+ /!\\>: >\\",
+      "translation": "A 176-as Időcsomó csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-177",
+      "x": 7,
+      "y": 6,
+      "glyph": "?|!-!; ?>? \\/+\\ >_ ~/?<+^ -!_ ;|+_;*",
+      "anomaly": "Óra-eltolás",
+      "anomaly_hu": "a mező időbélyege 11 perccel a jelen előtt van",
+      "utterance": "?|!-!; ?>? \\/+\\ >_ ~/?<+^ -!_ ;|+_;*",
+      "translation": "A 177-as Óra-eltolás csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Keter"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-178",
+      "x": 7,
+      "y": 7,
+      "glyph": "_<~>? +=__~ /?|^\\ ;|+~^:",
+      "anomaly": "Óra-eltolás",
+      "anomaly_hu": "a mező időbélyege 11 perccel a jelen előtt van",
+      "utterance": "_<~>? +=__~ /?|^\\ ;|+~^:",
+      "translation": "A 178-as Óra-eltolás csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-179",
+      "x": 7,
+      "y": 8,
+      "glyph": "^; :=^*?/ ;- ++<",
+      "anomaly": "Határnév",
+      "anomaly_hu": "a mező neve 11 sorral a térkép elé kerül",
+      "utterance": "^; :=^*?/ ;- ++<",
+      "translation": "A 179-as Határnév csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-180",
+      "x": 7,
+      "y": 9,
+      "glyph": "*:>* ^;=-: <*>-*: ^/+~~|",
+      "anomaly": "Időcsomó",
+      "anomaly_hu": "a mező órája minden 11. percben visszalép egyet",
+      "utterance": "*:>* ^;=-: <*>-*: ^/+~~|",
+      "translation": "A 180-as Időcsomó csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Keter"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-181",
+      "x": 8,
+      "y": 0,
+      "glyph": "^;_/+~ |/ ^-_ >-!< !~? |_| :_<!|~",
+      "anomaly": "Glyph-csomópont",
+      "anomaly_hu": "a csomópont 11 új jelet oszt szét a szomszédoknak",
+      "utterance": "^;_/+~ |/ ^-_ >-!< !~? |_| :_<!|~",
+      "translation": "A 181-as Glyph-csomópont csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-182",
+      "x": 8,
+      "y": 1,
+      "glyph": "-?~ ;_<? _|:^/\\ :_:?+_ ?++~;",
+      "anomaly": "Hangtalan rés",
+      "anomaly_hu": "a mező körül a hang 11 másodperccel később hallatszik",
+      "utterance": "-?~ ;_<? _|:^/\\ :_:?+_ ?++~;",
+      "translation": "A 182-as Hangtalan rés csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-183",
+      "x": 8,
+      "y": 2,
+      "glyph": "\\**?\\? +<~ :;< >~+ _/!~+* -|+*",
+      "anomaly": "Fény-anomália",
+      "anomaly_hu": "a fény 11 perccel később érkezik a mezőre",
+      "utterance": "\\**?\\? +<~ :;< >~+ _/!~+* -|+*",
+      "translation": "A 183-as Fény-anomália csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-184",
+      "x": 8,
+      "y": 3,
+      "glyph": ";|; ^\\*\\ \\?\\ ?\\*_<; ~*; |\\/ >=~",
+      "anomaly": "Emlék-folt",
+      "anomaly_hu": "a mező egy 11 évvel korábbi glyph-mintát őriz",
+      "utterance": ";|; ^\\*\\ \\?\\ ?\\*_<; ~*; |\\/ >=~",
+      "translation": "A 184-as Emlék-folt csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-185",
+      "x": 8,
+      "y": 4,
+      "glyph": "^<^*-= \\^ +|/<! !!~ ?!?|= \\_ -* !:>+",
+      "anomaly": "Cache-szellem",
+      "anomaly_hu": "egy törölt glyph-sor 11 másodperc után visszatér",
+      "utterance": "^<^*-= \\^ +|/<! !!~ ?!?|= \\_ -* !:>+",
+      "translation": "A 185-as Cache-szellem csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-186",
+      "x": 8,
+      "y": 5,
+      "glyph": "?_^?-~ ?^+ ~^~+* +?+!_ \\_; !~?;",
+      "anomaly": "Port-reset",
+      "anomaly_hu": "a mező 11. érintésre csendesen újraindul",
+      "utterance": "?_^?-~ ?^+ ~^~+* +?+!_ \\_; !~?;",
+      "translation": "A 186-as Port-reset csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Keter"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-187",
+      "x": 8,
+      "y": 6,
+      "glyph": "*~! ^| |;^=- =: <?-:!",
+      "anomaly": "Emlék-folt",
+      "anomaly_hu": "a mező egy 11 évvel korábbi glyph-mintát őriz",
+      "utterance": "*~! ^| |;^=- =: <?-:!",
+      "translation": "A 187-as Emlék-folt csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-188",
+      "x": 8,
+      "y": 7,
+      "glyph": "=|;< |> :;~= :- <;; ;<->!< \\/-! !^=>?\\",
+      "anomaly": "Időcsomó",
+      "anomaly_hu": "a mező órája minden 11. percben visszalép egyet",
+      "utterance": "=|;< |> :;~= :- <;; ;<->!< \\/-! !^=>?\\",
+      "translation": "A 188-as Időcsomó csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-189",
+      "x": 8,
+      "y": 8,
+      "glyph": "_+| *+: ;;\\ *-~> ;\\!",
+      "anomaly": "Port-reset",
+      "anomaly_hu": "a mező 11. érintésre csendesen újraindul",
+      "utterance": "_+| *+: ;;\\ *-~> ;\\!",
+      "translation": "A 189-as Port-reset csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-190",
+      "x": 8,
+      "y": 9,
+      "glyph": "!= _?-= /\\ ;>+?< *\\=< :<^ =??? \\\\;;:",
+      "anomaly": "Hangtalan rés",
+      "anomaly_hu": "a mező körül a hang 11 másodperccel később hallatszik",
+      "utterance": "!= _?-= /\\ ;>+?< *\\=< :<^ =??? \\\\;;:",
+      "translation": "A 190-as Hangtalan rés csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-191",
+      "x": 9,
+      "y": 0,
+      "glyph": "\\;~- ^* \\-- +?+?: >>~*/| :!_<>! >/:*= =+~",
+      "anomaly": "Port-reset",
+      "anomaly_hu": "a mező 11. érintésre csendesen újraindul",
+      "utterance": "\\;~- ^* \\-- +?+?: >>~*/| :!_<>! >/:*= =+~",
+      "translation": "A 191-as Port-reset csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Keter"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-192",
+      "x": 9,
+      "y": 1,
+      "glyph": "-<;+|? ;! <+!! -;\\/*",
+      "anomaly": "Határnév",
+      "anomaly_hu": "a mező neve 11 sorral a térkép elé kerül",
+      "utterance": "-<;+|? ;! <+!! -;\\/*",
+      "translation": "A 192-as Határnév csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-193",
+      "x": 9,
+      "y": 2,
+      "glyph": ">~-/ ~\\+ :<",
+      "anomaly": "Határnév",
+      "anomaly_hu": "a mező neve 11 sorral a térkép elé kerül",
+      "utterance": ">~-/ ~\\+ :<",
+      "translation": "A 193-as Határnév csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-194",
+      "x": 9,
+      "y": 3,
+      "glyph": ";-: ?|_* >/_- ;>> ;?",
+      "anomaly": "Emlék-folt",
+      "anomaly_hu": "a mező egy 11 évvel korábbi glyph-mintát őriz",
+      "utterance": ";-: ?|_* >/_- ;>> ;?",
+      "translation": "A 194-as Emlék-folt csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-195",
+      "x": 9,
+      "y": 4,
+      "glyph": "/>-:+ ;_; ^*!_< *\\> /~ \\!;_< </>\\=?",
+      "anomaly": "Óra-eltolás",
+      "anomaly_hu": "a mező időbélyege 11 perccel a jelen előtt van",
+      "utterance": "/>-:+ ;_; ^*!_< *\\> /~ \\!;_< </>\\=?",
+      "translation": "A 195-as Óra-eltolás csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-196",
+      "x": 9,
+      "y": 5,
+      "glyph": "?\\|/ =/ +<|=_< =** =| ^-> </",
+      "anomaly": "Óra-eltolás",
+      "anomaly_hu": "a mező időbélyege 11 perccel a jelen előtt van",
+      "utterance": "?\\|/ =/ +<|=_< =** =| ^-> </",
+      "translation": "A 196-as Óra-eltolás csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-197",
+      "x": 9,
+      "y": 6,
+      "glyph": "|=!! _=\\?^ _> <|\\~: !?",
+      "anomaly": "Tükrözött mező",
+      "anomaly_hu": "a szomszédos mezők glyph-jei felcserélődnek",
+      "utterance": "|=!! _=\\?^ _> <|\\~: !?",
+      "translation": "A 197-as Tükrözött mező csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Keter"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-198",
+      "x": 9,
+      "y": 7,
+      "glyph": "<- ^;::>^ ;*^ :<",
+      "anomaly": "Időcsomó",
+      "anomaly_hu": "a mező órája minden 11. percben visszalép egyet",
+      "utterance": "<- ^;::>^ ;*^ :<",
+      "translation": "A 198-as Időcsomó csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Safe"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-199",
+      "x": 9,
+      "y": 8,
+      "glyph": "<?-:|? ><*; =>:_>_ _^;; :^== \\-?",
+      "anomaly": "Óra-eltolás",
+      "anomaly_hu": "a mező időbélyege 11 perccel a jelen előtt van",
+      "utterance": "<?-:|? ><*; =>:_>_ _^;; :^== \\-?",
+      "translation": "A 199-as Óra-eltolás csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Euclid"
+    },
+    {
+      "id": "SCP-INTERDIMIDRI-200",
+      "x": 9,
+      "y": 9,
+      "glyph": "~~>\\:? ;=/ /?~!>!",
+      "anomaly": "Óra-eltolás",
+      "anomaly_hu": "a mező időbélyege 11 perccel a jelen előtt van",
+      "utterance": "~~>\\:? ;=/ /?~!>!",
+      "translation": "A 200-as Óra-eltolás csendesen, károkozás nélkül rögzíthető a fölérendelt térképen.",
+      "danger_class": "Keter"
+    }
+  ],
+  "edges": [
+    {
+      "from": "SCP-INTERDIMIDRI-101",
+      "to": "SCP-INTERDIMIDRI-102",
+      "label": ":;"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-101",
+      "to": "SCP-INTERDIMIDRI-111",
+      "label": "-|=?"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-102",
+      "to": "SCP-INTERDIMIDRI-103",
+      "label": "!_"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-102",
+      "to": "SCP-INTERDIMIDRI-112",
+      "label": "-+|^~;"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-103",
+      "to": "SCP-INTERDIMIDRI-104",
+      "label": "=;~"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-103",
+      "to": "SCP-INTERDIMIDRI-113",
+      "label": ">!"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-104",
+      "to": "SCP-INTERDIMIDRI-105",
+      "label": "<=:"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-104",
+      "to": "SCP-INTERDIMIDRI-114",
+      "label": "=:"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-105",
+      "to": "SCP-INTERDIMIDRI-106",
+      "label": "*="
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-105",
+      "to": "SCP-INTERDIMIDRI-115",
+      "label": "^\\;:<"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-106",
+      "to": "SCP-INTERDIMIDRI-107",
+      "label": "+|"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-106",
+      "to": "SCP-INTERDIMIDRI-116",
+      "label": ";=\\"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-107",
+      "to": "SCP-INTERDIMIDRI-108",
+      "label": ">|?"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-107",
+      "to": "SCP-INTERDIMIDRI-117",
+      "label": "+~_?/"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-108",
+      "to": "SCP-INTERDIMIDRI-109",
+      "label": "~:>_\\="
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-108",
+      "to": "SCP-INTERDIMIDRI-118",
+      "label": "__--"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-109",
+      "to": "SCP-INTERDIMIDRI-110",
+      "label": "~*-_"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-109",
+      "to": "SCP-INTERDIMIDRI-119",
+      "label": "_!+"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-110",
+      "to": "SCP-INTERDIMIDRI-120",
+      "label": "=\\/<>"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-111",
+      "to": "SCP-INTERDIMIDRI-112",
+      "label": "?>;"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-111",
+      "to": "SCP-INTERDIMIDRI-121",
+      "label": "|/<~"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-112",
+      "to": "SCP-INTERDIMIDRI-113",
+      "label": "\\~+~|"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-112",
+      "to": "SCP-INTERDIMIDRI-122",
+      "label": "~!+"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-113",
+      "to": "SCP-INTERDIMIDRI-114",
+      "label": "^>"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-113",
+      "to": "SCP-INTERDIMIDRI-123",
+      "label": "_|!*"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-114",
+      "to": "SCP-INTERDIMIDRI-115",
+      "label": "<-?/"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-114",
+      "to": "SCP-INTERDIMIDRI-124",
+      "label": "/?"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-115",
+      "to": "SCP-INTERDIMIDRI-116",
+      "label": "=_*|\\-"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-115",
+      "to": "SCP-INTERDIMIDRI-125",
+      "label": "\\?_+|"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-116",
+      "to": "SCP-INTERDIMIDRI-117",
+      "label": "^>;*"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-116",
+      "to": "SCP-INTERDIMIDRI-126",
+      "label": "~-\\*_!"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-117",
+      "to": "SCP-INTERDIMIDRI-118",
+      "label": "~<"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-117",
+      "to": "SCP-INTERDIMIDRI-127",
+      "label": "/;:_!;"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-118",
+      "to": "SCP-INTERDIMIDRI-119",
+      "label": "*:"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-118",
+      "to": "SCP-INTERDIMIDRI-128",
+      "label": "+?+|*~"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-119",
+      "to": "SCP-INTERDIMIDRI-120",
+      "label": "=?"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-119",
+      "to": "SCP-INTERDIMIDRI-129",
+      "label": "=<~>"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-120",
+      "to": "SCP-INTERDIMIDRI-130",
+      "label": ">-;<"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-121",
+      "to": "SCP-INTERDIMIDRI-122",
+      "label": ">;~/"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-121",
+      "to": "SCP-INTERDIMIDRI-131",
+      "label": "_+|^:*"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-122",
+      "to": "SCP-INTERDIMIDRI-123",
+      "label": "-\\^*"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-122",
+      "to": "SCP-INTERDIMIDRI-132",
+      "label": "+/+*"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-123",
+      "to": "SCP-INTERDIMIDRI-124",
+      "label": "/\\"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-123",
+      "to": "SCP-INTERDIMIDRI-133",
+      "label": "_*"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-124",
+      "to": "SCP-INTERDIMIDRI-125",
+      "label": "-/*-\\"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-124",
+      "to": "SCP-INTERDIMIDRI-134",
+      "label": "+:-"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-125",
+      "to": "SCP-INTERDIMIDRI-126",
+      "label": ":|=\\;"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-125",
+      "to": "SCP-INTERDIMIDRI-135",
+      "label": ">;_="
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-126",
+      "to": "SCP-INTERDIMIDRI-127",
+      "label": "!?"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-126",
+      "to": "SCP-INTERDIMIDRI-136",
+      "label": ">="
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-127",
+      "to": "SCP-INTERDIMIDRI-128",
+      "label": "*!+!"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-127",
+      "to": "SCP-INTERDIMIDRI-137",
+      "label": ">*;!"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-128",
+      "to": "SCP-INTERDIMIDRI-129",
+      "label": "|;+"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-128",
+      "to": "SCP-INTERDIMIDRI-138",
+      "label": "|;"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-129",
+      "to": "SCP-INTERDIMIDRI-130",
+      "label": ";_!+"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-129",
+      "to": "SCP-INTERDIMIDRI-139",
+      "label": "-\\!!:"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-130",
+      "to": "SCP-INTERDIMIDRI-140",
+      "label": "=/:+__"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-131",
+      "to": "SCP-INTERDIMIDRI-132",
+      "label": ">-!<"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-131",
+      "to": "SCP-INTERDIMIDRI-141",
+      "label": "/__"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-132",
+      "to": "SCP-INTERDIMIDRI-133",
+      "label": "*>+<"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-132",
+      "to": "SCP-INTERDIMIDRI-142",
+      "label": "*_:"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-133",
+      "to": "SCP-INTERDIMIDRI-134",
+      "label": ":<"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-133",
+      "to": "SCP-INTERDIMIDRI-143",
+      "label": "\\*"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-134",
+      "to": "SCP-INTERDIMIDRI-135",
+      "label": ":!/!/;"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-134",
+      "to": "SCP-INTERDIMIDRI-144",
+      "label": "*~*<"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-135",
+      "to": "SCP-INTERDIMIDRI-136",
+      "label": "+^"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-135",
+      "to": "SCP-INTERDIMIDRI-145",
+      "label": "!+*<"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-136",
+      "to": "SCP-INTERDIMIDRI-137",
+      "label": "?+?>"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-136",
+      "to": "SCP-INTERDIMIDRI-146",
+      "label": ":<?!"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-137",
+      "to": "SCP-INTERDIMIDRI-138",
+      "label": "+-+:!"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-137",
+      "to": "SCP-INTERDIMIDRI-147",
+      "label": "\\\\+??|"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-138",
+      "to": "SCP-INTERDIMIDRI-139",
+      "label": "_\\"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-138",
+      "to": "SCP-INTERDIMIDRI-148",
+      "label": "!?>_"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-139",
+      "to": "SCP-INTERDIMIDRI-140",
+      "label": "*~=?_"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-139",
+      "to": "SCP-INTERDIMIDRI-149",
+      "label": "!=;"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-140",
+      "to": "SCP-INTERDIMIDRI-150",
+      "label": "<="
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-141",
+      "to": "SCP-INTERDIMIDRI-142",
+      "label": "/=?;;"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-141",
+      "to": "SCP-INTERDIMIDRI-151",
+      "label": "-</<?!"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-142",
+      "to": "SCP-INTERDIMIDRI-143",
+      "label": "*=?+"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-142",
+      "to": "SCP-INTERDIMIDRI-152",
+      "label": "*:"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-143",
+      "to": "SCP-INTERDIMIDRI-144",
+      "label": ">-~-"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-143",
+      "to": "SCP-INTERDIMIDRI-153",
+      "label": "-_"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-144",
+      "to": "SCP-INTERDIMIDRI-145",
+      "label": ":_"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-144",
+      "to": "SCP-INTERDIMIDRI-154",
+      "label": "=|*;;<"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-145",
+      "to": "SCP-INTERDIMIDRI-146",
+      "label": "!**:"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-145",
+      "to": "SCP-INTERDIMIDRI-155",
+      "label": "^|"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-146",
+      "to": "SCP-INTERDIMIDRI-147",
+      "label": "~^^-!\\"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-146",
+      "to": "SCP-INTERDIMIDRI-156",
+      "label": ">\\=_"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-147",
+      "to": "SCP-INTERDIMIDRI-148",
+      "label": "/_*-\\"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-147",
+      "to": "SCP-INTERDIMIDRI-157",
+      "label": "|\\<-/:"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-148",
+      "to": "SCP-INTERDIMIDRI-149",
+      "label": ">^|*"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-148",
+      "to": "SCP-INTERDIMIDRI-158",
+      "label": "|+!/"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-149",
+      "to": "SCP-INTERDIMIDRI-150",
+      "label": "~!^_"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-149",
+      "to": "SCP-INTERDIMIDRI-159",
+      "label": "?:>~;"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-150",
+      "to": "SCP-INTERDIMIDRI-160",
+      "label": "~\\\\_-"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-151",
+      "to": "SCP-INTERDIMIDRI-152",
+      "label": "_>>^-"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-151",
+      "to": "SCP-INTERDIMIDRI-161",
+      "label": "<\\_"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-152",
+      "to": "SCP-INTERDIMIDRI-153",
+      "label": "^!=\\"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-152",
+      "to": "SCP-INTERDIMIDRI-162",
+      "label": "*<?<-/"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-153",
+      "to": "SCP-INTERDIMIDRI-154",
+      "label": "+*_\\+"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-153",
+      "to": "SCP-INTERDIMIDRI-163",
+      "label": ";>:^"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-154",
+      "to": "SCP-INTERDIMIDRI-155",
+      "label": "=!~"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-154",
+      "to": "SCP-INTERDIMIDRI-164",
+      "label": "*>"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-155",
+      "to": "SCP-INTERDIMIDRI-156",
+      "label": "-\\\\"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-155",
+      "to": "SCP-INTERDIMIDRI-165",
+      "label": "_~:"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-156",
+      "to": "SCP-INTERDIMIDRI-157",
+      "label": "*|<_!/"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-156",
+      "to": "SCP-INTERDIMIDRI-166",
+      "label": ":-!>+-"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-157",
+      "to": "SCP-INTERDIMIDRI-158",
+      "label": "=:<"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-157",
+      "to": "SCP-INTERDIMIDRI-167",
+      "label": "\\_"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-158",
+      "to": "SCP-INTERDIMIDRI-159",
+      "label": "=/?_/-"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-158",
+      "to": "SCP-INTERDIMIDRI-168",
+      "label": "||:>-"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-159",
+      "to": "SCP-INTERDIMIDRI-160",
+      "label": ">>*^^*"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-159",
+      "to": "SCP-INTERDIMIDRI-169",
+      "label": ">?*+"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-160",
+      "to": "SCP-INTERDIMIDRI-170",
+      "label": "<=:^:"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-161",
+      "to": "SCP-INTERDIMIDRI-162",
+      "label": "-<\\;_^"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-161",
+      "to": "SCP-INTERDIMIDRI-171",
+      "label": "*=\\:^;"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-162",
+      "to": "SCP-INTERDIMIDRI-163",
+      "label": ";>_?"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-162",
+      "to": "SCP-INTERDIMIDRI-172",
+      "label": "!~!"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-163",
+      "to": "SCP-INTERDIMIDRI-164",
+      "label": "=;"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-163",
+      "to": "SCP-INTERDIMIDRI-173",
+      "label": ":|!;"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-164",
+      "to": "SCP-INTERDIMIDRI-165",
+      "label": ">^_;_;"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-164",
+      "to": "SCP-INTERDIMIDRI-174",
+      "label": "~/;?"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-165",
+      "to": "SCP-INTERDIMIDRI-166",
+      "label": "^~;;_"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-165",
+      "to": "SCP-INTERDIMIDRI-175",
+      "label": "=-"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-166",
+      "to": "SCP-INTERDIMIDRI-167",
+      "label": ">!"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-166",
+      "to": "SCP-INTERDIMIDRI-176",
+      "label": "<|_"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-167",
+      "to": "SCP-INTERDIMIDRI-168",
+      "label": "\\_"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-167",
+      "to": "SCP-INTERDIMIDRI-177",
+      "label": "^^->"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-168",
+      "to": "SCP-INTERDIMIDRI-169",
+      "label": "<--_<"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-168",
+      "to": "SCP-INTERDIMIDRI-178",
+      "label": ":=>?/"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-169",
+      "to": "SCP-INTERDIMIDRI-170",
+      "label": ":__!>"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-169",
+      "to": "SCP-INTERDIMIDRI-179",
+      "label": "!;-~?"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-170",
+      "to": "SCP-INTERDIMIDRI-180",
+      "label": "+>"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-171",
+      "to": "SCP-INTERDIMIDRI-172",
+      "label": "_=|>*"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-171",
+      "to": "SCP-INTERDIMIDRI-181",
+      "label": "^==!;="
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-172",
+      "to": "SCP-INTERDIMIDRI-173",
+      "label": "\\*-:"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-172",
+      "to": "SCP-INTERDIMIDRI-182",
+      "label": "/*+*="
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-173",
+      "to": "SCP-INTERDIMIDRI-174",
+      "label": ";:"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-173",
+      "to": "SCP-INTERDIMIDRI-183",
+      "label": "?|!"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-174",
+      "to": "SCP-INTERDIMIDRI-175",
+      "label": "|\\>"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-174",
+      "to": "SCP-INTERDIMIDRI-184",
+      "label": "<~\\+/"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-175",
+      "to": "SCP-INTERDIMIDRI-176",
+      "label": "<+=|"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-175",
+      "to": "SCP-INTERDIMIDRI-185",
+      "label": "^*>"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-176",
+      "to": "SCP-INTERDIMIDRI-177",
+      "label": "*-_~|^"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-176",
+      "to": "SCP-INTERDIMIDRI-186",
+      "label": "\\*<*"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-177",
+      "to": "SCP-INTERDIMIDRI-178",
+      "label": "?~"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-177",
+      "to": "SCP-INTERDIMIDRI-187",
+      "label": "?=^"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-178",
+      "to": "SCP-INTERDIMIDRI-179",
+      "label": "_~\\"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-178",
+      "to": "SCP-INTERDIMIDRI-188",
+      "label": "+>+*"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-179",
+      "to": "SCP-INTERDIMIDRI-180",
+      "label": "=|<//"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-179",
+      "to": "SCP-INTERDIMIDRI-189",
+      "label": "-~!<<"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-180",
+      "to": "SCP-INTERDIMIDRI-190",
+      "label": "-^;*"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-181",
+      "to": "SCP-INTERDIMIDRI-182",
+      "label": "!>+:;:"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-181",
+      "to": "SCP-INTERDIMIDRI-191",
+      "label": ">|~=|_"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-182",
+      "to": "SCP-INTERDIMIDRI-183",
+      "label": ">-_"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-182",
+      "to": "SCP-INTERDIMIDRI-192",
+      "label": "+<!_?"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-183",
+      "to": "SCP-INTERDIMIDRI-184",
+      "label": "-;:*+"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-183",
+      "to": "SCP-INTERDIMIDRI-193",
+      "label": "-!=^"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-184",
+      "to": "SCP-INTERDIMIDRI-185",
+      "label": "\\~/?|^"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-184",
+      "to": "SCP-INTERDIMIDRI-194",
+      "label": "~++!<"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-185",
+      "to": "SCP-INTERDIMIDRI-186",
+      "label": ";*>/<"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-185",
+      "to": "SCP-INTERDIMIDRI-195",
+      "label": "?!+-"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-186",
+      "to": "SCP-INTERDIMIDRI-187",
+      "label": "<::"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-186",
+      "to": "SCP-INTERDIMIDRI-196",
+      "label": "+;^:-"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-187",
+      "to": "SCP-INTERDIMIDRI-188",
+      "label": "\\/*~|<"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-187",
+      "to": "SCP-INTERDIMIDRI-197",
+      "label": "-*+|?"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-188",
+      "to": "SCP-INTERDIMIDRI-189",
+      "label": "<+>"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-188",
+      "to": "SCP-INTERDIMIDRI-198",
+      "label": "<^="
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-189",
+      "to": "SCP-INTERDIMIDRI-190",
+      "label": "/\\;^!"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-189",
+      "to": "SCP-INTERDIMIDRI-199",
+      "label": "|:"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-190",
+      "to": "SCP-INTERDIMIDRI-200",
+      "label": ">;"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-191",
+      "to": "SCP-INTERDIMIDRI-192",
+      "label": "+*:_*"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-192",
+      "to": "SCP-INTERDIMIDRI-193",
+      "label": ">^\\"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-193",
+      "to": "SCP-INTERDIMIDRI-194",
+      "label": "!~=||^"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-194",
+      "to": "SCP-INTERDIMIDRI-195",
+      "label": "^*"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-195",
+      "to": "SCP-INTERDIMIDRI-196",
+      "label": "/==*?"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-196",
+      "to": "SCP-INTERDIMIDRI-197",
+      "label": "!^<=:"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-197",
+      "to": "SCP-INTERDIMIDRI-198",
+      "label": "+>\\|\\"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-198",
+      "to": "SCP-INTERDIMIDRI-199",
+      "label": ";<;\\"
+    },
+    {
+      "from": "SCP-INTERDIMIDRI-199",
+      "to": "SCP-INTERDIMIDRI-200",
+      "label": "::!"
+    }
+  ]
+}

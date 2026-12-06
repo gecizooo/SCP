@@ -1,6 +1,6 @@
 # SCP Entitásarchívum
 
-Statikus, teljesen összelinkelt HTML-archívum 3000 SCP-entitásdokumentumhoz, 100 mobilis feladatcsoporthoz, 400 SCP-DEVIL-dossziéhoz, 100 SCP-PC-dossziéhoz, 100 SCP-ITEM-tárgyhoz, 100 SCP-GATES-kapuhoz, 100 SCP-ANOMALY-jelenséghez, öt külön tanácshoz és 100 interdimenziós entitáshoz.
+Statikus, teljesen összelinkelt HTML-archívum 3000 SCP-entitásdokumentumhoz, 100 mobilis feladatcsoporthoz, 400 SCP-DEVIL-dossziéhoz, 100 SCP-PC-dossziéhoz, 100 SCP-ITEM-tárgyhoz, 100 SCP-GATES-kapuhoz, 100 SCP-ANOMALY-jelenséghez, 200 Interdimidri-meta-dossziéhoz, öt külön tanácshoz és 100 interdimenziós entitáshoz.
 
 ## Mit tartalmaz?
 
@@ -18,6 +18,9 @@ Statikus, teljesen összelinkelt HTML-archívum 3000 SCP-entitásdokumentumhoz, 
 - **`gates/<kod>.html`** – 100 önálló SCP-GATES-dosszié.
 - **`anomaly/index.html`** – a 100 SCP-ANOMALY-jelenség kereshető, objektumosztály szerint szűrhető áttekintője.
 - **`anomaly/<kod>.html`** – 100 önálló SCP-ANOMALY-dosszié.
+- **`interdimidri/index.html`** – a Dimenzió fölé rendelt 200 glyph-nyelvű meta-dosszié áttekintője.
+- **`interdimidri/map.html`** – külön oldal: random 10×10-es anomália-térkép a 101–200-as blokkhoz.
+- **`interdimidri/<kod>.html`** – 200 önálló Interdimidri-dosszié.
 - **`council/index.html`** – az öt külön tanács (O3, O5, O7, O9, O11) áttekintője.
 - **`council/o3.html` … `council/o11.html`** – öt önálló tanácsi dosszié.
 - **`dimension/index.html`** – az interdimenziós szekció áttekintője, objektumosztály-szűrővel.
@@ -31,6 +34,7 @@ Statikus, teljesen összelinkelt HTML-archívum 3000 SCP-entitásdokumentumhoz, 
 - **`assets/item.js`** – az SCP-ITEM-index keresése és szűrése.
 - **`assets/gates.js`** – az SCP-GATES-index keresése és szűrése.
 - **`assets/anomaly.js`** – az SCP-ANOMALY-index keresése és szűrése.
+- **`assets/interdimidri.js`** – az Interdimidri-index keresése és szűrése.
 - **`assets/section.js`** – a Tanácsok és az Interdimensionális szekció közös keresője és szűrője.
 - **`data/scps.json`** – a 3000 fő SCP-tartalom forrásfájlja.
 - **`data/mtf.json`** – a 100 MTF-dosszié forrásfájlja.
@@ -39,6 +43,9 @@ Statikus, teljesen összelinkelt HTML-archívum 3000 SCP-entitásdokumentumhoz, 
 - **`data/items.json`** – 100 SCP-ITEM-tárgy forrásfájlja.
 - **`data/gates.json`** – 100 SCP-GATES-kapu forrásfájlja.
 - **`data/anomalies.json`** – 100 SCP-ANOMALY-jelenség forrásfájlja.
+- **`data/interdimidri.json`** – 200 Interdimidri-meta-dosszié és glyph-beszéd forrásfájlja.
+- **`data/interdimidri_map.json`** – a random térkép 100 csomópontja és 180 glyph-éle.
+- **`scripts/generate_interdimidri_map.py`** – a random térkép és a 101–200-as blokk generátora.
 - **`data/councils.json`** – az öt külön tanács forrásfájlja.
 - **`data/interdimensional.json`** – az SCP-1001–1010 és SCP-3011–3100 interdimenziós forrásfájlja.
 - **`build.py`** – az oldalak újragenerálása a JSON-fájlokból.
@@ -159,6 +166,30 @@ SCP-DEVIL-nek, az SCP-PC-nek, az SCP-ITEM-nek vagy az Interdimensionális
 szekciónak. Saját keresővel, Safe / Euclid / Keter szűrővel, előző/következő
 lapozóval, kapcsolódó dossziékkal és archívumtérképpel rendelkeznek.
 
+## Interdimidri szekció
+
+Az `interdimidri/index.html` **az Interdimensionális szekció fölé rendelt**,
+200 önálló `SCP-INTERDIMIDRI-001`–`SCP-INTERDIMIDRI-200` azonosítójú
+meta-dossziét tartalmaz. Az első 100 a dimenziók határán is túli, fölérendelt
+réteget írja le: fölérendelt síkok, határnevek, kapuk fölötti küszöbök, térkép
+előtti rend, névadók, csend/szöveg/óra/emlék fölötti jelek és visszatérések.
+
+A **második 100-as blokk** (`SCP-INTERDIMIDRI-101`–`200`) a
+`scripts/generate_interdimidri_map.py` random térképgenerátorból származik. A
+script egy 10×10-es, 100 csomópontos, 180 glyph-élből álló térképet készít,
+véletlen anomáliákkal minden mezőn, és ebből generálja a dossziékat. A térkép
+**külön oldal**: `interdimidri/map.html`, nem a jegyzék része.
+
+A szekció különlegessége a **glyph-nyelv**: minden entitás véletlenszerűen
+generált, `-_-___ >;* >*;`-szerű jelsorokon „beszél”. A jeleket nem kell
+kiejteni, csak rögzíteni; minden glyph-sorhoz tartozik egy magyar fordítás.
+A Dimenzió-index tetején fölérendelt banner, a fő navigációban pedig közvetlen
+`Interdimidri` link mutat erre a szekcióra és a random térképre.
+
+A 200 meta-dosszié osztályeloszlása **60 Safe, 100 Euclid és 40 Keter**.
+A glyph-ábécé: `- _ > ; * < : ! ? ~ ^ = + | / \`. Az azonosítók nem részei a fő
+3000-es archívumnak vagy a többi külön szekciónak.
+
 ## Tanácsok – öt külön testület
 
 A `council/index.html` öt külön tanácsot mutat be. Fontos, hogy az **O3, O5,
@@ -226,21 +257,24 @@ Ezután:
 - <http://localhost:9000/item/index.html> – SCP-ITEM-index
 - <http://localhost:9000/gates/index.html> – SCP-GATES-index
 - <http://localhost:9000/anomaly/index.html> – SCP-ANOMALY-index
+- <http://localhost:9000/interdimidri/index.html> – Interdimidri-index
+- <http://localhost:9000/interdimidri/map.html> – Interdimidri random térkép
 - <http://localhost:9000/council/index.html> – Tanácsok
 - <http://localhost:9000/dimension/index.html> – Interdimensionális szekció
 - <http://localhost:9000/docs> – automatikus Swagger dokumentáció
 
 Rövid címek is működnek: a `/scp/001` átirányít a `scp-001.html` oldalra,
 a `/mtf/Lexicon-1` pedig a `lexicon-1.html` dossziéra. A `/mtf`, `/devil`,
-`/pc`, `/item`, `/gates`, `/anomaly`, `/council` és `/dimension` cím a megfelelő
-`index.html` oldalra irányít. A `/council/O3` a `council/o3.html`,
+`/pc`, `/item`, `/gates`, `/anomaly`, `/interdimidri`, `/council` és
+`/dimension` cím a megfelelő `index.html` oldalra irányít. A `/council/O3` a `council/o3.html`,
 a `/dimension/1001`, a `/dimension/3011` és a `/dimension/3100` pedig a
 megfelelő `dimension/scp-XXXX.html` oldalra mutat. A `/pc/001` és a `/pc/100`
 az `scp-pc-001.html`, illetve az `scp-pc-100.html` dossziéra mutat. Az
 `/item/001` és az `/item/100` az `scp-item-001.html`, illetve az
 `scp-item-100.html` tárgyra mutat. A `/gates/001`, `/gates/100`,
 `/anomaly/001` és `/anomaly/100` ugyanígy a saját szekciójuk dossziéjára
-mutatnak.
+mutatnak. Az `/interdimidri/001` és `/interdimidri/200` az első és az utolsó
+meta-dossziéra, az `/interdimidri/map.html` pedig a külön random térképre mutat.
 
 Fontosabb API-végpontok:
 
@@ -263,6 +297,9 @@ Fontosabb API-végpontok:
 | `GET /api/gates/100` | A századik SCP-GATES teljes dossziéja |
 | `GET /api/anomaly` | SCP-ANOMALY-keresés: `q`, `class`, `limit`, `offset` |
 | `GET /api/anomaly/100` | A századik SCP-ANOMALY teljes dossziéja |
+| `GET /api/interdimidri` | Interdimidri-keresés: `q`, `class`, `limit`, `offset` |
+| `GET /api/interdimidri/001` | Az első glyph-dosszié |
+| `GET /api/interdimidri/200` | A kétszázadik, térképből generált dosszié |
 | `GET /api/council` | Tanácsok listája: `q`, `limit`, `offset` |
 | `GET /api/council/O9` | Egy tanács teljes dossziéja |
 | `GET /api/dimension` | Interdimensionális keresés: `q`, `class`, `limit`, `offset` |
@@ -273,8 +310,8 @@ A HTML-oldalak a `build.py` által generált fájlokból származnak, ezért ada
 után futtasd a `python3 build.py` parancsot (az admin ezt mentéskor automatikusan
 megteszi). Az API közvetlenül a `data/scps.json`, `data/mtf.json`,
 `data/devils.json`, `data/pcs.json`, `data/items.json`, `data/gates.json`,
-`data/anomalies.json`, `data/councils.json` és `data/interdimensional.json`
-fájlokból olvas.
+`data/anomalies.json`, `data/interdimidri.json`, `data/interdimidri_map.json`,
+`data/councils.json` és `data/interdimensional.json` fájlokból olvas.
 
 ## Admin felület (Kivy)
 
@@ -339,11 +376,11 @@ A generátor minden szinten külön oldalra mutató hivatkozásokat készít:
 1. **Főoldali kártyák** – a kártya teljes felülete az adott SCP saját oldalára visz.
 2. **Szövegen belüli hivatkozások** – a `description` és `bullets` mezőkben szereplő összes `SCP-XXX` automatikusan a megfelelő dokumentumra linkel. Az SCP-1001–1010 és SCP-3011–3100 az interdimenziós szekcióba mutat.
 3. **Kimenő és bejövő hivatkozások** – a részoldal oldalsávja kiszámolja, mely dokumentumokra hivatkozik az adott bejegyzés, és melyek hivatkoznak rá vissza.
-4. **Előző / következő dokumentum** – minden oldal alján lapozható; ez a Tanácsok, az SCP-PC, az SCP-ITEM, az SCP-GATES, az SCP-ANOMALY és az Interdimensionális szekció dossziéira is igaz.
-5. **Archívumtérkép** – a fő SCP-részoldalakon mind a 3000 azonosító, a tanácsoldalakon mind az öt tanács, az SCP-PC / SCP-ITEM / SCP-GATES / SCP-ANOMALY oldalakon mind a 100 saját tétel, az interdimenziós oldalakon pedig mind a 100 entitás közvetlen linkkel szerepel.
-6. **Morzsamenü, fejléc, lábléc** – szintén a megfelelő oldalakra mutatnak, beleértve a Tanácsok, az SCP-PC, az SCP-ITEM, az SCP-GATES, az SCP-ANOMALY és a Dimenzió szekciót.
+4. **Előző / következő dokumentum** – minden oldal alján lapozható; ez a Tanácsok, az SCP-PC, az SCP-ITEM, az SCP-GATES, az SCP-ANOMALY, az Interdimidri és az Interdimensionális szekció dossziéira is igaz.
+5. **Archívumtérkép** – a fő SCP-részoldalakon mind a 3000 azonosító, a tanácsoldalakon mind az öt tanács, az SCP-PC / SCP-ITEM / SCP-GATES / SCP-ANOMALY oldalakon mind a 100 saját tétel, az Interdimidri oldalain mind a 200 meta-dosszié, az interdimenziós oldalakon pedig mind a 100 entitás közvetlen linkkel szerepel. Az Interdimidri 101–200 blokkjához külön random térkép is tartozik.
+6. **Morzsamenü, fejléc, lábléc** – szintén a megfelelő oldalakra mutatnak, beleértve a Tanácsok, az SCP-PC, az SCP-ITEM, az SCP-GATES, az SCP-ANOMALY, az Interdimidri és a Dimenzió szekciót.
 
-A generálás után a linkek ellenőrizhetők; a jelenlegi buildben 4015 HTML-fájlon 9 419 294 belső hivatkozás ellenőrizhető, törött hivatkozás nélkül. A fő SCP-archívumban 10039 egyedi kimenő hivatkozás szerepel.
+A generálás után a linkek ellenőrizhetők; a jelenlegi buildben 4217 HTML-fájlon 9 474 690 belső hivatkozás ellenőrizhető, törött hivatkozás nélkül. A fő SCP-archívumban 10039 egyedi kimenő hivatkozás szerepel.
 
 ## A bejegyzések szerkezete
 
@@ -365,9 +402,9 @@ nyolc felsoroláspontot, magyar és angol tárolási, viselkedési, felfedezési
 naplórészt, valamint automatikusan linkelt kapcsolódó dokumentumokat tartalmaz.
 Az új bejegyzések osztályeloszlása: 500 Safe, 900 Euclid, 500 Keter, 60 Thaumiel
 és 40 Apollyon. Az SCP-1001–1010, SCP-3011–3100, SCP-PC-001–100,
-SCP-ITEM-001–100, SCP-GATES-001–100 és SCP-ANOMALY-001–100 továbbra is külön
-szekciókat alkotnak, ezért a fő archívum azonosítói 001–1000 és 1011–3010
-között folytonosak.
+SCP-ITEM-001–100, SCP-GATES-001–100, SCP-ANOMALY-001–100 és
+SCP-INTERDIMIDRI-001–200 továbbra is külön szekciókat alkotnak, ezért a fő
+archívum azonosítói 001–1000 és 1011–3010 között folytonosak.
 
 A SCP-DEVIL-dossziék 001–200 közötti törzsanyaga szintén változatlan. A 201–400
 közötti 200 új dosszié 50 félelemtémából és azok négy variánsából áll; a
@@ -378,9 +415,11 @@ bejegyzésekhez is beszúrható.
 
 Az SCP-PC 100 dossziéja 20 témacsalád öt-öt variánsából, az SCP-ITEM,
 SCP-GATES és SCP-ANOMALY 100-100 tétele pedig 10 kategória tíz-tíz
-variánsából épül fel; ezek a szekciók a fő archívumtól eltérő, saját mezőket
-használnak (reset-/karantén-napló, tárgy + hatás + használat, kapu + célpont
-+ aktiválás, illetve jelenség + hatás + megfigyelés).
+variánsából épül fel. Az Interdimidri 200 dossziéja glyph-beszédet és magyar
+fordítást használ; a 101–200 blokkot a random térképgenerátor hozza létre.
+Ezek a szekciók a fő archívumtól eltérő, saját mezőket használnak
+(reset-/karantén-napló, tárgy + hatás + használat, kapu + célpont + aktiválás,
+jelenség + hatás + megfigyelés, illetve glyph + fordítás + térkép-koordináta).
 
 ## Új SCP hozzáadása
 
@@ -404,9 +443,9 @@ fájlt, és vegyél fel egy új elemet a `scps` tömbbe:
 ```
 
 > Az SCP-1001–1010, SCP-3011–3100, SCP-PC-001–100, SCP-ITEM-001–100,
-> SCP-GATES-001–100 és SCP-ANOMALY-001–100 azonosítók külön szekciókhoz
-> tartoznak, ezért új fő archívumi bejegyzéshez használj 3101-es vagy annál
-> nagyobb azonosítót.
+> SCP-GATES-001–100, SCP-ANOMALY-001–100 és SCP-INTERDIMIDRI-001–200 azonosítók
+> külön szekciókhoz tartoznak, ezért új fő archívumi bejegyzéshez használj
+> 3101-es vagy annál nagyobb azonosítót.
 
 Majd futtasd:
 
@@ -423,6 +462,7 @@ A generátor:
 - újragenerálja az SCP-PC-indexet és mind a 100 dossziét a `data/pcs.json` alapján,
 - újragenerálja az SCP-ITEM-indexet és mind a 100 tárgyat a `data/items.json` alapján,
 - újragenerálja az SCP-GATES- és SCP-ANOMALY-indexeket, összesen 200 dossziéval a `data/gates.json` és `data/anomalies.json` alapján,
+- újragenerálja az Interdimidri-indexet, mind a 200 dossziét és a külön `interdimidri/map.html` random térképet a `data/interdimidri.json` és `data/interdimidri_map.json` alapján,
 - eltávolítja a már nem létező, korábban generált részoldalakat.
 
 Az azonosító három- vagy négyjegyű, csupa szám legyen. A címek és a szövegek szabadon szerkeszthetők; a HTML-escape-elést és a linkelést a generátor végzi.
@@ -436,6 +476,8 @@ Az azonosító három- vagy négyjegyű, csupa szám legyen. A címek és a szö
 - **SCP-ITEM-tartalom:** `data/items.json` – 100 jótékony tárgy.
 - **SCP-GATES-tartalom:** `data/gates.json` – 100 kapu és átjáró.
 - **SCP-ANOMALY-tartalom:** `data/anomalies.json` – 100 vegyes jelenség.
+- **Interdimidri-tartalom:** `data/interdimidri.json` – 200 glyph-dosszié.
+- **Interdimidri random térkép:** `scripts/generate_interdimidri_map.py` és `data/interdimidri_map.json`.
 - **Fejléc/lábléc szövegei, kereső, gombok:** `build.py` megfelelő sablonfüggvényei.
 - **SCP-keresés viselkedése:** `assets/app.js`.
 - **MTF-keresés viselkedése:** `assets/mtf.js`.
@@ -443,6 +485,7 @@ Az azonosító három- vagy négyjegyű, csupa szám legyen. A címek és a szö
 - **SCP-ITEM-keresés viselkedése:** `assets/item.js`.
 - **SCP-GATES-keresés viselkedése:** `assets/gates.js`.
 - **SCP-ANOMALY-keresés viselkedése:** `assets/anomaly.js`.
+- **Interdimidri-keresés viselkedése:** `assets/interdimidri.js`.
 - **API és FastAPI oldalak:** `app.py`.
 - **Admin megjelenése:** `admin.py` elején a szín- és betűtípus-állandók.
 - **Új dokumentum sablonja:** `admin_model.py` → `TEMPLATE_DESCRIPTION`, `TEMPLATE_BULLETS`.
@@ -450,12 +493,13 @@ Az azonosító három- vagy négyjegyű, csupa szám legyen. A címek és a szö
 ## Projekt szerkezete
 
 ```
-build.py         – statikus oldalgenerátor (SCP, MTF, DEVIL, PC, ITEM, GATES, ANOMALY, tanácsok, dimenziók)
+build.py         – statikus oldalgenerátor (SCP, MTF, DEVIL, PC, ITEM, GATES, ANOMALY, INTERDIMIDRI, tanácsok, dimenziók)
 app.py           – FastAPI webalkalmazás és JSON API
 run_server.sh    – FastAPI szerver indítása
 admin.py         – Kivy asztali admin felület
 admin_model.py   – admin adatkezelő mag (mentés, validálás, sablon, build)
 run_admin.sh     – admin indítása
+scripts/generate_interdimidri_map.py – Interdimidri random térkép + 101–200 blokk generátor
 data/scps.json   – a 3000 SCP-dosszié forrásadatai
 data/mtf.json    – a 100 MTF-dosszié forrásadatai
 data/devils.json – a 400 SCP-DEVIL-dosszié forrásadatai
@@ -463,9 +507,11 @@ data/pcs.json    – 100 SCP-PC-dosszié forrásadatai
 data/items.json  – 100 SCP-ITEM-tárgy forrásadatai
 data/gates.json  – 100 SCP-GATES-kapu forrásadatai
 data/anomalies.json – 100 SCP-ANOMALY-jelenség forrásadatai
+data/interdimidri.json – 200 Interdimidri-meta-dosszié forrásadatai
+data/interdimidri_map.json – a random térkép csomópontjai és élei
 data/councils.json – az öt tanács forrásadatai
 data/interdimensional.json – az SCP-1001–1010 és SCP-3011–3100 forrásadatai
-assets/          – CSS, JavaScript (app.js, mtf.js, devil.js, pc.js, item.js, gates.js, anomaly.js, section.js), favicon
+assets/          – CSS, JavaScript (app.js, mtf.js, devil.js, pc.js, item.js, gates.js, anomaly.js, interdimidri.js, section.js), favicon
 scp/             – generált SCP-dokumentumoldalak
 mtf/             – generált MTF-index és dossziék
 devil/           – generált SCP-DEVIL-index és dossziék
@@ -473,6 +519,7 @@ pc/              – generált SCP-PC-index és dossziék
 item/            – generált SCP-ITEM-index és dossziék
 gates/           – generált SCP-GATES-index és dossziék
 anomaly/         – generált SCP-ANOMALY-index és dossziék
+interdimidri/    – generált Interdimidri-index, 200 dosszié és map.html
 council/         – generált tanácsindex és dossziék
 dimension/       – generált interdimenziós index és dossziék
 index.html       – generált SCP-főoldal
@@ -498,9 +545,9 @@ A tárolóhoz tartozó [GitHub Pages](https://docs.github.com/en/pages) oldal:
 A `.github/workflows/pages.yml` workflow minden `main` branchre történő push
 után, illetve kézi `workflow_dispatch` indításra is lefuttatja a
 `python3 build.py` generátort, a statikus kimenetet (az `scp/`, `mtf/`,
-`devil/`, `pc/`, `item/`, `gates/`, `anomaly/`, `council/` és `dimension/`
-mappákkal együtt) a `_site/` mappába másolja, majd az `actions/deploy-pages`
-segítségével publikálja. A `.nojekyll` fájl megakadályozza, hogy a Jekyll
+`devil/`, `pc/`, `item/`, `gates/`, `anomaly/`, `interdimidri/`, `council/` és
+`dimension/` mappákkal együtt) a `_site/` mappába másolja, majd az
+`actions/deploy-pages` segítségével publikálja. A `.nojekyll` fájl megakadályozza, hogy a Jekyll
 feldolgozza a generált könyvtárakat.
 
 A Pages forrását a tároló **Settings → Pages** menüjében **GitHub Actions**
