@@ -45,6 +45,10 @@ DEVILS = DEVIL_SITE["devils"]
 DEVIL_BY_CODE = {item["code"]: item for item in DEVILS}
 DEVIL_TOTAL = len(DEVILS)
 DEVIL_CLASSES = ("Safe", "Euclid", "Keter")
+DEVIL_FULL = DEVILS[:400]
+DEVIL_FULL_TOTAL = len(DEVIL_FULL)
+DEVIL_SIMPLE = DEVILS[400:]
+DEVIL_SIMPLE_TOTAL = len(DEVIL_SIMPLE)
 
 COUNCIL_FILE = ROOT / "data" / "councils.json"
 COUNCIL_SITE = json.loads(COUNCIL_FILE.read_text(encoding="utf-8"))
@@ -1221,10 +1225,10 @@ def devil_card(item: dict, index: int) -> str:
 
 
 def build_devil_index() -> str:
-    cards = "".join(devil_card(item, index) for index, item in enumerate(DEVILS))
+    cards = "".join(devil_card(item, index) for index, item in enumerate(DEVIL_FULL))
     class_counts = {
         danger_class: sum(
-            1 for item in DEVILS if item["danger_class"] == danger_class
+            1 for item in DEVIL_FULL if item["danger_class"] == danger_class
         )
         for danger_class in DEVIL_CLASSES
     }
@@ -1242,16 +1246,16 @@ def build_devil_index() -> str:
     <div class="wrap hero__inner">
       <p class="kicker"><img class="kicker__logo" src="../assets/scp-logo.svg" alt=""><span class="kicker__line" aria-hidden="true"></span>BELSŐ ARCHÍVUM<span class="kicker__sep">/</span>SCP-DEVIL</p>
       <h1 class="hero__title">A félelem<br> <span>ördögei.</span></h1>
-      <p class="hero__lead">{esc(DEVIL_SITE['meta']['subtitle'])} A Chainsaw Man univerzum ihlette dossziék SCP-stílusban, saját SCP-DEVIL azonosítókkal és szerződéses jegyzetekkel.</p>
+      <p class="hero__lead">{esc(DEVIL_SITE['meta']['subtitle'])} A Chainsaw Man univerzum ihlette dossziék SCP-stílusban. Az első 400 teljes dosszié, a 401–3400 közötti 3000 egyszerű katalógusbejegyzés.</p>
       <div class="hero__actions">
         <a class="button button--primary" href="#jegyzek">Dossziék megnyitása <span aria-hidden="true">↓</span></a>
         <a class="button button--ghost" href="../index.html">Vissza az SCP-archívumhoz <span aria-hidden="true">→</span></a>
       </div>
       <dl class="stats">
-        <div class="stats__item"><dt>Entitás</dt><dd>{DEVIL_TOTAL:02d}</dd></div>
+        <div class="stats__item"><dt>Összes</dt><dd>{DEVIL_TOTAL}</dd></div>
+        <div class="stats__item"><dt>Teljes dosszié</dt><dd>{DEVIL_FULL_TOTAL}</dd></div>
+        <div class="stats__item"><dt>Egyszerű</dt><dd>{DEVIL_SIMPLE_TOTAL}</dd></div>
         <div class="stats__item"><dt>Osztály</dt><dd>{len(DEVIL_CLASSES):02d}</dd></div>
-        <div class="stats__item"><dt>Dosszié</dt><dd>{DEVIL_TOTAL:02d}</dd></div>
-        <div class="stats__item"><dt>Univerzum</dt><dd>01</dd></div>
       </dl>
     </div>
   </section>
@@ -1279,7 +1283,7 @@ def build_devil_index() -> str:
         <p class="eyebrow">01 / SCP-DEVIL JEGYZÉK</p>
         <h2 id="devil-jegyzek-cim">Az összes ördög</h2>
       </div>
-      <p class="section-head__note">Válassz veszélyességi osztályt, vagy keress névre, fogalomra és képességre. A kártyák teljes felülete kattintható.</p>
+      <p class="section-head__note">Itt a 400 teljes dosszié látható. A 3000 egyszerű ördög külön katalógusban van: <a class="meta-link" href="../devil-3k/index.html">SCP-DEVIL-3K →</a> A kártyák teljes felülete kattintható.</p>
     </div>
 
     <div class="toolbar">
@@ -1325,10 +1329,109 @@ def build_devil_index() -> str:
     )
 
 
+def build_devil_simple_index() -> str:
+    cards = []
+    for index, item in enumerate(DEVIL_SIMPLE):
+        search = " ".join(
+            [item["code"], item["name"], item.get("alias", ""), item.get("concept", ""), item.get("role", ""), item["danger_class"], item["status"]]
+        )
+        cards.append(
+            f"""
+      <article class="simple-card" data-devil3k-card data-class="{esc(item['danger_class'])}" data-search="{esc(search)}" style="--i:{index % 12}">
+        <span class="simple-card__top">
+          <span class="simple-card__id">{esc(item['code'])}</span>
+          <span class="simple-card__class simple-card__class--{item['danger_class'].lower()}">{esc(item['danger_class'])}</span>
+        </span>
+        <h3 class="simple-card__title">{esc(item['name'])}</h3>
+        <p class="simple-card__category">{esc(item.get('alias', ''))} · {esc(item['status'])}</p>
+        <p class="simple-card__summary">{esc(item.get('role', ''))}</p>
+        <p class="simple-card__containment">{esc(item.get('concept', ''))}</p>
+      </article>"""
+        )
+    class_counts = {
+        name: sum(1 for item in DEVIL_SIMPLE if item["danger_class"] == name)
+        for name in DEVIL_CLASSES
+    }
+    chips = [
+        f'<button class="chip is-active" type="button" data-devil3k-filter="all" aria-pressed="true">Mind <span>{DEVIL_SIMPLE_TOTAL}</span></button>'
+    ]
+    for name in DEVIL_CLASSES:
+        chips.append(
+            f'<button class="chip" type="button" data-devil3k-filter="{name}" aria-pressed="false">{name.upper()} <span>{class_counts[name]}</span></button>'
+        )
+
+    body = f"""
+<main id="tartalom">
+  <section class="hero">
+    <div class="wrap hero__inner">
+      <p class="kicker"><img class="kicker__logo" src="../assets/scp-logo.svg" alt=""><span class="kicker__line" aria-hidden="true"></span>BELSŐ ARCHÍVUM<span class="kicker__sep">/</span>SCP-DEVIL-3K</p>
+      <h1 class="hero__title">Háromezer<br> <span>egyszerű ördög.</span></h1>
+      <p class="hero__lead">A 401–3400 közötti SCP-DEVIL katalógus rövid, kereshető bejegyzésekkel. A 400 teljes dosszié a külön SCP-DEVIL szekcióban marad.</p>
+      <div class="hero__actions">
+        <a class="button button--primary" href="#katalogus">Katalógus megnyitása <span aria-hidden="true">↓</span></a>
+        <a class="button button--ghost" href="../devil/index.html">Teljes SCP-DEVIL dossziék <span aria-hidden="true">→</span></a>
+      </div>
+      <dl class="stats">
+        <div class="stats__item"><dt>Egyszerű ördög</dt><dd>{DEVIL_SIMPLE_TOTAL}</dd></div>
+        <div class="stats__item"><dt>Teljes dosszié</dt><dd>{DEVIL_FULL_TOTAL}</dd></div>
+        <div class="stats__item"><dt>Összes</dt><dd>{DEVIL_TOTAL}</dd></div>
+        <div class="stats__item"><dt>Osztály</dt><dd>{len(DEVIL_CLASSES):02d}</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="feature-strip" aria-label="Az SCP-DEVIL-3K jellemzői">
+      <div class="feature"><span class="feature__num">01</span><div><strong>3000 egyszerű ördög</strong><span>SCP-DEVIL-401 – SCP-DEVIL-3400.</span></div></div>
+      <div class="feature"><span class="feature__num">02</span><div><strong>Külön katalógus</strong><span>Nem teljes dossziék, hanem kereshető katalógusbejegyzések.</span></div></div>
+      <div class="feature"><span class="feature__num">03</span><div><strong>400 teljes dosszié</strong><span>A klasszikus és szerződéses SCP-DEVIL-oldalak változatlanok.</span></div></div>
+    </div>
+  </div>
+
+  <section class="archive wrap" id="katalogus" aria-labelledby="devil3k-cim">
+    <div class="section-head">
+      <div><p class="eyebrow">01 / SCP-DEVIL-3K KATALÓGUS</p><h2 id="devil3k-cim">Egyszerű ördögök</h2></div>
+      <p class="section-head__note">Keress kódra, névre, fogalomra vagy osztályra. A kártyák nem nyitnak külön oldalt.</p>
+    </div>
+    <div class="toolbar">
+      <div class="searchbox">
+        <svg class="searchbox__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.2 4.2"></path></svg>
+        <label class="sr-only" for="devil3k-search">Keresés az SCP-DEVIL-3K katalógusban</label>
+        <input id="devil3k-search" type="search" placeholder="Keresés kódra, névre, fogalomra…" autocomplete="off" spellcheck="false" data-devil3k-search>
+        <kbd class="searchbox__key" aria-hidden="true">/</kbd>
+      </div>
+      <div class="chips" role="group" aria-label="Szűrés veszélyességi osztály szerint">{"".join(chips)}</div>
+    </div>
+    <div class="results-line">
+      <p aria-live="polite"><strong data-devil3k-count>{DEVIL_SIMPLE_TOTAL}</strong> egyszerű ördög megjelenítve</p>
+      <button class="text-button" type="button" data-devil3k-reset hidden>Szűrők törlése</button>
+    </div>
+    <div class="scp7k-grid" data-devil3k-grid>{"".join(cards)}</div>
+    <div class="empty-state" data-devil3k-empty hidden>
+      <span class="empty-state__code" aria-hidden="true">0 / {DEVIL_SIMPLE_TOTAL}</span>
+      <h3>Nincs találat</h3>
+      <p>Próbálj másik kódot, nevet, fogalmat vagy osztályt.</p>
+      <button class="button button--ghost button--small" type="button" data-devil3k-reset>Összes egyszerű ördög megjelenítése</button>
+    </div>
+    <p class="franchise-note">{esc(DEVIL_SITE['meta']['disclaimer'])}</p>
+  </section>
+</main>"""
+
+    return shell(
+        title=f"SCP-DEVIL-3K – {DEVIL_SIMPLE_TOTAL} egyszerű ördög // {SITE['meta']['title']}",
+        description="3000 egyszerű SCP-DEVIL katalógusbejegyzés a 400 teljes dosszié mellett.",
+        prefix="../",
+        body=body,
+        page_class="page-devil-3k-index",
+        active_nav="devil",
+        extra_scripts=("devil3k.js",),
+    )
+
+
 def devil_pager(item: dict) -> str:
-    index = DEVILS.index(item)
-    previous = DEVILS[index - 1] if index > 0 else None
-    following = DEVILS[index + 1] if index < DEVIL_TOTAL - 1 else None
+    index = DEVIL_FULL.index(item)
+    previous = DEVIL_FULL[index - 1] if index > 0 else None
+    following = DEVIL_FULL[index + 1] if index < DEVIL_FULL_TOTAL - 1 else None
 
     if previous:
         left = f"""
@@ -1367,7 +1470,7 @@ def devil_map(item: dict) -> str:
     groups = []
     for danger_class in DEVIL_CLASSES:
         relatives = [
-            devil for devil in DEVILS if devil["danger_class"] == danger_class
+            devil for devil in DEVIL_FULL if devil["danger_class"] == danger_class
         ]
         links = []
         for devil in relatives:
@@ -1395,7 +1498,7 @@ def devil_map(item: dict) -> str:
       <p class="eyebrow">02 / VESZÉLYESSÉGI OSZTÁLYOK</p>
       <h2 id="devil-terkep-cim">Minden SCP-DEVIL</h2>
     </div>
-    <p class="section-head__note">Az éppen olvasott ördög kiemelve látható.</p>
+    <p class="section-head__note">A 400 teljes dosszié térképe. A 3000 egyszerű ördög: <a class="meta-link" href="../devil-3k/index.html">SCP-DEVIL-3K →</a></p>
   </div>
   <div class="map-groups">
     {"".join(groups)}
@@ -4081,6 +4184,11 @@ def main() -> None:
     for old in devil_dir.glob("*.html"):
         old.unlink()
 
+    devil3k_dir = ROOT / "devil-3k"
+    devil3k_dir.mkdir(exist_ok=True)
+    for old in devil3k_dir.glob("*.html"):
+        old.unlink()
+
     pc_dir = ROOT / "pc"
     pc_dir.mkdir(exist_ok=True)
     for old in pc_dir.glob("*.html"):
@@ -4145,6 +4253,7 @@ def main() -> None:
     (ROOT / "404.html").write_text(build_404(), encoding="utf-8")
     (mtf_dir / "index.html").write_text(build_mtf_index(), encoding="utf-8")
     (devil_dir / "index.html").write_text(build_devil_index(), encoding="utf-8")
+    (devil3k_dir / "index.html").write_text(build_devil_simple_index(), encoding="utf-8")
     (pc_dir / "index.html").write_text(build_pc_index(), encoding="utf-8")
     (item_dir / "index.html").write_text(build_item_index(), encoding="utf-8")
     (gates_dir / "index.html").write_text(build_gates_index(), encoding="utf-8")
@@ -4175,7 +4284,7 @@ def main() -> None:
         (mtf_dir / f"{item['slug']}.html").write_text(
             build_mtf_detail(item), encoding="utf-8"
         )
-    for item in DEVILS:
+    for item in DEVIL_FULL:
         (devil_dir / f"{item['slug']}.html").write_text(
             build_devil_detail(item), encoding="utf-8"
         )
@@ -4219,7 +4328,8 @@ def main() -> None:
     print(
         f"Kész: 1 index, 1 404, {TOTAL} dokumentumoldal, "
         f"1 MTF-index és {MTF_TOTAL} MTF-dosszié, "
-        f"1 SCP-DEVIL-index és {DEVIL_TOTAL} SCP-DEVIL-dosszié, "
+        f"1 SCP-DEVIL-index és {DEVIL_FULL_TOTAL} SCP-DEVIL-dosszié, "
+        f"1 SCP-DEVIL-3K-index és {DEVIL_SIMPLE_TOTAL} egyszerű ördög, "
         f"1 SCP-PC-index és {PC_TOTAL} SCP-PC-dosszié, "
         f"1 SCP-ITEM-index és {ITEM_TOTAL} SCP-ITEM-dosszié, "
         f"1 SCP-GATES-index és {GATES_TOTAL} SCP-GATES-dosszié, "

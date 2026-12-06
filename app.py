@@ -682,11 +682,30 @@ def devil_page(name: str):
         entry = devil_by_name(name[:-5])
         if entry is None:
             raise HTTPException(status_code=404)
+        if entry["order"] > 400:
+            return RedirectResponse("/devil-3k/index.html", status_code=307)
         return html_file(ROOT / "devil" / f"{entry['slug']}.html")
     entry = devil_by_name(name)
     if entry is None:
         raise HTTPException(status_code=404)
+    if entry["order"] > 400:
+        return RedirectResponse("/devil-3k/index.html", status_code=307)
     return RedirectResponse(f"/devil/{entry['slug']}.html", status_code=307)
+
+
+@app.get("/devil-3k")
+def devil3k_index() -> RedirectResponse:
+    return RedirectResponse("/devil-3k/index.html", status_code=307)
+
+
+@app.get("/devil-3k/")
+def devil3k_index_slash() -> RedirectResponse:
+    return RedirectResponse("/devil-3k/index.html", status_code=307)
+
+
+@app.get("/devil-3k/index.html")
+def devil3k_index_file() -> FileResponse:
+    return html_file(ROOT / "devil-3k" / "index.html")
 
 
 @app.get("/pc")

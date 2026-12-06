@@ -16,7 +16,7 @@ def test_health():
     assert payload["status"] == "ok"
     assert payload["scps"] == 3000
     assert payload["mtf"] == 100
-    assert payload["devil"] == 400
+    assert payload["devil"] == 3400
     assert payload["pc"] == 100
     assert payload["item"] == 100
     assert payload["gates"] == 100
@@ -131,11 +131,19 @@ def test_devil_index_and_detail():
     response = client.get("/devil/index.html")
     assert response.status_code == 200
     assert "SCP-DEVIL-001" in response.text
+    assert "SCP-DEVIL-400" in response.text
     assert "Chainsaw" in response.text
+    assert "devil-3k/index.html" in response.text
 
     detail = client.get("/devil/scp-devil-001.html")
     assert detail.status_code == 200
     assert "Chainsaw Devil" in detail.text
+
+    simple_index = client.get("/devil-3k/index.html")
+    assert simple_index.status_code == 200
+    assert "SCP-DEVIL-401" in simple_index.text
+    assert "SCP-DEVIL-3400" in simple_index.text
+    assert "Masked Sleep Devil" in simple_index.text
 
 
 def test_devil_alias_redirects():
@@ -143,12 +151,16 @@ def test_devil_alias_redirects():
     assert response.status_code == 307
     assert response.headers["location"] == "/devil/scp-devil-001.html"
 
+    response = client.get("/devil/3400", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/devil-3k/index.html"
+
 
 def test_devil_api():
     response = client.get("/api/devil")
     assert response.status_code == 200
     payload = response.json()
-    assert payload["total"] == 400
+    assert payload["total"] == 3400
     assert payload["limit"] == 50
     assert payload["count"] == 50
     assert len(payload["items"]) == 50
@@ -163,9 +175,9 @@ def test_devil_api():
     assert detail.status_code == 200
     assert detail.json()["url"] == "/devil/scp-devil-001.html"
 
-    last = client.get("/api/devil/400")
+    last = client.get("/api/devil/3400")
     assert last.status_code == 200
-    assert last.json()["url"] == "/devil/scp-devil-400.html"
+    assert last.json()["url"] == "/devil/scp-devil-3400.html"
 
 
 def test_pc_index_and_detail():

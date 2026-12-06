@@ -1,6 +1,6 @@
 # SCP Entitásarchívum
 
-Statikus, teljesen összelinkelt HTML-archívum 3000 teljes SCP-dossziéhoz, 4000 egyszerű SCP-katalógusbejegyzéshez (összesen 7000 SCP), 100 mobilis feladatcsoporthoz, 400 SCP-DEVIL-dossziéhoz, 100 SCP-PC-dossziéhoz, 100 SCP-ITEM-tárgyhoz, 100 SCP-GATES-kapuhoz, 100 SCP-ANOMALY-jelenséghez, 265 SCP-GU-dossziéhoz, 100 SCP-GHOUL-dossziéhoz, 1472 Illuminatus-kötethez, 6 Keter feletti szinthez, 200 Interdimidri-meta-dossziéhoz, öt külön tanácshoz és 100 interdimenziós entitáshoz.
+Statikus, teljesen összelinkelt HTML-archívum 3000 teljes SCP-dossziéhoz, 4000 egyszerű SCP-katalógusbejegyzéshez (összesen 7000 SCP), 100 mobilis feladatcsoporthoz, 3400 SCP-DEVIL-bejegyzéshez (400 teljes dosszié + 3000 egyszerű katalógus), 100 SCP-PC-dossziéhoz, 100 SCP-ITEM-tárgyhoz, 100 SCP-GATES-kapuhoz, 100 SCP-ANOMALY-jelenséghez, 265 SCP-GU-dossziéhoz, 100 SCP-GHOUL-dossziéhoz, 1472 Illuminatus-kötethez, 6 Keter feletti szinthez, 200 Interdimidri-meta-dossziéhoz, öt külön tanácshoz és 100 interdimenziós entitáshoz.
 
 ## Mit tartalmaz?
 
@@ -8,8 +8,9 @@ Statikus, teljesen összelinkelt HTML-archívum 3000 teljes SCP-dossziéhoz, 400
 - **`scp/scp-001.html` … `scp/scp-3010.html`** – a fő archívum minden azonosítójához külön, önálló dokumentumoldal. Az SCP-1001–1010 és SCP-3011–3100 külön interdimenziós szekciót alkot.
 - **`mtf/index.html`** – az MTF-archívum kereshető, kategóriaszűrős áttekintője.
 - **`mtf/<kod>.html`** – 100 önálló MTF-dosszié.
-- **`devil/index.html`** – a 400 SCP-DEVIL-dosszié kereshető, objektumosztály szerint szűrhető áttekintője.
-- **`devil/<kod>.html`** – 400 önálló SCP-DEVIL-dosszié.
+- **`devil/index.html`** – a 400 teljes SCP-DEVIL-dosszié kereshető, objektumosztály szerint szűrhető áttekintője.
+- **`devil/<kod>.html`** – 400 önálló teljes SCP-DEVIL-dosszié.
+- **`devil-3k/index.html`** – a 401–3400 közötti 3000 egyszerű SCP-DEVIL kereshető katalógusa.
 - **`pc/index.html`** – a 100 SCP-PC-dosszié kereshető, objektumosztály szerint szűrhető áttekintője.
 - **`pc/<kod>.html`** – 100 önálló SCP-PC-dosszié.
 - **`item/index.html`** – a 100 SCP-ITEM-tárgy kereshető, objektumosztály szerint szűrhető áttekintője.
@@ -37,6 +38,7 @@ Statikus, teljesen összelinkelt HTML-archívum 3000 teljes SCP-dossziéhoz, 400
 - **`assets/app.js`** – SCP-keresés, szűrés, linkmásolás, nyomtatás, olvasási folyamatjelző.
 - **`assets/mtf.js`** – az MTF-index keresése és kategóriaszűrése.
 - **`assets/devil.js`** – az SCP-DEVIL-index keresése és szűrése.
+- **`assets/devil3k.js`** – a 3000 egyszerű SCP-DEVIL katalógus keresése és szűrése.
 - **`assets/pc.js`** – az SCP-PC-index keresése és szűrése.
 - **`assets/item.js`** – az SCP-ITEM-index keresése és szűrése.
 - **`assets/gates.js`** – az SCP-GATES-index keresése és szűrése.
@@ -50,7 +52,7 @@ Statikus, teljesen összelinkelt HTML-archívum 3000 teljes SCP-dossziéhoz, 400
 - **`assets/section.js`** – a Tanácsok és az Interdimensionális szekció közös keresője és szűrője.
 - **`data/scps.json`** – a 3000 fő SCP-tartalom forrásfájlja.
 - **`data/mtf.json`** – a 100 MTF-dosszié forrásfájlja.
-- **`data/devils.json`** – a 400 SCP-DEVIL-dosszié forrásfájlja.
+- **`data/devils.json`** – a 3400 SCP-DEVIL-bejegyzés forrásfájlja.
 - **`data/pcs.json`** – 100 SCP-PC-dosszié forrásfájlja.
 - **`data/items.json`** – 100 SCP-ITEM-tárgy forrásfájlja.
 - **`data/gates.json`** – 100 SCP-GATES-kapu forrásfájlja.
@@ -105,13 +107,12 @@ MTF-szekció bármikor elérhető.
 
 ## SCP-DEVIL szekció
 
-A `devil/index.html` a Chainsaw Man ihlette, 400 önálló SCP-DEVIL-dossziét
+A `devil/index.html` a Chainsaw Man ihlette **400 teljes SCP-DEVIL-dossziét**
 tartalmazó külön szekció. A 001–020 a klasszikus ihletésű alapkészlet, a
-021–400 saját, rajongói ördögdosszié. Az azonosítók nem részei a fő
-SCP-archívumnak, és az oldalak saját keresővel, valamint Safe / Euclid / Keter
-szűrővel rendelkeznek. A főoldal, a fejléc és a lábléc is közvetlenül linkel a
-szekcióra. A 201–400 közötti bővítés 50 félelemtémára épül, témánként négy
-külön hangvételű és státuszú variánssal.
+021–400 saját, rajongói ördögdosszié. A 401–3400 közötti **3000 egyszerű
+ördög** külön katalógusban van: `devil-3k/index.html`, 30 félelemtémával és
+témánként 100 variánssal. Az azonosítók nem részei a fő SCP-archívumnak, és a
+szekció saját keresővel, valamint Safe / Euclid / Keter szűrővel rendelkezik.
 
 ## SCP-PC szekció
 
@@ -496,10 +497,10 @@ A generátor minden szinten külön oldalra mutató hivatkozásokat készít:
 2. **Szövegen belüli hivatkozások** – a `description` és `bullets` mezőkben szereplő összes `SCP-XXX` automatikusan a megfelelő dokumentumra linkel. Az SCP-1001–1010 és SCP-3011–3100 az interdimenziós szekcióba mutat.
 3. **Kimenő és bejövő hivatkozások** – a részoldal oldalsávja kiszámolja, mely dokumentumokra hivatkozik az adott bejegyzés, és melyek hivatkoznak rá vissza.
 4. **Előző / következő dokumentum** – minden oldal alján lapozható; ez a Tanácsok, az SCP-PC, az SCP-ITEM, az SCP-GATES, az SCP-ANOMALY, az SCP-GU, az SCP-GHOUL, az Interdimidri és az Interdimensionális szekció dossziéira is igaz.
-5. **Archívumtérkép** – a fő SCP-részoldalakon mind a 3000 azonosító, a tanácsoldalakon mind az öt tanács, az SCP-PC / SCP-ITEM / SCP-GATES / SCP-ANOMALY oldalakon mind a 100 saját tétel, az SCP-GU oldalain mind a 265 Gu, az SCP-GHOUL oldalain mind a 100 ghoul, az Illuminatus Könyvtárban mind a 1472 kötet, a Keter feletti szintek oldalon mind a 6 szint, a 7K katalógusban mind a 4000 egyszerű SCP, az Interdimidri oldalain mind a 200 meta-dosszié, az interdimenziós oldalakon pedig mind a 100 entitás közvetlen linkkel szerepel. Az Interdimidri 101–200 blokkjához külön random térkép is tartozik.
+5. **Archívumtérkép** – a fő SCP-részoldalakon mind a 3000 azonosító, a tanácsoldalakon mind az öt tanács, az SCP-PC / SCP-ITEM / SCP-GATES / SCP-ANOMALY oldalakon mind a 100 saját tétel, az SCP-DEVIL oldalakon mind a 400 teljes ördög, a SCP-DEVIL-3K katalógusban mind a 3000 egyszerű ördög, az SCP-GU oldalain mind a 265 Gu, az SCP-GHOUL oldalain mind a 100 ghoul, az Illuminatus Könyvtárban mind a 1472 kötet, a Keter feletti szintek oldalon mind a 6 szint, a 7K katalógusban mind a 4000 egyszerű SCP, az Interdimidri oldalain mind a 200 meta-dosszié, az interdimenziós oldalakon pedig mind a 100 entitás közvetlen linkkel szerepel. Az Interdimidri 101–200 blokkjához külön random térkép is tartozik.
 6. **Morzsamenü, fejléc, lábléc** – szintén a megfelelő oldalakra mutatnak, beleértve a Tanácsok, az SCP-PC, az SCP-ITEM, az SCP-GATES, az SCP-ANOMALY, az SCP-GU, az SCP-GHOUL, az Illuminatus Könyvtár, a Keter feletti szintek, a 7K katalógus, az Interdimidri és a Dimenzió szekciót.
 
-A generálás után a linkek ellenőrizhetők; a jelenlegi buildben 4587 HTML-fájlon 9 614 090 belső hivatkozás ellenőrizhető, törött hivatkozás nélkül. A fő SCP-archívumban 10039 egyedi kimenő hivatkozás szerepel.
+A generálás után a linkek ellenőrizhetők; a jelenlegi buildben 4588 HTML-fájlon 9 614 531 belső hivatkozás ellenőrizhető, törött hivatkozás nélkül. A fő SCP-archívumban 10039 egyedi kimenő hivatkozás szerepel.
 
 ## A bejegyzések szerkezete
 
@@ -526,12 +527,12 @@ SCP-GU-001–265, SCP-GHOUL-001–100 és SCP-INTERDIMIDRI-001–200 továbbra i
 külön szekciókat alkotnak, ezért a fő archívum azonosítói 001–1000 és
 1011–3010 között folytonosak.
 
-A SCP-DEVIL-dossziék 001–200 közötti törzsanyaga szintén változatlan. A 201–400
-közötti 200 új dosszié 50 félelemtémából és azok négy variánsából áll; a
-biztonsági osztályok eloszlása 24 Safe, 112 Euclid és 64 Keter. A dossziék
-megőrzik a szerepet, az idézetet, a képességeket, a tárolást, a szerződéseket és
-a kapcsolódó ördögöket. A vázlat az admin felület „Sablon” gombjával új
-bejegyzésekhez is beszúrható.
+A SCP-DEVIL-dossziék 001–400 közötti törzsanyaga változatlan. A 401–3400
+közötti 3000 új dosszié 30 félelemtémából és témánként 100 variánsból áll; a
+teljes szekció biztonsági osztály-eloszlása 971 Safe, 1417 Euclid és 1012
+Keter. A dossziék megőrzik a szerepet, az idézetet, a képességeket, a tárolást,
+a szerződéseket és a kapcsolódó ördögöket. A vázlat az admin felület „Sablon”
+gombjával új bejegyzésekhez is beszúrható.
 
 Az SCP-PC 100 dossziéja 20 témacsalád öt-öt variánsából, az SCP-ITEM,
 SCP-GATES és SCP-ANOMALY 100-100 tétele pedig 10 kategória tíz-tíz
@@ -641,7 +642,7 @@ run_admin.sh     – admin indítása
 scripts/generate_interdimidri_map.py – Interdimidri random térkép + 101–200 blokk generátor
 data/scps.json   – a 3000 SCP-dosszié forrásadatai
 data/mtf.json    – a 100 MTF-dosszié forrásadatai
-data/devils.json – a 400 SCP-DEVIL-dosszié forrásadatai
+data/devils.json – a 3400 SCP-DEVIL-dosszié forrásadatai
 data/pcs.json    – 100 SCP-PC-dosszié forrásadatai
 data/items.json  – 100 SCP-ITEM-tárgy forrásadatai
 data/gates.json  – 100 SCP-GATES-kapu forrásadatai
@@ -658,7 +659,8 @@ data/interdimensional.json – az SCP-1001–1010 és SCP-3011–3100 forrásada
 assets/          – CSS, JavaScript (app.js, mtf.js, devil.js, pc.js, item.js, gates.js, anomaly.js, gu.js, ghoul.js, library.js, scp7k.js, interdimidri.js, interdimidri-map.js, section.js), favicon
 scp/             – generált SCP-dokumentumoldalak
 mtf/             – generált MTF-index és dossziék
-devil/           – generált SCP-DEVIL-index és dossziék
+devil/           – generált SCP-DEVIL-index és 400 teljes dosszié
+devil-3k/        – generált 3000 egyszerű SCP-DEVIL katalógus
 pc/              – generált SCP-PC-index és dossziék
 item/            – generált SCP-ITEM-index és dossziék
 gates/           – generált SCP-GATES-index és dossziék
@@ -694,7 +696,7 @@ A tárolóhoz tartozó [GitHub Pages](https://docs.github.com/en/pages) oldal:
 A `.github/workflows/pages.yml` workflow minden `main` branchre történő push
 után, illetve kézi `workflow_dispatch` indításra is lefuttatja a
 `python3 build.py` generátort, a statikus kimenetet (az `scp/`, `mtf/`,
-`devil/`, `pc/`, `item/`, `gates/`, `anomaly/`, `gu/`, `ghoul/`,
+`devil/`, `devil-3k/`, `pc/`, `item/`, `gates/`, `anomaly/`, `gu/`, `ghoul/`,
 `library/`, `levels/`, `scp-7k/`, `interdimidri/`, `council/` és `dimension/`
 mappákkal együtt) a `_site/` mappába másolja, majd az `actions/deploy-pages`
 segítségével publikálja. A `.nojekyll` fájl megakadályozza, hogy a Jekyll
