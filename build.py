@@ -2464,8 +2464,7 @@ def build_interdimidri_map() -> str:
     meta = INTERDIMIDRI_MAP["meta"]
     cells = "".join(
         f'<a class="map-node map-node--{node["danger_class"].lower()}" '
-        f'href="{node["id"].lower()}.html" '
-        f'style="--x:{node["x"]};--y:{node["y"]}">'
+        f'href="{node["id"].lower()}.html">'
         f'<span class="map-node__id">{esc(node["id"])}</span>'
         f'<span class="map-node__glyph">{esc(node["glyph"])}</span>'
         f'<span class="map-node__anomaly">{esc(node["anomaly"])}</span>'
@@ -2477,13 +2476,14 @@ def build_interdimidri_map() -> str:
         f"{esc(edge['from'])} → {esc(edge['to'])}</li>"
         for edge in INTERDIMIDRI_MAP_EDGES[:24]
     )
+    map_json = json.dumps(INTERDIMIDRI_MAP, ensure_ascii=False).replace("<", "\\u003c")
     body = f"""
 <main id="tartalom">
   <section class="hero">
     <div class="wrap hero__inner">
       <p class="kicker"><img class="kicker__logo" src="../assets/scp-logo.svg" alt=""><span class="kicker__line" aria-hidden="true"></span>BELSŐ ARCHÍVUM<span class="kicker__sep">/</span>INTERDIMIDRI TÉRKÉP</p>
-      <h1 class="hero__title">Random<br> <span>anomália-térkép.</span></h1>
-      <p class="hero__lead">A 101–200-as Interdimidri-blokk 100 csomópontja, {len(INTERDIMIDRI_MAP_EDGES)} glyph-éllel és véletlenszerű anomáliákkal. Minden mező a saját dossziéjára mutat.</p>
+      <h1 class="hero__title">Rajzolt<br> <span>élő térkép.</span></h1>
+      <p class="hero__lead">A 101–200-as Interdimidri-blokk 100 csomópontja és {len(INTERDIMIDRI_MAP_EDGES)} glyph-éle valódi canvas-ra rajzolva. Föléjük folyamatosan új, véletlen glyph-pontok érkeznek, majd elhalványulnak.</p>
       <div class="hero__actions">
         <a class="button button--primary" href="index.html">Vissza az Interdimidri-jegyzékhez <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="../dimension/index.html">Dimenzió <span aria-hidden="true">→</span></a>
@@ -2501,15 +2501,15 @@ def build_interdimidri_map() -> str:
     <div class="feature-strip" aria-label="A térkép jellemzői">
       <div class="feature">
         <span class="feature__num">01</span>
-        <div><strong>Külön oldal</strong><span>A térkép nem a jegyzék, hanem önálló interdimidri/map.html oldal.</span></div>
+        <div><strong>Valóban rajzolt</strong><span>Canvas-vonalak, körök és glyph-feliratok, nem csak CSS-rács.</span></div>
       </div>
       <div class="feature">
         <span class="feature__num">02</span>
-        <div><strong>Random anomáliák</strong><span>Minden csomópontra véletlen anomália és glyph-sor került.</span></div>
+        <div><strong>Mindig új pontok</strong><span>Másodpercenként random glyph-pont jelenik meg, kapcsolódik a legközelebbi csomóponthoz, majd elhalványul.</span></div>
       </div>
       <div class="feature">
         <span class="feature__num">03</span>
-        <div><strong>Következő 100-as blokk</strong><span>A 101–200 dossziék közvetlenül erről a térképről származnak.</span></div>
+        <div><strong>Következő 100-as blokk</strong><span>A 101–200 dossziék erről a térképről származnak; a random pontok csak élő megjelenítésük.</span></div>
       </div>
     </div>
   </div>
@@ -2517,15 +2517,32 @@ def build_interdimidri_map() -> str:
   <section class="archive wrap" aria-labelledby="terkep-cim">
     <div class="section-head">
       <div>
-        <p class="eyebrow">01 / INTERDIMIDRI MAP</p>
-        <h2 id="terkep-cim">A 100 csomópont</h2>
+        <p class="eyebrow">01 / INTERDIMIDRI LIVE MAP</p>
+        <h2 id="terkep-cim">Élő random térkép</h2>
       </div>
-      <p class="section-head__note">A színek a veszélyességi osztályt, a glyph-sor az entitás beszédét jelöli. Kattints egy mezőre a dossziéhoz.</p>
+      <p class="section-head__note">A színek a veszélyességi osztályt jelölik. Az alap 100 csomópont fix, a föléjük érkező pontok minden alkalommal újak.</p>
     </div>
 
-    <div class="interdimidri-map" style="--cols:{meta['width']}">
-      {cells}
+    <div class="map-controls">
+      <button class="button button--ghost button--small" type="button" id="map-pause">Szünet</button>
+      <button class="button button--ghost button--small" type="button" id="map-clear">Pontok törlése</button>
+      <span class="map-stat">Új random pontok: <strong id="map-random-count">0</strong></span>
+      <span class="map-status" id="map-status" aria-live="polite">Az új random pontok folyamatosan jelennek meg.</span>
     </div>
+
+    <div class="map-canvas-wrap">
+      <canvas id="interdimidri-canvas" aria-label="Rajzolt Interdimidri térkép, animált random glyph-pontokkal">
+        A böngésző nem támogatja a canvas elemet; az alábbi rács a 100 csomópontot listázza.
+      </canvas>
+    </div>
+
+    <noscript>
+      <div class="interdimidri-map interdimidri-map--fallback" style="--cols:{meta['width']}">
+        {cells}
+      </div>
+    </noscript>
+
+    <script type="application/json" id="interdimidri-map-data">{map_json}</script>
 
     <div class="mtf-subsection">
       <h3>Minta glyph-élek</h3>
@@ -2536,12 +2553,13 @@ def build_interdimidri_map() -> str:
 </main>"""
 
     return shell(
-        title=f"Interdimidri random térkép // {SITE['meta']['title']}",
+        title=f"Interdimidri rajzolt élő térkép // {SITE['meta']['title']}",
         description=INTERDIMIDRI_SITE["meta"]["subtitle"],
         prefix="../",
         body=body,
         page_class="page-interdimidri-map",
         active_nav="interdimidri",
+        extra_scripts=("interdimidri-map.js",),
     )
 
 

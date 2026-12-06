@@ -382,7 +382,11 @@ def test_interdimidri_index_and_detail():
 
     map_page = client.get("/interdimidri/map.html")
     assert map_page.status_code == 200
-    assert "Random" in map_page.text
+    assert "Rajzolt" in map_page.text
+    assert "<canvas" in map_page.text
+    assert "interdimidri-map.js" in map_page.text
+    assert "interdimidri-map-data" in map_page.text
+    assert "map-random-count" in map_page.text
     assert "SCP-INTERDIMIDRI-101" in map_page.text
     assert "SCP-INTERDIMIDRI-200" in map_page.text
 
