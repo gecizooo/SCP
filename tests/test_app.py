@@ -24,6 +24,7 @@ def test_health():
     assert payload["interdimidri"] == 200
     assert payload["gu"] == 265
     assert payload["ghoul"] == 100
+    assert payload["library"] == 1472
     assert payload["council"] == 5
     assert payload["dimension"] == 100
 
@@ -523,6 +524,39 @@ def test_ghoul_api():
     last = client.get("/api/ghoul/100")
     assert last.status_code == 200
     assert last.json()["url"] == "/ghoul/scp-ghoul-100.html"
+
+
+def test_library_index_and_api():
+    response = client.get("/library/index.html")
+    assert response.status_code == 200
+    assert "ILL-0001" in response.text
+    assert "ILL-1472" in response.text
+    assert "1472" in response.text
+    assert "data-library-grid" in response.text
+    assert "library.js" in response.text
+
+    api = client.get("/api/library", params={"limit": 2000})
+    assert api.status_code == 200
+    payload = api.json()
+    assert payload["total"] == 1472
+    assert payload["count"] == 1472
+    assert payload["items"][0]["catalog"] == "ILL-0001"
+    assert payload["items"][-1]["catalog"] == "ILL-1472"
+
+    filtered = client.get("/api/library", params={"category": "okkult", "limit": 2000})
+    assert filtered.status_code == 200
+    assert filtered.json()["total"] > 0
+    assert all(item["category_key"] == "okkult" for item in filtered.json()["items"])
+
+    detail = client.get("/api/library/ILL-0001")
+    assert detail.status_code == 200
+    assert detail.json()["title"] == "Arany Könyv"
+
+
+def test_library_redirects():
+    response = client.get("/library", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/library/index.html"
 
 
 def test_council_index_and_detail():

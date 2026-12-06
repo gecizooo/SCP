@@ -5,8 +5,9 @@ Indítás:
 
 A FastAPI a generált statikus oldalakat szolgálja ki, valamint JSON API-t ad
 az SCP-, MTF-, SCP-DEVIL-, SCP-PC-, SCP-ITEM-, SCP-GATES-, SCP-ANOMALY-,
-SCP-GU-, SCP-GHOUL-, Interdimidri-, tanácsi és interdimenziós adatokhoz. Az
-oldalak újragenerálása továbbra is a build.py feladata.
+SCP-GU-, SCP-GHOUL-, Illuminatus Könyvtár-, Interdimidri-, tanácsi és
+interdimenziós adatokhoz. Az oldalak újragenerálása továbbra is a build.py
+feladata.
 """
 
 from __future__ import annotations
@@ -34,6 +35,7 @@ ANOMALY_FILE = ROOT / "data" / "anomalies.json"
 INTERDIMIDRI_FILE = ROOT / "data" / "interdimidri.json"
 GU_FILE = ROOT / "data" / "gu.json"
 GHOUL_FILE = ROOT / "data" / "ghouls.json"
+LIBRARY_FILE = ROOT / "data" / "illuminatus.json"
 COUNCIL_FILE = ROOT / "data" / "councils.json"
 DIMENSION_FILE = ROOT / "data" / "interdimensional.json"
 INDEX_FILE = ROOT / "index.html"
@@ -45,9 +47,9 @@ app = FastAPI(
     description=(
         "Az SCP Entitásarchívum, az MTF-, az SCP-DEVIL-, az SCP-PC-, az "
         "SCP-ITEM-, az SCP-GATES-, az SCP-ANOMALY-, az SCP-GU-, az "
-        "SCP-GHOUL-, az Interdimidri-, a Tanácsok és az Interdimensionális "
-        "szekció FastAPI-s kiszolgálója. A HTML-oldalak mellett JSON API is "
-        "elérhető."
+        "SCP-GHOUL-, az Illuminatus Könyvtár-, az Interdimidri-, a Tanácsok és "
+        "az Interdimensionális szekció FastAPI-s kiszolgálója. A HTML-oldalak "
+        "mellett JSON API is elérhető."
     ),
 )
 
@@ -104,6 +106,10 @@ def ghoul_data() -> dict[str, Any]:
     return _read_json(str(GHOUL_FILE), GHOUL_FILE.stat().st_mtime_ns)
 
 
+def library_data() -> dict[str, Any]:
+    return _read_json(str(LIBRARY_FILE), LIBRARY_FILE.stat().st_mtime_ns)
+
+
 def council_data() -> dict[str, Any]:
     return _read_json(str(COUNCIL_FILE), COUNCIL_FILE.stat().st_mtime_ns)
 
@@ -150,6 +156,10 @@ def gus() -> list[dict[str, Any]]:
 
 def ghouls() -> list[dict[str, Any]]:
     return ghoul_data()["ghouls"]
+
+
+def books() -> list[dict[str, Any]]:
+    return library_data()["books"]
 
 
 def councils() -> list[dict[str, Any]]:
@@ -838,6 +848,21 @@ def ghoul_page(name: str):
     return RedirectResponse(f"/ghoul/{entry['slug']}.html", status_code=307)
 
 
+@app.get("/library")
+def library_index() -> RedirectResponse:
+    return RedirectResponse("/library/index.html", status_code=307)
+
+
+@app.get("/library/")
+def library_index_slash() -> RedirectResponse:
+    return RedirectResponse("/library/index.html", status_code=307)
+
+
+@app.get("/library/index.html")
+def library_index_file() -> FileResponse:
+    return html_file(ROOT / "library" / "index.html")
+
+
 @app.get("/council")
 def council_index() -> RedirectResponse:
     return RedirectResponse("/council/index.html", status_code=307)
@@ -912,6 +937,7 @@ def api_health() -> dict[str, Any]:
         "interdimidri": len(interdimidri()),
         "gu": len(gus()),
         "ghoul": len(ghouls()),
+        "library": len(books()),
         "council": len(councils()),
         "dimension": len(dimensions()),
         "scp_updated": scp_data().get("meta", {}).get("updated", ""),
@@ -924,6 +950,7 @@ def api_health() -> dict[str, Any]:
         "interdimidri_updated": interdimidri_data().get("meta", {}).get("updated", ""),
         "gu_updated": gu_data().get("meta", {}).get("updated", ""),
         "ghoul_updated": ghoul_data().get("meta", {}).get("updated", ""),
+        "library_updated": library_data().get("meta", {}).get("updated", ""),
         "council_updated": council_data().get("meta", {}).get("updated", ""),
         "dimension_updated": dimension_data().get("meta", {}).get("updated", ""),
     }
@@ -1311,6 +1338,57 @@ def api_ghoul_detail(code: str) -> dict[str, Any]:
     if entry is None:
         raise HTTPException(status_code=404)
     return {**entry, "url": f"/ghoul/{entry['slug']}.html"}
+
+
+@app.get("/api/library")
+def api_library(
+    q: str | None = None,
+    category: str | None = None,
+    limit: int = Query(default=50, ge=1, le=2000),
+    offset: int = Query(default=0, ge=0),
+) -> dict[str, Any]:
+    query = fold(q or "")
+    category_key = (category or "").strip().casefold()
+    entries = [
+        book
+        for book in books()
+        if (not category_key or book.get("category_key") == category_key)
+        and (
+            not query
+            or query in fold(
+                " ".join(
+                    [
+                        book.get("catalog", ""), book.get("title", ""),
+                        book.get("author", ""), str(book.get("year", "")),
+                        book.get("category", ""), book.get("rarity", ""),
+                        book.get("status", ""), book.get("shelf", ""),
+                        book.get("blurb", ""),
+                    ]
+                )
+            )
+        )
+    ]
+    entries.sort(key=lambda book: book.get("order", 0))
+    total = len(entries)
+    page = entries[offset : offset + limit]
+    return {
+        "total": total,
+        "count": len(page),
+        "offset": offset,
+        "limit": limit,
+        "items": page,
+    }
+
+
+@app.get("/api/library/{catalog}")
+def api_library_detail(catalog: str) -> dict[str, Any]:
+    value = catalog.strip().casefold()
+    if value.isdigit():
+        value = f"ill-{int(value):04d}"
+    for book in books():
+        if book["catalog"].casefold() == value:
+            return book
+    raise HTTPException(status_code=404)
 
 
 @app.get("/api/council")

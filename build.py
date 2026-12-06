@@ -115,6 +115,12 @@ GHOUL_BY_CODE = {item["code"]: item for item in GHOULS}
 GHOUL_TOTAL = len(GHOULS)
 GHOUL_CLASSES = ("Safe", "Euclid", "Keter")
 
+LIBRARY_FILE = ROOT / "data" / "illuminatus.json"
+LIBRARY_SITE = json.loads(LIBRARY_FILE.read_text(encoding="utf-8"))
+BOOKS = LIBRARY_SITE["books"]
+LIBRARY_TOTAL = len(BOOKS)
+LIBRARY_CATEGORIES = tuple(dict.fromkeys(book["category"] for book in BOOKS))
+
 SECTION_CONFIGS = {
     "gates": {
         "entries": GATES,
@@ -502,6 +508,7 @@ def header(
     council_current = ' aria-current="page"' if active_nav == "council" else ""
     gu_current = ' aria-current="page"' if active_nav == "gu" else ""
     ghoul_current = ' aria-current="page"' if active_nav == "ghoul" else ""
+    library_current = ' aria-current="page"' if active_nav == "library" else ""
     interdimidri_current = ' aria-current="page"' if active_nav == "interdimidri" else ""
     dimension_current = ' aria-current="page"' if active_nav == "dimension" else ""
 
@@ -524,6 +531,7 @@ def header(
       <a class="site-nav__link" href="{prefix}council/index.html"{council_current}>Tanácsok</a>
       <a class="site-nav__link" href="{prefix}gu/index.html"{gu_current}>SCP-GU</a>
       <a class="site-nav__link" href="{prefix}ghoul/index.html"{ghoul_current}>SCP-GHOUL</a>
+      <a class="site-nav__link" href="{prefix}library/index.html"{library_current}>Könyvtár</a>
       <a class="site-nav__link" href="{prefix}interdimidri/index.html"{interdimidri_current}>Interdimidri</a>
       <a class="site-nav__link" href="{prefix}dimension/index.html"{dimension_current}>Dimenzió</a>
       {current}
@@ -541,7 +549,7 @@ def footer(prefix: str) -> str:
       <span class="site-footer__sigil" aria-hidden="true"><img src="{prefix}assets/scp-logo.svg" alt=""></span>
       <div>
         <strong>Entitásarchívum</strong>
-        <span>{TOTAL} SCP · {MTF_TOTAL} MTF · {DEVIL_TOTAL} SCP-DEVIL · {PC_TOTAL} SCP-PC · {ITEM_TOTAL} SCP-ITEM · {GATES_TOTAL} SCP-GATES · {ANOMALY_TOTAL} SCP-ANOMALY · {GU_TOTAL} SCP-GU · {GHOUL_TOTAL} SCP-GHOUL · {INTERDIMIDRI_TOTAL} Interdimidri · {COUNCIL_TOTAL} tanács · {DIMENSION_TOTAL} interdimenziós</span>
+        <span>{TOTAL} SCP · {MTF_TOTAL} MTF · {DEVIL_TOTAL} SCP-DEVIL · {PC_TOTAL} SCP-PC · {ITEM_TOTAL} SCP-ITEM · {GATES_TOTAL} SCP-GATES · {ANOMALY_TOTAL} SCP-ANOMALY · {GU_TOTAL} SCP-GU · {GHOUL_TOTAL} SCP-GHOUL · {LIBRARY_TOTAL} könyv · {INTERDIMIDRI_TOTAL} Interdimidri · {COUNCIL_TOTAL} tanács · {DIMENSION_TOTAL} interdimenziós</span>
       </div>
     </div>
     <p class="site-footer__note">Rajongói archívum. Nem hivatalos SCP Foundation- és Chainsaw Man-kiadvány.</p>
@@ -556,6 +564,7 @@ def footer(prefix: str) -> str:
       <a href="{prefix}council/index.html">Tanácsok</a>
       <a href="{prefix}gu/index.html">SCP-GU</a>
       <a href="{prefix}ghoul/index.html">SCP-GHOUL</a>
+      <a href="{prefix}library/index.html">Könyvtár</a>
       <a href="{prefix}interdimidri/index.html">Interdimidri</a>
       <a href="{prefix}dimension/index.html">Dimenzió</a>
       <a href="#top">Oldal tetejére ↑</a>
@@ -668,6 +677,7 @@ def build_index() -> str:
         <a class="button button--ghost" href="anomaly/index.html">SCP-ANOMALY <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="gu/index.html">SCP-GU <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="ghoul/index.html">SCP-GHOUL <span aria-hidden="true">→</span></a>
+        <a class="button button--ghost" href="library/index.html">Illuminatus Könyvtár <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="interdimidri/index.html">Interdimidri <span aria-hidden="true">→</span></a>
       </div>
       <dl class="stats">
@@ -702,7 +712,7 @@ def build_index() -> str:
         <p class="eyebrow">KÜLÖN SZEKCIÓK</p>
         <h2 id="szekciok-cim">Az archívum további részei</h2>
       </div>
-      <p class="section-head__note">A fő SCP-jegyzéken kívül tizenegy önálló szekció érhető el. Mindegyik saját dossziékkal és keresővel rendelkezik.</p>
+      <p class="section-head__note">A fő SCP-jegyzéken kívül tizenkettő önálló szekció érhető el. Mindegyik saját dossziékkal és keresővel rendelkezik.</p>
     </div>
     <div class="hub-grid">
       <a class="hub-card" href="mtf/index.html">
@@ -759,6 +769,12 @@ def build_index() -> str:
         <span>100 Tokyo Ghoul ihlette ghoul-, kagune- és CCG-dosszié.</span>
         <span class="hub-card__arrow" aria-hidden="true">→</span>
       </a>
+      <a class="hub-card" href="library/index.html">
+        <span class="hub-card__meta">{LIBRARY_TOTAL} kötet</span>
+        <strong>Illuminatus Könyvtár</strong>
+        <span>1472 névvel ellátott, generált könyv külön katalógusban.</span>
+        <span class="hub-card__arrow" aria-hidden="true">→</span>
+      </a>
       <a class="hub-card" href="interdimidri/index.html">
         <span class="hub-card__meta">{INTERDIMIDRI_TOTAL:02d} meta-dosszié</span>
         <strong>Interdimidri</strong>
@@ -780,7 +796,7 @@ def build_index() -> str:
         <p class="eyebrow">01 / JEGYZÉK</p>
         <h2 id="jegyzek-cim">Az összes entitás</h2>
       </div>
-      <p class="section-head__note">Válassz egy azonosítót, vagy szűrj sorozat és szöveg alapján. A kártyák teljes felülete kattintható. Az MTF, SCP-DEVIL, SCP-PC, SCP-ITEM, SCP-GATES, SCP-ANOMALY, SCP-GU, SCP-GHOUL, Interdimidri, a Tanácsok és az Interdimensionális szekció külön érhető el: <a class="meta-link" href="mtf/index.html">MTF →</a> · <a class="meta-link" href="devil/index.html">SCP-DEVIL →</a> · <a class="meta-link" href="pc/index.html">SCP-PC →</a> · <a class="meta-link" href="item/index.html">SCP-ITEM →</a> · <a class="meta-link" href="gates/index.html">SCP-GATES →</a> · <a class="meta-link" href="anomaly/index.html">SCP-ANOMALY →</a> · <a class="meta-link" href="gu/index.html">SCP-GU →</a> · <a class="meta-link" href="ghoul/index.html">SCP-GHOUL →</a> · <a class="meta-link" href="interdimidri/index.html">Interdimidri →</a> · <a class="meta-link" href="council/index.html">Tanácsok →</a> · <a class="meta-link" href="dimension/index.html">Dimenzió →</a></p>
+      <p class="section-head__note">Válassz egy azonosítót, vagy szűrj sorozat és szöveg alapján. A kártyák teljes felülete kattintható. Az MTF, SCP-DEVIL, SCP-PC, SCP-ITEM, SCP-GATES, SCP-ANOMALY, SCP-GU, SCP-GHOUL, Illuminatus Könyvtár, Interdimidri, a Tanácsok és az Interdimensionális szekció külön érhető el: <a class="meta-link" href="mtf/index.html">MTF →</a> · <a class="meta-link" href="devil/index.html">SCP-DEVIL →</a> · <a class="meta-link" href="pc/index.html">SCP-PC →</a> · <a class="meta-link" href="item/index.html">SCP-ITEM →</a> · <a class="meta-link" href="gates/index.html">SCP-GATES →</a> · <a class="meta-link" href="anomaly/index.html">SCP-ANOMALY →</a> · <a class="meta-link" href="gu/index.html">SCP-GU →</a> · <a class="meta-link" href="ghoul/index.html">SCP-GHOUL →</a> · <a class="meta-link" href="library/index.html">Könyvtár →</a> · <a class="meta-link" href="interdimidri/index.html">Interdimidri →</a> · <a class="meta-link" href="council/index.html">Tanácsok →</a> · <a class="meta-link" href="dimension/index.html">Dimenzió →</a></p>
     </div>
 
     <div class="toolbar">
@@ -2589,6 +2605,132 @@ def build_ghoul_detail(item: dict) -> str:
     return build_section_detail("ghoul", item)
 
 
+def library_card(book: dict, index: int) -> str:
+    search = " ".join(
+        [
+            book["catalog"], book["title"], book["author"], str(book["year"]),
+            book["category"], book["rarity"], book["status"], book["shelf"],
+            book["blurb"],
+        ]
+    )
+    return f"""
+      <article class="book-card" data-library-card data-category="{esc(book['category_key'])}" data-search="{esc(search)}" style="--i:{index % 12}">
+        <span class="book-card__top">
+          <span class="book-card__catalog">{esc(book['catalog'])}</span>
+          <span class="book-card__year">{book['year']}</span>
+        </span>
+        <h3 class="book-card__title">{esc(book['title'])}</h3>
+        <p class="book-card__author">{esc(book['author'])}</p>
+        <p class="book-card__meta">{esc(book['category'])} · {esc(book['rarity'])} · {esc(book['status'])}</p>
+        <p class="book-card__shelf">Jelzet: {esc(book['shelf'])}</p>
+        <p class="book-card__blurb">{esc(book['blurb'])}</p>
+      </article>"""
+
+
+def build_library_index() -> str:
+    cards = "".join(library_card(book, index) for index, book in enumerate(BOOKS))
+    category_counts = {
+        category: sum(1 for book in BOOKS if book["category"] == category)
+        for category in LIBRARY_CATEGORIES
+    }
+    chips = [
+        f'<button class="chip is-active" type="button" data-library-filter="all" aria-pressed="true">Mind <span>{LIBRARY_TOTAL}</span></button>'
+    ]
+    for category in LIBRARY_CATEGORIES:
+        key = next(book["category_key"] for book in BOOKS if book["category"] == category)
+        chips.append(
+            f'<button class="chip" type="button" data-library-filter="{key}" aria-pressed="false">{esc(category)} <span>{category_counts[category]}</span></button>'
+        )
+
+    body = f"""
+<main id="tartalom">
+  <section class="hero">
+    <div class="wrap hero__inner">
+      <p class="kicker"><img class="kicker__logo" src="../assets/scp-logo.svg" alt=""><span class="kicker__line" aria-hidden="true"></span>BELSŐ ARCHÍVUM<span class="kicker__sep">/</span>ILLUMINATUS KÖNYVTÁR</p>
+      <h1 class="hero__title">Az illuminatusok<br> <span>könyvtára.</span></h1>
+      <p class="hero__lead">{esc(LIBRARY_SITE['meta']['subtitle'])} 1472 generált cím, szerző és katalógusadat egy külön, kereshető könyvtárban.</p>
+      <div class="hero__actions">
+        <a class="button button--primary" href="#katalogus">Katalógus megnyitása <span aria-hidden="true">↓</span></a>
+        <a class="button button--ghost" href="../index.html">Vissza az SCP-archívumhoz <span aria-hidden="true">→</span></a>
+      </div>
+      <dl class="stats">
+        <div class="stats__item"><dt>Kötet</dt><dd>{LIBRARY_TOTAL}</dd></div>
+        <div class="stats__item"><dt>Kategória</dt><dd>{len(LIBRARY_CATEGORIES):02d}</dd></div>
+        <div class="stats__item"><dt>Név</dt><dd>{LIBRARY_TOTAL}</dd></div>
+        <div class="stats__item"><dt>Könyvtár</dt><dd>01</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="feature-strip" aria-label="Az Illuminatus Könyvtár jellemzői">
+      <div class="feature">
+        <span class="feature__num">01</span>
+        <div><strong>1472 névvel ellátott kötet</strong><span>Minden könyv külön címet, szerzőt és katalógusszámot kapott.</span></div>
+      </div>
+      <div class="feature">
+        <span class="feature__num">02</span>
+        <div><strong>Külön könyvtár</strong><span>Nem SCP-dossziék, hanem egy önálló, kereshető katalógus.</span></div>
+      </div>
+      <div class="feature">
+        <span class="feature__num">03</span>
+        <div><strong>Generált, fiktív anyag</strong><span>A címek, szerzők és adatok generáltak; nem valódi művek.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="archive wrap" id="katalogus" aria-labelledby="katalogus-cim">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">01 / ILLUMINATUS KATALÓGUS</p>
+        <h2 id="katalogus-cim">A könyvtár katalógusa</h2>
+      </div>
+      <p class="section-head__note">Keress címre, szerzőre, kategóriára, jelzetre vagy katalógusszámra. A kategóriák gombokkal szűrhetők.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="searchbox">
+        <svg class="searchbox__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.2 4.2"></path></svg>
+        <label class="sr-only" for="library-search">Keresés az Illuminatus Könyvtárban</label>
+        <input id="library-search" type="search" placeholder="Keresés címre, szerzőre, kategóriára…" autocomplete="off" spellcheck="false" data-library-search>
+        <kbd class="searchbox__key" aria-hidden="true">/</kbd>
+      </div>
+      <div class="chips" role="group" aria-label="Szűrés kategória szerint">
+        {"".join(chips)}
+      </div>
+    </div>
+
+    <div class="results-line">
+      <p aria-live="polite"><strong data-library-count>{LIBRARY_TOTAL}</strong> kötet megjelenítve</p>
+      <button class="text-button" type="button" data-library-reset hidden>Szűrők törlése</button>
+    </div>
+
+    <div class="library-grid" data-library-grid>
+      {cards}
+    </div>
+
+    <div class="empty-state" data-library-empty hidden>
+      <span class="empty-state__code" aria-hidden="true">0 / {LIBRARY_TOTAL}</span>
+      <h3>Nincs találat</h3>
+      <p>Próbálj másik címet, szerzőt, kategóriát, jelzetet vagy katalógusszámot.</p>
+      <button class="button button--ghost button--small" type="button" data-library-reset>Összes kötet megjelenítése</button>
+    </div>
+
+    <p class="franchise-note">{esc(LIBRARY_SITE['meta']['disclaimer'])}</p>
+  </section>
+</main>"""
+
+    return shell(
+        title=f"Illuminatus Könyvtár – {LIBRARY_TOTAL} kötet // {SITE['meta']['title']}",
+        description=LIBRARY_SITE["meta"]["subtitle"],
+        prefix="../",
+        body=body,
+        page_class="page-library-index",
+        active_nav="library",
+        extra_scripts=("library.js",),
+    )
+
+
 def build_interdimidri_index() -> str:
     return build_section_index("interdimidri")
 
@@ -3635,6 +3777,10 @@ def main() -> None:
     ghoul_codes = {item["code"] for item in GHOULS}
     if len(GHOULS) != len(ghoul_codes) or len(GHOULS) != len({item["slug"] for item in GHOULS}):
         raise SystemExit("Hiba: ismétlődő SCP-GHOUL-kód vagy -slug a data/ghouls.json fájlban.")
+    if len(BOOKS) != 1472 or len({book["title"] for book in BOOKS}) != 1472:
+        raise SystemExit("Hiba: az Illuminatus Könyvtár nem 1472 egyedi címből áll.")
+    if len({book["catalog"] for book in BOOKS}) != 1472:
+        raise SystemExit("Hiba: ismétlődő katalógusszám az Illuminatus Könyvtárban.")
     all_section_codes = (
         devil_codes | pc_codes | item_codes | gates_codes | anomaly_codes
         | interdimidri_codes | gu_codes | ghoul_codes
@@ -3724,6 +3870,11 @@ def main() -> None:
     for old in ghoul_dir.glob("*.html"):
         old.unlink()
 
+    library_dir = ROOT / "library"
+    library_dir.mkdir(exist_ok=True)
+    for old in library_dir.glob("*.html"):
+        old.unlink()
+
     council_dir = ROOT / "council"
     council_dir.mkdir(exist_ok=True)
     for old in council_dir.glob("*.html"):
@@ -3744,6 +3895,7 @@ def main() -> None:
     (anomaly_dir / "index.html").write_text(build_anomaly_index(), encoding="utf-8")
     (gu_dir / "index.html").write_text(build_gu_index(), encoding="utf-8")
     (ghoul_dir / "index.html").write_text(build_ghoul_index(), encoding="utf-8")
+    (library_dir / "index.html").write_text(build_library_index(), encoding="utf-8")
     (interdimidri_dir / "index.html").write_text(
         build_interdimidri_index(), encoding="utf-8"
     )
@@ -3816,6 +3968,7 @@ def main() -> None:
         f"1 SCP-ANOMALY-index és {ANOMALY_TOTAL} SCP-ANOMALY-dosszié, "
         f"1 SCP-GU-index és {GU_TOTAL} SCP-GU-dosszié, "
         f"1 SCP-GHOUL-index és {GHOUL_TOTAL} SCP-GHOUL-dosszié, "
+        f"1 Illuminatus Könyvtár-index és {LIBRARY_TOTAL} könyv, "
         f"1 Interdimidri-index és {INTERDIMIDRI_TOTAL} Interdimidri-dosszié, "
         f"1 tanácsindex és {COUNCIL_TOTAL} tanácsdosszié, "
         f"1 interdimenziós index és {DIMENSION_TOTAL} interdimenziós dosszié."
