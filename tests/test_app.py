@@ -23,6 +23,7 @@ def test_health():
     assert payload["anomaly"] == 100
     assert payload["interdimidri"] == 200
     assert payload["gu"] == 265
+    assert payload["ghoul"] == 100
     assert payload["council"] == 5
     assert payload["dimension"] == 100
 
@@ -474,6 +475,54 @@ def test_gu_api():
     last = client.get("/api/gu/265")
     assert last.status_code == 200
     assert last.json()["url"] == "/gu/scp-gu-265.html"
+
+
+def test_ghoul_index_and_detail():
+    response = client.get("/ghoul/index.html")
+    assert response.status_code == 200
+    assert "SCP-GHOUL-001" in response.text
+    assert "SCP-GHOUL-100" in response.text
+    assert "Ukaku" in response.text
+    assert "Aogiri" in response.text
+
+    detail = client.get("/ghoul/scp-ghoul-001.html")
+    assert detail.status_code == 200
+    assert "A vörös Ukaku" in detail.text
+    assert "Kagune-hatás" in detail.text
+    assert "RC, CCG és megjegyzések" in detail.text
+
+
+def test_ghoul_alias_redirects():
+    response = client.get("/ghoul/001", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/ghoul/scp-ghoul-001.html"
+
+    response = client.get("/ghoul/100", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/ghoul/scp-ghoul-100.html"
+
+
+def test_ghoul_api():
+    response = client.get("/api/ghoul")
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["total"] == 100
+    assert payload["limit"] == 50
+    assert payload["count"] == 50
+    assert all(item["rc_type"] and item["threat_rating"] for item in payload["items"])
+
+    filtered = client.get("/api/ghoul", params={"class": "keter"})
+    assert filtered.status_code == 200
+    assert filtered.json()["total"] == 36
+
+    detail = client.get("/api/ghoul/001")
+    assert detail.status_code == 200
+    assert detail.json()["name"] == "A vörös Ukaku"
+    assert detail.json()["url"] == "/ghoul/scp-ghoul-001.html"
+
+    last = client.get("/api/ghoul/100")
+    assert last.status_code == 200
+    assert last.json()["url"] == "/ghoul/scp-ghoul-100.html"
 
 
 def test_council_index_and_detail():

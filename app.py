@@ -5,8 +5,8 @@ Indítás:
 
 A FastAPI a generált statikus oldalakat szolgálja ki, valamint JSON API-t ad
 az SCP-, MTF-, SCP-DEVIL-, SCP-PC-, SCP-ITEM-, SCP-GATES-, SCP-ANOMALY-,
-SCP-GU-, Interdimidri-, tanácsi és interdimenziós adatokhoz. Az oldalak
-újragenerálása továbbra is a build.py feladata.
+SCP-GU-, SCP-GHOUL-, Interdimidri-, tanácsi és interdimenziós adatokhoz. Az
+oldalak újragenerálása továbbra is a build.py feladata.
 """
 
 from __future__ import annotations
@@ -33,6 +33,7 @@ GATES_FILE = ROOT / "data" / "gates.json"
 ANOMALY_FILE = ROOT / "data" / "anomalies.json"
 INTERDIMIDRI_FILE = ROOT / "data" / "interdimidri.json"
 GU_FILE = ROOT / "data" / "gu.json"
+GHOUL_FILE = ROOT / "data" / "ghouls.json"
 COUNCIL_FILE = ROOT / "data" / "councils.json"
 DIMENSION_FILE = ROOT / "data" / "interdimensional.json"
 INDEX_FILE = ROOT / "index.html"
@@ -44,8 +45,9 @@ app = FastAPI(
     description=(
         "Az SCP Entitásarchívum, az MTF-, az SCP-DEVIL-, az SCP-PC-, az "
         "SCP-ITEM-, az SCP-GATES-, az SCP-ANOMALY-, az SCP-GU-, az "
-        "Interdimidri-, a Tanácsok és az Interdimensionális szekció FastAPI-s "
-        "kiszolgálója. A HTML-oldalak mellett JSON API is elérhető."
+        "SCP-GHOUL-, az Interdimidri-, a Tanácsok és az Interdimensionális "
+        "szekció FastAPI-s kiszolgálója. A HTML-oldalak mellett JSON API is "
+        "elérhető."
     ),
 )
 
@@ -98,6 +100,10 @@ def gu_data() -> dict[str, Any]:
     return _read_json(str(GU_FILE), GU_FILE.stat().st_mtime_ns)
 
 
+def ghoul_data() -> dict[str, Any]:
+    return _read_json(str(GHOUL_FILE), GHOUL_FILE.stat().st_mtime_ns)
+
+
 def council_data() -> dict[str, Any]:
     return _read_json(str(COUNCIL_FILE), COUNCIL_FILE.stat().st_mtime_ns)
 
@@ -140,6 +146,10 @@ def interdimidri() -> list[dict[str, Any]]:
 
 def gus() -> list[dict[str, Any]]:
     return gu_data()["gus"]
+
+
+def ghouls() -> list[dict[str, Any]]:
+    return ghoul_data()["ghouls"]
 
 
 def councils() -> list[dict[str, Any]]:
@@ -241,6 +251,18 @@ def gu_by_name(value: str) -> dict[str, Any] | None:
     elif value.startswith("gu-"):
         value = f"scp-{value}"
     for item in gus():
+        if item["code"].casefold() == value or item["slug"].casefold() == value:
+            return item
+    return None
+
+
+def ghoul_by_name(value: str) -> dict[str, Any] | None:
+    value = value.strip().casefold()
+    if value.isdigit():
+        value = f"scp-ghoul-{int(value):03d}"
+    elif value.startswith("ghoul-"):
+        value = f"scp-{value}"
+    for item in ghouls():
         if item["code"].casefold() == value or item["slug"].casefold() == value:
             return item
     return None
@@ -377,6 +399,8 @@ def item_blob(entry: dict[str, Any]) -> str:
                 entry.get("gu_rank", ""),
                 entry.get("gu_path", ""),
                 entry.get("gu_chapter", ""),
+                entry.get("rc_type", ""),
+                entry.get("threat_rating", ""),
                 entry.get("danger_class", ""),
                 entry.get("status", ""),
                 *[str(paragraph) for paragraph in entry.get("description", [])],
@@ -474,6 +498,15 @@ def gu_summary(entry: dict[str, Any]) -> dict[str, Any]:
         "gu_path": entry.get("gu_path", ""),
         "gu_chapter": entry.get("gu_chapter", ""),
         "url": f"/gu/{entry['slug']}.html",
+    }
+
+
+def ghoul_summary(entry: dict[str, Any]) -> dict[str, Any]:
+    return {
+        **item_summary(entry),
+        "rc_type": entry.get("rc_type", ""),
+        "threat_rating": entry.get("threat_rating", ""),
+        "url": f"/ghoul/{entry['slug']}.html",
     }
 
 
@@ -780,6 +813,31 @@ def gu_page(name: str):
     return RedirectResponse(f"/gu/{entry['slug']}.html", status_code=307)
 
 
+@app.get("/ghoul")
+def ghoul_index() -> RedirectResponse:
+    return RedirectResponse("/ghoul/index.html", status_code=307)
+
+
+@app.get("/ghoul/")
+def ghoul_index_slash() -> RedirectResponse:
+    return RedirectResponse("/ghoul/index.html", status_code=307)
+
+
+@app.get("/ghoul/{name}")
+def ghoul_page(name: str):
+    if name == "index.html":
+        return html_file(ROOT / "ghoul" / "index.html")
+    if name.endswith(".html"):
+        entry = ghoul_by_name(name[:-5])
+        if entry is None:
+            raise HTTPException(status_code=404)
+        return html_file(ROOT / "ghoul" / f"{entry['slug']}.html")
+    entry = ghoul_by_name(name)
+    if entry is None:
+        raise HTTPException(status_code=404)
+    return RedirectResponse(f"/ghoul/{entry['slug']}.html", status_code=307)
+
+
 @app.get("/council")
 def council_index() -> RedirectResponse:
     return RedirectResponse("/council/index.html", status_code=307)
@@ -853,6 +911,7 @@ def api_health() -> dict[str, Any]:
         "anomaly": len(anomalies()),
         "interdimidri": len(interdimidri()),
         "gu": len(gus()),
+        "ghoul": len(ghouls()),
         "council": len(councils()),
         "dimension": len(dimensions()),
         "scp_updated": scp_data().get("meta", {}).get("updated", ""),
@@ -864,6 +923,7 @@ def api_health() -> dict[str, Any]:
         "anomaly_updated": anomaly_data().get("meta", {}).get("updated", ""),
         "interdimidri_updated": interdimidri_data().get("meta", {}).get("updated", ""),
         "gu_updated": gu_data().get("meta", {}).get("updated", ""),
+        "ghoul_updated": ghoul_data().get("meta", {}).get("updated", ""),
         "council_updated": council_data().get("meta", {}).get("updated", ""),
         "dimension_updated": dimension_data().get("meta", {}).get("updated", ""),
     }
@@ -1213,6 +1273,44 @@ def api_gu_detail(code: str) -> dict[str, Any]:
     if entry is None:
         raise HTTPException(status_code=404)
     return {**entry, "url": f"/gu/{entry['slug']}.html"}
+
+
+@app.get("/api/ghoul")
+def api_ghoul(
+    q: str | None = None,
+    class_filter: str | None = Query(default=None, alias="class"),
+    limit: int = Query(default=50, ge=1, le=100),
+    offset: int = Query(default=0, ge=0),
+) -> dict[str, Any]:
+    query = fold(q or "")
+    danger_class = (class_filter or "").strip().casefold()
+    entries = [
+        entry
+        for entry in ghouls()
+        if (
+            not danger_class
+            or entry.get("danger_class", "").casefold() == danger_class
+        )
+        and (not query or query in item_blob(entry))
+    ]
+    entries.sort(key=lambda entry: entry.get("order", 0))
+    total = len(entries)
+    page = entries[offset : offset + limit]
+    return {
+        "total": total,
+        "count": len(page),
+        "offset": offset,
+        "limit": limit,
+        "items": [ghoul_summary(entry) for entry in page],
+    }
+
+
+@app.get("/api/ghoul/{code}")
+def api_ghoul_detail(code: str) -> dict[str, Any]:
+    entry = ghoul_by_name(code)
+    if entry is None:
+        raise HTTPException(status_code=404)
+    return {**entry, "url": f"/ghoul/{entry['slug']}.html"}
 
 
 @app.get("/api/council")
