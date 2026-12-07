@@ -123,6 +123,13 @@ GHOUL_BY_CODE = {item["code"]: item for item in GHOULS}
 GHOUL_TOTAL = len(GHOULS)
 GHOUL_CLASSES = ("Safe", "Euclid", "Keter")
 
+SINS_FILE = ROOT / "data" / "sins.json"
+SINS_SITE = json.loads(SINS_FILE.read_text(encoding="utf-8"))
+SINS = SINS_SITE["sins"]
+SINS_BY_CODE = {item["code"]: item for item in SINS}
+SINS_TOTAL = len(SINS)
+SINS_CLASSES = ("Safe", "Euclid", "Keter")
+
 LIBRARY_FILE = ROOT / "data" / "illuminatus.json"
 LIBRARY_SITE = json.loads(LIBRARY_FILE.read_text(encoding="utf-8"))
 BOOKS = LIBRARY_SITE["books"]
@@ -352,6 +359,47 @@ SECTION_CONFIGS = {
         "page_index": "page-ghoul-index",
         "page_detail": "page-ghoul-detail",
     },
+    "sins": {
+        "entries": SINS,
+        "by_code": SINS_BY_CODE,
+        "total": SINS_TOTAL,
+        "classes": SINS_CLASSES,
+        "site": SINS_SITE,
+        "label": "SCP-SINS",
+        "nav": "sins",
+        "dir": "sins",
+        "script": "sins.js",
+        "title": "SCP Seven Deadly Sins – A Hét Főbűn világa",
+        "hero_title": "A hét főbűn<br> <span>archívuma.</span>",
+        "hero_lead": "100 karakter-, képesség- és relikvia-dosszié a The Seven Deadly Sins ihlette világból, SCP-stílusban.",
+        "feature1": ("Hét főbűn és klánok", "Főbűnök, parancsolatok, arkangyalok, szent lovagok és relikviák."),
+        "feature2": ("Képesség + hatás + korlátozás", "Minden dosszié bemutatja a képesség hatását, használatát és kockázatát."),
+        "feature3": ("Külön azonosítók", "Az SCP-SINS sorozat nem keveredik a többi szekcióval."),
+        "stats4_label": "Kategória",
+        "stats4_value": "12",
+        "eyebrow": "01 / SCP-SINS JEGYZÉK",
+        "section_title": "Az összes SCP-SINS-dosszié",
+        "section_note": "Válassz veszélyességi osztályt, vagy keress névre, kategóriára és képességre. A kártyák teljes felülete kattintható.",
+        "search_label": "Keresés az SCP-SINS archívumban",
+        "search_placeholder": "Keresés névre, kategóriára, képességre…",
+        "result_word": "dosszié",
+        "empty_word": "dossziét",
+        "empty_hint": "Próbálj másik nevet, kategóriát, képességet vagy veszélyességi osztályt.",
+        "doc_kicker": "SCP-SINS / THE SEVEN DEADLY SINS VILÁG",
+        "doc_meta_category": "Kategória",
+        "effect_title": "Képesség / hatás",
+        "usage_title": "Használat / korlátozás",
+        "notes_title": "Eredet és megjegyzések",
+        "side_aria": "Az SCP-SINS adatai",
+        "related_title": "Kapcsolódó dossziék",
+        "map_title": "Minden SCP-SINS",
+        "map_note": "Az éppen olvasott SCP-SINS-dosszié kiemelve látható.",
+        "pager_prev": "Előző SCP-SINS",
+        "pager_next": "Következő SCP-SINS",
+        "pager_archive": "Vissza az összes SCP-SINS-dossziéhoz",
+        "page_index": "page-sins-index",
+        "page_detail": "page-sins-detail",
+    },
 }
 
 SCP_PATTERN = re.compile(r"SCP-(\d{3,4})\b")
@@ -527,6 +575,7 @@ def header(
     council_current = ' aria-current="page"' if active_nav == "council" else ""
     gu_current = ' aria-current="page"' if active_nav == "gu" else ""
     ghoul_current = ' aria-current="page"' if active_nav == "ghoul" else ""
+    sins_current = ' aria-current="page"' if active_nav == "sins" else ""
     library_current = ' aria-current="page"' if active_nav == "library" else ""
     levels_current = ' aria-current="page"' if active_nav == "levels" else ""
     simple_current = ' aria-current="page"' if active_nav == "simple" else ""
@@ -552,6 +601,7 @@ def header(
       <a class="site-nav__link" href="{prefix}council/index.html"{council_current}>Tanácsok</a>
       <a class="site-nav__link" href="{prefix}gu/index.html"{gu_current}>SCP-GU</a>
       <a class="site-nav__link" href="{prefix}ghoul/index.html"{ghoul_current}>SCP-GHOUL</a>
+      <a class="site-nav__link" href="{prefix}sins/index.html"{sins_current}>SCP-SINS</a>
       <a class="site-nav__link" href="{prefix}library/index.html"{library_current}>Könyvtár</a>
       <a class="site-nav__link" href="{prefix}levels/index.html"{levels_current}>Szintek</a>
       <a class="site-nav__link" href="{prefix}scp-7k/index.html"{simple_current}>7K SCP</a>
@@ -572,7 +622,7 @@ def footer(prefix: str) -> str:
       <span class="site-footer__sigil" aria-hidden="true"><img src="{prefix}assets/scp-logo.svg" alt=""></span>
       <div>
         <strong>Entitásarchívum</strong>
-        <span>{TOTAL} teljes SCP · {SIMPLE_TOTAL} egyszerű SCP · {MTF_TOTAL} MTF · {DEVIL_TOTAL} SCP-DEVIL · {PC_TOTAL} SCP-PC · {ITEM_TOTAL} SCP-ITEM · {GATES_TOTAL} SCP-GATES · {ANOMALY_TOTAL} SCP-ANOMALY · {GU_TOTAL} SCP-GU · {GHOUL_TOTAL} SCP-GHOUL · {LIBRARY_TOTAL} könyv · {LEVELS_TOTAL} szint · {INTERDIMIDRI_TOTAL} Interdimidri · {COUNCIL_TOTAL} tanács · {DIMENSION_TOTAL} interdimenziós</span>
+        <span>{TOTAL} teljes SCP · {SIMPLE_TOTAL} egyszerű SCP · {MTF_TOTAL} MTF · {DEVIL_TOTAL} SCP-DEVIL · {PC_TOTAL} SCP-PC · {ITEM_TOTAL} SCP-ITEM · {GATES_TOTAL} SCP-GATES · {ANOMALY_TOTAL} SCP-ANOMALY · {GU_TOTAL} SCP-GU · {GHOUL_TOTAL} SCP-GHOUL · {SINS_TOTAL} SCP-SINS · {LIBRARY_TOTAL} könyv · {LEVELS_TOTAL} szint · {INTERDIMIDRI_TOTAL} Interdimidri · {COUNCIL_TOTAL} tanács · {DIMENSION_TOTAL} interdimenziós</span>
       </div>
     </div>
     <p class="site-footer__note">Rajongói archívum. Nem hivatalos SCP Foundation- és Chainsaw Man-kiadvány.</p>
@@ -587,6 +637,7 @@ def footer(prefix: str) -> str:
       <a href="{prefix}council/index.html">Tanácsok</a>
       <a href="{prefix}gu/index.html">SCP-GU</a>
       <a href="{prefix}ghoul/index.html">SCP-GHOUL</a>
+      <a href="{prefix}sins/index.html">SCP-SINS</a>
       <a href="{prefix}library/index.html">Könyvtár</a>
       <a href="{prefix}levels/index.html">Szintek</a>
       <a href="{prefix}scp-7k/index.html">7K SCP</a>
@@ -702,6 +753,7 @@ def build_index() -> str:
         <a class="button button--ghost" href="anomaly/index.html">SCP-ANOMALY <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="gu/index.html">SCP-GU <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="ghoul/index.html">SCP-GHOUL <span aria-hidden="true">→</span></a>
+        <a class="button button--ghost" href="sins/index.html">SCP-SINS <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="library/index.html">Illuminatus Könyvtár <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="levels/index.html">Keter+ szintek <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="scp-7k/index.html">7K SCP <span aria-hidden="true">→</span></a>
@@ -739,7 +791,7 @@ def build_index() -> str:
         <p class="eyebrow">KÜLÖN SZEKCIÓK</p>
         <h2 id="szekciok-cim">Az archívum további részei</h2>
       </div>
-      <p class="section-head__note">A fő SCP-jegyzéken kívül tizennégy önálló szekció érhető el. Mindegyik saját dossziékkal és keresővel rendelkezik.</p>
+      <p class="section-head__note">A fő SCP-jegyzéken kívül tizenöt önálló szekció érhető el. Mindegyik saját dossziékkal és keresővel rendelkezik.</p>
     </div>
     <div class="hub-grid">
       <a class="hub-card" href="mtf/index.html">
@@ -796,6 +848,12 @@ def build_index() -> str:
         <span>100 Tokyo Ghoul ihlette ghoul-, kagune- és CCG-dosszié.</span>
         <span class="hub-card__arrow" aria-hidden="true">→</span>
       </a>
+      <a class="hub-card" href="sins/index.html">
+        <span class="hub-card__meta">{SINS_TOTAL:02d} dosszié</span>
+        <strong>SCP-SINS</strong>
+        <span>100 The Seven Deadly Sins ihlette karakter-, képesség- és relikvia-dosszié.</span>
+        <span class="hub-card__arrow" aria-hidden="true">→</span>
+      </a>
       <a class="hub-card" href="library/index.html">
         <span class="hub-card__meta">{LIBRARY_TOTAL} kötet</span>
         <strong>Illuminatus Könyvtár</strong>
@@ -835,7 +893,7 @@ def build_index() -> str:
         <p class="eyebrow">01 / JEGYZÉK</p>
         <h2 id="jegyzek-cim">Az összes entitás</h2>
       </div>
-      <p class="section-head__note">Válassz egy azonosítót, vagy szűrj sorozat és szöveg alapján. A kártyák teljes felülete kattintható. Az MTF, SCP-DEVIL, SCP-PC, SCP-ITEM, SCP-GATES, SCP-ANOMALY, SCP-GU, SCP-GHOUL, Illuminatus Könyvtár, Keter+ szintek, 7K SCP, Interdimidri, a Tanácsok és az Interdimensionális szekció külön érhető el: <a class="meta-link" href="mtf/index.html">MTF →</a> · <a class="meta-link" href="devil/index.html">SCP-DEVIL →</a> · <a class="meta-link" href="pc/index.html">SCP-PC →</a> · <a class="meta-link" href="item/index.html">SCP-ITEM →</a> · <a class="meta-link" href="gates/index.html">SCP-GATES →</a> · <a class="meta-link" href="anomaly/index.html">SCP-ANOMALY →</a> · <a class="meta-link" href="gu/index.html">SCP-GU →</a> · <a class="meta-link" href="ghoul/index.html">SCP-GHOUL →</a> · <a class="meta-link" href="library/index.html">Könyvtár →</a> · <a class="meta-link" href="levels/index.html">Szintek →</a> · <a class="meta-link" href="scp-7k/index.html">7K SCP →</a> · <a class="meta-link" href="interdimidri/index.html">Interdimidri →</a> · <a class="meta-link" href="council/index.html">Tanácsok →</a> · <a class="meta-link" href="dimension/index.html">Dimenzió →</a></p>
+      <p class="section-head__note">Válassz egy azonosítót, vagy szűrj sorozat és szöveg alapján. A kártyák teljes felülete kattintható. Az MTF, SCP-DEVIL, SCP-PC, SCP-ITEM, SCP-GATES, SCP-ANOMALY, SCP-GU, SCP-GHOUL, SCP-SINS, Illuminatus Könyvtár, Keter+ szintek, 7K SCP, Interdimidri, a Tanácsok és az Interdimensionális szekció külön érhető el: <a class="meta-link" href="mtf/index.html">MTF →</a> · <a class="meta-link" href="devil/index.html">SCP-DEVIL →</a> · <a class="meta-link" href="pc/index.html">SCP-PC →</a> · <a class="meta-link" href="item/index.html">SCP-ITEM →</a> · <a class="meta-link" href="gates/index.html">SCP-GATES →</a> · <a class="meta-link" href="anomaly/index.html">SCP-ANOMALY →</a> · <a class="meta-link" href="gu/index.html">SCP-GU →</a> · <a class="meta-link" href="ghoul/index.html">SCP-GHOUL →</a> · <a class="meta-link" href="sins/index.html">SCP-SINS →</a> · <a class="meta-link" href="library/index.html">Könyvtár →</a> · <a class="meta-link" href="levels/index.html">Szintek →</a> · <a class="meta-link" href="scp-7k/index.html">7K SCP →</a> · <a class="meta-link" href="interdimidri/index.html">Interdimidri →</a> · <a class="meta-link" href="council/index.html">Tanácsok →</a> · <a class="meta-link" href="dimension/index.html">Dimenzió →</a></p>
     </div>
 
     <div class="toolbar">
@@ -2850,6 +2908,14 @@ def build_ghoul_detail(item: dict) -> str:
     return build_section_detail("ghoul", item)
 
 
+def build_sins_index() -> str:
+    return build_section_index("sins")
+
+
+def build_sins_detail(item: dict) -> str:
+    return build_section_detail("sins", item)
+
+
 def library_card(book: dict, index: int) -> str:
     search = " ".join(
         [
@@ -4229,6 +4295,9 @@ def main() -> None:
     ghoul_codes = {item["code"] for item in GHOULS}
     if len(GHOULS) != len(ghoul_codes) or len(GHOULS) != len({item["slug"] for item in GHOULS}):
         raise SystemExit("Hiba: ismétlődő SCP-GHOUL-kód vagy -slug a data/ghouls.json fájlban.")
+    sins_codes = {item["code"] for item in SINS}
+    if len(SINS) != len(sins_codes) or len(SINS) != len({item["slug"] for item in SINS}):
+        raise SystemExit("Hiba: ismétlődő SCP-SINS-kód vagy -slug a data/sins.json fájlban.")
     if len(BOOKS) != 1472 or len({book["title"] for book in BOOKS}) != 1472:
         raise SystemExit("Hiba: az Illuminatus Könyvtár nem 1472 egyedi címből áll.")
     if len({book["catalog"] for book in BOOKS}) != 1472:
@@ -4243,7 +4312,7 @@ def main() -> None:
         raise SystemExit("Hiba: ismétlődő SCP-7K cím a data/simple_scps.json fájlban.")
     all_section_codes = (
         devil_codes | pc_codes | item_codes | gates_codes | anomaly_codes
-        | interdimidri_codes | gu_codes | ghoul_codes
+        | interdimidri_codes | gu_codes | ghoul_codes | sins_codes
     )
     for codes, label in (
         (gates_codes, "SCP-GATES"),
@@ -4251,6 +4320,7 @@ def main() -> None:
         (interdimidri_codes, "SCP-INTERDIMIDRI"),
         (gu_codes, "SCP-GU"),
         (ghoul_codes, "SCP-GHOUL"),
+        (sins_codes, "SCP-SINS"),
     ):
         if codes & (all_section_codes - codes):
             raise SystemExit(f"Hiba: a(z) {label} kódok átfednek más külön szekciókkal.")
@@ -4260,6 +4330,7 @@ def main() -> None:
         (INTERDIMIDRI, interdimidri_codes, "SCP-INTERDIMIDRI"),
         (GUS, gu_codes, "SCP-GU"),
         (GHOULS, ghoul_codes, "SCP-GHOUL"),
+        (SINS, sins_codes, "SCP-SINS"),
     ):
         for item in entries:
             for ref in item.get("related", []):
@@ -4340,6 +4411,11 @@ def main() -> None:
     for old in ghoul_dir.glob("*.html"):
         old.unlink()
 
+    sins_dir = ROOT / "sins"
+    sins_dir.mkdir(exist_ok=True)
+    for old in sins_dir.glob("*.html"):
+        old.unlink()
+
     library_dir = ROOT / "library"
     library_dir.mkdir(exist_ok=True)
     for old in library_dir.glob("*.html"):
@@ -4377,6 +4453,7 @@ def main() -> None:
     (anomaly_dir / "index.html").write_text(build_anomaly_index(), encoding="utf-8")
     (gu_dir / "index.html").write_text(build_gu_index(), encoding="utf-8")
     (ghoul_dir / "index.html").write_text(build_ghoul_index(), encoding="utf-8")
+    (sins_dir / "index.html").write_text(build_sins_index(), encoding="utf-8")
     (library_dir / "index.html").write_text(build_library_index(), encoding="utf-8")
     (levels_dir / "index.html").write_text(build_levels_index(), encoding="utf-8")
     (simple_dir / "index.html").write_text(build_simple_index(), encoding="utf-8")
@@ -4429,6 +4506,10 @@ def main() -> None:
         (ghoul_dir / f"{item['slug']}.html").write_text(
             build_ghoul_detail(item), encoding="utf-8"
         )
+    for item in SINS:
+        (sins_dir / f"{item['slug']}.html").write_text(
+            build_sins_detail(item), encoding="utf-8"
+        )
     for item in INTERDIMIDRI:
         (interdimidri_dir / f"{item['slug']}.html").write_text(
             build_interdimidri_detail(item), encoding="utf-8"
@@ -4454,6 +4535,7 @@ def main() -> None:
         f"1 SCP-ANOMALY-index és {ANOMALY_TOTAL} SCP-ANOMALY-dosszié, "
         f"1 SCP-GU-index és {GU_TOTAL} SCP-GU-dosszié, "
         f"1 SCP-GHOUL-index és {GHOUL_TOTAL} SCP-GHOUL-dosszié, "
+        f"1 SCP-SINS-index és {SINS_TOTAL} SCP-SINS-dosszié, "
         f"1 Illuminatus Könyvtár-index és {LIBRARY_TOTAL} könyv, "
         f"1 Keter feletti szintoldal és {LEVELS_TOTAL} szint, "
         f"1 SCP-7K-katalógus és {SIMPLE_TOTAL} egyszerű SCP, "

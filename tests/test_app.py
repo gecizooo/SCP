@@ -24,6 +24,7 @@ def test_health():
     assert payload["interdimidri"] == 200
     assert payload["gu"] == 265
     assert payload["ghoul"] == 100
+    assert payload["sins"] == 100
     assert payload["library"] == 1472
     assert payload["levels"] == 6
     assert payload["simple_scps"] == 4000
@@ -550,6 +551,53 @@ def test_ghoul_api():
     last = client.get("/api/ghoul/100")
     assert last.status_code == 200
     assert last.json()["url"] == "/ghoul/scp-ghoul-100.html"
+
+
+def test_sins_index_and_detail():
+    response = client.get("/sins/index.html")
+    assert response.status_code == 200
+    assert "SCP-SINS-001" in response.text
+    assert "SCP-SINS-100" in response.text
+    assert "Meliodas" in response.text
+    assert "Full Counter" in response.text
+
+    detail = client.get("/sins/scp-sins-001.html")
+    assert detail.status_code == 200
+    assert "Meliodas, a Harag Sárkánya" in detail.text
+    assert "Képesség / hatás" in detail.text
+    assert "Használat / korlátozás" in detail.text
+
+
+def test_sins_alias_redirects():
+    response = client.get("/sins/001", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/sins/scp-sins-001.html"
+
+    response = client.get("/sins/100", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/sins/scp-sins-100.html"
+
+
+def test_sins_api():
+    response = client.get("/api/sins")
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["total"] == 100
+    assert payload["count"] == 50
+    assert all(item["category"] for item in payload["items"])
+
+    filtered = client.get("/api/sins", params={"class": "keter"})
+    assert filtered.status_code == 200
+    assert filtered.json()["total"] == 43
+
+    detail = client.get("/api/sins/001")
+    assert detail.status_code == 200
+    assert detail.json()["name"] == "Meliodas, a Harag Sárkánya"
+    assert detail.json()["url"] == "/sins/scp-sins-001.html"
+
+    last = client.get("/api/sins/100")
+    assert last.status_code == 200
+    assert last.json()["url"] == "/sins/scp-sins-100.html"
 
 
 def test_library_index_and_api():

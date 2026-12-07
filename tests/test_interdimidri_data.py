@@ -26,6 +26,7 @@ def other_codes() -> set[str]:
         ("devils.json", "devils"),
         ("pcs.json", "pcs"),
         ("items.json", "items"),
+        ("sins.json", "sins"),
         ("gates.json", "gates"),
         ("anomalies.json", "anomalies"),
         ("interdimensional.json", "scps"),

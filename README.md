@@ -1,6 +1,6 @@
 # SCP Entitásarchívum
 
-Statikus, teljesen összelinkelt HTML-archívum 3000 teljes SCP-dossziéhoz, 4000 egyszerű SCP-katalógusbejegyzéshez (összesen 7000 SCP), 100 mobilis feladatcsoporthoz, 3400 SCP-DEVIL-bejegyzéshez (400 teljes dosszié + 3000 egyszerű katalógus), 100 SCP-PC-dossziéhoz, 10000 SCP-ITEM-bejegyzéshez (100 teljes dosszié + 9900 egyszerű katalógus), 100 SCP-GATES-kapuhoz, 100 SCP-ANOMALY-jelenséghez, 265 SCP-GU-dossziéhoz, 100 SCP-GHOUL-dossziéhoz, 1472 Illuminatus-kötethez, 6 Keter feletti szinthez, 200 Interdimidri-meta-dossziéhoz, öt külön tanácshoz és 100 interdimenziós entitáshoz.
+Statikus, teljesen összelinkelt HTML-archívum 3000 teljes SCP-dossziéhoz, 4000 egyszerű SCP-katalógusbejegyzéshez (összesen 7000 SCP), 100 mobilis feladatcsoporthoz, 3400 SCP-DEVIL-bejegyzéshez (400 teljes dosszié + 3000 egyszerű katalógus), 100 SCP-PC-dossziéhoz, 10000 SCP-ITEM-bejegyzéshez (100 teljes dosszié + 9900 egyszerű katalógus), 100 SCP-GATES-kapuhoz, 100 SCP-ANOMALY-jelenséghez, 265 SCP-GU-dossziéhoz, 100 SCP-GHOUL-dossziéhoz, 100 SCP-SINS-dossziéhoz, 1472 Illuminatus-kötethez, 6 Keter feletti szinthez, 200 Interdimidri-meta-dossziéhoz, öt külön tanácshoz és 100 interdimenziós entitáshoz.
 
 ## Mit tartalmaz?
 
@@ -24,6 +24,8 @@ Statikus, teljesen összelinkelt HTML-archívum 3000 teljes SCP-dossziéhoz, 400
 - **`gu/<kod>.html`** – 265 önálló SCP-GU-dosszié.
 - **`ghoul/index.html`** – a 100 Tokyo Ghoul ihlette ghoul-, kagune- és CCG-dosszié áttekintője.
 - **`ghoul/<kod>.html`** – 100 önálló SCP-GHOUL-dosszié.
+- **`sins/index.html`** – a 100 The Seven Deadly Sins ihlette karakter-, képesség- és relikvia-dosszié áttekintője.
+- **`sins/<kod>.html`** – 100 önálló SCP-SINS-dosszié.
 - **`library/index.html`** – az Illuminatus Könyvtár 1472 névvel ellátott, generált kötetének katalógusa.
 - **`levels/index.html`** – a Keter feletti szintek: Fidra, Didra, Sidra, Asidra, Kadria, Daria, külön magyarázattal.
 - **`scp-7k/index.html`** – 4000 egyszerű SCP kereshető katalógusa (SCP-3101–7100), a 3000 teljes dosszié mellett.
@@ -47,6 +49,7 @@ Statikus, teljesen összelinkelt HTML-archívum 3000 teljes SCP-dossziéhoz, 400
 - **`assets/anomaly.js`** – az SCP-ANOMALY-index keresése és szűrése.
 - **`assets/gu.js`** – az SCP-GU-index keresése és szűrése.
 - **`assets/ghoul.js`** – az SCP-GHOUL-index keresése és szűrése.
+- **`assets/sins.js`** – az SCP-SINS-index keresése és szűrése.
 - **`assets/library.js`** – az Illuminatus Könyvtár keresése és kategóriaszűrése.
 - **`assets/scp7k.js`** – a 7K SCP-katalógus keresése és osztályszűrése.
 - **`assets/interdimidri.js`** – az Interdimidri-index keresése és szűrése.
@@ -61,6 +64,7 @@ Statikus, teljesen összelinkelt HTML-archívum 3000 teljes SCP-dossziéhoz, 400
 - **`data/anomalies.json`** – 100 SCP-ANOMALY-jelenség forrásfájlja.
 - **`data/gu.json`** – 265 SCP-GU-dosszié, a wiki Gu-listájából származó nevekkel és rank/path adatokkal.
 - **`data/ghouls.json`** – 100 Tokyo Ghoul ihlette SCP-GHOUL-dosszié.
+- **`data/sins.json`** – 100 The Seven Deadly Sins ihlette SCP-SINS-dosszié.
 - **`data/illuminatus.json`** – 1472 generált kötet az Illuminatus Könyvtárhoz.
 - **`data/levels.json`** – a 6 Keter feletti szint (Fidra–Daria) leírása.
 - **`data/simple_scps.json`** – 4000 egyszerű SCP (3101–7100) katalógusadatai.
@@ -247,6 +251,26 @@ kiméra, Kakuja, Quinx, CCG Quinque és Aogiri Tree.
 - API: `/api/ghoul`, `/api/ghoul/100`
 - a szövegek saját, nem hivatalos SCP-értelmezések; Tokyo Ghoul © Sui Ishida
 
+## SCP-SINS szekció
+
+A `sins/index.html` 100 önálló, `SCP-SINS-001`–`SCP-SINS-100` azonosítójú
+**The Seven Deadly Sins (Nanatsu no Taizai) ihlette** dossziét tartalmaz.
+A szekció a hét főbűnt, a Tíz Parancsolatot, a négy arkangyalt, a Szent
+Lovagokat, a Szent Kincseket, a démoni és istennői képességeket, a tündér- és
+óriáserőket, a tiltott mágiákat, az isteni erőket és a kombinált technikákat
+dolgozza fel.
+
+- osztályeloszlás: **17 Safe, 40 Euclid és 43 Keter**
+- 12 kategória: főbűn, parancsolat, arkangyal, szent lovag, szent kincs,
+  démoni képesség, istennői képesség, tündér képesség, óriás képesség,
+  tiltott mágia, isteni erő és kombinált technika
+- minden dosszié mutatja a képességet, a hatást, a használat korlátait és a
+  veszélyességi osztályt
+- saját kereső, Safe / Euclid / Keter szűrő, kategória- és képességkeresés
+- API: `/api/sins`, `/api/sins/100`
+- a szövegek saját, nem hivatalos SCP-értelmezések; The Seven Deadly Sins /
+  Nanatsu no Taizai © Nakaba Suzuki
+
 ## Illuminatus Könyvtár
 
 A `library/index.html` egy **külön, nem SCP-dossziés könyvtár**: 1472 generált
@@ -362,6 +386,7 @@ Ezután:
 - <http://localhost:9000/anomaly/index.html> – SCP-ANOMALY-index
 - <http://localhost:9000/gu/index.html> – SCP-GU-index
 - <http://localhost:9000/ghoul/index.html> – SCP-GHOUL-index
+- <http://localhost:9000/sins/index.html> – SCP-SINS-index
 - <http://localhost:9000/library/index.html> – Illuminatus Könyvtár
 - <http://localhost:9000/levels/index.html> – Keter feletti szintek
 - <http://localhost:9000/scp-7k/index.html> – 7000 SCP katalógus
@@ -374,8 +399,8 @@ Ezután:
 Rövid címek is működnek: a `/scp/001` átirányít a `scp-001.html` oldalra,
 a `/mtf/Lexicon-1` pedig a `lexicon-1.html` dossziéra. A `/mtf`, `/devil`,
 `/devil-3k`, `/pc`, `/item`, `/item-10k`, `/gates`, `/anomaly`, `/gu`,
-`/ghoul`, `/library`, `/levels`, `/scp-7k`, `/interdimidri`, `/council` és
-`/dimension` cím a megfelelő `index.html` oldalra irányít. A `/council/O3` a `council/o3.html`,
+`/ghoul`, `/sins`, `/library`, `/levels`, `/scp-7k`, `/interdimidri`,
+`/council` és `/dimension` cím a megfelelő `index.html` oldalra irányít. A `/council/O3` a `council/o3.html`,
 a `/dimension/1001`, a `/dimension/3011` és a `/dimension/3100` pedig a
 megfelelő `dimension/scp-XXXX.html` oldalra mutat. A `/pc/001` és a `/pc/100`
 az `scp-pc-001.html`, illetve az `scp-pc-100.html` dossziéra mutat. Az
@@ -386,7 +411,8 @@ az `scp-pc-001.html`, illetve az `scp-pc-100.html` dossziéra mutat. Az
 `/anomaly/001` és `/anomaly/100` ugyanígy a saját szekciójuk dossziéjára
 mutatnak. A `/gu/001` és `/gu/265` az első, illetve az utolsó Gu-dossziéra
 vezet. A `/ghoul/001` és `/ghoul/100` az első és az utolsó ghoul-dossziéra
-mutat. Az `/interdimidri/001` és `/interdimidri/200` az első és az utolsó
+mutat, a `/sins/001` és `/sins/100` pedig az első és az utolsó SCP-SINS-
+dossziéra. Az `/interdimidri/001` és `/interdimidri/200` az első és az utolsó
 meta-dossziéra, az `/interdimidri/map.html` pedig a külön random térképre mutat.
 
 Fontosabb API-végpontok:
@@ -416,6 +442,8 @@ Fontosabb API-végpontok:
 | `GET /api/gu/265` | A Thieves Den dossziéja |
 | `GET /api/ghoul` | SCP-GHOUL-keresés: `q`, `class`, `limit`, `offset` |
 | `GET /api/ghoul/100` | A századik ghoul-dosszié |
+| `GET /api/sins` | SCP-SINS-keresés: `q`, `class`, `limit`, `offset` |
+| `GET /api/sins/100` | A századik SCP-SINS-dosszié |
 | `GET /api/library` | Illuminatus-könyvkeresés: `q`, `category`, `limit`, `offset` |
 | `GET /api/library/ILL-0001` | Az első könyv katalógusrekordja |
 | `GET /api/levels` | A hat Keter feletti szint |
@@ -504,10 +532,10 @@ A generátor minden szinten külön oldalra mutató hivatkozásokat készít:
 2. **Szövegen belüli hivatkozások** – a `description` és `bullets` mezőkben szereplő összes `SCP-XXX` automatikusan a megfelelő dokumentumra linkel. Az SCP-1001–1010 és SCP-3011–3100 az interdimenziós szekcióba mutat.
 3. **Kimenő és bejövő hivatkozások** – a részoldal oldalsávja kiszámolja, mely dokumentumokra hivatkozik az adott bejegyzés, és melyek hivatkoznak rá vissza.
 4. **Előző / következő dokumentum** – minden oldal alján lapozható; ez a Tanácsok, az SCP-PC, az SCP-ITEM, az SCP-GATES, az SCP-ANOMALY, az SCP-GU, az SCP-GHOUL, az Interdimidri és az Interdimensionális szekció dossziéira is igaz.
-5. **Archívumtérkép** – a fő SCP-részoldalakon mind a 3000 azonosító, a tanácsoldalakon mind az öt tanács, az SCP-PC / SCP-GATES / SCP-ANOMALY oldalakon mind a 100 saját tétel, az SCP-ITEM oldalakon mind a 100 teljes tárgy, az SCP-ITEM-10K katalógusban mind a 9900 egyszerű tárgy, az SCP-DEVIL oldalakon mind a 400 teljes ördög, a SCP-DEVIL-3K katalógusban mind a 3000 egyszerű ördög, az SCP-GU oldalain mind a 265 Gu, az SCP-GHOUL oldalain mind a 100 ghoul, az Illuminatus Könyvtárban mind a 1472 kötet, a Keter feletti szintek oldalon mind a 6 szint, a 7K katalógusban mind a 4000 egyszerű SCP, az Interdimidri oldalain mind a 200 meta-dosszié, az interdimenziós oldalakon pedig mind a 100 entitás közvetlen linkkel szerepel. Az Interdimidri 101–200 blokkjához külön random térkép is tartozik.
+5. **Archívumtérkép** – a fő SCP-részoldalakon mind a 3000 azonosító, a tanácsoldalakon mind az öt tanács, az SCP-PC / SCP-GATES / SCP-ANOMALY oldalakon mind a 100 saját tétel, az SCP-ITEM oldalakon mind a 100 teljes tárgy, az SCP-ITEM-10K katalógusban mind a 9900 egyszerű tárgy, az SCP-DEVIL oldalakon mind a 400 teljes ördög, a SCP-DEVIL-3K katalógusban mind a 3000 egyszerű ördög, az SCP-GU oldalain mind a 265 Gu, az SCP-GHOUL oldalain mind a 100 ghoul, az SCP-SINS oldalain mind a 100 dosszié, az Illuminatus Könyvtárban mind a 1472 kötet, a Keter feletti szintek oldalon mind a 6 szint, a 7K katalógusban mind a 4000 egyszerű SCP, az Interdimidri oldalain mind a 200 meta-dosszié, az interdimenziós oldalakon pedig mind a 100 entitás közvetlen linkkel szerepel. Az Interdimidri 101–200 blokkjához külön random térkép is tartozik.
 6. **Morzsamenü, fejléc, lábléc** – szintén a megfelelő oldalakra mutatnak, beleértve a Tanácsok, az SCP-PC, az SCP-ITEM, az SCP-GATES, az SCP-ANOMALY, az SCP-GU, az SCP-GHOUL, az Illuminatus Könyvtár, a Keter feletti szintek, a 7K katalógus, az Interdimidri és a Dimenzió szekciót.
 
-A generálás után a linkek ellenőrizhetők; a jelenlegi buildben 4589 HTML-fájlon 9 614 672 belső hivatkozás ellenőrizhető, törött hivatkozás nélkül. A fő SCP-archívumban 10039 egyedi kimenő hivatkozás szerepel.
+A generálás után a linkek ellenőrizhetők; a jelenlegi buildben 4690 HTML-fájlon 9 638 695 belső hivatkozás ellenőrizhető, törött hivatkozás nélkül. A fő SCP-archívumban 10039 egyedi kimenő hivatkozás szerepel.
 
 ## A bejegyzések szerkezete
 
@@ -530,7 +558,8 @@ naplórészt, valamint automatikusan linkelt kapcsolódó dokumentumokat tartalm
 Az új bejegyzések osztályeloszlása: 500 Safe, 900 Euclid, 500 Keter, 60 Thaumiel
 és 40 Apollyon. Az SCP-1001–1010, SCP-3011–3100, SCP-PC-001–100,
 SCP-ITEM-001–10000, SCP-GATES-001–100, SCP-ANOMALY-001–100,
-SCP-GU-001–265, SCP-GHOUL-001–100 és SCP-INTERDIMIDRI-001–200 továbbra is
+SCP-GU-001–265, SCP-GHOUL-001–100, SCP-SINS-001–100 és
+SCP-INTERDIMIDRI-001–200 továbbra is
 külön szekciókat alkotnak, ezért a fő archívum azonosítói 001–1000 és
 1011–3010 között folytonosak.
 
@@ -576,7 +605,7 @@ fájlt, és vegyél fel egy új elemet a `scps` tömbbe:
 
 > Az SCP-1001–1010, SCP-3011–3100, SCP-PC-001–100, SCP-ITEM-001–10000,
 > SCP-GATES-001–100, SCP-ANOMALY-001–100, SCP-GU-001–265,
-> SCP-GHOUL-001–100 és SCP-INTERDIMIDRI-001–200 azonosítók külön
+> SCP-GHOUL-001–100, SCP-SINS-001–100 és SCP-INTERDIMIDRI-001–200 azonosítók külön
 > szekciókhoz tartoznak, ezért új fő archívumi bejegyzéshez használj 3101-es
 > vagy annál nagyobb azonosítót.
 
@@ -597,6 +626,7 @@ A generátor:
 - újragenerálja az SCP-GATES- és SCP-ANOMALY-indexeket, összesen 200 dossziéval a `data/gates.json` és `data/anomalies.json` alapján,
 - újragenerálja az SCP-GU-indexet és mind a 265 Gu-dossziét a `data/gu.json` alapján,
 - újragenerálja az SCP-GHOUL-indexet és mind a 100 ghoul-dossziét a `data/ghouls.json` alapján,
+- újragenerálja az SCP-SINS-indexet és mind a 100 dossziét a `data/sins.json` alapján,
 - újragenerálja az Illuminatus Könyvtár katalógusát a `data/illuminatus.json` alapján,
 - újragenerálja a Keter feletti szintek oldalát a `data/levels.json` alapján,
 - újragenerálja a 7K SCP-katalógust a `data/simple_scps.json` alapján,
@@ -616,6 +646,7 @@ Az azonosító három- vagy négyjegyű, csupa szám legyen. A címek és a szö
 - **SCP-ANOMALY-tartalom:** `data/anomalies.json` – 100 vegyes jelenség.
 - **SCP-GU-tartalom:** `data/gu.json` – 265 Gu, a wiki Gu-listája alapján.
 - **SCP-GHOUL-tartalom:** `data/ghouls.json` – 100 Tokyo Ghoul ihlette dosszié.
+- **SCP-SINS-tartalom:** `data/sins.json` – 100 The Seven Deadly Sins ihlette dosszié.
 - **Illuminatus Könyvtár:** `data/illuminatus.json` – 1472 generált kötet.
 - **Keter feletti szintek:** `data/levels.json` – Fidra–Daria, 6 szint.
 - **SCP-7K:** `data/simple_scps.json` – 4000 egyszerű SCP.
@@ -631,6 +662,7 @@ Az azonosító három- vagy négyjegyű, csupa szám legyen. A címek és a szö
 - **SCP-ANOMALY-keresés viselkedése:** `assets/anomaly.js`.
 - **SCP-GU-keresés viselkedése:** `assets/gu.js`.
 - **SCP-GHOUL-keresés viselkedése:** `assets/ghoul.js`.
+- **SCP-SINS-keresés viselkedése:** `assets/sins.js`.
 - **Illuminatus Könyvtár keresése:** `assets/library.js`.
 - **Interdimidri-keresés viselkedése:** `assets/interdimidri.js`.
 - **API és FastAPI oldalak:** `app.py`.
@@ -656,6 +688,7 @@ data/gates.json  – 100 SCP-GATES-kapu forrásadatai
 data/anomalies.json – 100 SCP-ANOMALY-jelenség forrásadatai
 data/gu.json     – 265 SCP-GU-dosszié forrásadatai
 data/ghouls.json – 100 SCP-GHOUL-dosszié forrásadatai
+data/sins.json   – 100 SCP-SINS-dosszié forrásadatai
 data/illuminatus.json – 1472 Illuminatus-kötet forrásadatai
 data/levels.json – a 6 Keter feletti szint forrásadatai
 data/simple_scps.json – 4000 egyszerű SCP katalógusadatai
@@ -663,7 +696,7 @@ data/interdimidri.json – 200 Interdimidri-meta-dosszié forrásadatai
 data/interdimidri_map.json – a random térkép csomópontjai és élei
 data/councils.json – az öt tanács forrásadatai
 data/interdimensional.json – az SCP-1001–1010 és SCP-3011–3100 forrásadatai
-assets/          – CSS, JavaScript (app.js, mtf.js, devil.js, devil3k.js, pc.js, item.js, item10k.js, gates.js, anomaly.js, gu.js, ghoul.js, library.js, scp7k.js, interdimidri.js, interdimidri-map.js, section.js), favicon
+assets/          – CSS, JavaScript (app.js, mtf.js, devil.js, devil3k.js, pc.js, item.js, item10k.js, gates.js, anomaly.js, gu.js, ghoul.js, sins.js, library.js, scp7k.js, interdimidri.js, interdimidri-map.js, section.js), favicon
 scp/             – generált SCP-dokumentumoldalak
 mtf/             – generált MTF-index és dossziék
 devil/           – generált SCP-DEVIL-index és 400 teljes dosszié
@@ -675,6 +708,7 @@ gates/           – generált SCP-GATES-index és dossziék
 anomaly/         – generált SCP-ANOMALY-index és dossziék
 gu/              – generált SCP-GU-index és 265 dosszié
 ghoul/           – generált SCP-GHOUL-index és 100 dosszié
+sins/            – generált SCP-SINS-index és 100 dosszié
 library/         – generált Illuminatus Könyvtár-katalógus, 1472 kötettel
 levels/          – generált Keter feletti szintek oldal, 6 szinttel
 scp-7k/          – generált 7K SCP-katalógus, 4000 egyszerű bejegyzéssel
@@ -705,7 +739,7 @@ A `.github/workflows/pages.yml` workflow minden `main` branchre történő push
 után, illetve kézi `workflow_dispatch` indításra is lefuttatja a
 `python3 build.py` generátort, a statikus kimenetet (az `scp/`, `mtf/`,
 `devil/`, `devil-3k/`, `pc/`, `item/`, `item-10k/`, `gates/`, `anomaly/`, `gu/`, `ghoul/`,
-`library/`, `levels/`, `scp-7k/`, `interdimidri/`, `council/` és `dimension/`
+`sins/`, `library/`, `levels/`, `scp-7k/`, `interdimidri/`, `council/` és `dimension/`
 mappákkal együtt) a `_site/` mappába másolja, majd az `actions/deploy-pages`
 segítségével publikálja. A `.nojekyll` fájl megakadályozza, hogy a Jekyll
 feldolgozza a generált könyvtárakat.
