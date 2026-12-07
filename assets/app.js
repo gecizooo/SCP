@@ -235,4 +235,45 @@
     window.addEventListener("scroll", requestUpdate, { passive: true });
     window.addEventListener("resize", requestUpdate);
   }
+
+  /* ------------------------------------------------------------------------
+     Fejléc: SCP-szekciók legördülő menü
+     ------------------------------------------------------------------------ */
+
+  const navDropdowns = $$("[data-nav-dropdown]");
+
+  navDropdowns.forEach((dropdown) => {
+    dropdown.addEventListener("toggle", () => {
+      if (!dropdown.open) return;
+      navDropdowns.forEach((other) => {
+        if (other !== dropdown) other.open = false;
+      });
+    });
+    dropdown.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        dropdown.open = false;
+      });
+    });
+  });
+
+  document.addEventListener("click", (event) => {
+    navDropdowns.forEach((dropdown) => {
+      if (
+        dropdown.open &&
+        event.target instanceof Node &&
+        !dropdown.contains(event.target)
+      ) {
+        dropdown.open = false;
+      }
+    });
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+    navDropdowns.forEach((dropdown) => {
+      if (!dropdown.open) return;
+      dropdown.open = false;
+      dropdown.querySelector("summary")?.focus();
+    });
+  });
 })();

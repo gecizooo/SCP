@@ -560,9 +560,9 @@ A generátor minden szinten külön oldalra mutató hivatkozásokat készít:
 3. **Kimenő és bejövő hivatkozások** – a részoldal oldalsávja kiszámolja, mely dokumentumokra hivatkozik az adott bejegyzés, és melyek hivatkoznak rá vissza.
 4. **Előző / következő dokumentum** – minden oldal alján lapozható; ez a Tanácsok, az SCP-PC, az SCP-ITEM, az SCP-GATES, az SCP-ANOMALY, az SCP-GU, az SCP-GHOUL, az Interdimidri és az Interdimensionális szekció dossziéira is igaz.
 5. **Archívumtérkép** – a fő SCP-részoldalakon mind a 3000 azonosító, a tanácsoldalakon mind az öt tanács, az SCP-PC / SCP-GATES / SCP-ANOMALY oldalakon mind a 100 saját tétel, az SCP-ITEM oldalakon mind a 100 teljes tárgy, az SCP-ITEM-10K katalógusban mind a 9900 egyszerű tárgy, az SCP-DEVIL oldalakon mind a 400 teljes ördög, a SCP-DEVIL-3K katalógusban mind a 3000 egyszerű ördög, az SCP-GU oldalain mind a 265 Gu, az SCP-GHOUL oldalain mind a 100 ghoul, az SCP-SINS oldalain mind a 100 dosszié, az SCP-SHADOW oldalain mind az 1000 dosszié, az Illuminatus Könyvtárban mind a 1472 kötet, a Keter feletti szintek oldalon mind a 6 szint, a 7K katalógusban mind a 4000 egyszerű SCP, az Interdimidri oldalain mind a 200 meta-dosszié, az interdimenziós oldalakon pedig mind a 100 entitás közvetlen linkkel szerepel. Az Interdimidri 101–200 blokkjához külön random térkép is tartozik.
-6. **Morzsamenü, fejléc, lábléc** – szintén a megfelelő oldalakra mutatnak, beleértve a Tanácsok, az SCP-PC, az SCP-ITEM, az SCP-GATES, az SCP-ANOMALY, az SCP-GU, az SCP-GHOUL, az Illuminatus Könyvtár, a Keter feletti szintek, a 7K katalógus, az Interdimidri és a Dimenzió szekciót.
+6. **Morzsamenü, fejléc, lábléc** – a fejléc SCP-legördülő menüje fogja össze az SCP-szekciókat (fő archívum, DEVIL, PC, ITEM, GATES, ANOMALY, GU, GHOUL, SINS, SHADOW, 7K); a lábléc csak az általános szekciókat (Archívum, MTF, Könyvtár, Szintek, Tanácsok, Interdimidri, Dimenzió) listázza.
 
-A generálás után a linkek ellenőrizhetők; a jelenlegi buildben 5691 HTML-fájlon 9 698 122 belső hivatkozás ellenőrizhető, törött hivatkozás nélkül. A fő SCP-archívumban 10039 egyedi kimenő hivatkozás szerepel.
+A generálás után a linkek ellenőrizhetők; a jelenlegi buildben 5691 HTML-fájlon 9 641 212 belső hivatkozás ellenőrizhető, törött hivatkozás nélkül. A fő SCP-archívumban 10039 egyedi kimenő hivatkozás szerepel.
 
 ## A bejegyzések szerkezete
 

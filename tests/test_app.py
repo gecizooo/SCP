@@ -43,6 +43,21 @@ def test_home_page():
     assert "dimension/index.html" in response.text
 
 
+def test_scp_nav_group_and_clean_footer():
+    text = client.get("/").text
+    assert 'class="nav-dropdown' in text
+    nav = text.split("<nav", 1)[1].split("</nav>", 1)[0]
+    footer = text.split('<div class="site-footer__links">', 1)[1].split("</div>", 1)[0]
+    for label in (
+        "SCP-DEVIL", "SCP-PC", "SCP-ITEM", "SCP-GATES", "SCP-ANOMALY",
+        "SCP-GU", "SCP-GHOUL", "SCP-SINS", "SCP-SHADOW", "SCP-7K",
+    ):
+        assert label in nav
+    assert "7K SCP" not in footer
+    assert "SCP-DEVIL" not in footer
+    assert "SCP-SHADOW" not in footer
+
+
 def test_scp_page():
     response = client.get("/scp/scp-001.html")
     assert response.status_code == 200

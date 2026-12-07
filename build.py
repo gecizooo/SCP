@@ -631,6 +631,11 @@ def header(
     simple_current = ' aria-current="page"' if active_nav == "simple" else ""
     interdimidri_current = ' aria-current="page"' if active_nav == "interdimidri" else ""
     dimension_current = ' aria-current="page"' if active_nav == "dimension" else ""
+    scp_group_current = bool(active_id) or active_nav in {
+        "devil", "pc", "item", "gates", "anomaly", "gu", "ghoul", "sins",
+        "shadow", "simple",
+    }
+    scp_group_class = " is-current" if scp_group_current else ""
 
     return f"""
 <header class="site-header">
@@ -641,21 +646,27 @@ def header(
     </a>
     <nav class="site-nav" aria-label="Fő navigáció">
       <a class="site-nav__link" href="{prefix}index.html"{archive_current}>Archívum</a>
-      <a class="site-nav__link" href="{prefix}index.html#jegyzek">Jegyzék</a>
+      <details class="nav-dropdown{scp_group_class}" data-nav-dropdown>
+        <summary class="nav-dropdown__summary" aria-label="SCP-szekciók megnyitása">SCP <span class="nav-dropdown__chevron" aria-hidden="true">▾</span></summary>
+        <div class="nav-dropdown__panel" aria-label="SCP-szekciók">
+          <p class="nav-dropdown__eyebrow">SCP-szekciók</p>
+          <a class="nav-dropdown__link" href="{prefix}index.html#jegyzek">SCP-főarchívum</a>
+          <a class="nav-dropdown__link" href="{prefix}devil/index.html"{devil_current}>SCP-DEVIL</a>
+          <a class="nav-dropdown__link" href="{prefix}pc/index.html"{pc_current}>SCP-PC</a>
+          <a class="nav-dropdown__link" href="{prefix}item/index.html"{item_current}>SCP-ITEM</a>
+          <a class="nav-dropdown__link" href="{prefix}gates/index.html"{gates_current}>SCP-GATES</a>
+          <a class="nav-dropdown__link" href="{prefix}anomaly/index.html"{anomaly_current}>SCP-ANOMALY</a>
+          <a class="nav-dropdown__link" href="{prefix}gu/index.html"{gu_current}>SCP-GU</a>
+          <a class="nav-dropdown__link" href="{prefix}ghoul/index.html"{ghoul_current}>SCP-GHOUL</a>
+          <a class="nav-dropdown__link" href="{prefix}sins/index.html"{sins_current}>SCP-SINS</a>
+          <a class="nav-dropdown__link" href="{prefix}shadow/index.html"{shadow_current}>SCP-SHADOW</a>
+          <a class="nav-dropdown__link" href="{prefix}scp-7k/index.html"{simple_current}>SCP-7K</a>
+        </div>
+      </details>
       <a class="site-nav__link" href="{prefix}mtf/index.html"{mtf_current}>MTF</a>
-      <a class="site-nav__link" href="{prefix}devil/index.html"{devil_current}>SCP-DEVIL</a>
-      <a class="site-nav__link" href="{prefix}pc/index.html"{pc_current}>SCP-PC</a>
-      <a class="site-nav__link" href="{prefix}item/index.html"{item_current}>SCP-ITEM</a>
-      <a class="site-nav__link" href="{prefix}gates/index.html"{gates_current}>SCP-GATES</a>
-      <a class="site-nav__link" href="{prefix}anomaly/index.html"{anomaly_current}>SCP-ANOMALY</a>
-      <a class="site-nav__link" href="{prefix}council/index.html"{council_current}>Tanácsok</a>
-      <a class="site-nav__link" href="{prefix}gu/index.html"{gu_current}>SCP-GU</a>
-      <a class="site-nav__link" href="{prefix}ghoul/index.html"{ghoul_current}>SCP-GHOUL</a>
-      <a class="site-nav__link" href="{prefix}sins/index.html"{sins_current}>SCP-SINS</a>
-      <a class="site-nav__link" href="{prefix}shadow/index.html"{shadow_current}>SCP-SHADOW</a>
       <a class="site-nav__link" href="{prefix}library/index.html"{library_current}>Könyvtár</a>
       <a class="site-nav__link" href="{prefix}levels/index.html"{levels_current}>Szintek</a>
-      <a class="site-nav__link" href="{prefix}scp-7k/index.html"{simple_current}>7K SCP</a>
+      <a class="site-nav__link" href="{prefix}council/index.html"{council_current}>Tanácsok</a>
       <a class="site-nav__link" href="{prefix}interdimidri/index.html"{interdimidri_current}>Interdimidri</a>
       <a class="site-nav__link" href="{prefix}dimension/index.html"{dimension_current}>Dimenzió</a>
       {current}
@@ -680,19 +691,9 @@ def footer(prefix: str) -> str:
     <div class="site-footer__links">
       <a href="{prefix}index.html">Archívum</a>
       <a href="{prefix}mtf/index.html">MTF</a>
-      <a href="{prefix}devil/index.html">SCP-DEVIL</a>
-      <a href="{prefix}pc/index.html">SCP-PC</a>
-      <a href="{prefix}item/index.html">SCP-ITEM</a>
-      <a href="{prefix}gates/index.html">SCP-GATES</a>
-      <a href="{prefix}anomaly/index.html">SCP-ANOMALY</a>
-      <a href="{prefix}council/index.html">Tanácsok</a>
-      <a href="{prefix}gu/index.html">SCP-GU</a>
-      <a href="{prefix}ghoul/index.html">SCP-GHOUL</a>
-      <a href="{prefix}sins/index.html">SCP-SINS</a>
-      <a href="{prefix}shadow/index.html">SCP-SHADOW</a>
       <a href="{prefix}library/index.html">Könyvtár</a>
       <a href="{prefix}levels/index.html">Szintek</a>
-      <a href="{prefix}scp-7k/index.html">7K SCP</a>
+      <a href="{prefix}council/index.html">Tanácsok</a>
       <a href="{prefix}interdimidri/index.html">Interdimidri</a>
       <a href="{prefix}dimension/index.html">Dimenzió</a>
       <a href="#top">Oldal tetejére ↑</a>
