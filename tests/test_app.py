@@ -25,6 +25,7 @@ def test_health():
     assert payload["gu"] == 265
     assert payload["ghoul"] == 100
     assert payload["sins"] == 100
+    assert payload["shadow"] == 1000
     assert payload["library"] == 1472
     assert payload["levels"] == 6
     assert payload["simple_scps"] == 4000
@@ -598,6 +599,52 @@ def test_sins_api():
     last = client.get("/api/sins/100")
     assert last.status_code == 200
     assert last.json()["url"] == "/sins/scp-sins-100.html"
+
+
+def test_shadow_index_and_detail():
+    response = client.get("/shadow/index.html")
+    assert response.status_code == 200
+    assert "SCP-SHADOW-001" in response.text
+    assert "SCP-SHADOW-1000" in response.text
+    assert "Shadow Slave" in response.text
+
+    detail = client.get("/shadow/scp-shadow-001.html")
+    assert detail.status_code == 200
+    assert "Shadow Slave Aspect" in detail.text
+    assert "Képesség / hatás" in detail.text
+    assert "Használat / korlátozás" in detail.text
+
+
+def test_shadow_alias_redirects():
+    response = client.get("/shadow/001", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/shadow/scp-shadow-001.html"
+
+    response = client.get("/shadow/1000", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/shadow/scp-shadow-1000.html"
+
+
+def test_shadow_api():
+    response = client.get("/api/shadow")
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["total"] == 1000
+    assert payload["count"] == 50
+    assert all(item["category"] for item in payload["items"])
+
+    filtered = client.get("/api/shadow", params={"class": "keter"})
+    assert filtered.status_code == 200
+    assert filtered.json()["total"] == 300
+
+    detail = client.get("/api/shadow/001")
+    assert detail.status_code == 200
+    assert detail.json()["name"] == "A Fekete Shadow Slave Aspect"
+    assert detail.json()["url"] == "/shadow/scp-shadow-001.html"
+
+    last = client.get("/api/shadow/1000")
+    assert last.status_code == 200
+    assert last.json()["url"] == "/shadow/scp-shadow-1000.html"
 
 
 def test_library_index_and_api():

@@ -5,9 +5,9 @@ Indítás:
 
 A FastAPI a generált statikus oldalakat szolgálja ki, valamint JSON API-t ad
 az SCP-, MTF-, SCP-DEVIL-, SCP-PC-, SCP-ITEM-, SCP-GATES-, SCP-ANOMALY-,
-SCP-GU-, SCP-GHOUL-, SCP-SINS-, Illuminatus Könyvtár-, Keter feletti
-szintek-, SCP-7K-, Interdimidri-, tanácsi és interdimenziós adatokhoz. Az
-oldalak újragenerálása továbbra is a build.py feladata.
+SCP-GU-, SCP-GHOUL-, SCP-SINS-, SCP-SHADOW-, Illuminatus Könyvtár-,
+Keter feletti szintek-, SCP-7K-, Interdimidri-, tanácsi és interdimenziós
+adatokhoz. Az oldalak újragenerálása továbbra is a build.py feladata.
 """
 
 from __future__ import annotations
@@ -36,6 +36,7 @@ INTERDIMIDRI_FILE = ROOT / "data" / "interdimidri.json"
 GU_FILE = ROOT / "data" / "gu.json"
 GHOUL_FILE = ROOT / "data" / "ghouls.json"
 SINS_FILE = ROOT / "data" / "sins.json"
+SHADOW_FILE = ROOT / "data" / "shadow.json"
 LIBRARY_FILE = ROOT / "data" / "illuminatus.json"
 LEVELS_FILE = ROOT / "data" / "levels.json"
 SIMPLE_FILE = ROOT / "data" / "simple_scps.json"
@@ -50,8 +51,9 @@ app = FastAPI(
     description=(
         "Az SCP Entitásarchívum, az MTF-, az SCP-DEVIL-, az SCP-PC-, az "
         "SCP-ITEM-, az SCP-GATES-, az SCP-ANOMALY-, az SCP-GU-, az "
-        "SCP-GHOUL-, az SCP-SINS-, az Illuminatus Könyvtár-, az Interdimidri-, "
-        "a Tanácsok és az Interdimensionális szekció FastAPI-s kiszolgálója. "
+        "SCP-GHOUL-, az SCP-SINS-, az SCP-SHADOW-, az Illuminatus Könyvtár-, "
+        "az Interdimidri-, a Tanácsok és az Interdimensionális szekció FastAPI-s "
+        "kiszolgálója. "
         "A HTML-oldalak "
         "mellett JSON API is elérhető."
     ),
@@ -112,6 +114,10 @@ def ghoul_data() -> dict[str, Any]:
 
 def sins_data() -> dict[str, Any]:
     return _read_json(str(SINS_FILE), SINS_FILE.stat().st_mtime_ns)
+
+
+def shadow_data() -> dict[str, Any]:
+    return _read_json(str(SHADOW_FILE), SHADOW_FILE.stat().st_mtime_ns)
 
 
 def library_data() -> dict[str, Any]:
@@ -176,6 +182,10 @@ def ghouls() -> list[dict[str, Any]]:
 
 def sins() -> list[dict[str, Any]]:
     return sins_data()["sins"]
+
+
+def shadows() -> list[dict[str, Any]]:
+    return shadow_data()["shadow"]
 
 
 def books() -> list[dict[str, Any]]:
@@ -313,6 +323,18 @@ def sins_by_name(value: str) -> dict[str, Any] | None:
     elif value.startswith("sins-"):
         value = f"scp-{value}"
     for item in sins():
+        if item["code"].casefold() == value or item["slug"].casefold() == value:
+            return item
+    return None
+
+
+def shadow_by_name(value: str) -> dict[str, Any] | None:
+    value = value.strip().casefold()
+    if value.isdigit():
+        value = f"scp-shadow-{int(value):03d}"
+    elif value.startswith("shadow-"):
+        value = f"scp-{value}"
+    for item in shadows():
         if item["code"].casefold() == value or item["slug"].casefold() == value:
             return item
     return None
@@ -570,6 +592,13 @@ def sins_summary(entry: dict[str, Any]) -> dict[str, Any]:
     return {
         **item_summary(entry),
         "url": f"/sins/{entry['slug']}.html",
+    }
+
+
+def shadow_summary(entry: dict[str, Any]) -> dict[str, Any]:
+    return {
+        **item_summary(entry),
+        "url": f"/shadow/{entry['slug']}.html",
     }
 
 
@@ -968,6 +997,31 @@ def sins_page(name: str):
     return RedirectResponse(f"/sins/{entry['slug']}.html", status_code=307)
 
 
+@app.get("/shadow")
+def shadow_index() -> RedirectResponse:
+    return RedirectResponse("/shadow/index.html", status_code=307)
+
+
+@app.get("/shadow/")
+def shadow_index_slash() -> RedirectResponse:
+    return RedirectResponse("/shadow/index.html", status_code=307)
+
+
+@app.get("/shadow/{name}")
+def shadow_page(name: str):
+    if name == "index.html":
+        return html_file(ROOT / "shadow" / "index.html")
+    if name.endswith(".html"):
+        entry = shadow_by_name(name[:-5])
+        if entry is None:
+            raise HTTPException(status_code=404)
+        return html_file(ROOT / "shadow" / f"{entry['slug']}.html")
+    entry = shadow_by_name(name)
+    if entry is None:
+        raise HTTPException(status_code=404)
+    return RedirectResponse(f"/shadow/{entry['slug']}.html", status_code=307)
+
+
 @app.get("/library")
 def library_index() -> RedirectResponse:
     return RedirectResponse("/library/index.html", status_code=307)
@@ -1088,6 +1142,7 @@ def api_health() -> dict[str, Any]:
         "gu": len(gus()),
         "ghoul": len(ghouls()),
         "sins": len(sins()),
+        "shadow": len(shadows()),
         "library": len(books()),
         "levels": len(levels()),
         "simple_scps": len(simple_scps()),
@@ -1105,6 +1160,7 @@ def api_health() -> dict[str, Any]:
         "gu_updated": gu_data().get("meta", {}).get("updated", ""),
         "ghoul_updated": ghoul_data().get("meta", {}).get("updated", ""),
         "sins_updated": sins_data().get("meta", {}).get("updated", ""),
+        "shadow_updated": shadow_data().get("meta", {}).get("updated", ""),
         "library_updated": library_data().get("meta", {}).get("updated", ""),
         "levels_updated": levels_data().get("meta", {}).get("updated", ""),
         "simple_updated": simple_data().get("meta", {}).get("updated", ""),
@@ -1533,6 +1589,44 @@ def api_sins_detail(code: str) -> dict[str, Any]:
     if entry is None:
         raise HTTPException(status_code=404)
     return {**entry, "url": f"/sins/{entry['slug']}.html"}
+
+
+@app.get("/api/shadow")
+def api_shadow(
+    q: str | None = None,
+    class_filter: str | None = Query(default=None, alias="class"),
+    limit: int = Query(default=50, ge=1, le=100),
+    offset: int = Query(default=0, ge=0),
+) -> dict[str, Any]:
+    query = fold(q or "")
+    danger_class = (class_filter or "").strip().casefold()
+    entries = [
+        entry
+        for entry in shadows()
+        if (
+            not danger_class
+            or entry.get("danger_class", "").casefold() == danger_class
+        )
+        and (not query or query in item_blob(entry))
+    ]
+    entries.sort(key=lambda entry: entry.get("order", 0))
+    total = len(entries)
+    page = entries[offset : offset + limit]
+    return {
+        "total": total,
+        "count": len(page),
+        "offset": offset,
+        "limit": limit,
+        "items": [shadow_summary(entry) for entry in page],
+    }
+
+
+@app.get("/api/shadow/{code}")
+def api_shadow_detail(code: str) -> dict[str, Any]:
+    entry = shadow_by_name(code)
+    if entry is None:
+        raise HTTPException(status_code=404)
+    return {**entry, "url": f"/shadow/{entry['slug']}.html"}
 
 
 @app.get("/api/library")
