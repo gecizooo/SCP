@@ -16,7 +16,7 @@ def test_health():
     assert payload["status"] == "ok"
     assert payload["scps"] == 3000
     assert payload["mtf"] == 100
-    assert payload["devil"] == 3400
+    assert payload["devil"] == 5000
     assert payload["pc"] == 100
     assert payload["item"] == 10000
     assert payload["gates"] == 100
@@ -148,7 +148,7 @@ def test_devil_index_and_detail():
     response = client.get("/devil/index.html")
     assert response.status_code == 200
     assert "SCP-DEVIL-001" in response.text
-    assert "SCP-DEVIL-400" in response.text
+    assert "SCP-DEVIL-2000" in response.text
     assert "Chainsaw" in response.text
     assert "devil-3k/index.html" in response.text
 
@@ -156,11 +156,14 @@ def test_devil_index_and_detail():
     assert detail.status_code == 200
     assert "Chainsaw Devil" in detail.text
 
+    later_detail = client.get("/devil/scp-devil-2000.html")
+    assert later_detail.status_code == 200
+
     simple_index = client.get("/devil-3k/index.html")
     assert simple_index.status_code == 200
-    assert "SCP-DEVIL-401" in simple_index.text
-    assert "SCP-DEVIL-3400" in simple_index.text
-    assert "Masked Sleep Devil" in simple_index.text
+    assert "SCP-DEVIL-2001" in simple_index.text
+    assert "SCP-DEVIL-5000" in simple_index.text
+    assert "Masked War Devil" in simple_index.text
 
 
 def test_devil_alias_redirects():
@@ -168,22 +171,31 @@ def test_devil_alias_redirects():
     assert response.status_code == 307
     assert response.headers["location"] == "/devil/scp-devil-001.html"
 
+    response = client.get("/devil/2000", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/devil/scp-devil-2000.html"
+
     response = client.get("/devil/3400", follow_redirects=False)
     assert response.status_code == 307
-    assert response.headers["location"] == "/devil-3k/index.html"
+    assert response.headers["location"] == "/devil-3k/index.html#scp-devil-3400"
+
+    response = client.get("/devil/5000", follow_redirects=False)
+    assert response.status_code == 307
+    assert response.headers["location"] == "/devil-3k/index.html#scp-devil-5000"
 
 
 def test_devil_api():
     response = client.get("/api/devil")
     assert response.status_code == 200
     payload = response.json()
-    assert payload["total"] == 3400
+    assert payload["total"] == 5000
     assert payload["limit"] == 50
     assert payload["count"] == 50
     assert len(payload["items"]) == 50
 
     filtered = client.get("/api/devil", params={"class": "keter"})
     assert filtered.status_code == 200
+    assert filtered.json()["total"] == 1492
     assert all(
         item["danger_class"] == "Keter" for item in filtered.json()["items"]
     )
@@ -192,9 +204,13 @@ def test_devil_api():
     assert detail.status_code == 200
     assert detail.json()["url"] == "/devil/scp-devil-001.html"
 
-    last = client.get("/api/devil/3400")
+    middle = client.get("/api/devil/2000")
+    assert middle.status_code == 200
+    assert middle.json()["url"] == "/devil/scp-devil-2000.html"
+
+    last = client.get("/api/devil/5000")
     assert last.status_code == 200
-    assert last.json()["url"] == "/devil/scp-devil-3400.html"
+    assert last.json()["url"] == "/devil-3k/index.html#scp-devil-5000"
 
 
 def test_pc_index_and_detail():

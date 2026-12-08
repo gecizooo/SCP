@@ -16,12 +16,12 @@ def load_devils() -> list[dict]:
 def test_devil_count_and_identifiers_are_separate():
     devils = load_devils()
 
-    assert len(devils) == 3400
+    assert len(devils) == 5000
     assert [item["code"] for item in devils] == [
-        f"SCP-DEVIL-{index:03d}" for index in range(1, 3401)
+        f"SCP-DEVIL-{index:03d}" for index in range(1, 5001)
     ]
-    assert len({item["name"] for item in devils}) == 3400
-    assert len({item["slug"] for item in devils}) == 3400
+    assert len({item["name"] for item in devils}) == 5000
+    assert len({item["slug"] for item in devils}) == 5000
     assert all(item["code"].startswith("SCP-DEVIL-") for item in devils)
 
 
@@ -31,7 +31,7 @@ def test_devil_class_distribution():
         name: sum(item["danger_class"] == name for item in devils)
         for name in ("Safe", "Euclid", "Keter")
     }
-    assert counts == {"Safe": 971, "Euclid": 1417, "Keter": 1012}
+    assert counts == {"Safe": 1451, "Euclid": 2057, "Keter": 1492}
 
 
 def test_devil_required_fields_and_content():

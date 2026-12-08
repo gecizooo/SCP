@@ -507,6 +507,12 @@ def mtf_summary(entry: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def devil_url(entry: dict[str, Any]) -> str:
+    if entry.get("order", 0) > 2000:
+        return f"/devil-3k/index.html#{entry['slug']}"
+    return f"/devil/{entry['slug']}.html"
+
+
 def devil_summary(entry: dict[str, Any]) -> dict[str, Any]:
     return {
         "code": entry["code"],
@@ -516,7 +522,7 @@ def devil_summary(entry: dict[str, Any]) -> dict[str, Any]:
         "danger_class": entry.get("danger_class", ""),
         "status": entry.get("status", ""),
         "role": entry.get("role", ""),
-        "url": f"/devil/{entry['slug']}.html",
+        "url": devil_url(entry),
     }
 
 
@@ -746,14 +752,18 @@ def devil_page(name: str):
         entry = devil_by_name(name[:-5])
         if entry is None:
             raise HTTPException(status_code=404)
-        if entry["order"] > 400:
-            return RedirectResponse("/devil-3k/index.html", status_code=307)
+        if entry["order"] > 2000:
+            return RedirectResponse(
+                f"/devil-3k/index.html#{entry['slug']}", status_code=307
+            )
         return html_file(ROOT / "devil" / f"{entry['slug']}.html")
     entry = devil_by_name(name)
     if entry is None:
         raise HTTPException(status_code=404)
-    if entry["order"] > 400:
-        return RedirectResponse("/devil-3k/index.html", status_code=307)
+    if entry["order"] > 2000:
+        return RedirectResponse(
+            f"/devil-3k/index.html#{entry['slug']}", status_code=307
+        )
     return RedirectResponse(f"/devil/{entry['slug']}.html", status_code=307)
 
 
@@ -1284,7 +1294,7 @@ def api_devil_detail(code: str) -> dict[str, Any]:
     entry = devil_by_name(code)
     if entry is None:
         raise HTTPException(status_code=404)
-    return {**entry, "url": f"/devil/{entry['slug']}.html"}
+    return {**entry, "url": devil_url(entry)}
 
 
 @app.get("/api/pc")
