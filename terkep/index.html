@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#08090b">
+  <title>Világtérkép – 8751 marker // SCP Entitásarchívum</title>
+  <meta name="description" content="Seed-alapú, interaktív képzeletbeli világtérkép az SCP Entitásarchívum szekcióihoz.">
+  <meta property="og:title" content="Világtérkép – 8751 marker // SCP Entitásarchívum">
+  <meta property="og:description" content="Seed-alapú, interaktív képzeletbeli világtérkép az SCP Entitásarchívum szekcióihoz.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <link rel="stylesheet" href="../assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="../assets/vendor/leaflet/MarkerCluster.css">
+  <link rel="stylesheet" href="../assets/vendor/leaflet/MarkerCluster.Default.css">
+  <link rel="stylesheet" href="../assets/worldmap.css">
+</head>
+<body id="top" class="page-worldmap">
+  <a class="skip-link" href="#tartalom">Ugrás a tartalomhoz</a>
+  
+  
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../index.html" aria-label="SCP Entitásarchívum – főoldal">
+      <span class="brand__mark brand__mark--logo" aria-hidden="true"><img src="../assets/scp-logo.svg" alt=""></span>
+      <span class="brand__text"><strong>SCP</strong><small>ENTITÁS-ARCHÍVUM</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Fő navigáció">
+      <a class="site-nav__link" href="../index.html">Archívum</a>
+      <a class="site-nav__link" href="../terkep/index.html" aria-current="page">Térkép</a>
+      <details class="nav-dropdown" data-nav-dropdown>
+        <summary class="nav-dropdown__summary" aria-label="SCP-szekciók megnyitása">SCP <span class="nav-dropdown__chevron" aria-hidden="true">▾</span></summary>
+        <div class="nav-dropdown__panel" aria-label="SCP-szekciók">
+          <p class="nav-dropdown__eyebrow">SCP-szekciók</p>
+          <a class="nav-dropdown__link" href="../index.html#jegyzek">SCP-főarchívum</a>
+          <a class="nav-dropdown__link" href="../devil/index.html">SCP-DEVIL</a>
+          <a class="nav-dropdown__link" href="../pc/index.html">SCP-PC</a>
+          <a class="nav-dropdown__link" href="../item/index.html">SCP-ITEM</a>
+          <a class="nav-dropdown__link" href="../gates/index.html">SCP-GATES</a>
+          <a class="nav-dropdown__link" href="../anomaly/index.html">SCP-ANOMALY</a>
+          <a class="nav-dropdown__link" href="../gu/index.html">SCP-GU</a>
+          <a class="nav-dropdown__link" href="../ghoul/index.html">SCP-GHOUL</a>
+          <a class="nav-dropdown__link" href="../sins/index.html">SCP-SINS</a>
+          <a class="nav-dropdown__link" href="../shadow/index.html">SCP-SHADOW</a>
+          <a class="nav-dropdown__link" href="../scp-7k/index.html">SCP-7K</a>
+        </div>
+      </details>
+      <a class="site-nav__link" href="../mtf/index.html">MTF</a>
+      <a class="site-nav__link" href="../library/index.html">Könyvtár</a>
+      <a class="site-nav__link" href="../levels/index.html">Szintek</a>
+      <a class="site-nav__link" href="../council/index.html">Tanácsok</a>
+      <a class="site-nav__link" href="../interdimidri/index.html">Interdimidri</a>
+      <a class="site-nav__link" href="../dimension/index.html">Dimenzió</a>
+      
+      <span class="system-status"><span class="system-status__dot" aria-hidden="true"></span>ONLINE</span>
+    </nav>
+  </div>
+</header>
+  
+<main id="tartalom" class="worldmap-page">
+  <section class="worldmap-layout" aria-label="Az archívum világtérképe">
+    <aside class="worldmap-sidebar">
+      <div class="worldmap-sidebar__head">
+        <p class="eyebrow">VILÁGTÉRKÉP / SEED-ALAPÚ</p>
+        <h1>Az archívum<br><span>térképe.</span></h1>
+        <p>Minden teljes dosszié egy marker, a kompakt katalógusok pedig külön kapuk. A pozíciók generáltak, de a seed miatt minden buildnél ugyanazok maradnak.</p>
+        <p class="worldmap-seed">SEED · <code>scp-entitas-archivum-2026-12-08</code></p>
+      </div>
+      <label class="worldmap-search">
+        <span class="sr-only">Keresés a térképen</span>
+        <input type="search" placeholder="Keresés kódra, névre, kategóriára…" autocomplete="off" spellcheck="false" data-map-search>
+      </label>
+      <div class="worldmap-filters" data-map-filters><button class="map-chip is-active" type="button" data-map-filter="all" aria-pressed="true">Mind <span>8751</span></button><button class="map-chip" type="button" data-map-filter="scp" aria-pressed="false"><span class="map-chip__dot" style="background:#e2473c"></span>SCP-főarchívum <span>3000</span></button><button class="map-chip" type="button" data-map-filter="devil" aria-pressed="false"><span class="map-chip__dot" style="background:#d77a7a"></span>SCP-DEVIL <span>2000</span></button><button class="map-chip" type="button" data-map-filter="shadow" aria-pressed="false"><span class="map-chip__dot" style="background:#7e9bd7"></span>SCP-Shadow Slave <span>1000</span></button><button class="map-chip" type="button" data-map-filter="sins" aria-pressed="false"><span class="map-chip__dot" style="background:#d7b46a"></span>SCP-SINS <span>100</span></button><button class="map-chip" type="button" data-map-filter="item" aria-pressed="false"><span class="map-chip__dot" style="background:#6fbf8b"></span>SCP-ITEM <span>100</span></button><button class="map-chip" type="button" data-map-filter="gates" aria-pressed="false"><span class="map-chip__dot" style="background:#b48bd7"></span>SCP-GATES <span>100</span></button><button class="map-chip" type="button" data-map-filter="anomaly" aria-pressed="false"><span class="map-chip__dot" style="background:#d77ad7"></span>SCP-ANOMALY <span>100</span></button><button class="map-chip" type="button" data-map-filter="gu" aria-pressed="false"><span class="map-chip__dot" style="background:#7ad7c8"></span>SCP-GU <span>265</span></button><button class="map-chip" type="button" data-map-filter="ghoul" aria-pressed="false"><span class="map-chip__dot" style="background:#c8876a"></span>SCP-GHOUL <span>100</span></button><button class="map-chip" type="button" data-map-filter="pc" aria-pressed="false"><span class="map-chip__dot" style="background:#7a9bd7"></span>SCP-PC <span>100</span></button><button class="map-chip" type="button" data-map-filter="mtf" aria-pressed="false"><span class="map-chip__dot" style="background:#9fc3e6"></span>MTF <span>100</span></button><button class="map-chip" type="button" data-map-filter="interdimidri" aria-pressed="false"><span class="map-chip__dot" style="background:#b0b0d7"></span>Interdimidri <span>200</span></button><button class="map-chip" type="button" data-map-filter="dimension" aria-pressed="false"><span class="map-chip__dot" style="background:#d7b0e6"></span>Dimenzió <span>100</span></button><button class="map-chip" type="button" data-map-filter="council" aria-pressed="false"><span class="map-chip__dot" style="background:#e6d7a0"></span>Tanácsok <span>5</span></button><button class="map-chip" type="button" data-map-filter="levels" aria-pressed="false"><span class="map-chip__dot" style="background:#d7c37a"></span>Keter+ szintek <span>6</span></button><button class="map-chip" type="button" data-map-filter="library" aria-pressed="false"><span class="map-chip__dot" style="background:#a0c3a0"></span>Illuminatus Könyvtár <span>1472</span></button><button class="map-chip" type="button" data-map-filter="catalog" aria-pressed="false"><span class="map-chip__dot" style="background:#9fd9b3"></span>Kompakt katalógusok <span>3</span></button></div>
+      <div class="worldmap-sidebar__foot">
+        <p><strong data-map-count>8751</strong> marker megjelenítve</p>
+        <button class="text-button" type="button" data-map-reset>Szűrők törlése</button>
+      </div>
+    </aside>
+
+    <section class="worldmap-stage">
+      <div class="worldmap-stage__bar">
+        <div>
+          <p class="eyebrow">INTERAKTÍV TÉRKÉP</p>
+          <strong data-map-status>8751 marker · seed alapján generálva</strong>
+        </div>
+        <div class="worldmap-stage__actions">
+          <button class="button button--ghost button--small" type="button" data-map-fit>Nézet reset</button>
+          <button class="button button--ghost button--small" type="button" data-map-fullscreen>Teljes képernyő</button>
+        </div>
+      </div>
+      <div id="world-map" class="worldmap-canvas" data-map-seed="scp-entitas-archivum-2026-12-08" data-map-width="2400" data-map-height="1600" aria-label="Interaktív képzeletbeli világtérkép"></div>
+    </section>
+  </section>
+</main>
+  
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <div class="site-footer__brand">
+      <span class="site-footer__sigil" aria-hidden="true"><img src="../assets/scp-logo.svg" alt=""></span>
+      <div>
+        <strong>Entitásarchívum</strong>
+        <span>3000 teljes SCP · 4000 egyszerű SCP · 100 MTF · 5000 SCP-DEVIL · 100 SCP-PC · 10000 SCP-ITEM · 100 SCP-GATES · 100 SCP-ANOMALY · 265 SCP-GU · 100 SCP-GHOUL · 100 SCP-SINS · 1000 SCP-SHADOW · 1472 könyv · 6 szint · 200 Interdimidri · 5 tanács · 100 interdimenziós</span>
+      </div>
+    </div>
+    <p class="site-footer__note">Rajongói archívum. Nem hivatalos SCP Foundation- és Chainsaw Man-kiadvány.</p>
+    <div class="site-footer__links">
+      <a href="../index.html">Archívum</a>
+      <a href="../terkep/index.html">Térkép</a>
+      <a href="../mtf/index.html">MTF</a>
+      <a href="../library/index.html">Könyvtár</a>
+      <a href="../levels/index.html">Szintek</a>
+      <a href="../council/index.html">Tanácsok</a>
+      <a href="../interdimidri/index.html">Interdimidri</a>
+      <a href="../dimension/index.html">Dimenzió</a>
+      <a href="#top">Oldal tetejére ↑</a>
+    </div>
+  </div>
+</footer>
+  <script src="../assets/app.js" defer></script>
+  <script src="../assets/vendor/leaflet/leaflet.js" defer></script><script src="../assets/vendor/leaflet/leaflet.markercluster.js" defer></script><script src="../assets/worldmap.js" defer></script>
+</body>
+</html>

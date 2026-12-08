@@ -1,10 +1,13 @@
 # SCP Entitásarchívum
 
-Statikus, teljesen összelinkelt HTML-archívum 3000 teljes SCP-dossziéhoz, 4000 egyszerű SCP-katalógusbejegyzéshez (összesen 7000 SCP), 100 mobilis feladatcsoporthoz, 5000 SCP-DEVIL-bejegyzéshez (2000 teljes dosszié + 3000 egyszerű katalógus), 100 SCP-PC-dossziéhoz, 10000 SCP-ITEM-bejegyzéshez (100 teljes dosszié + 9900 egyszerű katalógus), 100 SCP-GATES-kapuhoz, 100 SCP-ANOMALY-jelenséghez, 265 SCP-GU-dossziéhoz, 100 SCP-GHOUL-dossziéhoz, 100 SCP-SINS-dossziéhoz, 1000 SCP-SHADOW-dossziéhoz, 1472 Illuminatus-kötethez, 6 Keter feletti szinthez, 200 Interdimidri-meta-dossziéhoz, öt külön tanácshoz és 100 interdimenziós entitáshoz.
+Statikus, teljesen összelinkelt HTML-archívum 3000 teljes SCP-dossziéhoz, 4000 egyszerű SCP-katalógusbejegyzéshez (összesen 7000 SCP), 100 mobilis feladatcsoporthoz, 5000 SCP-DEVIL-bejegyzéshez (2000 teljes dosszié + 3000 egyszerű katalógus), 100 SCP-PC-dossziéhoz, 10000 SCP-ITEM-bejegyzéshez (100 teljes dosszié + 9900 egyszerű katalógus), 100 SCP-GATES-kapuhoz, 100 SCP-ANOMALY-jelenséghez, 265 SCP-GU-dossziéhoz, 100 SCP-GHOUL-dossziéhoz, 100 SCP-SINS-dossziéhoz, 1000 SCP-SHADOW-dossziéhoz, 1472 Illuminatus-kötethez, 6 Keter feletti szinthez, 200 Interdimidri-meta-dossziéhoz, öt külön tanácshoz, 100 interdimenziós entitáshoz és egy 8751 markeres, seed-alapú világtérképhez.
 
 ## Mit tartalmaz?
 
 - **`index.html`** – nyitóoldal keresővel, sorozatszűrővel, szekcióválasztóval és az összes SCP kártyájával.
+- **`terkep/index.html`** – seed-alapú, interaktív „Google Maps-szerű” világtérkép 8751 markerrel, szekció- és keresőszűrővel.
+- **`terkep/map.svg`** – a generált képzeletbeli világtérkép rajza.
+- **`terkep/markers.json`** – a seed alapján generált markerek adatai.
 - **`scp/scp-001.html` … `scp/scp-3010.html`** – a fő archívum minden azonosítójához külön, önálló dokumentumoldal. Az SCP-1001–1010 és SCP-3011–3100 külön interdimenziós szekciót alkot.
 - **`mtf/index.html`** – az MTF-archívum kereshető, kategóriaszűrős áttekintője.
 - **`mtf/<kod>.html`** – 100 önálló MTF-dosszié.
@@ -57,6 +60,10 @@ Statikus, teljesen összelinkelt HTML-archívum 3000 teljes SCP-dossziéhoz, 400
 - **`assets/scp7k.js`** – a 7K SCP-katalógus keresése és osztályszűrése.
 - **`assets/interdimidri.js`** – az Interdimidri-index keresése és szűrése.
 - **`assets/interdimidri-map.js`** – a rajzolt térkép canvas-animációja és az új random pontok megjelenítése.
+- **`assets/worldmap.js`** – a Leaflet-alapú világtérkép markerei, klaszterezése, keresése és szűrése.
+- **`assets/worldmap.css`** – a világtérkép oldal saját elrendezése és markerstílusai.
+- **`assets/vendor/leaflet/`** – helyben tárolt Leaflet és MarkerCluster függőségek (BSD/MIT licencekkel).
+- **`world_map.py`** – a seed-alapú régiók, markerpozíciók és a térkép-SVG generátora.
 - **`assets/section.js`** – a Tanácsok és az Interdimensionális szekció közös keresője és szűrője.
 - **`data/scps.json`** – a 3000 fő SCP-tartalom forrásfájlja.
 - **`data/mtf.json`** – a 100 MTF-dosszié forrásfájlja.
@@ -294,6 +301,21 @@ Dream Realm és a mitológia meghatározó lényei.
 - API: `/api/shadow`, `/api/shadow/1000`
 - a szövegek saját, nem hivatalos SCP-értelmezések; Shadow Slave © Guiltythree
 
+## Világtérkép
+
+A `terkep/index.html` egy **Leaflet-alapú, interaktív képzeletbeli világtérkép**.
+A régiók, az útvonalak és a markerek pozíciói **mindig ugyanabból a seedből**
+generálódnak, ezért minden buildnél változatlanok maradnak.
+
+- **8751 marker**: a teljes dossziék mellett a könyvtár, a tanácsok, a szintek
+  és a kompakt katalógusok is megjelennek
+- 17 szekciórégió, színes markerekkel és klaszterezéssel
+- kereső, szekciószűrők, nézet-reset és teljes képernyős mód
+- a kompakt katalógusok (SCP-7K, SCP-DEVIL-3K, SCP-ITEM-10K) külön
+  katalógusmarkerként szerepelnek
+- a térkép rajza `terkep/map.svg`, az adatok `terkep/markers.json` fájlban vannak
+- a seed a `world_map.py` `MAP_SEED` értéke; a lábléc és a térkép is mutatja
+
 ## Illuminatus Könyvtár
 
 A `library/index.html` egy **külön, nem SCP-dossziés könyvtár**: 1472 generált
@@ -399,6 +421,7 @@ python3 -m uvicorn app:app --host 0.0.0.0 --port 9000
 Ezután:
 
 - <http://localhost:9000/> – SCP-főoldal
+- <http://localhost:9000/terkep/index.html> – seed-alapú világtérkép
 - <http://localhost:9000/scp/scp-001.html> – SCP-dosszié
 - <http://localhost:9000/mtf/index.html> – MTF-index
 - <http://localhost:9000/devil/index.html> – SCP-DEVIL-index
@@ -424,8 +447,8 @@ Rövid címek is működnek: a `/scp/001` átirányít a `scp-001.html` oldalra,
 a `/mtf/Lexicon-1` pedig a `lexicon-1.html` dossziéra. A `/mtf`, `/devil`,
 `/devil-3k`, `/pc`, `/item`, `/item-10k`, `/gates`, `/anomaly`, `/gu`,
 `/ghoul`, `/sins`, `/shadow`, `/library`, `/levels`, `/scp-7k`,
-`/interdimidri`, `/council` és `/dimension` cím a megfelelő `index.html`
-oldalra irányít. A `/council/O3` a `council/o3.html`,
+`/interdimidri`, `/council`, `/dimension` és `/terkep` cím a megfelelő
+`index.html` oldalra irányít. A `/council/O3` a `council/o3.html`,
 a `/dimension/1001`, a `/dimension/3011` és a `/dimension/3100` pedig a
 megfelelő `dimension/scp-XXXX.html` oldalra mutat. A `/pc/001` és a `/pc/100`
 az `scp-pc-001.html`, illetve az `scp-pc-100.html` dossziéra mutat. Az
@@ -564,7 +587,7 @@ A generátor minden szinten külön oldalra mutató hivatkozásokat készít:
 5. **Archívumtérkép** – a fő SCP-részoldalakon mind a 3000 azonosító, a tanácsoldalakon mind az öt tanács, az SCP-PC / SCP-GATES / SCP-ANOMALY oldalakon mind a 100 saját tétel, az SCP-ITEM oldalakon mind a 100 teljes tárgy, az SCP-ITEM-10K katalógusban mind a 9900 egyszerű tárgy, az SCP-DEVIL oldalakon mind a 2000 teljes ördög, a SCP-DEVIL-3K katalógusban mind a 3000 egyszerű ördög, az SCP-GU oldalain mind a 265 Gu, az SCP-GHOUL oldalain mind a 100 ghoul, az SCP-SINS oldalain mind a 100 dosszié, az SCP-SHADOW oldalain mind az 1000 dosszié, az Illuminatus Könyvtárban mind a 1472 kötet, a Keter feletti szintek oldalon mind a 6 szint, a 7K katalógusban mind a 4000 egyszerű SCP, az Interdimidri oldalain mind a 200 meta-dosszié, az interdimenziós oldalakon pedig mind a 100 entitás közvetlen linkkel szerepel. Az Interdimidri 101–200 blokkjához külön random térkép is tartozik.
 6. **Morzsamenü, fejléc, lábléc** – a fejléc SCP-legördülő menüje fogja össze az SCP-szekciókat (fő archívum, DEVIL, PC, ITEM, GATES, ANOMALY, GU, GHOUL, SINS, SHADOW, 7K); a lábléc csak az általános szekciókat (Archívum, MTF, Könyvtár, Szintek, Tanácsok, Interdimidri, Dimenzió) listázza.
 
-A generálás után a linkek ellenőrizhetők; a jelenlegi buildben 7291 HTML-fájlon 9 551 612 belső hivatkozás ellenőrizhető, törött hivatkozás nélkül. A fő SCP-archívumban 10039 egyedi kimenő hivatkozás szerepel.
+A generálás után a linkek ellenőrizhetők; a jelenlegi buildben 7292 HTML-fájlon 9 566 235 belső hivatkozás ellenőrizhető, törött hivatkozás nélkül. A fő SCP-archívumban 10039 egyedi kimenő hivatkozás szerepel.
 
 ## A bejegyzések szerkezete
 
@@ -658,6 +681,7 @@ A generátor:
 - újragenerálja az SCP-GHOUL-indexet és mind a 100 ghoul-dossziét a `data/ghouls.json` alapján,
 - újragenerálja az SCP-SINS-indexet és mind a 100 dossziét a `data/sins.json` alapján,
 - újragenerálja az SCP-SHADOW-indexet és mind az 1000 dossziét a `data/shadow.json` alapján,
+- legenerálja a seed-alapú világtérkép SVG-jét, a 8751 marker JSON-adatát és a `terkep/index.html` oldalt,
 - újragenerálja az Illuminatus Könyvtár katalógusát a `data/illuminatus.json` alapján,
 - újragenerálja a Keter feletti szintek oldalát a `data/levels.json` alapján,
 - újragenerálja a 7K SCP-katalógust a `data/simple_scps.json` alapján,
@@ -685,6 +709,8 @@ Az azonosító három- vagy négyjegyű, csupa szám legyen. A címek és a szö
 - **Interdimidri-tartalom:** `data/interdimidri.json` – 200 glyph-dosszié.
 - **Interdimidri random térkép:** `scripts/generate_interdimidri_map.py` és `data/interdimidri_map.json`.
 - **Rajzolt élő térkép animáció:** `assets/interdimidri-map.js`.
+- **Világtérkép seedje:** `world_map.py` → `MAP_SEED`; a régiók és markerpozíciók ebből generálódnak.
+- **Világtérkép viselkedése:** `assets/worldmap.js` és `assets/worldmap.css`.
 - **Fejléc/lábléc szövegei, kereső, gombok:** `build.py` megfelelő sablonfüggvényei.
 - **SCP-keresés viselkedése:** `assets/app.js`.
 - **MTF-keresés viselkedése:** `assets/mtf.js`.
@@ -705,12 +731,13 @@ Az azonosító három- vagy négyjegyű, csupa szám legyen. A címek és a szö
 ## Projekt szerkezete
 
 ```
-build.py         – statikus oldalgenerátor (SCP, MTF, DEVIL, PC, ITEM, GATES, ANOMALY, INTERDIMIDRI, tanácsok, dimenziók)
+build.py         – statikus oldalgenerátor (SCP, MTF, DEVIL, PC, ITEM, GATES, ANOMALY, INTERDIMIDRI, SINS, SHADOW, VILÁGTÉRKÉP, tanácsok, dimenziók)
 app.py           – FastAPI webalkalmazás és JSON API
 run_server.sh    – FastAPI szerver indítása
 admin.py         – Kivy asztali admin felület
 admin_model.py   – admin adatkezelő mag (mentés, validálás, sablon, build)
 run_admin.sh     – admin indítása
+world_map.py     – seed-alapú világtérkép, régiók és markerpozíciók generátora
 scripts/generate_interdimidri_map.py – Interdimidri random térkép + 101–200 blokk generátor
 data/scps.json   – a 3000 SCP-dosszié forrásadatai
 data/mtf.json    – a 100 MTF-dosszié forrásadatai
@@ -730,7 +757,7 @@ data/interdimidri.json – 200 Interdimidri-meta-dosszié forrásadatai
 data/interdimidri_map.json – a random térkép csomópontjai és élei
 data/councils.json – az öt tanács forrásadatai
 data/interdimensional.json – az SCP-1001–1010 és SCP-3011–3100 forrásadatai
-assets/          – CSS, JavaScript (app.js, mtf.js, devil.js, devil3k.js, pc.js, item.js, item10k.js, gates.js, anomaly.js, gu.js, ghoul.js, sins.js, shadow.js, library.js, scp7k.js, interdimidri.js, interdimidri-map.js, section.js), favicon
+assets/          – CSS, JavaScript (app.js, mtf.js, devil.js, devil3k.js, pc.js, item.js, item10k.js, gates.js, anomaly.js, gu.js, ghoul.js, sins.js, shadow.js, worldmap.js, worldmap.css, library.js, scp7k.js, interdimidri.js, interdimidri-map.js, section.js), vendor Leaflet, favicon
 scp/             – generált SCP-dokumentumoldalak
 mtf/             – generált MTF-index és dossziék
 devil/           – generált SCP-DEVIL-index és 2000 teljes dosszié
@@ -750,6 +777,7 @@ scp-7k/          – generált 7K SCP-katalógus, 4000 egyszerű bejegyzéssel
 interdimidri/    – generált Interdimidri-index, 200 dosszié és rajzolt, animált map.html
 council/         – generált tanácsindex és dossziék
 dimension/       – generált interdimenziós index és dossziék
+terkep/          – generált világtérkép: index.html, map.svg, markers.json
 index.html       – generált SCP-főoldal
 404.html         – generált hibaoldal
 tests/           – adat-, API- és admin egységtesztek
@@ -774,7 +802,7 @@ A `.github/workflows/pages.yml` workflow minden `main` branchre történő push
 után, illetve kézi `workflow_dispatch` indításra is lefuttatja a
 `python3 build.py` generátort, a statikus kimenetet (az `scp/`, `mtf/`,
 `devil/`, `devil-3k/`, `pc/`, `item/`, `item-10k/`, `gates/`, `anomaly/`, `gu/`, `ghoul/`,
-`sins/`, `shadow/`, `library/`, `levels/`, `scp-7k/`, `interdimidri/`, `council/` és `dimension/`
+`sins/`, `shadow/`, `library/`, `levels/`, `scp-7k/`, `interdimidri/`, `council/`, `dimension/` és `terkep/`
 mappákkal együtt) a `_site/` mappába másolja, majd az `actions/deploy-pages`
 segítségével publikálja. A `.nojekyll` fájl megakadályozza, hogy a Jekyll
 feldolgozza a generált könyvtárakat.

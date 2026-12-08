@@ -58,6 +58,30 @@ def test_scp_nav_group_and_clean_footer():
     assert "SCP-SHADOW" not in footer
 
 
+def test_world_map_page_and_data():
+    response = client.get("/terkep/index.html")
+    assert response.status_code == 200
+    assert "data-map-seed" in response.text
+    assert "worldmap.js" in response.text
+    assert "VILÁGTÉRKÉP" in response.text
+
+    svg = client.get("/terkep/map.svg")
+    assert svg.status_code == 200
+    assert "image/svg+xml" in svg.headers["content-type"]
+    assert "ENTITÁS-ARCHÍVUM / VILÁGTÉRKÉP" in svg.text
+
+    data = client.get("/terkep/markers.json").json()
+    assert data["seed"] == "scp-entitas-archivum-2026-12-08"
+    assert len(data["sections"]) == 17
+    assert len(data["markers"]) == 8751
+    assert all(0 <= marker["x"] <= data["width"] for marker in data["markers"])
+    assert all(0 <= marker["y"] <= data["height"] for marker in data["markers"])
+
+    redirect = client.get("/terkep", follow_redirects=False)
+    assert redirect.status_code == 307
+    assert redirect.headers["location"] == "/terkep/index.html"
+
+
 def test_scp_page():
     response = client.get("/scp/scp-001.html")
     assert response.status_code == 200
