@@ -1127,32 +1127,6 @@ def dimension_page(name: str):
     return RedirectResponse(f"/dimension/{entry['slug']}.html", status_code=307)
 
 
-@app.get("/terkep")
-def terkep_index() -> RedirectResponse:
-    return RedirectResponse("/terkep/index.html", status_code=307)
-
-
-@app.get("/terkep/")
-def terkep_index_slash() -> RedirectResponse:
-    return RedirectResponse("/terkep/index.html", status_code=307)
-
-
-@app.get("/terkep/index.html")
-def terkep_index_file() -> FileResponse:
-    return html_file(ROOT / "terkep" / "index.html")
-
-
-@app.get("/terkep/{name}")
-def terkep_asset(name: str) -> FileResponse:
-    if name == "map.svg":
-        return FileResponse(ROOT / "terkep" / "map.svg", media_type="image/svg+xml")
-    if name == "markers.json":
-        return FileResponse(
-            ROOT / "terkep" / "markers.json", media_type="application/json"
-        )
-    raise HTTPException(status_code=404)
-
-
 @app.get("/404.html", response_class=FileResponse)
 def not_found_page() -> FileResponse:
     return html_file(NOT_FOUND_FILE)

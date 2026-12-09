@@ -15,10 +15,7 @@ from __future__ import annotations
 import html
 import json
 import re
-from collections import Counter
 from pathlib import Path
-
-from world_map import MAP_HEIGHT, MAP_SEED, MAP_WIDTH, REGIONS, build_svg, marker_position
 
 ROOT = Path(__file__).resolve().parent
 DATA_FILE = ROOT / "data" / "scps.json"
@@ -618,7 +615,6 @@ def header(
         )
 
     archive_current = ' aria-current="page"' if active_nav == "index" else ""
-    terkep_current = ' aria-current="page"' if active_nav == "terkep" else ""
     mtf_current = ' aria-current="page"' if active_nav == "mtf" else ""
     devil_current = ' aria-current="page"' if active_nav == "devil" else ""
     pc_current = ' aria-current="page"' if active_nav == "pc" else ""
@@ -650,7 +646,6 @@ def header(
     </a>
     <nav class="site-nav" aria-label="Fő navigáció">
       <a class="site-nav__link" href="{prefix}index.html"{archive_current}>Archívum</a>
-      <a class="site-nav__link" href="{prefix}terkep/index.html"{terkep_current}>Térkép</a>
       <details class="nav-dropdown{scp_group_class}" data-nav-dropdown>
         <summary class="nav-dropdown__summary" aria-label="SCP-szekciók megnyitása">SCP <span class="nav-dropdown__chevron" aria-hidden="true">▾</span></summary>
         <div class="nav-dropdown__panel" aria-label="SCP-szekciók">
@@ -695,7 +690,6 @@ def footer(prefix: str) -> str:
     <p class="site-footer__note">Rajongói archívum. Nem hivatalos SCP Foundation- és Chainsaw Man-kiadvány.</p>
     <div class="site-footer__links">
       <a href="{prefix}index.html">Archívum</a>
-      <a href="{prefix}terkep/index.html">Térkép</a>
       <a href="{prefix}mtf/index.html">MTF</a>
       <a href="{prefix}library/index.html">Könyvtár</a>
       <a href="{prefix}levels/index.html">Szintek</a>
@@ -717,7 +711,6 @@ def shell(
     active_id: str | None = None,
     page_class: str = "",
     active_nav: str | None = None,
-    extra_styles: tuple[str, ...] = (),
     extra_scripts: tuple[str, ...] = (),
 ) -> str:
     reading = (
@@ -730,10 +723,6 @@ def shell(
         active_nav
         if active_nav is not None
         else ("index" if page_class == "page-index" else None)
-    )
-    styles = "".join(
-        f'  <link rel="stylesheet" href="{prefix}assets/{name}">\n'
-        for name in extra_styles
     )
     scripts = "".join(
         f'<script src="{prefix}assets/{name}" defer></script>'
@@ -754,7 +743,7 @@ def shell(
   <meta property="og:type" content="website">
   <link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="{prefix}assets/styles.css">
-{styles}</head>
+</head>
 <body id="top" class="{page_class}">
   <a class="skip-link" href="#tartalom">Ugrás a tartalomhoz</a>
   {reading}
@@ -808,7 +797,6 @@ def build_index() -> str:
       <p class="hero__lead">{esc(SITE['meta']['subtitle'])} Minden SCP-azonosító saját dokumentumoldalra vezet, a szövegen belüli kereszthivatkozások pedig automatikusan követhetők.</p>
       <div class="hero__actions">
         <a class="button button--primary" href="#jegyzek">Jegyzék megnyitása <span aria-hidden="true">↓</span></a>
-        <a class="button button--ghost" href="terkep/index.html">Világtérkép <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="scp/scp-001.html">SCP-001 megnyitása <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="mtf/index.html">MTF-egységek <span aria-hidden="true">→</span></a>
         <a class="button button--ghost" href="devil/index.html">SCP-DEVIL <span aria-hidden="true">→</span></a>
@@ -1007,363 +995,6 @@ def build_index() -> str:
         body=body,
         page_class="page-index",
     )
-
-
-WORLD_MAP_SECTION_LABELS = {
-    "scp": "SCP-főarchívum",
-    "devil": "SCP-DEVIL",
-    "shadow": "SCP-Shadow Slave",
-    "sins": "SCP-SINS",
-    "item": "SCP-ITEM",
-    "gates": "SCP-GATES",
-    "anomaly": "SCP-ANOMALY",
-    "gu": "SCP-GU",
-    "ghoul": "SCP-GHOUL",
-    "pc": "SCP-PC",
-    "mtf": "MTF",
-    "interdimidri": "Interdimidri",
-    "dimension": "Dimenzió",
-    "council": "Tanácsok",
-    "levels": "Keter+ szintek",
-    "library": "Illuminatus Könyvtár",
-    "catalog": "Kompakt katalógusok",
-}
-
-WORLD_MAP_SECTION_ORDER = (
-    "scp", "devil", "shadow", "sins", "item", "gates", "anomaly", "gu",
-    "ghoul", "pc", "mtf", "interdimidri", "dimension", "council",
-    "levels", "library", "catalog",
-)
-
-
-def _map_summary(value: str, limit: int = 180) -> str:
-    text = " ".join(str(value or "").split())
-    if len(text) <= limit:
-        return text
-    return text[: limit - 1].rstrip() + "…"
-
-
-def build_world_map_markers() -> tuple[list[dict], dict[str, int]]:
-    markers: list[dict] = []
-
-    def add(
-        section: str,
-        code: str,
-        name: str,
-        url: str,
-        category: str = "",
-        danger_class: str = "",
-        summary: str = "",
-    ) -> None:
-        x, y = marker_position(section, code)
-        markers.append(
-            {
-                "section": section,
-                "section_label": WORLD_MAP_SECTION_LABELS[section],
-                "code": code,
-                "name": name,
-                "url": url,
-                "category": category,
-                "danger_class": danger_class,
-                "summary": _map_summary(summary),
-                "x": x,
-                "y": y,
-            }
-        )
-
-    for item in SCPS:
-        add(
-            "scp",
-            f"SCP-{item['id']}",
-            item["title"],
-            f"../scp/scp-{item['id']}.html",
-            "SCP-dokumentum",
-            item_class(item),
-            body_text(item),
-        )
-    for item in DEVIL_FULL:
-        add(
-            "devil",
-            item["code"],
-            item["name"],
-            f"../devil/{item['slug']}.html",
-            item.get("concept", "SCP-DEVIL"),
-            item["danger_class"],
-            item.get("role", item.get("description", [""])[0]),
-        )
-    for item in SHADOWS:
-        add(
-            "shadow",
-            item["code"],
-            item["name"],
-            f"../shadow/{item['slug']}.html",
-            item.get("category", "Shadow Slave"),
-            item["danger_class"],
-            item.get("effect", ""),
-        )
-    for item in SINS:
-        add(
-            "sins",
-            item["code"],
-            item["name"],
-            f"../sins/{item['slug']}.html",
-            item.get("category", "The Seven Deadly Sins"),
-            item["danger_class"],
-            item.get("effect", ""),
-        )
-    for item in ITEM_FULL:
-        add(
-            "item",
-            item["code"],
-            item["name"],
-            f"../item/{item['slug']}.html",
-            item.get("category", "SCP-ITEM"),
-            item["danger_class"],
-            item.get("effect", ""),
-        )
-    for item in GATES:
-        add(
-            "gates",
-            item["code"],
-            item["name"],
-            f"../gates/{item['slug']}.html",
-            item.get("category", "SCP-GATES"),
-            item["danger_class"],
-            item.get("effect", ""),
-        )
-    for item in ANOMALIES:
-        add(
-            "anomaly",
-            item["code"],
-            item["name"],
-            f"../anomaly/{item['slug']}.html",
-            item.get("category", "SCP-ANOMALY"),
-            item["danger_class"],
-            item.get("effect", ""),
-        )
-    for item in GUS:
-        add(
-            "gu",
-            item["code"],
-            item["name"],
-            f"../gu/{item['slug']}.html",
-            item.get("gu_path", "SCP-GU"),
-            item["danger_class"],
-            f"{item.get('gu_rank', '')} rank · {item.get('gu_chapter', '')}".strip(" ·"),
-        )
-    for item in GHOULS:
-        add(
-            "ghoul",
-            item["code"],
-            item["name"],
-            f"../ghoul/{item['slug']}.html",
-            item.get("rc_type", "SCP-GHOUL"),
-            item["danger_class"],
-            item.get("effect", ""),
-        )
-    for item in PCS:
-        add(
-            "pc",
-            item["code"],
-            item["name"],
-            f"../pc/{item['slug']}.html",
-            item.get("category", "SCP-PC"),
-            item["danger_class"],
-            item.get("role", item.get("effect", "")),
-        )
-    for item in MTFS:
-        add(
-            "mtf",
-            item["code"],
-            item["name"],
-            f"../mtf/{item['slug']}.html",
-            item.get("category", "MTF"),
-            "",
-            item.get("role", ""),
-        )
-    for item in INTERDIMIDRI:
-        add(
-            "interdimidri",
-            item["code"],
-            item["name"],
-            f"../interdimidri/{item['slug']}.html",
-            item.get("category", "Interdimidri"),
-            item["danger_class"],
-            item.get("effect", item.get("translation", "")),
-        )
-    for item in DIMENSION_SCPS:
-        add(
-            "dimension",
-            f"SCP-{item['id']}",
-            item["title"],
-            f"../dimension/{item['slug']}.html",
-            item.get("dimension_class", "Interdimensionális"),
-            item_class(item),
-            body_text(item),
-        )
-    for item in COUNCILS:
-        add(
-            "council",
-            item["code"],
-            item["name"],
-            f"../council/{item['slug']}.html",
-            item.get("domain", "Tanács"),
-            "",
-            item.get("role", ""),
-        )
-    for item in LEVELS:
-        add(
-            "levels",
-            item["code"],
-            item["name"],
-            "../levels/index.html",
-            item.get("tier", "Keter+"),
-            "",
-            item.get("summary", ""),
-        )
-    for book in BOOKS:
-        add(
-            "library",
-            book["catalog"],
-            book["title"],
-            "../library/index.html",
-            book.get("category", "Könyv"),
-            "",
-            f"{book.get('author', '')} · {book.get('year', '')} · {book.get('shelf', '')}",
-        )
-    add(
-        "catalog",
-        "SCP-7K",
-        "SCP-7K katalógus",
-        "../scp-7k/index.html",
-        "Kompakt katalógus",
-        "",
-        "4000 egyszerű SCP-katalógusbejegyzés.",
-    )
-    add(
-        "catalog",
-        "SCP-DEVIL-3K",
-        "SCP-DEVIL-3K katalógus",
-        "../devil-3k/index.html",
-        "Kompakt katalógus",
-        "",
-        "3000 egyszerű SCP-DEVIL katalógusbejegyzés.",
-    )
-    add(
-        "catalog",
-        "SCP-ITEM-10K",
-        "SCP-ITEM-10K katalógus",
-        "../item-10k/index.html",
-        "Kompakt katalógus",
-        "",
-        "9900 egyszerű SCP-ITEM katalógusbejegyzés.",
-    )
-    counts = dict(Counter(marker["section"] for marker in markers))
-    return markers, counts
-
-
-def build_world_map_index(markers: list[dict], counts: dict[str, int]) -> str:
-    filters = [
-        '<button class="map-chip is-active" type="button" data-map-filter="all" aria-pressed="true">Mind <span>'
-        + str(len(markers))
-        + "</span></button>"
-    ]
-    for key in WORLD_MAP_SECTION_ORDER:
-        if key not in counts:
-            continue
-        filters.append(
-            f'<button class="map-chip" type="button" data-map-filter="{key}" aria-pressed="false">'
-            f'<span class="map-chip__dot" style="background:{REGIONS[key]["color"]}"></span>'
-            f'{esc(WORLD_MAP_SECTION_LABELS[key])} <span>{counts[key]}</span></button>'
-        )
-
-    body = f"""
-<main id="tartalom" class="worldmap-page">
-  <section class="worldmap-layout" aria-label="Az archívum világtérképe">
-    <aside class="worldmap-sidebar">
-      <div class="worldmap-sidebar__head">
-        <p class="eyebrow">VILÁGTÉRKÉP / SEED-ALAPÚ</p>
-        <h1>Az archívum<br><span>térképe.</span></h1>
-        <p>Minden teljes dosszié egy marker, a kompakt katalógusok pedig külön kapuk. A pozíciók generáltak, de a seed miatt minden buildnél ugyanazok maradnak.</p>
-        <p class="worldmap-seed">SEED · <code>{esc(MAP_SEED)}</code></p>
-      </div>
-      <label class="worldmap-search">
-        <span class="sr-only">Keresés a térképen</span>
-        <input type="search" placeholder="Keresés kódra, névre, kategóriára…" autocomplete="off" spellcheck="false" data-map-search>
-      </label>
-      <div class="worldmap-filters" data-map-filters>{"".join(filters)}</div>
-      <div class="worldmap-sidebar__foot">
-        <p><strong data-map-count>{len(markers)}</strong> marker megjelenítve</p>
-        <button class="text-button" type="button" data-map-reset>Szűrők törlése</button>
-      </div>
-    </aside>
-
-    <section class="worldmap-stage">
-      <div class="worldmap-stage__bar">
-        <div>
-          <p class="eyebrow">INTERAKTÍV TÉRKÉP</p>
-          <strong data-map-status>{len(markers)} marker · seed alapján generálva</strong>
-        </div>
-        <div class="worldmap-stage__actions">
-          <button class="button button--ghost button--small" type="button" data-map-fit>Nézet reset</button>
-          <button class="button button--ghost button--small" type="button" data-map-fullscreen>Teljes képernyő</button>
-        </div>
-      </div>
-      <div id="world-map" class="worldmap-canvas" data-map-seed="{esc(MAP_SEED)}" data-map-width="{MAP_WIDTH}" data-map-height="{MAP_HEIGHT}" aria-label="Interaktív képzeletbeli világtérkép"></div>
-    </section>
-  </section>
-</main>"""
-
-    return shell(
-        title=f"Világtérkép – {len(markers)} marker // {SITE['meta']['title']}",
-        description="Seed-alapú, interaktív képzeletbeli világtérkép az SCP Entitásarchívum szekcióihoz.",
-        prefix="../",
-        body=body,
-        page_class="page-worldmap",
-        active_nav="terkep",
-        extra_styles=(
-            "vendor/leaflet/leaflet.css",
-            "vendor/leaflet/MarkerCluster.css",
-            "vendor/leaflet/MarkerCluster.Default.css",
-            "worldmap.css",
-        ),
-        extra_scripts=(
-            "vendor/leaflet/leaflet.js",
-            "vendor/leaflet/leaflet.markercluster.js",
-            "worldmap.js",
-        ),
-    )
-
-
-def build_world_map_payload(markers: list[dict], counts: dict[str, int]) -> dict:
-    return {
-        "seed": MAP_SEED,
-        "width": MAP_WIDTH,
-        "height": MAP_HEIGHT,
-        "sections": [
-            {
-                "key": key,
-                "label": WORLD_MAP_SECTION_LABELS[key],
-                "color": REGIONS[key]["color"],
-                "count": counts[key],
-            }
-            for key in WORLD_MAP_SECTION_ORDER
-            if key in counts
-        ],
-        "regions": [
-            {
-                "key": key,
-                "label": REGIONS[key]["label"],
-                "color": REGIONS[key]["color"],
-                "x": REGIONS[key]["cx"],
-                "y": REGIONS[key]["cy"],
-                "count": counts.get(key, 0),
-            }
-            for key in WORLD_MAP_SECTION_ORDER
-            if key in REGIONS
-        ],
-        "markers": markers,
-    }
 
 
 def mtf_search_blob(item: dict) -> str:
@@ -4877,32 +4508,8 @@ def main() -> None:
     for old in dimension_dir.glob("*.html"):
         old.unlink()
 
-    terkep_dir = ROOT / "terkep"
-    terkep_dir.mkdir(exist_ok=True)
-    for old in terkep_dir.glob("*"):
-        if old.is_file():
-            old.unlink()
-
-    world_map_markers, world_map_counts = build_world_map_markers()
-
     (ROOT / "index.html").write_text(build_index(), encoding="utf-8")
     (ROOT / "404.html").write_text(build_404(), encoding="utf-8")
-    (terkep_dir / "index.html").write_text(
-        build_world_map_index(world_map_markers, world_map_counts),
-        encoding="utf-8",
-    )
-    (terkep_dir / "markers.json").write_text(
-        json.dumps(
-            build_world_map_payload(world_map_markers, world_map_counts),
-            ensure_ascii=False,
-            separators=(",", ":"),
-        )
-        + "\n",
-        encoding="utf-8",
-    )
-    (terkep_dir / "map.svg").write_text(
-        build_svg(world_map_counts), encoding="utf-8"
-    )
     (mtf_dir / "index.html").write_text(build_mtf_index(), encoding="utf-8")
     (devil_dir / "index.html").write_text(build_devil_index(), encoding="utf-8")
     (devil3k_dir / "index.html").write_text(build_devil_simple_index(), encoding="utf-8")
@@ -4990,7 +4597,6 @@ def main() -> None:
 
     print(
         f"Kész: 1 index, 1 404, {TOTAL} dokumentumoldal, "
-        f"1 világtérkép {len(world_map_markers)} markerrel, "
         f"1 MTF-index és {MTF_TOTAL} MTF-dosszié, "
         f"1 SCP-DEVIL-index és {DEVIL_FULL_TOTAL} SCP-DEVIL-dosszié, "
         f"1 SCP-DEVIL-3K-index és {DEVIL_SIMPLE_TOTAL} egyszerű ördög, "
